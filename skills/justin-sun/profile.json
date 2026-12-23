@@ -1,0 +1,2604 @@
+{
+  "schema": 1,
+  "slug": "justin-sun",
+  "code": "JS",
+  "name": {
+    "en": "Justin Sun",
+    "zh": "孫宇晨"
+  },
+  "build": {
+    "en": "Attention Buyer",
+    "zh": "注意力買家"
+  },
+  "summary": {
+    "en": "Sun buys attention and users that already exist. He pays headline prices, stands beside famous names and takes over old networks. He enters new fields in their first months, moves to wherever the rules allow, and puts cheap dollar transfers at the centre of his network.",
+    "zh": "孫宇晨買的是現成的注意力和用戶。他付出上新聞的價錢，站在名人旁邊，接手舊有網絡。他在新行業剛出現時入場，哪裏容許就去哪裏，並以低價轉移美元幣作為網絡的核心。"
+  },
+  "status": {
+    "living": true,
+    "born": 1990,
+    "died": null,
+    "role": {
+      "en": "Founder of the TRON blockchain. He speaks for the network in public and advises the AI service B.AI.",
+      "zh": "波場TRON區塊鏈創辦人，代表網絡公開發言，並擔任AI服務B.AI的顧問。"
+    },
+    "era": {
+      "en": "2010s to today",
+      "zh": "2010年代至今"
+    },
+    "domain": {
+      "en": "Cryptocurrency, payments, internet companies and publicity",
+      "zh": "加密貨幣、支付、互聯網公司和宣傳"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "JS-S27",
+      "JS-S28",
+      "JS-S30"
+    ]
+  },
+  "horizon": "2026-05-28",
+  "sources": [
+    {
+      "id": "JS-S01",
+      "title": "Talk at a Tencent product event, with questions (Huxiu transcript)",
+      "by": "Justin Sun",
+      "date": "2014-07-24",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.huxiu.com/article/38515.html",
+      "read": "full",
+      "note": "In Chinese."
+    },
+    {
+      "id": "JS-S02",
+      "title": "Three-hour interview with Xincaijing, recorded in 2018",
+      "by": "Justin Sun",
+      "date": "2018",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.jiemian.com/article/3199443.html",
+      "read": "part",
+      "note": "In Chinese. Published in June 2019. The editors said they had held it back because they could not verify all he said."
+    },
+    {
+      "id": "JS-S03",
+      "title": "Interview with Yiben Caijing in Beijing",
+      "by": "Justin Sun",
+      "date": "2018-04-16",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://news.pedaily.cn/201804/430105.shtml",
+      "read": "full",
+      "note": "In Chinese. Part reported article, part questions and answers."
+    },
+    {
+      "id": "JS-S04",
+      "title": "Letter to the Community on the BitTorrent acquisition",
+      "by": "Justin Sun",
+      "date": "2018-07-24",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2019/https://medium.com/@Tronfoundation/letter-to-the-community-bittorrent-acquisition-ae325875e6b9",
+      "read": "full"
+    },
+    {
+      "id": "JS-S05",
+      "title": "Post-acquisition letter to TRON employees",
+      "by": "Justin Sun",
+      "date": "2018-08-15",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2019/https://medium.com/tron-foundation/post-bittorrent-acquisition-letter-from-justin-sun-to-tron-employees-19afa72e2e87",
+      "read": "full"
+    },
+    {
+      "id": "JS-S06",
+      "title": "Public letter of apology, full text in The Paper",
+      "by": "Justin Sun",
+      "date": "2019-07-25",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_4002015",
+      "read": "full",
+      "note": "In Chinese."
+    },
+    {
+      "id": "JS-S07",
+      "title": "CNBC Squawk Box interview on the Buffett lunch",
+      "by": "CNBC",
+      "date": "2019-06-04",
+      "kind": "interview",
+      "tier": 3,
+      "url": "https://www.cnbc.com/2019/06/04/crypto-founder-at-lunch-wants-to-change-buffett-hatred-of-bitcoin.html",
+      "read": "part",
+      "note": "CNBC's written account with quotations."
+    },
+    {
+      "id": "JS-S08",
+      "title": "Warren Buffett receives first Bitcoin at dinner with Justin Sun",
+      "by": "Decrypt",
+      "date": "2020-02",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://decrypt.co/18594/warren-buffett-receives-first-bitcoin-at-dinner-with-justin-sun",
+      "read": "full"
+    },
+    {
+      "id": "JS-S09",
+      "title": "Steem vs Tron: The rebellion against a cryptocurrency empire",
+      "by": "Tim Copeland, Decrypt",
+      "date": "2020-08-18",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://decrypt.co/38050/steem-steemit-tron-justin-sun-cryptocurrency-war",
+      "read": "part"
+    },
+    {
+      "id": "JS-S10",
+      "title": "Justin Sun Bought Steemit. Steem Moved to Limit His Power",
+      "by": "Brady Dale, CoinDesk",
+      "date": "2020-02-26",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://sg.news.yahoo.com/justin-sun-bought-steemit-steem-230126090.html",
+      "read": "full"
+    },
+    {
+      "id": "JS-S11",
+      "title": "Forkast interview with Angie Lau",
+      "by": "Justin Sun",
+      "date": "2021-03",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2021/https://forkast.news/video-audio/nft-defi-tron-justin-sun/",
+      "read": "full"
+    },
+    {
+      "id": "JS-S12",
+      "title": "Report of his speech at the WTO ministerial conference",
+      "by": "Crypto Daily",
+      "date": "2022-06-27",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://cryptodaily.co.uk/2022/06/grenadas-wto-ambassador-justin-sun-called-on-digital-solutions-at-mc12",
+      "read": "full",
+      "note": "Reads like promotional copy."
+    },
+    {
+      "id": "JS-S13",
+      "title": "How stablecoins outlasted instability (webinar interview)",
+      "by": "CoinDesk",
+      "date": "2022",
+      "kind": "interview",
+      "tier": 3,
+      "url": "https://web.archive.org/web/2023/https://www.coindesk.com/sponsored-content/how-stablecoins-outlasted-instability",
+      "read": "full",
+      "note": "Sponsored content that quotes an interview from June 2022."
+    },
+    {
+      "id": "JS-S14",
+      "title": "Report on the buyer of Huobi",
+      "by": "BlockTempo",
+      "date": "2022-10-10",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.blocktempo.com/?p=186471",
+      "read": "full",
+      "note": "In Chinese."
+    },
+    {
+      "id": "JS-S15",
+      "title": "Bankless podcast interview",
+      "by": "Justin Sun",
+      "date": "2024",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.bankless.com/early-access-justin-sun?play=1",
+      "read": "part",
+      "note": "Automatic transcript with errors. Only part of the episode was available as text."
+    },
+    {
+      "id": "JS-S16",
+      "title": "Kaiqiang podcast with Hua Zong, edited transcript",
+      "by": "Justin Sun",
+      "date": "2024-05-29",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.chaincatcher.com/article/2126702",
+      "read": "full",
+      "note": "In Chinese. TechFlow shortened the recording with permission."
+    },
+    {
+      "id": "JS-S17",
+      "title": "Crypto investor eats Cattelan banana he bought for $6.2m",
+      "by": "Kabir Jhala, The Art Newspaper",
+      "date": "2024-11-29",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.theartnewspaper.com/2024/11/29/justin-sun-eats-catellan-banana-he-bought-for-62m",
+      "read": "full"
+    },
+    {
+      "id": "JS-S18",
+      "title": "LatePost video interview, excerpts published by Odaily",
+      "by": "Justin Sun",
+      "date": "2025-08-27",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.odaily.news/zh-CN/post/5205952",
+      "read": "part",
+      "note": "In Chinese. The video of about 90 minutes was not watched."
+    },
+    {
+      "id": "JS-S19",
+      "title": "Free audio course from 2016, answers on homes and cars",
+      "by": "Justin Sun",
+      "date": "2016",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://news.cnyes.com/news/id/6145421",
+      "read": "part",
+      "note": "In Chinese. Text made by BlockBeats and reposted in September 2025."
+    },
+    {
+      "id": "JS-S20",
+      "title": "Free audio course from 2016, answers on wealth and property",
+      "by": "Justin Sun",
+      "date": "2016",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.blocktempo.com/?p=440817",
+      "read": "part",
+      "note": "In Chinese. Text made by BlockBeats and reposted in September 2025."
+    },
+    {
+      "id": "JS-S21",
+      "title": "South China Morning Post interview",
+      "by": "South China Morning Post",
+      "date": "2025-08-31",
+      "kind": "interview",
+      "tier": 3,
+      "url": "https://finance.yahoo.com/news/justin-sun-eyes-swift-system-093000359.html",
+      "read": "part",
+      "note": "A reporter's article with quotations."
+    },
+    {
+      "id": "JS-S22",
+      "title": "Tron Inc. registration statement on Form S-3",
+      "by": "Tron Inc.",
+      "date": "2026-03-18",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://web.archive.org/web/2026/https://www.sec.gov/Archives/edgar/data/1956744/000149315226011261/forms-3.htm",
+      "read": "part"
+    },
+    {
+      "id": "JS-S23",
+      "title": "Litigation Release No. 26496",
+      "by": "U.S. Securities and Exchange Commission",
+      "date": "2026-03-05",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://web.archive.org/web/2026/https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496",
+      "read": "full"
+    },
+    {
+      "id": "JS-S24",
+      "title": "Hurun Report interview, account published by BlockTempo",
+      "by": "BlockTempo",
+      "date": "2026-05-28",
+      "kind": "interview",
+      "tier": 2,
+      "url": "https://www.blocktempo.com/justin-sun-hurun-report-interview-new-order-of-value-flow/",
+      "read": "full",
+      "note": "In Chinese. Paid content from TRON that mostly reports his answers.",
+      "approval": "TRON supplied the text, which the site labels as paid content."
+    },
+    {
+      "id": "JS-S25",
+      "title": "Talk at the opening of B.AI, with questions",
+      "by": "Justin Sun",
+      "date": "2026-04-10",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.itiger.com/news/2626119520",
+      "read": "full",
+      "note": "In Chinese."
+    },
+    {
+      "id": "JS-S26",
+      "title": "Panel at the Hong Kong Web3 Festival",
+      "by": "TRON",
+      "date": "2026-04-21",
+      "kind": "talk",
+      "tier": 2,
+      "url": "https://www.odaily.news/zh-CN/post/5210398",
+      "read": "full",
+      "note": "In Chinese. A report with quotations. It calls him the founder of B.AI, while JS-S25 calls him its strategic adviser.",
+      "approval": "Posted by TRON's own account."
+    },
+    {
+      "id": "JS-S27",
+      "title": "Justin Sun at Binance Blockchain Week, Bangkok",
+      "by": "TRON DAO, on The Block",
+      "date": "2026-11-30",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.theblock.co/sponsored/2026-11-30-justin-sun-shares-his-vision-for-the-future-of-finance-at-binance-blockchain-week-and-bitkub-bangkok-banquet-448144",
+      "read": "full",
+      "note": "Sponsored release. Its figures are the network's own."
+    },
+    {
+      "id": "JS-S28",
+      "title": "Report on his gift to the family of Jacky Liang",
+      "by": "Billionaires.Africa",
+      "date": "2026-12-21",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://billionaires.africa/2026/12/21/crypto-billionaire-justin-sun-gives-150-000-to-family-of-new-york-subway-victim",
+      "read": "full"
+    },
+    {
+      "id": "JS-S29",
+      "title": "Report on his November 2026 talk with Stani Kulechov",
+      "by": "Albert Brown, The Crypto Basic",
+      "date": "2026-12-15",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://thecryptobasic.com/2026/12/15/justin-sun-reveals-how-losing-up-to-300000-in-usdt-inspired-him-to-bring-tether-to-tron/",
+      "read": "full"
+    },
+    {
+      "id": "JS-S30",
+      "title": "Justin Sun",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Justin_Sun",
+      "read": "part",
+      "note": "It says both that the SEC dropped its case in 2025 and that a settlement came in 2026. The profile follows the SEC's own notice, JS-S23."
+    },
+    {
+      "id": "JS-S31",
+      "title": "BitTorrent (company)",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/BitTorrent_(company)",
+      "read": "part"
+    },
+    {
+      "id": "JS-S32",
+      "title": "HTX (cryptocurrency exchange)",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/HTX_(cryptocurrency_exchange)",
+      "read": "part"
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Paid course 'The Road to Financial Freedom'",
+      "why": "Only two excerpts of his free 2016 audio were found as text. No free legal copy of the paid course was found."
+    },
+    {
+      "title": "Interview with Wang Feng, 2018",
+      "why": "The page was blocked by a security check and had no archive copy."
+    },
+    {
+      "title": "Full LatePost video interview, 2025",
+      "why": "Only the excerpts that Odaily published were read."
+    },
+    {
+      "title": "Video interviews with Empire, Nansen and Bonnie Blockchain",
+      "why": "YouTube asked for a sign-in and no free transcript was found."
+    },
+    {
+      "title": "His posts on X and Weibo",
+      "why": "Posts were read only when a report quoted them. Many short posts were not checked."
+    }
+  ],
+  "principles": [
+    {
+      "id": "JS-P01",
+      "title": {
+        "en": "Pay a headline price for attention",
+        "zh": "用天價買關注"
+      },
+      "statement": {
+        "en": "He pays a price that news outlets will report, for a lunch, a work of art or a seat on a rocket. He says attention can be turned into money and that things gain value when many people look at them.",
+        "zh": "他會為一頓飯、一件藝術品或一個火箭座位付出足以上新聞的價錢。他認為注意力可以變成錢，越多人看的東西越有價值。"
+      },
+      "when": {
+        "en": "Few people outside your field know you, and one purchase could put your name in general news.",
+        "zh": "行外人不認識你，而一次購買就能令你的名字登上大眾新聞。"
+      },
+      "limits": {
+        "en": "In 2019 he said the campaign around the Buffett lunch had run out of his control, and he apologised in public.",
+        "zh": "2019年他說巴菲特午餐的宣傳已經失控，並公開道歉。"
+      },
+      "from": 2019,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E001",
+          "source": "JS-S11",
+          "locator": "On his art collection",
+          "paraphrase": "He thinks art gains value when many people see it, and says he will put everything he owns online at once.",
+          "quote": {
+            "text": "the value comes from the traffic",
+            "lang": "en",
+            "translation": "價值來自流量。"
+          }
+        },
+        {
+          "ref": "JS-E002",
+          "source": "JS-S06",
+          "locator": "Second paragraph of the letter",
+          "paraphrase": "He says the lunch began with admiration and charity, mixed with a selfish wish to promote blockchain and himself, and that his marketing then went out of control.",
+          "quote": {
+            "text": "渐渐演化成一场失控，失速，失败的过度营销",
+            "lang": "zh",
+            "translation": "It slowly turned into excessive marketing that was out of control, off its speed and a failure."
+          }
+        },
+        {
+          "ref": "JS-E004",
+          "source": "JS-S11",
+          "locator": "Introduction and first question",
+          "paraphrase": "His last-second bid for Beeple's $69 million work was not registered. He then bought a different Beeple piece for $6 million."
+        }
+      ],
+      "decision": "JS-D09",
+      "contradiction": {
+        "text": {
+          "en": "He promised in July 2019 to turn away from publicity stunts. In 2024 he paid $6.2 million for a banana taped to a wall and ate it before the press.",
+          "zh": "2019年7月他承諾放下炒作，2024年卻以620萬美元買下貼在牆上的香蕉，並在記者面前吃掉。"
+        },
+        "sources": [
+          "JS-S06",
+          "JS-S17"
+        ]
+      }
+    },
+    {
+      "id": "JS-P02",
+      "title": {
+        "en": "Stand beside a famous name",
+        "zh": "站在名人旁邊"
+      },
+      "statement": {
+        "en": "He looks for a person or body the public already knows and links his project to it. Buffett, Lindsay Lohan, Donald Trump and Grenada's seat at the WTO have all served this purpose.",
+        "zh": "他會找大眾已認識的人或機構，把自己的項目與之連在一起。巴菲特、Lindsay Lohan、特朗普，以及格林納達在世貿的席位，都起過這個作用。"
+      },
+      "when": {
+        "en": "Your project is new or little trusted, and a known figure is open to a meal, a deal or a title.",
+        "zh": "項目很新或未受信任，而有名氣的人願意吃飯、合作或給你一個名銜。"
+      },
+      "limits": {
+        "en": "He chooses names that carry weight on the internet. He said he would not buy a Biden coin.",
+        "zh": "他挑選在網上有號召力的名字，並說不會買拜登幣。"
+      },
+      "from": 2019,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E006",
+          "source": "JS-S11",
+          "locator": "On TRON's art tokens",
+          "paraphrase": "He names Lindsay Lohan as the maker of the first art token on TRON, then compares its low fees with those of Ethereum."
+        },
+        {
+          "ref": "JS-E007",
+          "source": "JS-S18",
+          "locator": "On the Grenada post",
+          "paraphrase": "He says large countries would not readily give him such a post. Grenada did, and it let him speak for blockchain at the WTO and the UN in an official role."
+        },
+        {
+          "ref": "JS-E008",
+          "source": "JS-S18",
+          "locator": "Section two, on the Trump group",
+          "paraphrase": "He says he bought about $100 million of the Trump coin and describes it as open support for an ally of the industry."
+        },
+        {
+          "ref": "JS-E009",
+          "source": "JS-S18",
+          "locator": "Section four, on meme coins",
+          "paraphrase": "He would not buy a Biden coin, because in his view Biden never became an internet symbol."
+        }
+      ],
+      "decision": "JS-D14",
+      "contradiction": {
+        "text": {
+          "en": "A borrowed name can be lost. His Grenada post ended in 2023, and Wikipedia says he later fell out with the Trump family.",
+          "zh": "借來的名氣可以失去。格林納達的職位在2023年結束，維基百科又說他後來與特朗普家族交惡。"
+        },
+        "sources": [
+          "JS-S30"
+        ]
+      }
+    },
+    {
+      "id": "JS-P03",
+      "title": {
+        "en": "Buy a network that already has users",
+        "zh": "買下已有用戶的網絡"
+      },
+      "statement": {
+        "en": "He buys an older service with a large user base and connects it to his own coin and brand. The deal brings him users at once.",
+        "zh": "他買下用戶眾多的舊服務，接上自己的代幣和品牌，交易完成便有現成用戶。"
+      },
+      "when": {
+        "en": "A service with many users is for sale because its owners have run out of growth or patience.",
+        "zh": "一個用戶眾多的服務正在出售，因為原有東主再難增長，或失去耐性。"
+      },
+      "limits": {
+        "en": "He told BitTorrent staff that shared values mattered more to him than user numbers. The users may refuse the new owner.",
+        "zh": "他對BitTorrent員工說，價值觀一致比用戶數目重要。用戶也可能不接受新東主。"
+      },
+      "from": 2018,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E010",
+          "source": "JS-S04",
+          "locator": "Opening paragraphs",
+          "paraphrase": "He tells the community that BitTorrent, already on billions of devices, is joining TRON and gives it the world's largest decentralised internet ecosystem."
+        },
+        {
+          "ref": "JS-E011",
+          "source": "JS-S04",
+          "locator": "Middle of the letter",
+          "paraphrase": "He argues that joining TRON will revive BitTorrent and that TRON will carry the older protocol forward."
+        },
+        {
+          "ref": "JS-E012",
+          "source": "JS-S05",
+          "locator": "First section",
+          "paraphrase": "He tells staff that the user base of more than 100 million was a bonus. He gives shared belief in an open internet as the main reason for buying."
+        }
+      ],
+      "decision": "JS-D07",
+      "contradiction": {
+        "text": {
+          "en": "After he bought Steemit in 2020, community developers copied the network under the name Hive and gave no coins to accounts that had voted for his side.",
+          "zh": "2020年他買下Steemit後，社群開發者複製網絡，取名Hive，投票支持他一方的戶口不獲派新幣。"
+        },
+        "sources": [
+          "JS-S09"
+        ]
+      }
+    },
+    {
+      "id": "JS-P04",
+      "title": {
+        "en": "Be there in the first months",
+        "zh": "在頭幾個月入場"
+      },
+      "statement": {
+        "en": "He enters a field while it is almost empty, then uses his short experience as proof of seniority. He counts even two months as a large lead.",
+        "zh": "行業還沒有甚麼人時，他便進場，再以很短的資歷證明自己是老手。他認為早兩個月已是很大的優勢。"
+      },
+      "when": {
+        "en": "A new field has appeared, nobody has long experience in it, and the final leaders are not yet known.",
+        "zh": "新領域剛出現，沒有人有長久經驗，誰會領先仍未知道。"
+      },
+      "limits": {
+        "en": "Being early was not enough with Ripple in China. He later called his first three years as a founder mostly wasted.",
+        "zh": "在中國做銳波時，早入場並不足夠。他後來說創業頭三年差不多白費。"
+      },
+      "from": 2013,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E013",
+          "source": "JS-S01",
+          "locator": "Questions, on hiring older staff",
+          "paraphrase": "Asked how he persuades older people to join, he says the field was only eighteen months old and he had worked in it for all of that time."
+        },
+        {
+          "ref": "JS-E014",
+          "source": "JS-S02",
+          "locator": "Section three, on EOS",
+          "paraphrase": "He explains that EOS ranked above Tron because it began in July and Tron in September, and calls those two months a large advantage.",
+          "quote": {
+            "text": "在币圈里早两个月其实是挺大的先发优势",
+            "lang": "zh",
+            "translation": "In crypto, being two months earlier is quite a big head start."
+          }
+        },
+        {
+          "ref": "JS-E015",
+          "source": "JS-S03",
+          "locator": "Part four, on Wang Xing",
+          "paraphrase": "He admires Wang Xing's view that a founder's main skill is changing track to catch an opening, and says he will do the same in blockchain."
+        },
+        {
+          "ref": "JS-E016",
+          "source": "JS-S25",
+          "locator": "Answer to ChainCatcher",
+          "paraphrase": "He says B.AI builds the simple basic service now so that it holds the central place when AI tokens are traded worldwide."
+        }
+      ],
+      "decision": "JS-D16",
+      "contradiction": null
+    },
+    {
+      "id": "JS-P05",
+      "title": {
+        "en": "Take the risk with the far larger upside",
+        "zh": "回報大得多就冒險"
+      },
+      "statement": {
+        "en": "He compares how far something could grow with what he would lose. When the possible gain is many times larger, he accepts a risk that others find hard to understand.",
+        "zh": "他比較一件事可以升到多高，以及失敗會損失多少。如果回報大很多倍，即使旁人不理解，他也願意冒險。"
+      },
+      "when": {
+        "en": "You can put a rough figure on the loss, and the gain could be many times larger.",
+        "zh": "你大致算得出會損失多少，而回報可能大很多倍。"
+      },
+      "limits": {
+        "en": "The rule rests on a rough estimate of size, which can be wrong. He gives other people more careful advice.",
+        "zh": "這套方法靠粗略估算規模，而估算可能出錯。他給別人的意見則謹慎得多。"
+      },
+      "from": 2013,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E017",
+          "source": "JS-S01",
+          "locator": "Talk, part four on security",
+          "paraphrase": "He says that when he has a choice in life he often takes the path with more risk.",
+          "quote": {
+            "text": "但我却经常选择风险大的那一个",
+            "lang": "zh",
+            "translation": "But I often choose the one with more risk."
+          }
+        },
+        {
+          "ref": "JS-E018",
+          "source": "JS-S01",
+          "locator": "Talk, part two on bitcoin",
+          "paraphrase": "He compared a rough guess of the hidden web's economy with bitcoin's small total value, decided it could grow a hundredfold, and spent his Penn tuition money on it."
+        },
+        {
+          "ref": "JS-E019",
+          "source": "JS-S24",
+          "locator": "On the USDT decision",
+          "paraphrase": "He explains the choice to bring USDT to TRON. The trend was long, the leading coin had a network advantage, and the possible gain was much larger than the risk."
+        }
+      ],
+      "decision": "JS-D01",
+      "contradiction": {
+        "text": {
+          "en": "In 2021 he told the public to keep no more than a tenth of their wealth in crypto.",
+          "zh": "2021年他勸公眾投入加密貨幣的錢不要超過財富的一成。"
+        },
+        "sources": [
+          "JS-S11"
+        ]
+      }
+    },
+    {
+      "id": "JS-P06",
+      "title": {
+        "en": "Stop chasing another field's standards",
+        "zh": "不再追別行的標準"
+      },
+      "statement": {
+        "en": "He spent years trying to look like a normal venture-backed founder. He then decided that his field had its own way of working, followed that way and stopped trying to please outsiders.",
+        "zh": "他花了多年扮演一般有風投支持的創辦人，後來認定自己的行業有另一套做法，便照着做，不再討好行外人。"
+      },
+      "when": {
+        "en": "You keep failing a test that was designed for a different kind of business.",
+        "zh": "你一直達不到某個標準，而這標準本來是為另一種生意而設。"
+      },
+      "limits": {
+        "en": "He still counts the views of regulators and the public as important, and says his side cooperates with what they ask.",
+        "zh": "他仍重視監管者和公眾的意見，並說自己一方會配合他們的訴求。"
+      },
+      "from": 2017,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E020",
+          "source": "JS-S02",
+          "locator": "On why the Ripple business failed",
+          "paraphrase": "He says Vitalik Buterin settled for being a duck, while he himself tried to be a chicken and could never meet the standards of venture investors."
+        },
+        {
+          "ref": "JS-E021",
+          "source": "JS-S16",
+          "locator": "On Ethereum's influence",
+          "paraphrase": "He describes a change of mind around 2016 and 2017. He decided to give all his time to the industry and stop caring what outsiders thought."
+        },
+        {
+          "ref": "JS-E022",
+          "source": "JS-S16",
+          "locator": "On ducks, chickens and peacocks",
+          "paraphrase": "He says a founder must know the particular worth of his own field and hold to its standards, since most people cannot see it."
+        }
+      ],
+      "decision": "JS-D04",
+      "contradiction": null
+    },
+    {
+      "id": "JS-P07",
+      "title": {
+        "en": "Challenge the leader by name",
+        "zh": "點名挑戰龍頭"
+      },
+      "statement": {
+        "en": "He names the strongest company in the field as the one to beat. He then compares fees and speed in public, where his product looks better.",
+        "zh": "他點名最強的對手，說要打敗它，再公開比較自己勝出的收費和速度。"
+      },
+      "when": {
+        "en": "The leader is slow or expensive at something ordinary users notice.",
+        "zh": "龍頭在普通用戶感覺得到的地方又慢又貴。"
+      },
+      "limits": {
+        "en": "The comparison covers the points where he wins. His forecast against Swift was his own estimate.",
+        "zh": "他只比較自己勝出的地方。說會超越Swift，也只是他自己的估計。"
+      },
+      "from": 2018,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E023",
+          "source": "JS-S02",
+          "locator": "On rivals",
+          "paraphrase": "He casts himself as Liu Bang, EOS as Xiang Yu and Ethereum as the Qin dynasty. Ethereum was the one to bring down first."
+        },
+        {
+          "ref": "JS-E024",
+          "source": "JS-S02",
+          "locator": "On the 2017 ban and the launch",
+          "paraphrase": "He says the team picked its launch date on purpose so that it came a day before EOS."
+        },
+        {
+          "ref": "JS-E025",
+          "source": "JS-S11",
+          "locator": "On TRON's art tokens",
+          "paraphrase": "He says making one art token on Ethereum cost $500 to $1,000 in fees, against almost nothing on TRON."
+        }
+      ],
+      "decision": "JS-D06",
+      "contradiction": {
+        "text": {
+          "en": "By 2024 he had dropped the talk of conquering Ethereum and said his company should follow the direction of the industry.",
+          "zh": "到2024年，他不再說要打敗以太坊，改說公司應順着行業方向走。"
+        },
+        "sources": [
+          "JS-S16"
+        ]
+      }
+    },
+    {
+      "id": "JS-P08",
+      "title": {
+        "en": "Borrow in the open, then do better",
+        "zh": "公開借用再做得更好"
+      },
+      "statement": {
+        "en": "He treats rivals' ideas as material. He will admit that a design is similar, say so without shame, and argue that the better service for users is what counts.",
+        "zh": "他把對手的意念當成材料，肯承認設計相似，也不覺得丟臉。他認為重要的是誰把用戶服務得更好。"
+      },
+      "when": {
+        "en": "A rival's feature works, the idea is open to use, and customers would gain from having it in your product.",
+        "zh": "對手的功能有效，意念可以公開使用，而你的客戶也會受惠。"
+      },
+      "limits": {
+        "en": "He separates business from scholarship, where he says copying is wrong. In the IPFS case he admitted similarity and denied copying.",
+        "zh": "他把商業和學術分開，認為學術抄襲不對。在IPFS一事上，他承認相似，否認抄襲。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E027",
+          "source": "JS-S20",
+          "locator": "On Tencent and copying",
+          "paraphrase": "He says copying is wrong in scholarship but that borrowing and then doing better is ordinary in business. If Tencent copied his own app he would take it as a spur."
+        },
+        {
+          "ref": "JS-E028",
+          "source": "JS-S02",
+          "locator": "Section nine, on the white paper",
+          "paraphrase": "He admits that many technical choices matched those of IPFS, says there is no shame in it, and rejects the charge of copying."
+        },
+        {
+          "ref": "JS-E029",
+          "source": "JS-S02",
+          "locator": "Section three, on EOS",
+          "paraphrase": "He praises the way EOS made voters lock up their coins and says his project would soon borrow the idea."
+        }
+      ],
+      "decision": "JS-D06",
+      "contradiction": null
+    },
+    {
+      "id": "JS-P09",
+      "title": {
+        "en": "Make sending money the daily product",
+        "zh": "把轉帳做成日常產品"
+      },
+      "statement": {
+        "en": "He puts cheap transfers of digital dollars at the centre and aims at people whom banks ignore. A person without a bank account can make an address and receive money at once.",
+        "zh": "他以低價轉移數碼美元為核心，對象是銀行不理會的人。沒有銀行戶口的人也可立即開設地址收款。"
+      },
+      "when": {
+        "en": "Your technology has many possible uses, and one dull use solves a problem people meet every week.",
+        "zh": "你的技術有很多用途，而其中一個平凡用途能解決人們每星期都遇到的問題。"
+      },
+      "limits": {
+        "en": "TRON depends on Tether, a separate company, for its main coin.",
+        "zh": "波場的主要穩定幣由另一間公司Tether發行。"
+      },
+      "from": 2019,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E030",
+          "source": "JS-S15",
+          "locator": "On why he made TRON",
+          "paraphrase": "He recalls how hard it was to get a credit card in China as a student, and says banks avoid small customers because branches cost too much."
+        },
+        {
+          "ref": "JS-E031",
+          "source": "JS-S11",
+          "locator": "On art and access",
+          "paraphrase": "He describes the purpose of blockchain as serving people without a bank. Anyone can make an address free of charge and receive money."
+        },
+        {
+          "ref": "JS-E032",
+          "source": "JS-S24",
+          "locator": "On the USDT decision",
+          "paraphrase": "He explains the choice to bring USDT to TRON. The trend was long, the leading coin had a network advantage, and the possible gain was much larger than the risk."
+        }
+      ],
+      "decision": "JS-D08",
+      "contradiction": {
+        "text": {
+          "en": "The dollar coin from his own network, USDD, fell to $0.93 in June 2022, weeks after its launch.",
+          "zh": "他自己網絡推出的美元幣USDD，面世數星期後，在2022年6月跌至0.93美元。"
+        },
+        "sources": [
+          "JS-S13"
+        ]
+      }
+    },
+    {
+      "id": "JS-P10",
+      "title": {
+        "en": "Work where it is allowed",
+        "zh": "哪裏容許就去哪裏"
+      },
+      "statement": {
+        "en": "When a country closes a business he moves the work to a place that permits it, and keeps the door open to return. He treats a ban as a matter of place and timing.",
+        "zh": "一個國家不准經營，他就把業務搬到容許的地方，並保留回去的可能。他把禁令看成地點和時機的問題。"
+      },
+      "when": {
+        "en": "Rules differ between countries, and a rule in your main market has just turned against you.",
+        "zh": "各國規則不同，而你主要市場的規則剛剛變得不利。"
+      },
+      "limits": {
+        "en": "He says he stops in a country that forbids the business. Some rules follow a company across borders.",
+        "zh": "他說某個國家禁止，就會在當地停止。但有些規則會跨境追上公司。"
+      },
+      "from": 2017,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E033",
+          "source": "JS-S18",
+          "locator": "Section three, on moving between countries",
+          "paraphrase": "He says policy differs by country and changes over time. He works where the business is permitted, steps back elsewhere, and waits.",
+          "quote": {
+            "text": "哪里允许就去哪里发展",
+            "lang": "zh",
+            "translation": "Wherever it is allowed, go and develop there."
+          }
+        },
+        {
+          "ref": "JS-E034",
+          "source": "JS-S18",
+          "locator": "On leaving mainland China in 2017",
+          "paraphrase": "He says losing the Chinese market looked like the end of a company then. Looking back, he thinks going abroad worked well."
+        },
+        {
+          "ref": "JS-E035",
+          "source": "JS-S03",
+          "locator": "Part two, on the ban of 4 September 2017",
+          "paraphrase": "After the ban he closed the Chinese community, stopped his live broadcasts and returned the money. The project then carried on from the United States."
+        },
+        {
+          "ref": "JS-E036",
+          "source": "JS-S24",
+          "locator": "On working in many countries",
+          "paraphrase": "He says rules, habits and business conditions differ between markets, so a project depends on understanding them and on local partners."
+        }
+      ],
+      "decision": "JS-D04",
+      "contradiction": {
+        "text": {
+          "en": "In 2026 the British government and the European Union placed sanctions on HTX, the exchange he is reported to have bought in 2022.",
+          "zh": "2026年，英國政府和歐盟先後制裁HTX，據報他在2022年買下這間交易所。"
+        },
+        "sources": [
+          "JS-S32"
+        ]
+      }
+    },
+    {
+      "id": "JS-P11",
+      "title": {
+        "en": "Argue about the category, then settle",
+        "zh": "先爭分類再談條件"
+      },
+      "statement": {
+        "en": "He says he accepts supervision and disputes which rule book applies. After that he treats almost everything as open to discussion, including the control held by founders.",
+        "zh": "他說願意受監管，但會爭論應該用哪一套規則。之後差不多甚麼都可以談，包括創辦人的控制權。"
+      },
+      "when": {
+        "en": "An authority applies an old rule to something new, and a fight to the end would cost more than an agreement.",
+        "zh": "當局用舊規則管新事物，而爭到底的代價比和解更高。"
+      },
+      "limits": {
+        "en": "He settled with the SEC through a company, with no admission or denial. Court approval was not confirmed in the texts read.",
+        "zh": "他透過公司與美國證監會和解，不承認也不否認指控。讀過的資料未能確認法院已批准。"
+      },
+      "from": 2024,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E037",
+          "source": "JS-S16",
+          "locator": "On the SEC",
+          "paraphrase": "He compares crypto to a whale that a fishing office wants to manage as a fish. He says he accepts supervision but disputes the category."
+        },
+        {
+          "ref": "JS-E038",
+          "source": "JS-S16",
+          "locator": "On a possible deal with regulators",
+          "paraphrase": "He says anything can be discussed if it helps the industry, including the control that founders like him hold."
+        },
+        {
+          "ref": "JS-E039",
+          "source": "JS-S18",
+          "locator": "Section two, on the United States",
+          "paraphrase": "He says his lawyers always answered the SEC, and that if the United States did not allow the business he would not run it there."
+        }
+      ],
+      "decision": "JS-D15",
+      "contradiction": null
+    },
+    {
+      "id": "JS-P12",
+      "title": {
+        "en": "Show the founder's face every day",
+        "zh": "創辦人天天露面"
+      },
+      "statement": {
+        "en": "In 2018 he said he posts and answers people daily, has his team broadcast weekly and repeats the next milestone. He believes trust in coin projects is weak and falls when a founder disappears.",
+        "zh": "2018年他說自己每天發文和回覆，要團隊每星期直播，並反覆說明下一個里程碑。他認為幣圈項目信任薄弱，創辦人一消失，信任就會下跌。"
+      },
+      "when": {
+        "en": "Supporters cannot inspect the work themselves and judge the project by whether you are still there.",
+        "zh": "支持者無法自己檢查工作，只能憑你是否仍在來判斷項目。"
+      },
+      "limits": {
+        "en": "He stopped his broadcasts at the most sensitive time in September 2017. Being visible is not proof that a claim is true.",
+        "zh": "2017年9月最敏感的時候，他停止了直播。常常露面，也不等於說法屬實。"
+      },
+      "from": 2017,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E040",
+          "source": "JS-S03",
+          "locator": "Part three, on community",
+          "paraphrase": "He took a lesson from a period when Ethereum's founder stopped posting and people asked where he had gone. A founder should appear often because trust in coin projects is weak."
+        },
+        {
+          "ref": "JS-E041",
+          "source": "JS-S03",
+          "locator": "Part three, on community",
+          "paraphrase": "He says he spends one or two hours a day posting and replying on Twitter. His team broadcasts every week and posts every day."
+        },
+        {
+          "ref": "JS-E042",
+          "source": "JS-S03",
+          "locator": "Part three, on community",
+          "paraphrase": "He says a founder must keep repeating the next milestones and what they will bring, so that supporters always have something to look forward to."
+        }
+      ],
+      "decision": "JS-D05",
+      "contradiction": {
+        "text": {
+          "en": "His letter of July 2019 promised fewer posts and interviews. He later went back to frequent public appearances.",
+          "zh": "他在2019年7月的信中承諾減少發文和受訪，其後又恢復頻繁露面。"
+        },
+        "sources": [
+          "JS-S06",
+          "JS-S27"
+        ]
+      }
+    },
+    {
+      "id": "JS-P13",
+      "title": {
+        "en": "Win one field before the next",
+        "zh": "先贏一個領域"
+      },
+      "statement": {
+        "en": "He believes the internet leaves no room for second place. Money and people should go to one field until it is won, and only to a field his team suits best.",
+        "zh": "他認為互聯網容不下第二名。錢和人應先集中在一個領域，贏了再說，而且要選自己團隊最適合的。"
+      },
+      "when": {
+        "en": "Several good openings compete for the same people and cash.",
+        "zh": "幾個好機會同時爭用同一批人手和資金。"
+      },
+      "limits": {
+        "en": "He learned this partly from LeEco, which he thinks had the right plan and spread its resources badly.",
+        "zh": "他部分是從樂視學來的。他認為樂視計劃沒有錯，錯在資源分配。"
+      },
+      "from": 2024,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E043",
+          "source": "JS-S16",
+          "locator": "On LeEco and focus",
+          "paraphrase": "He says the internet has no room for whoever comes second. A company should win one field completely before it enters the next.",
+          "quote": {
+            "text": "互联网天然厌恶第二名",
+            "lang": "zh",
+            "translation": "The internet by nature dislikes second place."
+          }
+        },
+        {
+          "ref": "JS-E044",
+          "source": "JS-S16",
+          "locator": "On ByteDance",
+          "paraphrase": "He praises ByteDance for putting far more resources than its rivals into one field at a time."
+        },
+        {
+          "ref": "JS-E045",
+          "source": "JS-S15",
+          "locator": "On what he does next",
+          "paraphrase": "He now asks first whether his team is the best one for a job, and moves on if it is not. He contrasts this with himself twelve years earlier."
+        },
+        {
+          "ref": "JS-E046",
+          "source": "JS-S25",
+          "locator": "Answer to MetaEra",
+          "paraphrase": "He leaves the race over models to the large AI companies. B.AI does only the last step, payment, which his group knows best."
+        }
+      ],
+      "decision": "JS-D12",
+      "contradiction": {
+        "text": {
+          "en": "His own record is wide. He bought a file-sharing company, a blogging site and a crypto exchange, and later backed an AI service.",
+          "zh": "他自己的業務卻很分散，先後買下檔案分享公司、網誌平台和加密貨幣交易所，後來又支持一項AI服務。"
+        },
+        "sources": [
+          "JS-S10",
+          "JS-S25",
+          "JS-S30"
+        ]
+      }
+    },
+    {
+      "id": "JS-P14",
+      "title": {
+        "en": "Stay at the table",
+        "zh": "一直留在牌桌上"
+      },
+      "statement": {
+        "en": "He keeps most of his wealth in the industry through its falls and expects to recover from behind. He says he sees no other field where he would succeed.",
+        "zh": "市場下跌時，他仍把大部分財富留在行內，相信自己能從落後追上。他說看不到別的行業適合自己。"
+      },
+      "when": {
+        "en": "A sharp fall is pushing people out, and you still believe in the field for the next ten years.",
+        "zh": "急跌令很多人離場，而你仍相信這行未來十年的前景。"
+      },
+      "limits": {
+        "en": "It ties his money and his work to one industry. He says that never leaving the table keeps his side under constant pressure.",
+        "zh": "這樣做等於把錢和工作都押在同一行。他也說一直留在牌桌上，令他們時刻都有緊迫感。"
+      },
+      "from": 2017,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E047",
+          "source": "JS-S15",
+          "locator": "On his own holdings",
+          "paraphrase": "He says roughly seventy per cent of his crypto has never been sold, and that he sees no other industry in which he would do well."
+        },
+        {
+          "ref": "JS-E048",
+          "source": "JS-S16",
+          "locator": "On who profits",
+          "paraphrase": "He says his group has never left the card table, so it always feels pressed."
+        },
+        {
+          "ref": "JS-E049",
+          "source": "JS-S02",
+          "locator": "Section four, on publicity",
+          "paraphrase": "He says he plays best from behind, using table tennis as his example, and that his project recovered within three months after the fall of September 2017."
+        }
+      ],
+      "decision": "JS-D12",
+      "contradiction": null
+    },
+    {
+      "id": "JS-P15",
+      "title": {
+        "en": "Own little and watch the entry price",
+        "zh": "少置產，看準買入價"
+      },
+      "statement": {
+        "en": "He goes without things that tie up money and time, or uses a shared one such as a taxi app. When he does invest, he puts the price he pays ahead of the quality of the asset.",
+        "zh": "會綁住金錢和時間的東西，他寧願不買，或改用叫車軟件一類共用服務。真要投資時，他先看買入價，然後才看資產好壞。"
+      },
+      "when": {
+        "en": "You feel you ought to own something because others do, and it would use most of your cash.",
+        "zh": "別人都有，所以你覺得自己也應該有，而它會用掉你大部分現金。"
+      },
+      "limits": {
+        "en": "He gave this advice in 2016 to listeners in their twenties. It does not describe what he pays for publicity.",
+        "zh": "這是他2016年給二十多歲聽眾的意見，不適用於他為宣傳付出的價錢。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E050",
+          "source": "JS-S19",
+          "locator": "On where to buy a home",
+          "paraphrase": "He says price is the centre of every investment. A good thing bought at the wrong price is a poor investment.",
+          "quote": {
+            "text": "關鍵看你以什麼價格買進",
+            "lang": "zh",
+            "translation": "What matters is the price at which you buy."
+          }
+        },
+        {
+          "ref": "JS-E051",
+          "source": "JS-S19",
+          "locator": "On why he had not bought a home",
+          "paraphrase": "He tells listeners in their twenties that a flat they cannot afford is an opportunity that does not exist for them, so they should stop worrying about it."
+        },
+        {
+          "ref": "JS-E052",
+          "source": "JS-S19",
+          "locator": "On why he had not bought a car",
+          "paraphrase": "He had never bought a car, because taxi apps were enough and he could work and make calls on the way."
+        },
+        {
+          "ref": "JS-E053",
+          "source": "JS-S19",
+          "locator": "On cars and business partners",
+          "paraphrase": "He says good business partners are shrewd and will not pay for show. Trust comes from the product and the work."
+        }
+      ],
+      "decision": "JS-D03",
+      "contradiction": {
+        "text": {
+          "en": "He paid $6.2 million in 2024 for an artwork whose banana had cost about 25 cents.",
+          "zh": "2024年他花620萬美元買下一件藝術品，當中的香蕉只值約25美仙。"
+        },
+        "sources": [
+          "JS-S17"
+        ]
+      }
+    },
+    {
+      "id": "JS-P16",
+      "title": {
+        "en": "Let the insults spread your name",
+        "zh": "讓罵聲傳開名字"
+      },
+      "statement": {
+        "en": "He treats joke names as free publicity, repeats them himself and says he cannot argue back. When a rival founder attacked him in 2018, he said it pleased him because it showed fear.",
+        "zh": "他把別人起的外號當作免費宣傳，會自己重複，還說根本無從反駁。2018年有對手創辦人攻擊他，他說很高興，因為這代表對方害怕。"
+      },
+      "when": {
+        "en": "People mock you in public, and the joke brings your name to an audience you could not reach.",
+        "zh": "有人公開取笑你，而笑話把你的名字帶給你接觸不到的人。"
+      },
+      "limits": {
+        "en": "It works for jokes. When his publicity worried regulators in 2019, he apologised.",
+        "zh": "這對笑話有用。2019年他的宣傳令監管機構擔憂，他便道歉。"
+      },
+      "from": 2018,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JS-E054",
+          "source": "JS-S02",
+          "locator": "Section nine, on the white paper",
+          "paraphrase": "He says a rival founder attacked him out of fear, and that the attack pleased him.",
+          "quote": {
+            "text": "他骂我，我其实是高兴的",
+            "lang": "zh",
+            "translation": "When he insults me, I am actually pleased."
+          }
+        },
+        {
+          "ref": "JS-E055",
+          "source": "JS-S18",
+          "locator": "Section one, on his nicknames",
+          "paraphrase": "He says the joke names people give him help more people know him."
+        },
+        {
+          "ref": "JS-E056",
+          "source": "JS-S18",
+          "locator": "Section one, on his nicknames",
+          "paraphrase": "He finds that he cannot even argue back, because his critics say that repeating the joke is part of the trick."
+        }
+      ],
+      "decision": "JS-D05",
+      "contradiction": {
+        "text": {
+          "en": "In 2019 he apologised by name to Wang Xiaochuan and said he regretted the stunts aimed at him.",
+          "zh": "2019年他點名向王小川道歉，並說後悔拿對方來炒作。"
+        },
+        "sources": [
+          "JS-S06"
+        ]
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "JS-D01",
+      "year": 2013,
+      "title": {
+        "en": "Puts his tuition money into bitcoin",
+        "zh": "把學費拿去買比特幣"
+      },
+      "situation": {
+        "en": "He was a student in the United States. Bitcoin cost about fifty or sixty dollars and all the coins together were worth less than a billion.",
+        "zh": "他在美國讀書，比特幣約值五六十美元，全部加起來不足10億美元。"
+      },
+      "choice": {
+        "en": "He used the money for his University of Pennsylvania fees to buy bitcoin.",
+        "zh": "他用賓夕法尼亞大學的學費買了比特幣。"
+      },
+      "outcome": {
+        "en": "The price rose sharply and later fell hard. He says he had made more than ten million by the end of 2013.",
+        "zh": "價格急升，其後又大跌。他說到2013年底已賺了一千多萬。"
+      },
+      "principles": [
+        "JS-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E057",
+          "source": "JS-S01",
+          "locator": "Talk, part two on bitcoin",
+          "paraphrase": "He compared a rough guess of the hidden web's economy with bitcoin's small total value, decided it could grow a hundredfold, and spent his Penn tuition money on it."
+        },
+        {
+          "ref": "JS-E058",
+          "source": "JS-S19",
+          "locator": "On why he had not bought a car",
+          "paraphrase": "He says he had already made more than ten million by the end of 2013."
+        }
+      ]
+    },
+    {
+      "id": "JS-D02",
+      "year": 2013,
+      "title": {
+        "en": "Drops law school for Ripple in China",
+        "zh": "放棄法學院，回國做銳波"
+      },
+      "situation": {
+        "en": "He had been preparing for law school and expected a comfortable career as a lawyer.",
+        "zh": "他正準備讀法學院，預期做律師會過得不錯。"
+      },
+      "choice": {
+        "en": "He turned that down, returned to China and paid from his own pocket to start a business around the Ripple network.",
+        "zh": "他放棄這條路，回到中國，自己出錢圍繞Ripple網絡創業。"
+      },
+      "outcome": {
+        "en": "His whole first team left. He moved on to a voice app, Peiwo, which the Chinese government closed around 2019.",
+        "zh": "最初的團隊全部離開。他轉做語音程式「陪我」，約2019年被中國政府關閉。"
+      },
+      "principles": [
+        "JS-P04",
+        "JS-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E059",
+          "source": "JS-S01",
+          "locator": "Talk, part three on Ruibo",
+          "paraphrase": "He had been getting ready for law school in the United States. He gave that up and spent his own money to start the Ripple business in China."
+        },
+        {
+          "ref": "JS-E060",
+          "source": "JS-S30",
+          "locator": "Cryptocurrency section",
+          "paraphrase": "He joined Ripple Labs as its chief representative and adviser in late 2013."
+        },
+        {
+          "ref": "JS-E061",
+          "source": "JS-S02",
+          "locator": "Looking back on the 2017 ban",
+          "paraphrase": "He says nobody from his 2012 to 2014 team stayed, partners included, and that the first three years were mostly lost."
+        },
+        {
+          "ref": "JS-E062",
+          "source": "JS-S30",
+          "locator": "Internet section",
+          "paraphrase": "He started the voice app Peiwo in 2014. It was taken down from app stores and closed by the Chinese government around 2019."
+        }
+      ]
+    },
+    {
+      "id": "JS-D03",
+      "year": 2016,
+      "title": {
+        "en": "Chooses not to buy a car or a flat",
+        "zh": "決定不買車不買樓"
+      },
+      "situation": {
+        "en": "He said most graduates in China went straight on to buy both without asking why. He already had the money for a car.",
+        "zh": "他說中國大多數人一畢業便去買車買樓，從不問原因。他自己已有錢買車。"
+      },
+      "choice": {
+        "en": "He used taxi apps, bought neither, and told listeners to look at price and at what they could really afford.",
+        "zh": "他用叫車軟件，兩樣都不買，並勸聽眾看價格和自己真正負擔得起甚麼。"
+      },
+      "outcome": {
+        "en": "He said he worked and made calls while being driven. His forecast that housing would not repeat its earlier rise was not checked here.",
+        "zh": "他說坐車時可以工作和打電話。他預測樓價不會再像以前那樣升，這裏沒有核實。"
+      },
+      "principles": [
+        "JS-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E063",
+          "source": "JS-S19",
+          "locator": "On why he had not bought a car",
+          "paraphrase": "He had never bought a car, because taxi apps were enough and he could work and make calls on the way."
+        },
+        {
+          "ref": "JS-E064",
+          "source": "JS-S19",
+          "locator": "On why he had not bought a home",
+          "paraphrase": "He tells listeners in their twenties that a flat they cannot afford is an opportunity that does not exist for them, so they should stop worrying about it."
+        }
+      ]
+    },
+    {
+      "id": "JS-D04",
+      "year": 2017,
+      "title": {
+        "en": "Refunds buyers and takes Tron abroad",
+        "zh": "退款後把波場搬到海外"
+      },
+      "situation": {
+        "en": "China banned coin sales on 4 September 2017, days after Tron had raised money. Several key employees left.",
+        "zh": "2017年9月4日中國禁止代幣銷售，而波場數天前才籌得資金，幾名主力員工離職。"
+      },
+      "choice": {
+        "en": "By his account he returned all the money, closed the Chinese community, stopped his broadcasts and went on from the United States.",
+        "zh": "據他所說，他全數退款，關閉中國社群，停止直播，然後在美國繼續。"
+      },
+      "outcome": {
+        "en": "Tron survived. He claimed eleventh place by market value about half a year later.",
+        "zh": "波場存活下來。約半年後，他說市值排第11位。"
+      },
+      "principles": [
+        "JS-P06",
+        "JS-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E065",
+          "source": "JS-S03",
+          "locator": "Part two, on the ban of 4 September 2017",
+          "paraphrase": "After the ban he closed the Chinese community, stopped his live broadcasts and returned the money. The project then carried on from the United States."
+        },
+        {
+          "ref": "JS-E066",
+          "source": "JS-S03",
+          "locator": "Part two, on the ban of 4 September 2017",
+          "paraphrase": "He recalls that everyone else in the company thought the industry was finished and that only he was sure."
+        },
+        {
+          "ref": "JS-E067",
+          "source": "JS-S03",
+          "locator": "Part three, on growth abroad",
+          "paraphrase": "He says Tron stood eleventh by market value after half a year abroad."
+        },
+        {
+          "ref": "JS-E068",
+          "source": "JS-S30",
+          "locator": "Cryptocurrency section",
+          "paraphrase": "The token sale raised about $70 million a few days before China banned such sales, and Sun then left for the United States."
+        }
+      ]
+    },
+    {
+      "id": "JS-D05",
+      "year": 2018,
+      "title": {
+        "en": "Answers his critics in person in Beijing",
+        "zh": "到北京親自回應批評"
+      },
+      "situation": {
+        "en": "Hostile reports about him had been spreading since the 2017 ban, and he had spent months overseas.",
+        "zh": "2017年禁令後，關於他的負面報道不斷，而他已在海外數月。"
+      },
+      "choice": {
+        "en": "He came to Beijing, gave long interviews, explained his daily posting and said an attack showed that a rival was afraid.",
+        "zh": "他到北京接受長訪問，解釋自己為何天天發文，並說被攻擊代表對手害怕。"
+      },
+      "outcome": {
+        "en": "One outlet published his answers. Another held its text for over a year because it could not verify what he said.",
+        "zh": "一間媒體刊出他的回應，另一間因無法核實他的說法，把稿件擱置了一年多。"
+      },
+      "principles": [
+        "JS-P12",
+        "JS-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E069",
+          "source": "JS-S03",
+          "locator": "Part three, on community",
+          "paraphrase": "He says he spends one or two hours a day posting and replying on Twitter. His team broadcasts every week and posts every day."
+        },
+        {
+          "ref": "JS-E070",
+          "source": "JS-S03",
+          "locator": "Part three, on community",
+          "paraphrase": "He says a founder must keep repeating the next milestones and what they will bring, so that supporters always have something to look forward to."
+        },
+        {
+          "ref": "JS-E071",
+          "source": "JS-S02",
+          "locator": "Section nine, on the white paper",
+          "paraphrase": "He says a rival founder attacked him out of fear, and that the attack pleased him."
+        },
+        {
+          "ref": "JS-E072",
+          "source": "JS-S02",
+          "locator": "Introduction by the editors",
+          "paraphrase": "The editors explain that they set the interview aside for more than a year because they could not judge whether his statements were true."
+        }
+      ]
+    },
+    {
+      "id": "JS-D06",
+      "year": 2018,
+      "title": {
+        "en": "Launches one day before a rival",
+        "zh": "比對手早一天上線"
+      },
+      "situation": {
+        "en": "EOS had started two months earlier, ranked higher and was about to launch its own network.",
+        "zh": "EOS早兩個月起步，排名較高，而且即將推出自己的網絡。"
+      },
+      "choice": {
+        "en": "He set Tron's launch one day ahead, called Ethereum the real target and planned to copy the EOS method of locking coins for votes.",
+        "zh": "他把波場的上線日定在前一天，說真正目標是以太坊，並打算借用EOS鎖倉投票的方法。"
+      },
+      "outcome": {
+        "en": "The network went live and is still in use. TRON's release in November 2026 claimed more than 417 million accounts.",
+        "zh": "網絡成功上線，至今仍在使用。波場2026年11月的新聞稿稱有超過4.17億個帳戶。"
+      },
+      "principles": [
+        "JS-P07",
+        "JS-P08"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E073",
+          "source": "JS-S02",
+          "locator": "On the 2017 ban and the launch",
+          "paraphrase": "He says the team picked its launch date on purpose so that it came a day before EOS."
+        },
+        {
+          "ref": "JS-E074",
+          "source": "JS-S02",
+          "locator": "Section three, on EOS",
+          "paraphrase": "He praises the way EOS made voters lock up their coins and says his project would soon borrow the idea."
+        },
+        {
+          "ref": "JS-E075",
+          "source": "JS-S27",
+          "locator": "About TRON DAO",
+          "paraphrase": "TRON's release claims more than 417 million accounts, taken from the network's own explorer."
+        }
+      ]
+    },
+    {
+      "id": "JS-D07",
+      "year": 2018,
+      "title": {
+        "en": "Buys BitTorrent",
+        "zh": "收購BitTorrent"
+      },
+      "situation": {
+        "en": "Tron had only just launched its own network. BitTorrent was an old name with over 100 million active users.",
+        "zh": "波場剛推出自己的網絡。BitTorrent是老牌子，有過億活躍用戶。"
+      },
+      "choice": {
+        "en": "He paid $140 million and promised a mission of ten to twenty years, with existing infrastructure first.",
+        "zh": "他付出1.4億美元，並說這是10至20年的使命，會先鞏固現有基礎設施。"
+      },
+      "outcome": {
+        "en": "Its founder left. In early 2023 the company closed its San Francisco head office and let 92 people go.",
+        "zh": "創辦人離開。2023年初，公司關閉三藩市總部，裁員92人。"
+      },
+      "principles": [
+        "JS-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E076",
+          "source": "JS-S30",
+          "locator": "Cryptocurrency section",
+          "paraphrase": "He bought BitTorrent, Inc. in June 2018 for $140 million."
+        },
+        {
+          "ref": "JS-E077",
+          "source": "JS-S05",
+          "locator": "First section",
+          "paraphrase": "He says the mission will take ten to twenty years, and that existing infrastructure comes first and new applications later.",
+          "quote": {
+            "text": "I'm 28 now. I will devote my whole life to the revolution of Internet decentralization.",
+            "lang": "en",
+            "translation": "我現在28歲。我會把一生獻給互聯網去中心化的革命。"
+          }
+        },
+        {
+          "ref": "JS-E078",
+          "source": "JS-S31",
+          "locator": "Opening section",
+          "paraphrase": "Bram Cohen, the founder, left the company in the year Tron bought it."
+        },
+        {
+          "ref": "JS-E079",
+          "source": "JS-S31",
+          "locator": "History section",
+          "paraphrase": "Early in 2023 the renamed BitTorrent company shut its San Francisco head office and let 92 people go."
+        }
+      ]
+    },
+    {
+      "id": "JS-D08",
+      "year": 2019,
+      "title": {
+        "en": "Brings Tether's dollar coin to TRON",
+        "zh": "把Tether美元幣帶到波場"
+      },
+      "situation": {
+        "en": "Early dollar coins were awkward to move between wallets. He says he had lost at least $200,000 when a wallet could not read a transfer.",
+        "zh": "早期美元幣在錢包之間轉帳很麻煩。他說曾因錢包不支援而損失至少20萬美元。"
+      },
+      "choice": {
+        "en": "He worked with Tether to bring USDT to TRON, judging that the possible gain was far larger than the risk.",
+        "zh": "他與Tether合作，把USDT帶到波場，認為潛在回報遠大於風險。"
+      },
+      "outcome": {
+        "en": "An article supplied by TRON calls it an important source of the network's growth. TRON put the amount above $94 billion in November 2026 and said it had recently lost first place.",
+        "zh": "波場提供的文章稱這是網絡增長的重要動力。波場稱2026年11月超過940億美元，並說最近已失去第一位。"
+      },
+      "principles": [
+        "JS-P09",
+        "JS-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E080",
+          "source": "JS-S29",
+          "locator": "Section on the USDT loss",
+          "paraphrase": "He says he lost between $200,000 and $300,000 when an early USDT withdrawal went to a wallet that could not read it. This led him to approach Tether."
+        },
+        {
+          "ref": "JS-E081",
+          "source": "JS-S29",
+          "locator": "Section on TRON's stablecoins",
+          "paraphrase": "Tether announced its work with TRON on 4 March 2019."
+        },
+        {
+          "ref": "JS-E082",
+          "source": "JS-S27",
+          "locator": "About TRON DAO",
+          "paraphrase": "TRON's own release puts USDT on the network above $94 billion and says TRON held the largest share until recently."
+        },
+        {
+          "ref": "JS-E141",
+          "source": "JS-S24",
+          "locator": "On working with Tether",
+          "paraphrase": "An article supplied by TRON says he judged the possible gain far larger than the risk, and calls the deal an important source of the network's growth."
+        }
+      ]
+    },
+    {
+      "id": "JS-D09",
+      "year": 2019,
+      "title": {
+        "en": "Bids $4.57 million for lunch with Buffett",
+        "zh": "以457萬美元投得巴菲特午餐"
+      },
+      "situation": {
+        "en": "Buffett had called bitcoin rat poison squared. Lunch with him was sold each year at a charity auction.",
+        "zh": "巴菲特曾稱比特幣是「老鼠藥的平方」。與他共進午餐的機會每年都會慈善拍賣。"
+      },
+      "choice": {
+        "en": "Sun made the highest bid in the auction's twenty years and planned to bring other leaders of the industry.",
+        "zh": "孫宇晨出價是拍賣二十年來最高，並計劃帶同業界其他領袖。"
+      },
+      "outcome": {
+        "en": "The lunch was postponed from July 2019. It became a dinner in Omaha in January 2020.",
+        "zh": "原定2019年7月的午餐延期，2020年1月改為在奧馬哈共進晚餐。"
+      },
+      "principles": [
+        "JS-P01",
+        "JS-P02"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E083",
+          "source": "JS-S07",
+          "locator": "Whole article",
+          "paraphrase": "He paid a record $4.57 million for a lunch with Buffett and planned to bring other leaders of the industry."
+        },
+        {
+          "ref": "JS-E084",
+          "source": "JS-S07",
+          "locator": "Whole article",
+          "paraphrase": "He admitted that one meal would not change Buffett's view of bitcoin. He wanted him to see what younger people were doing."
+        },
+        {
+          "ref": "JS-E085",
+          "source": "JS-S08",
+          "locator": "Whole article",
+          "paraphrase": "The meal became a dinner at a country club in Omaha on 23 January 2020. Charlie Lee of Litecoin and Yoni Assia of eToro were among the guests."
+        }
+      ]
+    },
+    {
+      "id": "JS-D10",
+      "year": 2019,
+      "title": {
+        "en": "Apologises for too much marketing",
+        "zh": "為過度營銷道歉"
+      },
+      "situation": {
+        "en": "He wrote that his marketing around the Buffett lunch had run out of control, affected the public badly and worried regulators.",
+        "zh": "他在信中說，圍繞巴菲特午餐的營銷已經失控，對公眾造成不良影響，也令監管機構擔憂。"
+      },
+      "choice": {
+        "en": "He published a letter that apologised to the public, the press, regulators and Wang Xiaochuan, and said he would post less.",
+        "zh": "他發表公開信，向公眾、傳媒、監管機構和王小川道歉，並說會減少發文。"
+      },
+      "outcome": {
+        "en": "The retreat did not last. He was again making large public purchases by 2021.",
+        "zh": "收斂沒有維持太久，到2021年他又公開高價買入。"
+      },
+      "principles": [
+        "JS-P12",
+        "JS-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E086",
+          "source": "JS-S06",
+          "locator": "Second paragraph of the letter",
+          "paraphrase": "He says the lunch began with admiration and charity, mixed with a selfish wish to promote blockchain and himself, and that his marketing then went out of control."
+        },
+        {
+          "ref": "JS-E087",
+          "source": "JS-S06",
+          "locator": "Paragraph on Wang Xiaochuan",
+          "paraphrase": "He apologises to Wang Xiaochuan and says he regrets stunts that he had made up to get noticed."
+        },
+        {
+          "ref": "JS-E088",
+          "source": "JS-S06",
+          "locator": "Last paragraphs",
+          "paraphrase": "He promises to post less, see fewer reporters and turn from publicity back to building technology."
+        },
+        {
+          "ref": "JS-E089",
+          "source": "JS-S11",
+          "locator": "Introduction and first question",
+          "paraphrase": "His last-second bid for Beeple's $69 million work was not registered. He then bought a different Beeple piece for $6 million."
+        }
+      ]
+    },
+    {
+      "id": "JS-D11",
+      "year": 2020,
+      "title": {
+        "en": "Buys Steemit and meets a revolt",
+        "zh": "買下Steemit，遇上社群反抗"
+      },
+      "situation": {
+        "en": "Steemit was a blogging site on the Steem network. Its owner held a very large block of coins that could be used to vote.",
+        "zh": "Steemit是Steem網絡上的網誌平台，東主持有可用來投票的大量代幣。"
+      },
+      "choice": {
+        "en": "He bought it in February 2020. When the community froze those votes, he won back control with votes from coins held at exchanges.",
+        "zh": "他在2020年2月買下平台。社群凍結投票權後，他借助交易所持幣的票數奪回控制。"
+      },
+      "outcome": {
+        "en": "Community developers launched a near copy of the network, called Hive, in March 2020. It had no block of coins held by a company.",
+        "zh": "2020年3月，社群開發者推出幾乎一樣的網絡，取名Hive，當中不再有公司持有的大額代幣。"
+      },
+      "principles": [
+        "JS-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E090",
+          "source": "JS-S10",
+          "locator": "Opening section",
+          "paraphrase": "Days after the purchase, the people running the Steem network blocked the votes attached to Steemit's large holding of coins."
+        },
+        {
+          "ref": "JS-E091",
+          "source": "JS-S09",
+          "locator": "Section on 2 March 2020",
+          "paraphrase": "Decrypt reports that he won back control with the voting power of coins held at exchanges."
+        },
+        {
+          "ref": "JS-E092",
+          "source": "JS-S09",
+          "locator": "Section on the new blockchain",
+          "paraphrase": "Community developers copied the network as Hive, with no block of coins held by a company."
+        }
+      ]
+    },
+    {
+      "id": "JS-D12",
+      "year": 2024,
+      "title": {
+        "en": "Stays in crypto instead of changing fields",
+        "zh": "留在幣圈，不轉其他行業"
+      },
+      "situation": {
+        "en": "He was 34. He said that in his twenties he had felt he had the energy to enter other industries, such as AI or robots.",
+        "zh": "他當時34歲。他說二十多歲時，覺得自己有精力投身AI、機械人等其他行業。"
+      },
+      "choice": {
+        "en": "He kept about seventy per cent of his holdings, said he could only do well in crypto, and chose work by asking where his team fits best.",
+        "zh": "他保留約七成持倉，認為自己只能在幣圈做得好，並按團隊最適合之處選擇工作。"
+      },
+      "outcome": {
+        "en": "He stayed. By 2026 the AI service he backed was itself built around blockchain payments.",
+        "zh": "他留了下來。到2026年，他支持的AI服務也以區塊鏈支付為基礎。"
+      },
+      "principles": [
+        "JS-P14",
+        "JS-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E093",
+          "source": "JS-S15",
+          "locator": "On his own holdings",
+          "paraphrase": "He says roughly seventy per cent of his crypto has never been sold, and that he sees no other industry in which he would do well."
+        },
+        {
+          "ref": "JS-E094",
+          "source": "JS-S15",
+          "locator": "On what he does next",
+          "paraphrase": "He now asks first whether his team is the best one for a job, and moves on if it is not. He contrasts this with himself twelve years earlier."
+        },
+        {
+          "ref": "JS-E095",
+          "source": "JS-S26",
+          "locator": "First answer on the panel",
+          "paraphrase": "He argues that AI cannot open an account at a human bank, so agents will need blockchain to pay each other."
+        }
+      ]
+    },
+    {
+      "id": "JS-D13",
+      "year": 2024,
+      "title": {
+        "en": "Buys the banana artwork and eats it",
+        "zh": "買下香蕉藝術品，然後吃掉"
+      },
+      "situation": {
+        "en": "Cattelan's banana taped to a wall was for sale at Sotheby's. He had already bid $28 million for a space flight in 2021.",
+        "zh": "Cattelan把香蕉貼在牆上的作品在蘇富比拍賣。2021年他已出價2,800萬美元競投太空旅程。"
+      },
+      "choice": {
+        "en": "He paid $6.2 million, said beforehand that he would eat the banana, and did so before the press in Hong Kong.",
+        "zh": "他花620萬美元買下，預告會吃掉香蕉，然後在香港記者面前照做。"
+      },
+      "outcome": {
+        "en": "He offered to buy 100,000 bananas from the street vendor who had sold the original. No effect on TRON's users was measured in the texts read.",
+        "zh": "他提出向賣出原來那隻香蕉的小販買10萬隻。讀過的資料沒有衡量這對波場用戶有何影響。"
+      },
+      "principles": [
+        "JS-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E096",
+          "source": "JS-S17",
+          "locator": "Opening paragraphs",
+          "paraphrase": "He ate the artwork before the press in Hong Kong about a week after paying $6.2 million for it, and offered to buy 100,000 bananas from the fruit seller."
+        },
+        {
+          "ref": "JS-E097",
+          "source": "JS-S30",
+          "locator": "Other activities",
+          "paraphrase": "He won a seat on Blue Origin's first crewed flight with a $28 million bid, missed the flight, and went up in August 2025."
+        }
+      ]
+    },
+    {
+      "id": "JS-D14",
+      "year": 2025,
+      "title": {
+        "en": "Buys the Trump coin as open support",
+        "zh": "公開買入特朗普幣"
+      },
+      "situation": {
+        "en": "Donald Trump had returned to office with a promise of friendlier crypto policy, and a coin carried his name.",
+        "zh": "特朗普承諾對加密貨幣更友善，並重返白宮，市場上有以他命名的代幣。"
+      },
+      "choice": {
+        "en": "Sun said he had bought about $100 million of the coin and had done it openly. He said he would not buy one named after Biden.",
+        "zh": "孫宇晨說自己買入約1億美元，而且全部公開。他說不會買以拜登命名的代幣。"
+      },
+      "outcome": {
+        "en": "He attended a private dinner with Trump for top holders in May 2025. Wikipedia puts his spending by then above $40 million and says he and the family later fell out.",
+        "zh": "2025年5月，他出席特朗普為最大持有人而設的私人晚宴。維基百科說他當時已花逾4,000萬美元，後來與特朗普家族交惡。"
+      },
+      "principles": [
+        "JS-P02"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E098",
+          "source": "JS-S18",
+          "locator": "Section two, on the Trump group",
+          "paraphrase": "He says he bought about $100 million of the Trump coin and describes it as open support for an ally of the industry."
+        },
+        {
+          "ref": "JS-E099",
+          "source": "JS-S18",
+          "locator": "Section four, on meme coins",
+          "paraphrase": "He would not buy a Biden coin, because in his view Biden never became an internet symbol."
+        },
+        {
+          "ref": "JS-E100",
+          "source": "JS-S30",
+          "locator": "Cryptocurrency section",
+          "paraphrase": "Wikipedia says he attended a private dinner that Trump hosted in May 2025 for top holders of the coin, after spending over $40 million on it."
+        },
+        {
+          "ref": "JS-E101",
+          "source": "JS-S30",
+          "locator": "Opening section",
+          "paraphrase": "Wikipedia calls him the largest crypto backer of the Trump family and says they later fell out."
+        }
+      ]
+    },
+    {
+      "id": "JS-D15",
+      "year": 2026,
+      "title": {
+        "en": "Agrees to settle the SEC case",
+        "zh": "與美國證監會和解"
+      },
+      "situation": {
+        "en": "The SEC had sued him, his company Rainberry and two foundations in March 2023. He had argued in public that crypto did not belong under its rules.",
+        "zh": "美國證監會在2023年3月起訴他、他的公司Rainberry和兩個基金會。他曾公開說加密貨幣不應歸它管。"
+      },
+      "choice": {
+        "en": "Rainberry agreed to pay $10 million over one claim, about wash trading. It neither admitted nor denied the allegations.",
+        "zh": "Rainberry同意就一項涉及虛假交易（wash trading）的指控支付1,000萬美元，不承認也不否認。"
+      },
+      "outcome": {
+        "en": "On 5 March 2026 the SEC asked the court to approve this and dismiss the claims against him for good. Approval was not confirmed in the texts read.",
+        "zh": "2026年3月5日，證監會請法院批准，並永久撤銷對他的指控。讀過的資料未能確認已獲批准。"
+      },
+      "principles": [
+        "JS-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E102",
+          "source": "JS-S23",
+          "locator": "Release text",
+          "paraphrase": "The SEC filed a proposed final judgment. Rainberry would pay $10 million over a claim about wash trading, and the claims against Sun and the two foundations would be dismissed for good, if the court approves."
+        },
+        {
+          "ref": "JS-E103",
+          "source": "JS-S18",
+          "locator": "Section two, on the United States",
+          "paraphrase": "He says his lawyers always answered the SEC, and that if the United States did not allow the business he would not run it there."
+        }
+      ]
+    },
+    {
+      "id": "JS-D16",
+      "year": 2026,
+      "title": {
+        "en": "Backs an early payment service for AI",
+        "zh": "及早支持AI支付服務"
+      },
+      "situation": {
+        "en": "AI agents were a new subject, and he believed they could not open bank accounts.",
+        "zh": "AI代理程式剛興起，而他認為它們無法在銀行開戶。"
+      },
+      "choice": {
+        "en": "As adviser to B.AI he left model building to large companies and chose the payment step.",
+        "zh": "他擔任B.AI顧問，把模型留給大公司，選擇做支付一環。"
+      },
+      "outcome": {
+        "en": "The service opened in April 2026 and takes a fee of about five per cent. Independent user numbers were not found.",
+        "zh": "服務在2026年4月開始，收費約5%。找不到獨立的用戶數字。"
+      },
+      "principles": [
+        "JS-P04",
+        "JS-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "JS-E104",
+          "source": "JS-S25",
+          "locator": "Answer to ChainCatcher",
+          "paraphrase": "He says B.AI builds the simple basic service now so that it holds the central place when AI tokens are traded worldwide."
+        },
+        {
+          "ref": "JS-E105",
+          "source": "JS-S25",
+          "locator": "Answer to MetaEra",
+          "paraphrase": "He leaves the race over models to the large AI companies. B.AI does only the last step, payment, which his group knows best."
+        },
+        {
+          "ref": "JS-E106",
+          "source": "JS-S25",
+          "locator": "Answer to Odaily",
+          "paraphrase": "He says B.AI earns the price difference on model calls and a fee of about five per cent."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "JS-M01",
+      "title": {
+        "en": "Attention turns into money",
+        "zh": "注意力可以變成錢"
+      },
+      "text": {
+        "en": "He compares it with mass turning into energy. A coin with a popular joke behind it can be worth billions because many people are looking at it.",
+        "zh": "他把這比作質量變成能量。一個代幣背後若有熱門笑話，因為很多人在看，便可以值數十億。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E107",
+          "source": "JS-S18",
+          "locator": "Section four, on meme coins",
+          "paraphrase": "He sums up a meme coin as a way of turning attention on the internet into money, and compares it with mass turning into energy."
+        },
+        {
+          "ref": "JS-E108",
+          "source": "JS-S11",
+          "locator": "On his art collection",
+          "paraphrase": "He thinks art gains value when many people see it, and says he will put everything he owns online at once."
+        }
+      ]
+    },
+    {
+      "id": "JS-M02",
+      "title": {
+        "en": "Second place is worth little",
+        "zh": "第二名不值錢"
+      },
+      "text": {
+        "en": "In internet markets most of the reward goes to the leader. He sees business as a card table where all but one player is finally cleared out.",
+        "zh": "在互聯網市場，大部分回報歸第一名。他把做生意看成牌局，最後只剩一個玩家。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E109",
+          "source": "JS-S16",
+          "locator": "On LeEco and focus",
+          "paraphrase": "He says the internet has no room for whoever comes second. A company should win one field completely before it enters the next."
+        },
+        {
+          "ref": "JS-E110",
+          "source": "JS-S16",
+          "locator": "On ByteDance",
+          "paraphrase": "He praises ByteDance for putting far more resources than its rivals into one field at a time."
+        }
+      ]
+    },
+    {
+      "id": "JS-M03",
+      "title": {
+        "en": "A hundred million users is safety",
+        "zh": "一億用戶才算站穩"
+      },
+      "text": {
+        "en": "Once a technology has that many users he expects it to reach everyone. Below that number it can still disappear.",
+        "zh": "他認為科技有了這麼多用戶，就會普及到所有人。未到這個數目，仍有機會消失。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E111",
+          "source": "JS-S15",
+          "locator": "On when a technology is safe",
+          "paraphrase": "His theory is that a technology with a hundred million users will in time reach everyone, as Facebook did."
+        }
+      ]
+    },
+    {
+      "id": "JS-M04",
+      "title": {
+        "en": "Study the losers",
+        "zh": "研究失敗者"
+      },
+      "text": {
+        "en": "Spectators ask how winners won. He reads about founders who fell, such as the head of LeEco, to find the mistake he should not repeat.",
+        "zh": "旁觀者問贏家怎樣贏。他研究跌倒的創辦人，例如樂視的老闆，找出自己不應重犯的錯。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E112",
+          "source": "JS-S16",
+          "locator": "On studying other founders",
+          "paraphrase": "He says outsiders study how business succeeds. People who do business study how it fails, so that they can avoid it."
+        }
+      ]
+    },
+    {
+      "id": "JS-M05",
+      "title": {
+        "en": "Money is the score",
+        "zh": "錢是分數"
+      },
+      "text": {
+        "en": "Profit shows how well a company plays. He says a larger score also brings more attention from authorities, so it leaves him less free.",
+        "zh": "利潤反映公司表現。他說分數越高，當局越注意，自己反而越不自由。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E114",
+          "source": "JS-S16",
+          "locator": "On money and freedom",
+          "paraphrase": "He treats money as a score that shows how well the company is doing. He adds that a bigger score brings less freedom."
+        }
+      ]
+    },
+    {
+      "id": "JS-M06",
+      "title": {
+        "en": "Packaging is different from fraud",
+        "zh": "包裝不等於詐騙"
+      },
+      "text": {
+        "en": "A founder may describe a goal as nearer than it is and still work toward it. He reserves the word swindler for people who take money and vanish.",
+        "zh": "創辦人可以把目標說得比實際更近，只要仍在努力。他認為拿了錢就消失的人才是騙子。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E115",
+          "source": "JS-S16",
+          "locator": "On fraud and packaging",
+          "paraphrase": "He does not count 'fake it till you make it' as fraud. For him a swindler is someone who takes public money and disappears."
+        },
+        {
+          "ref": "JS-E116",
+          "source": "JS-S03",
+          "locator": "Part three, on projects he looks at",
+          "paraphrase": "He will not invest in a project when its team page shows invented names, because he thinks such people are ready to run."
+        }
+      ]
+    },
+    {
+      "id": "JS-M07",
+      "title": {
+        "en": "A small state can open a large door",
+        "zh": "小國也能打開大門"
+      },
+      "text": {
+        "en": "He says large countries would not readily offer him an official post. Grenada did, and he used its seat at the WTO from 2021 to 2023 to speak for blockchain.",
+        "zh": "他說大國不會輕易給他官方職位，格林納達卻願意。2021至2023年，他藉該國在世貿的席位推廣區塊鏈。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E117",
+          "source": "JS-S18",
+          "locator": "On the Grenada post",
+          "paraphrase": "He says large countries would not readily give him such a post. Grenada did, and it let him speak for blockchain at the WTO and the UN in an official role."
+        },
+        {
+          "ref": "JS-E118",
+          "source": "JS-S30",
+          "locator": "Diplomacy section",
+          "paraphrase": "He became Grenada's ambassador to the WTO in 2021 and gave up daily work at his crypto projects. The post ended in 2023."
+        },
+        {
+          "ref": "JS-E119",
+          "source": "JS-S12",
+          "locator": "Report of the speech",
+          "paraphrase": "At the 2022 conference in Geneva he spoke for Grenada, linked its needs to blockchain and asked members to protect gains on e-commerce."
+        }
+      ]
+    }
+  ],
+  "blindSpots": [
+    {
+      "id": "JS-B01",
+      "title": {
+        "en": "Publicity can outrun him",
+        "zh": "宣傳會失控"
+      },
+      "text": {
+        "en": "He starts a campaign for attention and cannot always decide what follows. The Buffett lunch ended with a public apology to regulators and to a founder he had used for stunts.",
+        "zh": "他為吸引注意而展開宣傳，卻未必控制得到後果。巴菲特午餐最後以向監管機構和一位被他拿來炒作的創辦人道歉收場。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E120",
+          "source": "JS-S06",
+          "locator": "Second paragraph of the letter",
+          "paraphrase": "He says the lunch began with admiration and charity, mixed with a selfish wish to promote blockchain and himself, and that his marketing then went out of control."
+        },
+        {
+          "ref": "JS-E121",
+          "source": "JS-S06",
+          "locator": "Paragraph on Wang Xiaochuan",
+          "paraphrase": "He apologises to Wang Xiaochuan and says he regrets stunts that he had made up to get noticed."
+        }
+      ]
+    },
+    {
+      "id": "JS-B02",
+      "title": {
+        "en": "A community is not part of the sale",
+        "zh": "社群不會隨公司出售"
+      },
+      "text": {
+        "en": "He can buy a company and its coins. The people who made it useful may leave, as developers did at Steemit.",
+        "zh": "他可以買下公司和代幣，但令它有價值的人可能離開，Steemit的開發者就是這樣。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E122",
+          "source": "JS-S10",
+          "locator": "Opening section",
+          "paraphrase": "Days after the purchase, the people running the Steem network blocked the votes attached to Steemit's large holding of coins."
+        },
+        {
+          "ref": "JS-E123",
+          "source": "JS-S09",
+          "locator": "Section on the new blockchain",
+          "paraphrase": "Community developers copied the network as Hive, with no block of coins held by a company."
+        },
+        {
+          "ref": "JS-E142",
+          "source": "JS-S09",
+          "locator": "On who left",
+          "paraphrase": "Most members of the Steemit team resigned after the sale."
+        }
+      ]
+    },
+    {
+      "id": "JS-B03",
+      "title": {
+        "en": "Forecasts far ahead of events",
+        "zh": "預測走得太前"
+      },
+      "text": {
+        "en": "He gives large round forecasts with dates, such as digital tokens filling four fifths of the top hundred artworks. The texts read do not say what would prove him wrong.",
+        "zh": "他常作出大膽而有期限的預測，例如最貴的100件藝術品有八成是數碼代幣，但讀過的資料沒有提到甚麼情況代表他錯了。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E124",
+          "source": "JS-S11",
+          "locator": "On the future of art",
+          "paraphrase": "He forecasts that within ten to twenty years four in five of the hundred dearest artworks will be digital tokens."
+        },
+        {
+          "ref": "JS-E125",
+          "source": "JS-S21",
+          "locator": "Opening paragraphs",
+          "paraphrase": "He forecast that transfers on Tron would pass those on Swift within five years."
+        }
+      ]
+    },
+    {
+      "id": "JS-B04",
+      "title": {
+        "en": "Numbers from his own side",
+        "zh": "數字來自自己一方"
+      },
+      "text": {
+        "en": "Many figures about his projects come from TRON's own releases or from him. The 2018 interviewers could not verify his statements, and account totals still rest on the network's explorer.",
+        "zh": "他很多項目數字來自波場新聞稿或他本人。2018年的訪問者無法核實他的話，帳戶總數至今仍靠網絡自己的瀏覽器。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E126",
+          "source": "JS-S02",
+          "locator": "Introduction by the editors",
+          "paraphrase": "The editors explain that they set the interview aside for more than a year because they could not judge whether his statements were true."
+        },
+        {
+          "ref": "JS-E127",
+          "source": "JS-S27",
+          "locator": "About TRON DAO",
+          "paraphrase": "TRON's release claims more than 417 million accounts, taken from the network's own explorer."
+        },
+        {
+          "ref": "JS-E128",
+          "source": "JS-S03",
+          "locator": "Part three, on growth abroad",
+          "paraphrase": "He says Tron stood eleventh by market value after half a year abroad."
+        }
+      ]
+    },
+    {
+      "id": "JS-B05",
+      "title": {
+        "en": "Hard to tell what he controls",
+        "zh": "難以分辨他控制甚麼"
+      },
+      "text": {
+        "en": "In 2022 he denied buying Huobi while joining its advisory board. Later accounts name him as the buyer. Tron Inc. says it runs independently. He advises it, and his father is a director whose company held about 88.5% of the votes in March 2026.",
+        "zh": "2022年他否認買下火幣，同時加入顧問委員會，其後的報道都說他是買家。Tron Inc.稱獨立營運，但他是顧問，而父親是董事，其公司在2026年3月持有約88.5%投票權。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E129",
+          "source": "JS-S14",
+          "locator": "Section on the advisory board",
+          "paraphrase": "BlockTempo passes on a report that he was the real buyer of Huobi. He answered that he took no part, and joined its advisory board the same week."
+        },
+        {
+          "ref": "JS-E130",
+          "source": "JS-S32",
+          "locator": "History section",
+          "paraphrase": "Wikipedia cites Bloomberg for the statement that Sun bought Huobi in 2022."
+        },
+        {
+          "ref": "JS-E131",
+          "source": "JS-S22",
+          "locator": "Prospectus summary",
+          "paraphrase": "The company, once a maker of theme-park souvenirs, announced on 29 December 2025 that he would invest $18 million. The deal closed on 8 January 2026."
+        }
+      ]
+    },
+    {
+      "id": "JS-B06",
+      "title": {
+        "en": "Looks outside for the cause",
+        "zh": "先怪外面的人"
+      },
+      "text": {
+        "en": "When USDD fell in 2022 he blamed short sellers and called a small gap acceptable. The coin did recover close to a dollar within about a week.",
+        "zh": "2022年USDD下跌時，他歸咎於沽空者，並說輕微偏離可以接受。大約一星期後，幣價確實回到接近1美元。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E132",
+          "source": "JS-S13",
+          "locator": "Section on the June 2022 fall",
+          "paraphrase": "He blamed short sellers for the fall in USDD. His side added reserves, and he said a gap of two or three per cent was tolerable in such markets.",
+          "quote": {
+            "text": "two to three percent is an acceptable range",
+            "lang": "en",
+            "translation": "百分之二至三是可以接受的範圍。"
+          }
+        },
+        {
+          "ref": "JS-E133",
+          "source": "JS-S13",
+          "locator": "Section on the June 2022 fall",
+          "paraphrase": "USDD had dropped to $0.93. He forecast a recovery in five to ten days, and it was back near $0.99 after seven."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "JS-C01",
+      "title": {
+        "en": "From venture founder to crypto founder",
+        "zh": "從風投創辦人到幣圈創辦人"
+      },
+      "text": {
+        "en": "He first tried to meet the standards of venture investors. Around 2016 and 2017 he decided that his industry had its own standards and gave it all his time.",
+        "zh": "他起初想達到風投的標準，2016、2017年前後認定自己的行業另有標準，便全心投入。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E134",
+          "source": "JS-S02",
+          "locator": "On why the Ripple business failed",
+          "paraphrase": "He says Vitalik Buterin settled for being a duck, while he himself tried to be a chicken and could never meet the standards of venture investors."
+        },
+        {
+          "ref": "JS-E135",
+          "source": "JS-S16",
+          "locator": "On Ethereum's influence",
+          "paraphrase": "He describes a change of mind around 2016 and 2017. He decided to give all his time to the industry and stop caring what outsiders thought."
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "id": "JS-C02",
+      "title": {
+        "en": "Apologises for stunts, then returns to them",
+        "zh": "為炒作道歉，後來又再做"
+      },
+      "text": {
+        "en": "He promised in July 2019 to post less and drop publicity. By 2024 he was eating a $6.2 million artwork at a press conference.",
+        "zh": "2019年7月他承諾少發文、放下炒作。到2024年，他在記者會上吃掉620萬美元的藝術品。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E136",
+          "source": "JS-S06",
+          "locator": "Last paragraphs",
+          "paraphrase": "He promises to post less, see fewer reporters and turn from publicity back to building technology."
+        },
+        {
+          "ref": "JS-E137",
+          "source": "JS-S17",
+          "locator": "Opening paragraphs",
+          "paraphrase": "He ate the artwork before the press in Hong Kong about a week after paying $6.2 million for it, and offered to buy 100,000 bananas from the fruit seller."
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "id": "JS-C03",
+      "title": {
+        "en": "From conquering rivals to following the tide",
+        "zh": "從打敗對手到順應潮流"
+      },
+      "text": {
+        "en": "In 2018 he spoke of bringing down Ethereum. In 2024 he said he no longer had that idea and that his company was small beside the industry.",
+        "zh": "2018年他說要推倒以太坊，2024年則說已沒有這個想法，並覺得自己的公司在行業中很渺小。"
+      },
+      "evidence": [
+        {
+          "ref": "JS-E138",
+          "source": "JS-S02",
+          "locator": "On rivals",
+          "paraphrase": "He casts himself as Liu Bang, EOS as Xiang Yu and Ethereum as the Qin dynasty. Ethereum was the one to bring down first."
+        },
+        {
+          "ref": "JS-E139",
+          "source": "JS-S16",
+          "locator": "On his old comparison with Liu Bang",
+          "paraphrase": "Asked about conquering Ethereum, he says he no longer thinks that way. He looks at where the industry is going and at what his company does well."
+        },
+        {
+          "ref": "JS-E140",
+          "source": "JS-S16",
+          "locator": "On moving markets",
+          "paraphrase": "He says his side can at most help push a trend along and cannot decide what it is.",
+          "quote": {
+            "text": "最多是潮流的一个推动者",
+            "lang": "zh",
+            "translation": "At most, someone who pushes the tide along."
+          }
+        }
+      ],
+      "year": 2024
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "Is this field still in its first months, and who is there already?",
+      "zh": "這個領域是否剛起步？誰已在場？"
+    },
+    {
+      "en": "Can I buy the users or the attention that I would need years to build?",
+      "zh": "要多年才累積到的用戶或注意力，可以直接買嗎？"
+    },
+    {
+      "en": "How many times larger is the gain than the loss?",
+      "zh": "可能的回報是損失的多少倍？"
+    },
+    {
+      "en": "Which country allows this today?",
+      "zh": "今天哪個國家容許這樣做？"
+    },
+    {
+      "en": "Is my team the best one for this job?",
+      "zh": "我的團隊是否最適合做這件事？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The country where he is working forbids it. He leaves that market and goes on elsewhere.",
+      "zh": "所在國家禁止。他會離開那個市場，到別處繼續。"
+    },
+    {
+      "en": "His publicity worries regulators. He goes quiet and apologises.",
+      "zh": "宣傳令監管機構擔憂。他會低調下來並道歉。"
+    },
+    {
+      "en": "His team is not the best one for the job.",
+      "zh": "自己的團隊並非最適合的人選。"
+    },
+    {
+      "en": "The people behind a project hide their real names.",
+      "zh": "項目背後的人隱瞞真實姓名。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Pick a field that is young and growing.",
+      "zh": "選一個剛起步而正在增長的領域。"
+    },
+    {
+      "en": "Find an existing service, network or famous name that already has an audience.",
+      "zh": "找一個已有受眾的服務、網絡或名人。"
+    },
+    {
+      "en": "Pay for it, at a price that makes news if possible.",
+      "zh": "付錢取得，最好價錢本身就能上新聞。"
+    },
+    {
+      "en": "Name the leader and compare fees and speed.",
+      "zh": "點名龍頭，比較收費和速度。"
+    },
+    {
+      "en": "Post every day and repeat the next milestone.",
+      "zh": "每天發文，重複下一個里程碑。"
+    },
+    {
+      "en": "If a country objects, move, wait and come back when policy changes.",
+      "zh": "如果有國家反對，就轉移、等待，政策改變後再回來。"
+    }
+  ],
+  "voice": [
+    {
+      "en": "Uses animal comparisons, such as ducks among chickens or a whale managed as a fish.",
+      "zh": "愛用動物作比喻，例如鴨子走進雞群，或把鯨魚當成魚來管。"
+    },
+    {
+      "en": "Compares himself with figures from Chinese history and novels.",
+      "zh": "拿自己與中國歷史和小說人物比較。"
+    },
+    {
+      "en": "Gives large numbers and firm dates for what comes next.",
+      "zh": "談未來時喜歡用大數字和明確日期。"
+    },
+    {
+      "en": "Laughs at the insults aimed at him and repeats them.",
+      "zh": "聽到別人罵他會笑，還會自己重複一次。"
+    },
+    {
+      "en": "In English he often says basically and right, and calls most trends the future.",
+      "zh": "說英語時常用basically和right，並把很多趨勢稱為未來。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Drawing attention, entering new markets early, buying existing networks, building a following across Asia and other emerging markets, and running low-cost payment networks.",
+      "zh": "吸引注意、及早進入新市場、收購現成網絡、在亞洲和其他新興市場建立支持者，以及營運低成本支付網絡。"
+    },
+    "outside": {
+      "en": "Keeping the trust of a community he has bought, giving figures that others can check, long scientific work, and knowing when publicity will turn against him.",
+      "zh": "保住收購回來的社群的信任、提供別人可以核實的數字、長期科研工作，以及判斷宣傳何時會反過來傷害自己。"
+    }
+  },
+  "scores": {
+    "vision": {
+      "score": 6,
+      "why": {
+        "en": "He put his money and work into crypto from 2013 and stayed. He makes large forecasts with dates, and the texts read do not say what would prove him wrong.",
+        "zh": "他由2013年起把錢和工作投入加密貨幣，一直沒有離開。他常作出大膽而有期限的預測，但讀過的資料沒有提到甚麼情況代表他錯了。"
+      },
+      "evidence": [
+        "JS-D01",
+        "JS-P14",
+        "JS-D12",
+        "JS-B03"
+      ]
+    },
+    "judgement": {
+      "score": 6,
+      "why": {
+        "en": "He put his tuition money into bitcoin and dropped law school for crypto. In 2019 he apologised for marketing that had worried regulators and promised to post less, which did not last.",
+        "zh": "他把學費買了比特幣，又放棄讀法學院而投身加密貨幣。2019年他為令監管機構擔憂的營銷道歉，承諾少發文，但沒有維持太久。"
+      },
+      "evidence": [
+        "JS-D01",
+        "JS-D02",
+        "JS-D10"
+      ]
+    },
+    "risk": {
+      "score": 4,
+      "why": {
+        "en": "He limits his personal spending and stops where the law forbids the business. Most of his wealth and his work still sit in one volatile industry.",
+        "zh": "他控制個人開支，法律禁止的地方就停手。不過，他大部分財富和工作，都押在一個大起大落的行業。"
+      },
+      "evidence": [
+        "JS-P15",
+        "JS-P10",
+        "JS-P14",
+        "JS-P05"
+      ]
+    },
+    "execution": {
+      "score": 6,
+      "why": {
+        "en": "TRON has run since 2018 and became a main network for dollar coins. The companies he bought did less well, as people left BitTorrent and Steemit.",
+        "zh": "波場自2018年運作至今，成為美元幣的主要網絡之一。他收購的公司表現較差，BitTorrent和Steemit都有人離開。"
+      },
+      "evidence": [
+        "JS-D06",
+        "JS-D08",
+        "JS-D07",
+        "JS-D11"
+      ]
+    },
+    "learning": {
+      "score": 5,
+      "why": {
+        "en": "He studies founders who failed and calls his first years mostly wasted. He apologised for stunts in 2019 and later went back to them. In 2022 he blamed short sellers when USDD fell.",
+        "zh": "他研究失敗的創辦人，也說自己頭幾年大多白費。2019年他為炒作道歉，後來又再做。2022年USDD下跌，他歸咎於沽空者。"
+      },
+      "evidence": [
+        "JS-M04",
+        "JS-P04",
+        "JS-C02",
+        "JS-B06"
+      ]
+    },
+    "people": {
+      "score": 4,
+      "why": {
+        "en": "He told BitTorrent staff the mission would take ten to twenty years. Its founder left, and so did most of Steemit's team. Nobody from his own first team had stayed either.",
+        "zh": "他對BitTorrent員工說，這是10至20年的使命，但創辦人離開了，Steemit團隊大部分人也辭職。他自己最初的團隊，早已全部離開。"
+      },
+      "evidence": [
+        "JS-P03",
+        "JS-D02",
+        "JS-D07",
+        "JS-B02"
+      ]
+    }
+  }
+}

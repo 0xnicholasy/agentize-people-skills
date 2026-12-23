@@ -1,0 +1,2210 @@
+{
+  "schema": 1,
+  "slug": "sun-tzu",
+  "code": "ST",
+  "name": {
+    "en": "Sun Tzu",
+    "zh": "孫子"
+  },
+  "build": {
+    "en": "Wins Before Fighting",
+    "zh": "未戰先勝"
+  },
+  "summary": {
+    "en": "The Art of War decides by counting first. It compares both sides, prices delay, pays for knowledge of the opponent and moves only when the win is already there. It prefers taking the prize whole to beating anyone, hides its plan, strikes gaps, and lets the commander on the spot refuse a bad order.",
+    "zh": "《孫子兵法》做決定，先從計算開始：比較雙方，算清拖延的代價，花錢了解對手，有了勝算才行動。能完整拿下目標，就不必打敗誰。它會隱藏計劃，專攻空隙，也容許現場的將領拒絕錯誤的命令。"
+  },
+  "status": {
+    "living": false,
+    "born": -544,
+    "died": "-496",
+    "about": "both",
+    "role": {
+      "en": "By tradition a general of Wu and the author of The Art of War",
+      "zh": "相傳為吳國將軍、《孫子兵法》作者"
+    },
+    "era": {
+      "en": "China, late Spring and Autumn period by tradition",
+      "zh": "相傳為中國春秋晚期"
+    },
+    "domain": {
+      "en": "Strategy, planning, deception and command",
+      "zh": "戰略、謀劃、用詐與統率"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "ST-S15",
+      "ST-S03",
+      "ST-S13"
+    ]
+  },
+  "horizon": "-300",
+  "record": {
+    "by": {
+      "en": "The Art of War",
+      "zh": "《孫子兵法》這本書"
+    },
+    "tier2": {
+      "en": "The received Art of War",
+      "zh": "傳世本《孫子兵法》"
+    },
+    "note": {
+      "en": "Nobody can show who wrote the book. Victor Mair, using Bruce Brooks's dates, puts it at about 345 to 272 BC; 300 BC is used here. Others argue for the late Spring and Autumn period. Slips found in 1972 show it was in use by the second century BC.",
+      "zh": "沒有人能證明此書由誰所寫。梅維恆引用白牧之的推算，把各篇定於約公元前三四五至二七二年，這裏取約公元前三〇〇年；也有人主張成於春秋晚期。一九七二年出土的銀雀山竹簡，證明公元前二世紀已有此書。"
+    }
+  },
+  "sources": [
+    {
+      "id": "ST-S01",
+      "title": "The Art of War (孫子兵法), received Chinese text",
+      "by": "Attributed to Sun Wu",
+      "date": "-300",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95",
+      "read": "full",
+      "approval": "This is the book that carries his name, and every chapter opens with \"Master Sun said\". Nobody can show that he wrote it. It stands here for the thinking the name refers to.",
+      "note": "Read in classical Chinese. The date is a rough one for the text. Translations from this source are ours."
+    },
+    {
+      "id": "ST-S02",
+      "title": "Sun Tzu on the Art of War",
+      "by": "Attributed to Sun Wu, translated by Lionel Giles",
+      "date": "1910",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/132",
+      "read": "full",
+      "approval": "An English translation of the same book as the Chinese text above, so the two count as one work. It is listed for its verse numbers and for readers of English.",
+      "note": "Only the translation was used here. Where Giles differs from the Chinese text, the Chinese is followed."
+    },
+    {
+      "id": "ST-S03",
+      "title": "Records of the Grand Historian (史記), chapters 31, 65, 66 and 92",
+      "by": "Sima Qian",
+      "date": "-90",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%20%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7065",
+      "read": "part",
+      "note": "Written about 400 years after the events in Wu. Chapter 65 is the oldest full account of the man. The date is an estimate."
+    },
+    {
+      "id": "ST-S04",
+      "title": "Book of Han (漢書), chapter 30, bibliography",
+      "by": "Ban Gu",
+      "date": "111",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8%20%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7030",
+      "read": "part",
+      "note": "A catalogue of the imperial library. The date is when the whole history was finished."
+    },
+    {
+      "id": "ST-S05",
+      "title": "Zuo Commentary (左傳), Duke Ding, years 4 and 5",
+      "by": "Attributed to Zuo Qiuming",
+      "date": "-305",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%AE%9A%E5%85%AC",
+      "read": "part",
+      "note": "The oldest detailed account of the war between Wu and Chu. It does not name Sun Wu. The date is an estimate."
+    },
+    {
+      "id": "ST-S06",
+      "title": "Spring and Autumn Annals of Wu and Yue (吳越春秋), King Helü",
+      "by": "Zhao Ye",
+      "date": "80",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B/%E9%97%94%E9%96%AD%E5%85%A7%E5%82%B3",
+      "read": "part",
+      "note": "A later retelling that reads like a historical novel. The date is an estimate."
+    },
+    {
+      "id": "ST-S07",
+      "title": "Xunzi (荀子), Debating Military Affairs",
+      "by": "Attributed to Xun Kuang",
+      "date": "-240",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E8%AD%B0%E5%85%B5%E7%AF%87",
+      "read": "part",
+      "note": "The date is an estimate. The chapter may be by his students."
+    },
+    {
+      "id": "ST-S08",
+      "title": "Han Feizi (韓非子), The Five Vermin",
+      "by": "Han Fei",
+      "date": "-235",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E4%BA%94%E8%A0%B9",
+      "read": "part",
+      "note": "The date is an estimate."
+    },
+    {
+      "id": "ST-S09",
+      "title": "Preface to the Brief Commentary on Sunzi (孫子略解)",
+      "by": "Cao Cao",
+      "date": "210",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E7%95%A5%E8%A7%A3",
+      "read": "part",
+      "note": "The oldest surviving commentary, by a warlord who used the book. The date is an estimate."
+    },
+    {
+      "id": "ST-S10",
+      "title": "Sunzi with Eleven Commentaries (十一家注孫子)",
+      "by": "Cao Cao, Du Mu, Wang Xi, Zhang Yu and others",
+      "date": "1200",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E8%A8%88%E7%AF%87",
+      "read": "part",
+      "note": "A Song dynasty collection of commentators from the third to the twelfth century. Passages from nine chapters were read. The date is an estimate."
+    },
+    {
+      "id": "ST-S11",
+      "title": "Annotated Catalogue of the Siku Quanshu (四庫全書總目), Sunzi",
+      "by": "Ji Yun and others",
+      "date": "1789",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%B8%BD%E7%9B%AE%20%28%E6%B5%99%E6%9C%AC%29/%E5%8D%B7099",
+      "read": "part",
+      "note": "The date is an estimate for the finished catalogue."
+    },
+    {
+      "id": "ST-S12",
+      "title": "Soldierly Methods: Vade Mecum for an Iconoclastic Translation of Sun Zi bingfa",
+      "by": "Victor H. Mair",
+      "date": "2008-02",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://sino-platonic.org/complete/spp178_art_of_war.pdf",
+      "read": "part",
+      "note": "Sino-Platonic Papers 178. The case for a late and composite text."
+    },
+    {
+      "id": "ST-S13",
+      "title": "The lost Sunzi chapters from Yinqueshan (银雀山《孙子兵法》佚文，解密孙武一事二事三四事)",
+      "by": "Author not named on the page",
+      "date": "2019-04-17",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.sohu.com/a/308389508_523187",
+      "read": "part",
+      "note": "An essay in Chinese, read in a repost. It argues for an early date and quotes the bamboo slips found in 1972."
+    },
+    {
+      "id": "ST-S14",
+      "title": "Problems of Strategy in China's Revolutionary War",
+      "by": "Mao Zedong",
+      "date": "1936-12",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_12.htm",
+      "read": "part",
+      "note": "Read in the official English translation. It shows a later commander using the book."
+    },
+    {
+      "id": "ST-S15",
+      "title": "Sun Tzu",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Sun_Tzu",
+      "read": "part",
+      "note": "Used only for the traditional dates of his life."
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Yinqueshan slips, full text of Questions of Wu (吳問) and Seeing the King of Wu (見吳王)",
+      "why": "Only quotations and summaries in one essay were read. The site that hosts the text refused automated access."
+    },
+    {
+      "title": "Samuel B. Griffith, Sun Tzu: The Art of War (1963)",
+      "why": "In copyright. No free legal copy was opened."
+    },
+    {
+      "title": "Roger T. Ames, Sun-tzu: The Art of Warfare (1993)",
+      "why": "In copyright. It translates the slips as well as the received text."
+    },
+    {
+      "title": "Victor H. Mair, The Art of War: Sun Zi's Military Methods (2007)",
+      "why": "In copyright. Only his free companion study was read, in part."
+    },
+    {
+      "title": "Ye Shi, Xixue jiyan (習學記言), on Sunzi",
+      "why": "The page could not be found. His doubts are known here through later writers."
+    },
+    {
+      "title": "Encyclopaedia Britannica, Sunzi and The Art of War",
+      "why": "The site refused access."
+    }
+  ],
+  "principles": [
+    {
+      "id": "ST-P01",
+      "title": {
+        "en": "Win before you fight",
+        "zh": "先有勝算，才去開戰"
+      },
+      "statement": {
+        "en": "He settles the result before he commits. Every factor is counted first, and battle only collects a win that is already there. Whoever starts first and looks for a way to win afterwards is, to him, already losing.",
+        "zh": "他先定勝負，才投入。所有條件事前算清楚，開戰只是把已經到手的勝利拿回來。先動手、再想辦法贏的人，在他眼中已經輸了。"
+      },
+      "when": {
+        "en": "You are about to put people or money into a contest, and the plan for winning will be worked out after the start.",
+        "zh": "你快要把人力或金錢投入一場競爭，而怎樣贏，打算開始之後才想。"
+      },
+      "limits": {
+        "en": "He admits that you can know how to win and still be unable to do it, because the opening has to come from the other side. On ground with no way out he drops the rule and fights at once.",
+        "zh": "他承認，機會要由對方露出來，所以知道怎樣贏也未必贏得到。身處毫無退路的死地，他就不再計算，立刻拼命。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E001",
+          "source": "ST-S01",
+          "locator": "Chapter 4, matching verse 15 in Giles",
+          "paraphrase": "A winning army has its victory first and then looks for battle. A losing army fights first and then looks for victory.",
+          "quote": {
+            "text": "勝兵先勝而後求戰，敗兵先戰而後求勝",
+            "lang": "zh",
+            "translation": "A victorious army first wins and then seeks battle. A defeated army first fights and then seeks victory."
+          }
+        },
+        {
+          "ref": "ST-E002",
+          "source": "ST-S02",
+          "locator": "Chapter I, verse 26",
+          "paraphrase": "The general who wins has done many calculations in the temple beforehand. The one who loses has done few."
+        }
+      ],
+      "decision": "ST-D03",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P02",
+      "title": {
+        "en": "Take it whole",
+        "zh": "能完整拿下，就不要打爛"
+      },
+      "statement": {
+        "en": "The best win leaves the prize undamaged. He would rather spoil the other side's plan, then break its alliances, then fight its army, and besiege its cities last. Winning every battle ranks below a win that needs none.",
+        "zh": "最好的勝利，是把想要的東西完好地拿到手。他最想破壞對方的計劃，做不到就拆散對方的同盟，再不行才交戰，攻城排在最後。每戰必勝，也比不上不用打就贏。"
+      },
+      "when": {
+        "en": "You could get what you want by beating someone down, and the fight itself would damage it or exhaust you.",
+        "zh": "你可以靠打垮對方得到想要的東西，但這樣一打，東西會受損，自己也會筋疲力盡。"
+      },
+      "limits": {
+        "en": "This is an order of preference. Most of the book still prepares for battle, and in enemy country he tells the army to live by plunder.",
+        "zh": "這只是優先次序。全書大部分篇幅仍在講怎樣備戰，軍隊深入敵境時，他也叫士兵靠搶掠維生。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E003",
+          "source": "ST-S02",
+          "locator": "Chapter III, verse 2",
+          "paraphrase": "Winning every battle is not the highest skill. The highest is to break the enemy's resistance without a battle.",
+          "quote": {
+            "text": "supreme excellence consists in breaking the enemy’s resistance without fighting",
+            "lang": "en",
+            "translation": "不戰而屈人之兵，善之善者也。"
+          }
+        },
+        {
+          "ref": "ST-E004",
+          "source": "ST-S01",
+          "locator": "Chapter 3, matching verse 3 in Giles",
+          "paraphrase": "He ranks four ways to win: attack the plan, then the alliances, then the army, and the walled city last of all.",
+          "quote": {
+            "text": "上兵伐謀，其次伐交，其次伐兵，其下攻城",
+            "lang": "zh",
+            "translation": "The best way to use an army is to attack plans, next to attack alliances, next to attack armies, and the lowest is to attack cities."
+          }
+        },
+        {
+          "ref": "ST-E005",
+          "source": "ST-S02",
+          "locator": "Chapter II, verse 2",
+          "paraphrase": "A siege uses up the attacker's own strength."
+        }
+      ],
+      "decision": "ST-D05",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P03",
+      "title": {
+        "en": "Ask both sides the same questions",
+        "zh": "用同一套問題比較雙方"
+      },
+      "statement": {
+        "en": "He puts seven fixed questions to both sides, about the leader's hold on the people, the generals, weather and ground, discipline, strength, training, and rewards and punishments. Knowing only one side is half the job.",
+        "zh": "他用七條固定的問題比較雙方：君主得不得人心、將領能力、天時地利、紀律、兵力、訓練，以及賞罰是否分明。只了解其中一方，工夫只做了一半。"
+      },
+      "when": {
+        "en": "You feel sure of yourself or afraid of a rival, and you have looked hard at only one side.",
+        "zh": "你對自己很有信心，或者很怕對手，但其實只認真看過其中一方。"
+      },
+      "limits": {
+        "en": "The answers are only as good as the information behind them. He also says conditions in war never stay constant, so a comparison goes out of date.",
+        "zh": "答案準不準，要看背後的情報。他也說戰場上沒有不變的形勢，所以比較的結果會過時。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E006",
+          "source": "ST-S02",
+          "locator": "Chapter I, verse 13",
+          "paraphrase": "The seven questions compare rulers, generals, conditions, discipline, strength, training, and rewards and punishments."
+        },
+        {
+          "ref": "ST-E007",
+          "source": "ST-S01",
+          "locator": "Chapter 3, matching verse 18 in Giles",
+          "paraphrase": "If you know yourself and not the other side, you win one and lose one.",
+          "quote": {
+            "text": "不知彼而知己，一勝一負",
+            "lang": "zh",
+            "translation": "Know yourself but not the other, and you win one and lose one."
+          }
+        },
+        {
+          "ref": "ST-E008",
+          "source": "ST-S02",
+          "locator": "Chapter X, verses 27 to 29",
+          "paraphrase": "Knowing that your men are ready, that the enemy is open, or that the ground is right gets you halfway if any one of the three is missing."
+        }
+      ],
+      "decision": "ST-D03",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P04",
+      "title": {
+        "en": "Count what delay costs",
+        "zh": "計清楚拖延的代價"
+      },
+      "statement": {
+        "en": "He adds up what a campaign costs per day before it starts. A long war blunts the troops, empties the treasury and invites others to attack, so a rough, quick finish beats a clever, slow one.",
+        "zh": "出兵之前，他會先計算每日的開支。仗打得久，士氣會消磨，國庫會掏空，其他國家也會乘機來犯。所以粗糙但快的打法，勝過巧妙但慢的打法。"
+      },
+      "when": {
+        "en": "A fight, project or dispute is dragging on, each day costs money and strength, and rivals are watching you weaken.",
+        "zh": "一場爭鬥、一個計劃或一宗糾紛拖拖拉拉，每日都在花錢花力氣，對手正看着你變弱。"
+      },
+      "limits": {
+        "en": "Speed applies once the work has begun. Before that, he waits as long as the opening takes. His sums are for an army fed from a thousand li away.",
+        "zh": "開始之後才講求快。開始之前，等機會要等多久，他就等多久。他算的是補給遠在千里之外的軍隊。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E009",
+          "source": "ST-S01",
+          "locator": "Chapter 2, matching verse 6 in Giles",
+          "paraphrase": "No state has ever gained from a long war.",
+          "quote": {
+            "text": "夫兵久而國利者，未之有也",
+            "lang": "zh",
+            "translation": "There has never been a long war that benefited a state."
+          }
+        },
+        {
+          "ref": "ST-E010",
+          "source": "ST-S02",
+          "locator": "Chapter II, verse 4",
+          "paraphrase": "When an army is worn out and the money is gone, other rulers will move against it, and nobody will be able to repair the damage."
+        },
+        {
+          "ref": "ST-E011",
+          "source": "ST-S02",
+          "locator": "Chapter XIII, verse 1",
+          "paraphrase": "He counts the disruption at home as well. Raising a hundred thousand men keeps seven hundred thousand families from their work."
+        }
+      ],
+      "decision": "ST-D02",
+      "contradiction": {
+        "text": {
+          "en": "Chapter 2 praises speed, and chapter 4 tells the general to wait until the enemy offers a chance. The two fit best if the waiting is done before the army marches.",
+          "zh": "第二篇推崇快，第四篇卻叫將領等敵人露出破綻。兩者要說得通，等待就應該在出兵之前。"
+        },
+        "sources": [
+          "ST-S01",
+          "ST-S02"
+        ]
+      }
+    },
+    {
+      "id": "ST-P05",
+      "title": {
+        "en": "Close your own gaps first",
+        "zh": "先令自己不會輸"
+      },
+      "statement": {
+        "en": "Safety from defeat is in your own hands. Victory needs a mistake by the other side. So he secures his own position first and then watches for theirs to open. He prepares for an attack and never counts on being left alone.",
+        "zh": "會不會輸，由自己決定；能不能贏，要等對方出錯。所以他先顧好自己的位置，再留意對方的破綻。他會準備好應付進攻，不會指望別人不來。"
+      },
+      "when": {
+        "en": "You are eager to strike at a rival while your own position has gaps, or your safety rests on hoping nobody will attack.",
+        "zh": "你急着要對付對手，自己的陣腳卻還有漏洞；或者你的安全全靠希望別人不來進攻。"
+      },
+      "limits": {
+        "en": "Safety alone wins nothing. He says the skilled fighter must also not miss the moment when the enemy can be beaten.",
+        "zh": "只顧安全，贏不了甚麼。他說善戰的人還要抓緊敵人可以被打敗的那一刻。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E012",
+          "source": "ST-S01",
+          "locator": "Chapter 4, matching verse 2 in Giles",
+          "paraphrase": "Being unbeatable depends on yourself. Being able to win depends on the enemy.",
+          "quote": {
+            "text": "不可勝在己，可勝在敵",
+            "lang": "zh",
+            "translation": "Being unbeatable lies with yourself. Being beatable lies with the enemy."
+          }
+        },
+        {
+          "ref": "ST-E013",
+          "source": "ST-S02",
+          "locator": "Chapter VIII, verse 11",
+          "paraphrase": "Do not count on the enemy staying away. Count on being ready and on a position nobody can attack."
+        }
+      ],
+      "decision": "ST-D02",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P06",
+      "title": {
+        "en": "Make the other side come to you",
+        "zh": "讓對方跟着你走"
+      },
+      "statement": {
+        "en": "He gets to the ground first and lets the opponent arrive tired. Bait draws them closer and harm keeps them away. If a large force comes in good order, he takes something they must protect and lets them react.",
+        "zh": "他先到戰場，讓對手趕來時已經疲倦。想對方來，就給好處；不想對方來，就令他吃虧。對方人多而陣容整齊，他就先奪取對方最在意的東西，讓對方來應付自己。"
+      },
+      "when": {
+        "en": "You keep reacting to someone else's moves, or you are about to meet them on ground and terms they picked.",
+        "zh": "你一直在應付別人的舉動，或者準備按對方選的場地和條件去交手。"
+      },
+      "limits": {
+        "en": "Bait works in both directions. He warns his own side not to swallow it, and on ground where the first to move loses he keeps the army still.",
+        "zh": "引誘的手法，對方也會用。他提醒自己人不要上鈎；在誰先動誰吃虧的地方，他會按兵不動。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E014",
+          "source": "ST-S01",
+          "locator": "Chapter 6, matching verse 2 in Giles",
+          "paraphrase": "A good fighter moves others and is not moved by them.",
+          "quote": {
+            "text": "善戰者，致人而不致於人",
+            "lang": "zh",
+            "translation": "Those skilled in war bring others to them and are not brought to others."
+          }
+        },
+        {
+          "ref": "ST-E015",
+          "source": "ST-S02",
+          "locator": "Chapter V, verse 20",
+          "paraphrase": "He holds out bait to keep the enemy moving and waits for them with picked troops."
+        }
+      ],
+      "decision": "ST-D08",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P07",
+      "title": {
+        "en": "Go around strength, strike the gap",
+        "zh": "避開強處，打對方的空隙"
+      },
+      "statement": {
+        "en": "He does not test strength against strength. He goes where nobody is guarding, at the hour when spirits are low, and steps aside from an enemy who is stronger or in good order.",
+        "zh": "他不會硬碰硬。他專攻沒有人防守的地方，挑對方士氣低落的時候出手。對方比自己強，或者陣容整齊，他就先避開。"
+      },
+      "when": {
+        "en": "A stronger or better-prepared rival stands in front of you, and the obvious plan is to meet them head on.",
+        "zh": "對手比你強，或者準備得比你充足，而最直接的做法就是正面交鋒。"
+      },
+      "limits": {
+        "en": "He avoids the strong point and still means to win. With no way out, he says to fight. The book does not say what to do when no gap can be found.",
+        "zh": "他避開強處，目的仍然是要贏。到了死地，他就說要拼命。如果根本找不到空隙應該怎樣做，書中沒有說。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E016",
+          "source": "ST-S02",
+          "locator": "Chapter VI, verse 30",
+          "paraphrase": "In war, avoid what is strong and strike what is weak.",
+          "quote": {
+            "text": "the way is to avoid what is strong and to strike at what is weak",
+            "lang": "en",
+            "translation": "兵之勝，避實而擊虛。"
+          }
+        },
+        {
+          "ref": "ST-E017",
+          "source": "ST-S01",
+          "locator": "Chapter 7, matching verse 29 in Giles",
+          "paraphrase": "Avoid an army when its spirit is sharp, and strike when it is slack and thinking of home.",
+          "quote": {
+            "text": "避其銳氣，擊其惰歸",
+            "lang": "zh",
+            "translation": "Avoid its keen spirit and strike when it is slack and turning for home."
+          }
+        },
+        {
+          "ref": "ST-E018",
+          "source": "ST-S02",
+          "locator": "Chapter I, verse 21",
+          "paraphrase": "If the enemy is secure, prepare for him. If he is stronger, evade him."
+        }
+      ],
+      "decision": "ST-D09",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P08",
+      "title": {
+        "en": "Do not repeat a winning move",
+        "zh": "贏過一次的方法，不要照搬"
+      },
+      "statement": {
+        "en": "Water takes its shape from the ground, and he takes his plan from the opponent in front of him. He mixes the expected move with the unexpected one and keeps changing the mix. A method that worked once is used up.",
+        "zh": "水隨着地勢改變形狀，他就按眼前的對手定計劃。他把常規和出奇的做法混合使用，不斷變化。用過一次而成功的方法，他當作已經用完。"
+      },
+      "when": {
+        "en": "Something worked well last time and the plan is to do it again, or conditions have moved since the plan was made.",
+        "zh": "上次的做法很成功，今次打算再用一遍；或者定下計劃之後，形勢已經變了。"
+      },
+      "limits": {
+        "en": "Discipline is outside this rule. Tactics move, while he holds firmly to method and clear standards.",
+        "zh": "紀律不在此列。戰術可以變，法度和清楚的標準他會牢牢守住。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E019",
+          "source": "ST-S02",
+          "locator": "Chapter VI, verse 28",
+          "paraphrase": "Do not reuse the tactics of your last victory. Let the circumstances set the method.",
+          "quote": {
+            "text": "Do not repeat the tactics which have gained you one victory",
+            "lang": "en",
+            "translation": "戰勝不復。"
+          }
+        },
+        {
+          "ref": "ST-E020",
+          "source": "ST-S01",
+          "locator": "Chapter 6, matching verse 31 in Giles",
+          "paraphrase": "Water shapes its flow by the ground, and an army shapes its victory by the enemy.",
+          "quote": {
+            "text": "水因地而制行，兵因敵而制勝",
+            "lang": "zh",
+            "translation": "Water sets its course by the ground. An army sets its victory by the enemy."
+          }
+        },
+        {
+          "ref": "ST-E021",
+          "source": "ST-S02",
+          "locator": "Chapter VIII, verse 5",
+          "paraphrase": "A general who knows the ground and cannot vary his methods will still fail to use what he knows."
+        },
+        {
+          "ref": "ST-E022",
+          "source": "ST-S01",
+          "locator": "Chapter 5, matching verse 10 in Giles",
+          "paraphrase": "There are only the direct and the indirect, and their combinations never run out."
+        }
+      ],
+      "decision": "ST-D10",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P09",
+      "title": {
+        "en": "Pay for foreknowledge",
+        "zh": "捨得花錢買情報"
+      },
+      "statement": {
+        "en": "He buys knowledge of the other side from people who have it. Omens, comparison with the past and calculation cannot supply it. Next to the daily cost of war the price is small, and he calls refusing to pay it inhumane.",
+        "zh": "他花錢向知情的人買敵方的消息。求神問卜、以往事類推、推算，都換不到這種消息。與每日的軍費相比，這筆錢很少。他說捨不得花，就是不仁。"
+      },
+      "when": {
+        "en": "You are about to risk a great deal on a guess, because asking someone who knows looks expensive or slow.",
+        "zh": "你覺得去問知情的人又貴又慢，於是準備靠猜測冒很大的風險。"
+      },
+      "limits": {
+        "en": "He means paid spies and bribes, which may be ruled out for you. Reports can be false, so he wants a sharp mind to judge them. One scholar thinks this chapter was added last.",
+        "zh": "他指的是間諜和收買，你未必可以這樣做。消息可能是假的，所以他要頭腦敏銳的人去分辨。有學者認為這一篇是全書最後加上去的。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E023",
+          "source": "ST-S02",
+          "locator": "Chapter XIII, verse 2",
+          "paraphrase": "To stay ignorant of the enemy because you begrudge a hundred ounces of silver is the height of inhumanity."
+        },
+        {
+          "ref": "ST-E024",
+          "source": "ST-S01",
+          "locator": "Chapter 13, matching verses 5 to 6 in Giles",
+          "paraphrase": "Foreknowledge does not come from spirits, analogy or measurement. It has to come from people who know the enemy.",
+          "quote": {
+            "text": "必取於人，知敵之情者也",
+            "lang": "zh",
+            "translation": "It must be got from people, from those who know the enemy's condition."
+          }
+        },
+        {
+          "ref": "ST-E025",
+          "source": "ST-S02",
+          "locator": "Chapter VII, verse 14",
+          "paraphrase": "You cannot use the advantages of the ground without local guides."
+        }
+      ],
+      "decision": "ST-D07",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P10",
+      "title": {
+        "en": "Keep the plan dark",
+        "zh": "藏起自己的計劃"
+      },
+      "statement": {
+        "en": "He treats war as deception. He looks weak when he is strong and far when he is near, and he leaves no pattern for anyone to read. Moves that would win are never told in advance.",
+        "zh": "他認為用兵就是詭詐之道。強的時候裝弱，近的時候裝遠，不留下任何規律讓人看穿。能取勝的招數，絕不事先說出來。"
+      },
+      "when": {
+        "en": "An opponent would act differently if they knew what you intended, and your moves, habits or talk are giving it away.",
+        "zh": "對手如果知道你的意圖，就會改變做法，而你的舉動、習慣或說話正在洩露它。"
+      },
+      "limits": {
+        "en": "This is meant for enemies, yet he also hides the plan from his own troops. A later commentator draws a line there and asks for good faith toward your own people.",
+        "zh": "這本來是用來對付敵人的，但他連自己的士兵也瞞。後來有注家在這裏劃了界線：對自己人一定要講信用。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E026",
+          "source": "ST-S01",
+          "locator": "Chapter 1, matching verse 18 in Giles",
+          "paraphrase": "War is a way of deception.",
+          "quote": {
+            "text": "兵者，詭道也",
+            "lang": "zh",
+            "translation": "War is a way of deception."
+          }
+        },
+        {
+          "ref": "ST-E027",
+          "source": "ST-S02",
+          "locator": "Chapter VI, verse 25",
+          "paraphrase": "Hidden dispositions are safe from the best spies and the wisest planners."
+        }
+      ],
+      "decision": "ST-D07",
+      "contradiction": {
+        "text": {
+          "en": "He wants leaders and soldiers to share one purpose, and he also wants the soldiers kept from knowing the plan. The book does not explain how the two fit together.",
+          "zh": "他要上下一心，又要士兵對計劃一無所知。兩者怎樣並存，書中沒有解釋。"
+        },
+        "sources": [
+          "ST-S01",
+          "ST-S02"
+        ]
+      }
+    },
+    {
+      "id": "ST-P11",
+      "title": {
+        "en": "The person on the spot may refuse",
+        "zh": "在現場的人可以拒絕命令"
+      },
+      "statement": {
+        "en": "The ruler appoints the general and should then leave the field to him. Orders from someone who cannot see the army cripple it. If a win is certain the general fights against orders, and if it is not he refuses to fight.",
+        "zh": "君主任命將領之後，就應該把戰場交給他。看不見現場的人亂下命令，只會綁住軍隊。肯定會贏，君主不准也要打；贏不了，君主要打也不打。"
+      },
+      "when": {
+        "en": "Someone above you orders a move, and you can see facts on the spot that make it plainly wrong.",
+        "zh": "上級下了命令，而你在現場看到的事實，清楚顯示這個命令是錯的。"
+      },
+      "limits": {
+        "en": "The general still holds his post from the ruler. He may refuse only for the sake of the people and the state, without seeking fame and without running from blame.",
+        "zh": "將領的職權始終來自君主。只有為了保護人民和國家，他才可以拒絕，而且不能貪圖名聲，也不能逃避罪責。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E028",
+          "source": "ST-S01",
+          "locator": "Chapter 8, matching verse 3 in Giles",
+          "paraphrase": "Among the things a general must sometimes not do is carry out the ruler's order.",
+          "quote": {
+            "text": "君命有所不受",
+            "lang": "zh",
+            "translation": "There are orders from the ruler that are not to be accepted."
+          }
+        },
+        {
+          "ref": "ST-E029",
+          "source": "ST-S02",
+          "locator": "Chapter X, verse 23",
+          "paraphrase": "Fight when victory is sure even if the ruler forbids it, and do not fight when it is not, even if he commands it."
+        },
+        {
+          "ref": "ST-E030",
+          "source": "ST-S02",
+          "locator": "Chapter III, verse 13",
+          "paraphrase": "A ruler harms his army when he orders it to advance or retreat without knowing that it cannot."
+        }
+      ],
+      "decision": "ST-D04",
+      "contradiction": {
+        "text": {
+          "en": "Chapters 7 and 8 open by saying the general receives his commands from the ruler. Chapter 8 then says some of those commands must not be obeyed. Nobody is named to judge who was right.",
+          "zh": "第七篇和第八篇開頭都說，將領由君主那裏接受命令；第八篇接着又說，有些命令不可以聽。事後由誰判斷對錯，書中沒有交代。"
+        },
+        "sources": [
+          "ST-S01",
+          "ST-S02"
+        ]
+      }
+    },
+    {
+      "id": "ST-P12",
+      "title": {
+        "en": "Never move out of anger",
+        "zh": "不要因為憤怒而行動"
+      },
+      "statement": {
+        "en": "Anger passes, and what it destroyed does not come back. He moves only when there is something to gain and otherwise stays still. A quick temper is on his list of faults that ruin a general.",
+        "zh": "怒氣會過去，但因此毀掉的東西不會回來。有利可圖他才行動，否則就按兵不動。在他列出的將領致命弱點之中，暴躁易怒是其中一項。"
+      },
+      "when": {
+        "en": "You have been insulted, cheated or provoked, and the move you want to make is mostly a reply to that feeling.",
+        "zh": "你受了侮辱、欺騙或挑釁，現在想做的事，多半只是為了出一口氣。"
+      },
+      "limits": {
+        "en": "He is glad to use anger in others. He provokes a hot-tempered enemy, and he says his own soldiers must be roused before they will kill.",
+        "zh": "別人的怒氣，他很樂意利用。對易怒的敵人，他會故意挑釁；他也說，要自己的士兵殺敵，就要激起他們的怒氣。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E031",
+          "source": "ST-S01",
+          "locator": "Chapter 12, matching verse 18 in Giles",
+          "paraphrase": "A ruler must not raise an army in anger, and a general must not give battle out of resentment.",
+          "quote": {
+            "text": "主不可以怒而興師，將不可以慍而致戰",
+            "lang": "zh",
+            "translation": "A ruler must not raise troops in anger. A general must not give battle in resentment."
+          }
+        },
+        {
+          "ref": "ST-E032",
+          "source": "ST-S02",
+          "locator": "Chapter XII, verses 20 to 21",
+          "paraphrase": "Feelings can change back. A destroyed state and dead people cannot."
+        },
+        {
+          "ref": "ST-E033",
+          "source": "ST-S02",
+          "locator": "Chapter III, verse 5",
+          "paraphrase": "A general who cannot hold his temper throws his men at the walls, loses a third of them and still does not take the town."
+        },
+        {
+          "ref": "ST-E034",
+          "source": "ST-S01",
+          "locator": "Chapter 8, matching verse 12 in Giles",
+          "paraphrase": "A hasty temper is one of the general's five dangers, because it can be provoked by insults."
+        }
+      ],
+      "decision": "ST-D05",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P13",
+      "title": {
+        "en": "Put gain and harm side by side",
+        "zh": "利和害要一起計算"
+      },
+      "statement": {
+        "en": "Every plan gets both columns. In a good position he looks for what could go wrong, and in a bad one for what can still be used. He says that whoever does not know the harm of war cannot know how to profit from it.",
+        "zh": "每個計劃，他都把利和害一起列出來。形勢好的時候，他會找可能出錯的地方；形勢差的時候，他會找仍然可以利用的東西。他說，不清楚用兵有甚麼害處的人，也不會懂得怎樣從中得益。"
+      },
+      "when": {
+        "en": "An offer looks all good or a setback looks all bad, and only one side of it has been written down.",
+        "zh": "一個提議看來只有好處，或者一次挫折看來只有壞處，而你只列出了其中一面。"
+      },
+      "limits": {
+        "en": "The gain and harm he counts belong mostly to his own side. What the people of the invaded country lose hardly enters the sum.",
+        "zh": "他計算的利害，大多屬於自己一方。被入侵的地方，人民損失了甚麼，他幾乎沒有計算在內。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E035",
+          "source": "ST-S01",
+          "locator": "Chapter 8, matching verse 7 in Giles",
+          "paraphrase": "The wise always mix gain and harm in their thinking.",
+          "quote": {
+            "text": "智者之慮，必雜於利害",
+            "lang": "zh",
+            "translation": "In the thinking of the wise, gain and harm are always mixed."
+          }
+        },
+        {
+          "ref": "ST-E036",
+          "source": "ST-S02",
+          "locator": "Chapter II, verse 7",
+          "paraphrase": "Only someone who fully knows the evils of war can fully understand how to profit from it."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    },
+    {
+      "id": "ST-P14",
+      "title": {
+        "en": "Gather your force, make theirs spread",
+        "zh": "集中自己，分散對方"
+      },
+      "statement": {
+        "en": "He keeps his own force in one body and makes the other side spread out to guard every point. The smaller total can then be the larger number at the one place that counts.",
+        "zh": "他把自己的力量集中在一起，令對方要處處設防，兵力分散。這樣即使總數較少，在關鍵的一點上，人數反而較多。"
+      },
+      "when": {
+        "en": "You are outnumbered overall, or tempted to cover every front at once.",
+        "zh": "你的總體實力不及對方，或者你想同時兼顧每一條戰線。"
+      },
+      "limits": {
+        "en": "It only works while the target is secret. He also warns that racing a whole army to one spot leaves supplies and most of the men behind.",
+        "zh": "目標保密，這個方法才有效。他也提醒，全軍趕路去搶一個地點，會丟下補給和大部分士兵。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E037",
+          "source": "ST-S01",
+          "locator": "Chapter 6, matching verse 14 in Giles",
+          "paraphrase": "I am one body and the enemy is split into ten, so I attack each part with ten times its strength.",
+          "quote": {
+            "text": "我專為一，敵分為十，是以十攻其一也",
+            "lang": "zh",
+            "translation": "We are gathered as one and the enemy is split into ten, so we attack each one with ten."
+          }
+        },
+        {
+          "ref": "ST-E038",
+          "source": "ST-S02",
+          "locator": "Chapter VI, verse 17",
+          "paraphrase": "An enemy who sends help everywhere is weak everywhere."
+        },
+        {
+          "ref": "ST-E039",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 15",
+          "paraphrase": "Skilled leaders cut the enemy's front from the rear and kept large units from helping small ones."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    },
+    {
+      "id": "ST-P15",
+      "title": {
+        "en": "Let the position do the work",
+        "zh": "靠形勢取勝，不苛求個人"
+      },
+      "statement": {
+        "en": "He looks for a position from which ordinary people win easily, the way a round stone rolls down a steep hill. He does not ask each one to be a hero. The best wins look easy and earn no praise.",
+        "zh": "他尋找一個令普通人也容易贏的位置，就像圓石由高山滾下來一樣。他不會要求每個人都做英雄。最好的勝利看來輕而易舉，也不會有人稱讚。"
+      },
+      "when": {
+        "en": "A plan only works if everyone performs brilliantly, or one star is being given credit for the result.",
+        "zh": "一個計劃要人人表現出色才行得通，或者大家把成果全歸功於一個明星。"
+      },
+      "limits": {
+        "en": "People still count. He compares generals and training before a war, and says an army without picked men at the front will be routed.",
+        "zh": "人仍然重要。開戰之前，他會比較雙方的將領和訓練，也說前鋒沒有精兵的軍隊會潰敗。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E040",
+          "source": "ST-S01",
+          "locator": "Chapter 5, matching verse 21 in Giles",
+          "paraphrase": "The skilled fighter seeks victory from the situation and does not demand it from individuals.",
+          "quote": {
+            "text": "求之於勢，不責於人",
+            "lang": "zh",
+            "translation": "He seeks it from the situation and does not demand it of people."
+          }
+        },
+        {
+          "ref": "ST-E041",
+          "source": "ST-S02",
+          "locator": "Chapter IV, verses 11 to 12",
+          "paraphrase": "The best fighters win with ease, so they get no name for wisdom or courage."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    },
+    {
+      "id": "ST-P16",
+      "title": {
+        "en": "Care for people and command clearly",
+        "zh": "善待下屬，命令要清楚"
+      },
+      "statement": {
+        "en": "Treat people as you would your own children and they will go into danger with you. Care without authority spoils them, so orders must be clear and duties fixed. When a unit falls into disorder he looks first at its general.",
+        "zh": "待人好像待自己的子女，他們就會跟你一起冒險。只有關懷而沒有威信，會寵壞他們，所以命令要清楚，職責要分明。隊伍一亂，他會先看將領有甚麼過失。"
+      },
+      "when": {
+        "en": "You lead people who like you and ignore instructions, or a team in disorder is being blamed for it.",
+        "zh": "你帶領的人喜歡你，卻不聽指示；或者團隊亂了，大家都在怪責下屬。"
+      },
+      "limits": {
+        "en": "In a story told by Sima Qian he has two captains executed over a drill. In the book he also hides the danger from his men and compares them to a flock of sheep.",
+        "zh": "在司馬遷所記的故事裏，他為了一次操練處死了兩名隊長。書中他也向士兵隱瞞危險，把他們比作一群羊。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E042",
+          "source": "ST-S02",
+          "locator": "Chapter X, verses 25 to 26",
+          "paraphrase": "Soldiers treated like sons will follow into the deepest valleys. Kindness that cannot command makes them useless, like spoilt children."
+        },
+        {
+          "ref": "ST-E043",
+          "source": "ST-S01",
+          "locator": "Chapter 10, matching verse 18 in Giles",
+          "paraphrase": "A weak general, unclear instruction and no fixed duties lead to disorder.",
+          "quote": {
+            "text": "將弱不嚴，教道不明，吏卒無常，陳兵縱橫，曰亂",
+            "lang": "zh",
+            "translation": "A weak general without strictness, unclear instruction, no fixed duties and ranks in confusion are called disorder."
+          }
+        },
+        {
+          "ref": "ST-E044",
+          "source": "ST-S02",
+          "locator": "Chapter I, verse 9",
+          "paraphrase": "The commander needs wisdom, sincerity, benevolence, courage and strictness together."
+        }
+      ],
+      "decision": "ST-D01",
+      "contradiction": null
+    },
+    {
+      "id": "ST-P17",
+      "title": {
+        "en": "Commit past the point of return",
+        "zh": "到了關鍵時刻，斷自己的退路"
+      },
+      "statement": {
+        "en": "Once deep in, he takes away his own army's road home. People close to home scatter, and people with nowhere else to go fight as one. He uses danger on purpose to draw out effort that orders cannot get.",
+        "zh": "深入敵境之後，他會斷了自己軍隊的歸路。離家近的人容易散，沒有別處可去的人才會齊心作戰。他故意利用危險，逼出命令換不來的力氣。"
+      },
+      "when": {
+        "en": "The decision is made, half your team still has one eye on the exit, and half-effort is now the main danger.",
+        "zh": "決定已經作出，但團隊有一半人仍然看着退路，現在最大的危險是大家不肯盡全力。"
+      },
+      "limits": {
+        "en": "Near home he says not to fight at all. The method also depends on hiding the danger until it is too late to turn back, which costs trust.",
+        "zh": "在離家近的地方，他說根本不要打。這個方法還要靠隱瞞危險，等到不能回頭才讓人知道，代價是失去信任。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E045",
+          "source": "ST-S01",
+          "locator": "Chapter 11, matching verse 58 in Giles",
+          "paraphrase": "Troops thrown into a place of death will live.",
+          "quote": {
+            "text": "投之亡地然後存，陷之死地然後生",
+            "lang": "zh",
+            "translation": "Throw them where they would perish and they survive. Sink them where they would die and they live."
+          }
+        },
+        {
+          "ref": "ST-E046",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 38",
+          "paraphrase": "At the critical moment the leader acts like someone who climbs up and kicks the ladder away."
+        },
+        {
+          "ref": "ST-E047",
+          "source": "ST-S02",
+          "locator": "Chapter VIII, verse 2",
+          "paraphrase": "In a desperate position, fight."
+        }
+      ],
+      "decision": "ST-D10",
+      "contradiction": {
+        "text": {
+          "en": "Chapter 4 wants the army where defeat is impossible before it fights. Chapter 11 puts it in deadly danger on purpose. The book leaves the choice between them to the general's reading of the ground.",
+          "zh": "第四篇要軍隊先站在不會輸的位置才開戰，第十一篇卻故意把軍隊推進絕境。何時用哪一種，書中留給將領按地形判斷。"
+        },
+        "sources": [
+          "ST-S01",
+          "ST-S02"
+        ]
+      }
+    },
+    {
+      "id": "ST-P18",
+      "title": {
+        "en": "When the door opens, go at once",
+        "zh": "機會一到，立刻行動"
+      },
+      "statement": {
+        "en": "He waits quietly and gives nothing away. When the other side leaves an opening he goes in at once, by a way nobody expects, before they can recover.",
+        "zh": "他安靜地等待，不露聲色。對方一露出空隙，他就立刻從意想不到的地方攻進去，不讓對方有時間補救。"
+      },
+      "when": {
+        "en": "You have prepared and waited, the chance has just appeared, and someone wants another round of discussion.",
+        "zh": "你準備好了，也等了很久，機會剛剛出現，卻有人想再討論一輪。"
+      },
+      "limits": {
+        "en": "Speed without supplies loses. He says a forced march of a hundred li brings only one man in ten to the field on time.",
+        "zh": "只顧快而沒有補給，一定會輸。他說強行軍一百里，只有十分之一的人能趕到。"
+      },
+      "from": -300,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "ST-E048",
+          "source": "ST-S01",
+          "locator": "Chapter 11, matching verse 68 in Giles",
+          "paraphrase": "Be like a shy girl at first. When the enemy opens the door, be like a running hare.",
+          "quote": {
+            "text": "始如處女，敵人開戶；後如脫兔，敵不及拒",
+            "lang": "zh",
+            "translation": "At first be like a maiden, and the enemy opens the door. Then be like a hare set loose, and he is too late to resist."
+          }
+        },
+        {
+          "ref": "ST-E049",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 19",
+          "paraphrase": "Speed matters most in war. Use the time before the enemy is ready and take routes he does not expect."
+        },
+        {
+          "ref": "ST-E050",
+          "source": "ST-S02",
+          "locator": "Chapter V, verses 13 to 14",
+          "paraphrase": "A decision should be timed like a falcon's strike. The good fighter is prompt."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "ST-D01",
+      "year": -512,
+      "title": {
+        "en": "Drilled the king's palace women",
+        "zh": "操練吳王的宮女"
+      },
+      "situation": {
+        "en": "Sima Qian tells this about 400 years later and gives no date. The king of Wu had read the thirteen chapters and asked for a trial with 180 palace women. The king's two favourites were made captains. The year is a guess from his being a general by 512 BC.",
+        "zh": "這件事由司馬遷在約四百年後記下，沒有寫明年份。吳王看過十三篇，想用一百八十名宮女試一試。他安排吳王兩名寵姬做隊長。他在公元前五一二年已是將軍，年份由此推測。"
+      },
+      "choice": {
+        "en": "When the women laughed at the first order he blamed himself for unclear instructions and explained again. When they laughed a second time he blamed the captains and had both executed, over the king's plea.",
+        "zh": "宮女第一次聽到號令大笑，他怪自己沒有說清楚，再解釋一遍。第二次再笑，他就認為是隊長的錯，不理吳王求情，把兩人處死。"
+      },
+      "outcome": {
+        "en": "The women then drilled in silence. The king refused to come down and look, and Sun Tzu told him he liked the words and could not use the substance. The king still made him general. Mair, following Petersen, takes the story as a stock tale.",
+        "zh": "之後宮女鴉雀無聲地完成操練。吳王不肯下來看，孫子說他只喜歡聽兵法，不能真正使用。吳王最後仍然任他為將。梅維恆引述一項研究，認為這是套用在不同人身上的故事。"
+      },
+      "principles": [
+        "ST-P11",
+        "ST-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E051",
+          "source": "ST-S03",
+          "locator": "Chapter 65, the second laugh",
+          "paraphrase": "If the orders are clear and still not followed, he says, the fault is the officers'."
+        },
+        {
+          "ref": "ST-E052",
+          "source": "ST-S03",
+          "locator": "Chapter 65, the king's refusal",
+          "paraphrase": "He tells the king that he likes the words and cannot use the substance. The king then makes him general."
+        },
+        {
+          "ref": "ST-E053",
+          "source": "ST-S03",
+          "locator": "Chapter 65, the drill in the palace",
+          "paraphrase": "In Sima Qian's story he tells the king that a general in the field need not accept every order."
+        },
+        {
+          "ref": "ST-E054",
+          "source": "ST-S06",
+          "locator": "The drill, as retold",
+          "paraphrase": "A later retelling has 300 women, and again he refuses the king's order."
+        },
+        {
+          "ref": "ST-E055",
+          "source": "ST-S12",
+          "locator": "The section on authorship",
+          "paraphrase": "Mair reports Petersen's finding that the stories about Sun Wu are generic tales told of various people."
+        }
+      ]
+    },
+    {
+      "id": "ST-D02",
+      "year": -512,
+      "title": {
+        "en": "Told the king to wait before taking Ying",
+        "zh": "勸吳王暫緩進攻郢都"
+      },
+      "situation": {
+        "en": "Sima Qian tells this about 400 years later. In the third year of King Helü, Wu had just taken the town of Shu from Chu. The king wanted to go on to Ying, the Chu capital.",
+        "zh": "這件事由司馬遷在約四百年後記下。吳王闔閭三年，吳國剛從楚國手中奪得舒地，吳王想乘勢攻入楚國首都郢。"
+      },
+      "choice": {
+        "en": "He advised against it. The people were worn out, the time had not come, and the king should wait.",
+        "zh": "他勸吳王不要去：人民已經疲累，時機未到，應該再等。"
+      },
+      "outcome": {
+        "en": "The king went home. Over the next three years Wu took smaller places and beat a Chu army at Yuzhang. It marched on the capital in 506 BC.",
+        "zh": "吳王收兵回國。其後三年，吳國奪取了一些較小的地方，並在豫章擊敗楚軍，到公元前五〇六年才進攻郢都。"
+      },
+      "principles": [
+        "ST-P04",
+        "ST-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E056",
+          "source": "ST-S03",
+          "locator": "Chapter 31, year 3 of King Helü",
+          "paraphrase": "The general Sun Wu says the people are tired, it cannot be done yet, and they should wait."
+        },
+        {
+          "ref": "ST-E057",
+          "source": "ST-S03",
+          "locator": "Chapter 66, the same year",
+          "paraphrase": "The life of Wu Zixu gives the same advice and adds that the king went home."
+        }
+      ]
+    },
+    {
+      "id": "ST-D03",
+      "year": -506,
+      "title": {
+        "en": "Win over two allies, then attack Chu",
+        "zh": "先爭取兩個盟友，再攻打楚國"
+      },
+      "situation": {
+        "en": "Sima Qian tells this about 400 years later. The king reminded Wu Zixu and Sun Tzu that they had once said Ying could not be entered, and asked how things stood now.",
+        "zh": "這件事由司馬遷在約四百年後記下。吳王對伍子胥和孫子說，你們當初說郢都不能攻，現在又怎樣？"
+      },
+      "choice": {
+        "en": "The two answered together. The Chu commander was greedy, and the small states of Tang and Cai hated him for it. A great attack would work only if the king first had both of them on his side.",
+        "zh": "兩人一同回答：楚國主將貪財，唐、蔡兩個小國都怨恨他。大王要大舉出兵，一定要先得到這兩國相助才行。"
+      },
+      "outcome": {
+        "en": "The three states won five battles and took the capital. The king's brother opened the main battle against orders. Wu lost to a Qin army the next year and went home when the brother made himself king. The older Zuo Commentary does not name Sun Wu.",
+        "zh": "三國一同出兵，五戰五勝，攻入郢都。主要一戰由吳王的弟弟違命先開打。翌年吳軍敗給秦國援軍，弟弟又自立為王，吳王只好退兵。更早的《左傳》沒有提到孫武。"
+      },
+      "principles": [
+        "ST-P01",
+        "ST-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E058",
+          "source": "ST-S03",
+          "locator": "Chapter 31, year 9 of King Helü",
+          "paraphrase": "The two advisers say that Tang and Cai must be won first."
+        },
+        {
+          "ref": "ST-E059",
+          "source": "ST-S03",
+          "locator": "Chapter 31, year 10 of King Helü",
+          "paraphrase": "Qin sent troops to help Chu and beat Wu. The king's brother went home and declared himself king."
+        },
+        {
+          "ref": "ST-E060",
+          "source": "ST-S05",
+          "locator": "Year 4, the battle of Boju",
+          "paraphrase": "The older history of the same battle credits the king's brother with the attack and does not name Sun Wu."
+        }
+      ]
+    },
+    {
+      "id": "ST-D04",
+      "year": -300,
+      "title": {
+        "en": "Refuse the ruler's order when it is wrong",
+        "zh": "君主的命令有錯，就不執行"
+      },
+      "situation": {
+        "en": "A ruling in the book, with no real case attached. The general can see whether the battle will be won. The ruler has ordered the opposite of what the ground shows.",
+        "zh": "這是書中的裁決，沒有真實個案。將領看得出這一仗會不會贏，君主卻下了相反的命令。"
+      },
+      "choice": {
+        "en": "He fights when the win is certain, even if forbidden. He holds back when it is not, even if ordered.",
+        "zh": "必勝的話，不准打也打；贏不了的話，下令打也不打。"
+      },
+      "outcome": {
+        "en": "The book calls a general like this a treasure of the state, provided he seeks no fame, does not dodge blame and protects the people. A Song commentator says that winning against orders beats losing by following them.",
+        "zh": "書中稱這種將領為國家之寶，條件是他不求名聲、不避罪責，一心保護人民。宋代有注家說，寧可違命而勝，也不要聽命而敗。"
+      },
+      "principles": [
+        "ST-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E061",
+          "source": "ST-S01",
+          "locator": "Chapter 10, matching verse 24 in Giles",
+          "paraphrase": "Advancing without seeking fame, retreating without avoiding blame, and thinking only of protecting the people make him a treasure of the state."
+        },
+        {
+          "ref": "ST-E062",
+          "source": "ST-S10",
+          "locator": "On chapter 10, Mei Yaochen",
+          "paraphrase": "Better to disobey and win than to obey and lose."
+        }
+      ]
+    },
+    {
+      "id": "ST-D05",
+      "year": -300,
+      "title": {
+        "en": "Leave the walled city alone",
+        "zh": "不要攻打有城牆的城"
+      },
+      "situation": {
+        "en": "A ruling in the book. The enemy holds a walled city. Building the engines takes three months, and the earthworks take three more.",
+        "zh": "這是書中的裁決。敵人守着有城牆的城。準備攻城器械要三個月，堆築土山又要三個月。"
+      },
+      "choice": {
+        "en": "Besiege it only when there is no other way. Break the enemy's plans or alliances first.",
+        "zh": "沒有別的辦法才攻城。先設法破壞敵人的計謀或同盟。"
+      },
+      "outcome": {
+        "en": "He expects an impatient general to send men up the walls, lose a third of them and still fail. A slip text found in 1972 adds that a city should be left alone if taking it brings no gain ahead and it cannot be held afterwards.",
+        "zh": "他預計，沉不住氣的將領會叫士兵爬牆，死去三分之一，仍然攻不下。一九七二年出土的竹簡補充說，攻下來對前面的行動沒有好處、事後又守不住的城，就不要攻。"
+      },
+      "principles": [
+        "ST-P02",
+        "ST-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E063",
+          "source": "ST-S02",
+          "locator": "Chapter III, verse 4",
+          "paraphrase": "Do not besiege walled cities if it can be avoided. The preparations alone take months."
+        },
+        {
+          "ref": "ST-E064",
+          "source": "ST-S13",
+          "locator": "On the slip text Four Contingencies",
+          "paraphrase": "The slip text says to leave a city that could be taken when it brings no gain ahead and cannot be held."
+        }
+      ]
+    },
+    {
+      "id": "ST-D06",
+      "year": -300,
+      "title": {
+        "en": "Keep the prisoners and treat them well",
+        "zh": "善待俘虜，收為己用"
+      },
+      "situation": {
+        "en": "A ruling in the book. A chariot fight has been won, and ten or more enemy chariots have been taken with their men.",
+        "zh": "這是書中的裁決。車戰獲勝，奪得敵人十輛以上的戰車，也俘虜了車上的人。"
+      },
+      "choice": {
+        "en": "Reward the man who took the first one, change the flags and run the captured chariots among your own. Treat the prisoners well and look after them.",
+        "zh": "獎賞最先奪得戰車的人，換上自己的旗幟，把戰車編入自己的隊伍。對俘虜要善待，好好供養。"
+      },
+      "outcome": {
+        "en": "He calls this beating the enemy and growing stronger by it. It follows from his advice to live off the enemy's supplies. He does not say what to do with prisoners who will not serve.",
+        "zh": "他說這就是戰勝敵人，同時令自己更強。這和他主張利用敵人的糧草，出於同一個想法。俘虜不肯效力應該怎樣處理，書中沒有說。"
+      },
+      "principles": [
+        "ST-P02",
+        "ST-P04"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E065",
+          "source": "ST-S01",
+          "locator": "Chapter 2, matching verses 17 to 18 in Giles",
+          "paraphrase": "Soldiers who are taken should be treated well and kept. This is winning and becoming stronger.",
+          "quote": {
+            "text": "卒善而養之，是謂勝敵而益強",
+            "lang": "zh",
+            "translation": "Treat the soldiers well and look after them. This is called beating the enemy and growing stronger."
+          }
+        },
+        {
+          "ref": "ST-E066",
+          "source": "ST-S02",
+          "locator": "Chapter II, verse 15",
+          "paraphrase": "One cartload of the enemy's food is worth twenty of your own."
+        }
+      ]
+    },
+    {
+      "id": "ST-D07",
+      "year": -300,
+      "title": {
+        "en": "Turn the enemy's spy and pay him best",
+        "zh": "收買敵方間諜，給最厚的待遇"
+      },
+      "situation": {
+        "en": "A ruling in the book. The enemy has sent spies into your camp.",
+        "zh": "這是書中的裁決。敵人派了間諜到你的軍營。"
+      },
+      "choice": {
+        "en": "Find them, bribe them, give them good lodging and turn them to your own use. Be more generous to them than to anyone.",
+        "zh": "把他們找出來，用錢財收買，安排好的住處，令他們為自己工作。對他們的待遇要最優厚。"
+      },
+      "outcome": {
+        "en": "Through the turned spy you can recruit local people and officials on the other side, and send false news to the enemy. The ruler must know all of this himself.",
+        "zh": "有了這個反間，就可以收買對方的平民和官員，也可以把假消息傳給敵人。君主自己一定要清楚這些事。"
+      },
+      "principles": [
+        "ST-P09",
+        "ST-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E067",
+          "source": "ST-S01",
+          "locator": "Chapter 13, matching verse 21 in Giles",
+          "paraphrase": "Enemy spies must be found, bribed, guided and housed, so that they can be used."
+        },
+        {
+          "ref": "ST-E068",
+          "source": "ST-S02",
+          "locator": "Chapter XIII, verse 25",
+          "paraphrase": "Knowledge of the enemy comes first of all from the converted spy, so he must be treated with the greatest generosity."
+        },
+        {
+          "ref": "ST-E069",
+          "source": "ST-S10",
+          "locator": "On chapter 13, Du Mu",
+          "paraphrase": "Du Mu says the other four kinds of spy can only be used through what the turned spy knows."
+        }
+      ]
+    },
+    {
+      "id": "ST-D08",
+      "year": -300,
+      "title": {
+        "en": "Facing a large army in good order",
+        "zh": "面對人數眾多、陣容整齊的敵軍"
+      },
+      "situation": {
+        "en": "A ruling in the book, given as the answer to a question. A large enemy force in good order is about to attack.",
+        "zh": "這是書中的裁決，以問答寫成。敵人兵多，陣容整齊，快要進攻。"
+      },
+      "choice": {
+        "en": "Take something the enemy cares about first. After that he will do as you wish.",
+        "zh": "先奪取敵人最在意的東西，他就會聽你擺布。"
+      },
+      "outcome": {
+        "en": "He does not say what to take. Du Mu, writing more than a thousand years later, suggests good ground, crops and the supply road.",
+        "zh": "他沒有說要奪取甚麼。一千多年後，杜牧在注解中說，可以是有利的地形、田裏的莊稼和運糧的道路。"
+      },
+      "principles": [
+        "ST-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E070",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 18",
+          "paraphrase": "Seize what the opponent holds dear, and he will follow your will."
+        },
+        {
+          "ref": "ST-E071",
+          "source": "ST-S10",
+          "locator": "On chapter 11, Du Mu",
+          "paraphrase": "Du Mu names three things an enemy relies on: ground, fields and the supply road."
+        }
+      ]
+    },
+    {
+      "id": "ST-D09",
+      "year": -300,
+      "title": {
+        "en": "Leave the bait where neither side should move",
+        "zh": "誰先動誰吃虧，就不要上鈎"
+      },
+      "situation": {
+        "en": "A ruling in the book. Neither side gains by going out first, and the enemy is offering something attractive.",
+        "zh": "這是書中的裁決。雙方誰先出擊都沒有好處，而敵人正用好處引你出去。"
+      },
+      "choice": {
+        "en": "Do not go out for it. Withdraw and draw the enemy out, then strike when half of his army has come.",
+        "zh": "不要出去。先帶兵離開，引敵人出來，等他出來一半才攻擊。"
+      },
+      "outcome": {
+        "en": "The side that waits picks the moment. The same chapter says to leave a pass alone if the enemy already holds it in strength.",
+        "zh": "沉得住氣的一方，可以選擇出手的時機。同一篇也說，敵人已經派重兵守住的隘口，就不要去攻。"
+      },
+      "principles": [
+        "ST-P06",
+        "ST-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E072",
+          "source": "ST-S01",
+          "locator": "Chapter 10, matching verses 6 to 7 in Giles",
+          "paraphrase": "On such ground, even if the enemy offers a gain, do not go out. Lead your army away and strike when half of theirs is out.",
+          "quote": {
+            "text": "敵雖利我，我無出也",
+            "lang": "zh",
+            "translation": "Even if the enemy offers us a gain, we do not go out."
+          }
+        },
+        {
+          "ref": "ST-E073",
+          "source": "ST-S02",
+          "locator": "Chapter X, verse 9",
+          "paraphrase": "If the enemy holds a pass first, attack only when it is weakly held."
+        },
+        {
+          "ref": "ST-E074",
+          "source": "ST-S10",
+          "locator": "On chapter 6, Zhang Yu",
+          "paraphrase": "Zhang Yu says that an enemy drawn into coming is always the weak side, and the one who does not go stays strong."
+        }
+      ]
+    },
+    {
+      "id": "ST-D10",
+      "year": -300,
+      "title": {
+        "en": "A different order for each kind of ground",
+        "zh": "不同的地方，下不同的命令"
+      },
+      "situation": {
+        "en": "A ruling in the book. An invading army passes through nine kinds of ground, from its own territory to a place where it must fight or die.",
+        "zh": "這是書中的裁決。一支進攻的軍隊會經過九種地方，由自己的國土，一直到不拼命就會死的絕境。"
+      },
+      "choice": {
+        "en": "Do not fight at home. Do not stop just over the border. At a crossroads make allies. Deep in enemy country live off the land. With no way out, fight.",
+        "zh": "在自己的國土不要打，剛過邊境不要停。到了四通八達的地方就結交盟友，深入敵境就地取糧，走投無路就拼命。"
+      },
+      "outcome": {
+        "en": "The orders follow the place and the soldiers' state of mind there. The book gives the scheme without an example of its use.",
+        "zh": "命令跟着地方走，也跟着士兵在那裏的心理走。書中列出了這套做法，但沒有舉出實際例子。"
+      },
+      "principles": [
+        "ST-P08",
+        "ST-P17"
+      ],
+      "evidence": [
+        {
+          "ref": "ST-E075",
+          "source": "ST-S01",
+          "locator": "Chapter 11, matching verses 11 to 14 in Giles",
+          "paraphrase": "Each of the nine kinds of ground gets its own order."
+        },
+        {
+          "ref": "ST-E076",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 41",
+          "paraphrase": "He says the measures for the nine grounds, and human nature, must be studied."
+        },
+        {
+          "ref": "ST-E077",
+          "source": "ST-S03",
+          "locator": "Chapter 92, after the battle of Jingxing",
+          "paraphrase": "Han Xin won with untrained men and their backs to a river. He told his officers that this line of the book explained it."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "ST-M01",
+      "title": {
+        "en": "Water",
+        "zh": "水"
+      },
+      "text": {
+        "en": "Water runs away from high ground and settles in low ground, and it has no shape of its own. A plan should move the same way, away from the strong point and into the gap, and change as the ground changes.",
+        "zh": "水避開高處，流向低處，本身沒有固定的形狀。計劃也應該這樣，避開堅固的地方，流進空隙，地勢一變就跟着變。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E078",
+          "source": "ST-S02",
+          "locator": "Chapter VI, verse 29",
+          "paraphrase": "Tactics are like water, which leaves high places and hurries down."
+        },
+        {
+          "ref": "ST-E079",
+          "source": "ST-S02",
+          "locator": "Chapter VI, verse 32",
+          "paraphrase": "Water keeps no constant shape, and war has no constant conditions."
+        }
+      ]
+    },
+    {
+      "id": "ST-M02",
+      "title": {
+        "en": "The round stone on the mountain",
+        "zh": "高山上的圓石"
+      },
+      "text": {
+        "en": "A log or a stone lies still on flat ground and rolls on a slope. People are the same. Put them on the slope, and an ordinary push has great force. Look at the slope before you blame the stone.",
+        "zh": "木頭和石頭在平地上靜止不動，在斜坡上就會滾下來。人也一樣：把人放在有利的位置，輕輕一推就有很大力量。先看斜坡，才怪石頭。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E080",
+          "source": "ST-S02",
+          "locator": "Chapter V, verse 22",
+          "paraphrase": "Logs and stones stay put on level ground and move on a slope."
+        },
+        {
+          "ref": "ST-E081",
+          "source": "ST-S02",
+          "locator": "Chapter V, verse 23",
+          "paraphrase": "The force of good fighters is like a round stone rolling down a mountain thousands of feet high."
+        }
+      ]
+    },
+    {
+      "id": "ST-M03",
+      "title": {
+        "en": "The snake and the shared boat",
+        "zh": "常山之蛇與同一條船"
+      },
+      "text": {
+        "en": "Strike the snake's head and the tail attacks you. Strike its tail and the head does. An army can be made to act like that, he says, since even sworn enemies help each other when a storm catches them in one boat.",
+        "zh": "打這條蛇的頭，尾巴就來救；打牠的尾巴，頭就來救。他說軍隊也可以做到這樣：就算是世仇，同坐一條船遇上風浪，也會互相幫忙。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E082",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 29",
+          "paraphrase": "The snake of Mount Chang answers a blow on any part with the rest of its body."
+        },
+        {
+          "ref": "ST-E083",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 30",
+          "paraphrase": "The people of Wu and Yue hate each other and still help each other when a storm catches them crossing a river together."
+        }
+      ]
+    },
+    {
+      "id": "ST-M04",
+      "title": {
+        "en": "Five notes, endless tunes",
+        "zh": "五個音，無窮的曲調"
+      },
+      "text": {
+        "en": "Five notes make more melodies than anyone can hear. War has two kinds of move, the expected and the unexpected. The expected one meets the enemy and the unexpected one wins.",
+        "zh": "五個音可以組成聽不完的曲調。打仗只有兩種手法，常規的和出奇的：用常規的手法迎戰，用出奇的手法取勝。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E084",
+          "source": "ST-S02",
+          "locator": "Chapter V, verse 7",
+          "paraphrase": "Five notes combine into more melodies than can be heard."
+        },
+        {
+          "ref": "ST-E085",
+          "source": "ST-S01",
+          "locator": "Chapter 5, matching verse 5 in Giles",
+          "paraphrase": "Meet the enemy with the regular move and win with the surprising one."
+        }
+      ]
+    },
+    {
+      "id": "ST-M05",
+      "title": {
+        "en": "The drawn crossbow",
+        "zh": "拉滿的弩"
+      },
+      "text": {
+        "en": "Force is stored slowly and released in an instant. The bent bow is the build-up, and the trigger is the decision. He wants a strong build-up and a short release.",
+        "zh": "力量要慢慢儲存，再一下子放出來。拉滿的弩是積蓄，扣動扳機是決定。他要的是積蓄強大，發射短促。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E086",
+          "source": "ST-S02",
+          "locator": "Chapter V, verse 15",
+          "paraphrase": "Energy is like a bent crossbow and decision like letting go the trigger."
+        },
+        {
+          "ref": "ST-E087",
+          "source": "ST-S01",
+          "locator": "Chapter 5, matching verse 14 in Giles",
+          "paraphrase": "The skilled fighter builds up a steep force and keeps the release short."
+        }
+      ]
+    },
+    {
+      "id": "ST-M06",
+      "title": {
+        "en": "The scales",
+        "zh": "天秤"
+      },
+      "text": {
+        "en": "Put both sides on a scale before you fight. He goes in order: measure the ground, estimate quantities, calculate, weigh one side against the other, then judge who wins. A fight worth having is a pound against a grain.",
+        "zh": "開戰之前，先把雙方放上天秤。他的次序是：量度土地，估量多少，計算數目，比較輕重，最後判斷勝負。值得打的仗，就像天秤一邊放重物，另一邊只有一粒穀。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E088",
+          "source": "ST-S02",
+          "locator": "Chapter IV, verse 17",
+          "paraphrase": "He lists measurement, estimation of quantity, calculation, weighing of chances and victory."
+        },
+        {
+          "ref": "ST-E089",
+          "source": "ST-S02",
+          "locator": "Chapter IV, verse 19",
+          "paraphrase": "A winning army against a beaten one is like a pound against a single grain."
+        }
+      ]
+    },
+    {
+      "id": "ST-M07",
+      "title": {
+        "en": "Morning spirit, evening spirit",
+        "zh": "早上的士氣，黃昏的士氣"
+      },
+      "text": {
+        "en": "People are keen in the morning, slack by noon and thinking of home in the evening. The same opponent is several different opponents in one day, so choose the hour as well as the place.",
+        "zh": "人在早上精神旺盛，到中午開始鬆懈，黃昏就只想回家。同一個對手，一日之內可以像幾個不同的對手，所以除了選地方，也要選時間。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E093",
+          "source": "ST-S02",
+          "locator": "Chapter VII, verse 28",
+          "paraphrase": "A soldier's spirit is keenest in the morning, flags by noon and by evening is set on going back to camp."
+        },
+        {
+          "ref": "ST-E094",
+          "source": "ST-S14",
+          "locator": "The discussion of strategic retreat",
+          "paraphrase": "Mao cites him for tiring out a stronger enemy before striking back."
+        }
+      ]
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "Have I already won this on paper, or am I hoping to win once it starts?",
+      "zh": "我是未開始已有勝算，還是希望開始之後會贏？"
+    },
+    {
+      "en": "What do I know about the other side, and who told me?",
+      "zh": "我對對方知道多少？是誰告訴我的？"
+    },
+    {
+      "en": "What does each extra day cost, and who gains while I am busy?",
+      "zh": "每拖一日要付出多少？我忙着的時候，誰會得益？"
+    },
+    {
+      "en": "Can I get this without a fight, and still in one piece?",
+      "zh": "可不可以不用打就得到，而且完好無損？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The count beforehand comes out against him.",
+      "zh": "事前計算的結果對自己不利。"
+    },
+    {
+      "en": "The only reason to move is anger or a wish for fame.",
+      "zh": "想行動，只是因為憤怒或想出名。"
+    },
+    {
+      "en": "The opponent is strong, rested and in good order.",
+      "zh": "對手強大，休息充足，陣容整齊。"
+    },
+    {
+      "en": "The gain on offer looks like bait.",
+      "zh": "送上門的好處看來是誘餌。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Compare both sides on the same seven questions.",
+      "zh": "用同樣的七條問題比較雙方。"
+    },
+    {
+      "en": "Pay for the facts you lack, from people who have them.",
+      "zh": "缺少的資料，花錢向知情的人取得。"
+    },
+    {
+      "en": "Price the campaign per day and count what each delay adds.",
+      "zh": "計算每日的開支，算清拖延會多花多少。"
+    },
+    {
+      "en": "Close your own gaps, then look for a way to win without a battle.",
+      "zh": "先補好自己的漏洞，再找不用交戰就能贏的方法。"
+    },
+    {
+      "en": "If you must fight, choose the place and hour, gather your force and hide the plan.",
+      "zh": "非打不可的話，就自己選地點和時間，集中力量，隱藏計劃。"
+    },
+    {
+      "en": "Wait for the opening, then go at once and finish fast.",
+      "zh": "等對方露出空隙，立刻行動，盡快結束。"
+    },
+    {
+      "en": "Afterwards secure what you won, and do not reuse the same method.",
+      "zh": "事後鞏固成果，下次不要再用同一個方法。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Contests against an opponent who reacts: judging the odds, timing, position, secrecy, supply, the cost of delay, and when a commander should refuse an order.",
+      "zh": "與會作出反應的對手較量：判斷勝算、時機、位置、保密、補給、拖延的代價，以及將領何時應該拒絕命令。"
+    },
+    "outside": {
+      "en": "Whether a war is just, how to govern, how to build trust between equals, and what to do with a place once it is won. The book gives these a line or two. Its battle advice assumes infantry, chariots and hand signals.",
+      "zh": "戰爭是否正義、怎樣治國、平等的雙方怎樣建立信任，以及佔領之後怎樣管治，書中只有一兩句。它的作戰建議，以步兵、戰車和旗鼓為前提。"
+    }
+  },
+  "blindSpots": [
+    {
+      "id": "ST-B01",
+      "title": {
+        "en": "Says little about earning loyalty",
+        "zh": "很少談怎樣贏得人心"
+      },
+      "text": {
+        "en": "He puts the people's support first on his list and hardly explains how to earn it. In the Xunzi, a debate has one side praise Sun and Wu for cunning. Xunzi answers that war rests on winning the people, and that a humane army cannot be fooled.",
+        "zh": "他把人心列為第一項，卻很少解釋怎樣得到。《荀子》記載一場辯論，對方稱讚孫、吳善用變詐；荀子回答，用兵的根本在於得到人民支持，仁者的軍隊是騙不倒的。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E095",
+          "source": "ST-S02",
+          "locator": "Chapter I, verses 5 to 6",
+          "paraphrase": "The first factor makes the people follow their ruler without fear."
+        },
+        {
+          "ref": "ST-E096",
+          "source": "ST-S07",
+          "locator": "The exchange with Lord Linwu",
+          "paraphrase": "Lord Linwu says Sun and Wu used shifting and deceit and had no equal, and saw no need to win the people first."
+        },
+        {
+          "ref": "ST-E097",
+          "source": "ST-S07",
+          "locator": "Xunzi's reply",
+          "paraphrase": "Xunzi says the army of a humane ruler cannot be deceived."
+        }
+      ]
+    },
+    {
+      "id": "ST-B02",
+      "title": {
+        "en": "Uses his own soldiers as tools",
+        "zh": "把自己的士兵當作工具"
+      },
+      "text": {
+        "en": "He asks the general to love his men like sons, and also to mislead them, keep them ignorant and drive them like sheep. People led this way cannot warn him when the plan is wrong.",
+        "zh": "他要將領愛兵如子，同時又要誤導他們，令他們一無所知，像趕羊一樣驅使他們。這樣帶人，計劃出錯時，就沒有人能提醒他。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E098",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 36",
+          "paraphrase": "The general must mystify his own officers and men and keep them in the dark."
+        },
+        {
+          "ref": "ST-E099",
+          "source": "ST-S02",
+          "locator": "Chapter XI, verse 39",
+          "paraphrase": "He drives his men about like a flock, and none of them knows where they are going."
+        },
+        {
+          "ref": "ST-E100",
+          "source": "ST-S10",
+          "locator": "On chapter 1, Wang Xi",
+          "paraphrase": "Wang Xi says deceit is for beating the enemy, and leading your own people requires good faith."
+        }
+      ]
+    },
+    {
+      "id": "ST-B03",
+      "title": {
+        "en": "Leaves out what plunder does to others",
+        "zh": "沒有計算搶掠害了誰"
+      },
+      "text": {
+        "en": "The book counts what war costs families at home. It tells an invading army to live off fertile country and share the spoil, and says nothing about the people who are robbed.",
+        "zh": "書中計算了戰爭令本國家庭付出多少，卻叫入侵的軍隊在富庶的地方搶糧，並把戰利品分給士兵。被搶的人怎樣，書中沒有提到。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E101",
+          "source": "ST-S02",
+          "locator": "Chapter VII, verse 20",
+          "paraphrase": "Spoil from the countryside is shared among the men, and captured land is divided for their benefit."
+        },
+        {
+          "ref": "ST-E102",
+          "source": "ST-S01",
+          "locator": "Chapter 11, matching verse 21 in Giles",
+          "paraphrase": "Plunder rich fields so that the whole army has enough to eat."
+        }
+      ]
+    },
+    {
+      "id": "ST-B04",
+      "title": {
+        "en": "Thin on what comes after winning",
+        "zh": "很少談贏了之後怎樣做"
+      },
+      "text": {
+        "en": "One line warns that failing to follow up a win brings disaster, and the book goes little further. In the story told of him, Wu took the Chu capital and had to leave within about a year. The Zuo Commentary says its men quarrelled over the palaces.",
+        "zh": "書中有一句警告，說打勝仗之後不鞏固成果會招來災禍，之後就沒有多談。在關於他的故事裏，吳軍攻下楚國首都，約一年內就要離開。《左傳》說吳人還為爭奪宮室而不和。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E103",
+          "source": "ST-S01",
+          "locator": "Chapter 12, matching verse 15 in Giles",
+          "paraphrase": "To win and take ground without building on it is ill-fated and is called waste."
+        },
+        {
+          "ref": "ST-E104",
+          "source": "ST-S05",
+          "locator": "Year 5, after the king of Chu returned",
+          "paraphrase": "A Chu noble had heard that the men of Wu fought over the palaces, and said people at odds cannot hold a distant conquest."
+        },
+        {
+          "ref": "ST-E105",
+          "source": "ST-S03",
+          "locator": "Chapter 31, the withdrawal in year 10 of King Helü",
+          "paraphrase": "The king led his army home to fight his brother, and the king of Chu was back in Ying by the ninth month."
+        }
+      ]
+    },
+    {
+      "id": "ST-B05",
+      "title": {
+        "en": "Easy to quote, easy to misuse",
+        "zh": "容易引用，也容易用錯"
+      },
+      "text": {
+        "en": "Short rules invite people to apply them without judgment. Han Feizi complains that every home had the books of Sun and Wu while the army grew weaker. Chen Yu cited the rule about ten to one, refused good advice and lost his army and his life.",
+        "zh": "精簡的規則，令人容易不經思考就套用。韓非子說，家家都藏有孫、吳的兵書，軍隊卻愈來愈弱。陳餘引用「十倍就包圍」的規則，不聽良策，結果兵敗身死。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E106",
+          "source": "ST-S08",
+          "locator": "On talk about war",
+          "paraphrase": "Every household keeps the books of Sun and Wu, and the army grows weaker, since many talk and few fight."
+        },
+        {
+          "ref": "ST-E107",
+          "source": "ST-S03",
+          "locator": "Chapter 92, before the battle of Jingxing",
+          "paraphrase": "Chen Yu quotes the rule on numbers and turns down a plan to cut the enemy's supplies."
+        },
+        {
+          "ref": "ST-E108",
+          "source": "ST-S03",
+          "locator": "Chapter 92, the end of the battle of Jingxing",
+          "paraphrase": "The Han army beat the Zhao army and killed Chen Yu, who held the title Lord of Cheng'an."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "ST-C01",
+      "title": {
+        "en": "The same city, two answers",
+        "zh": "同一座城，兩個答案"
+      },
+      "text": {
+        "en": "In 512 BC he told the king not to try Ying yet, because the people were tired. In 506 BC he and Wu Zixu said it could be done if Tang and Cai joined. Both scenes come from Sima Qian, about 400 years later.",
+        "zh": "公元前五一二年，他勸吳王暫不攻郢，因為人民疲累。到公元前五〇六年，他和伍子胥說可以攻，條件是先得到唐、蔡相助。兩件事都由司馬遷在約四百年後記下。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E109",
+          "source": "ST-S03",
+          "locator": "Chapter 66, year 9 of King Helü",
+          "paraphrase": "The king asks why Ying could not be entered before, and the two say that Tang and Cai must first be won."
+        }
+      ],
+      "year": -506
+    },
+    {
+      "id": "ST-C02",
+      "title": {
+        "en": "A book that may have grown in layers",
+        "zh": "一本可能逐層寫成的書"
+      },
+      "text": {
+        "en": "Victor Mair calls Sun Wu a legend and dates the chapters one by one, from about 345 BC to about 272 BC, with the spy chapter last. If he is right, differences between chapters may come from different hands.",
+        "zh": "梅維恆認為孫武只是傳說人物，並為各篇逐一定年，由約公元前三四五年到二七二年，談間諜的一篇最遲。如果他說得對，各篇之間的分歧就可能出自不同人的手筆。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E110",
+          "source": "ST-S12",
+          "locator": "The table of chapter dates",
+          "paraphrase": "The table starts with chapter 9 at about 345 BC and has chapter 13 at 272 BC."
+        },
+        {
+          "ref": "ST-E111",
+          "source": "ST-S12",
+          "locator": "The section on the legend",
+          "paraphrase": "He calls the Master Sun of the book a legendary figure with no reliable life story."
+        },
+        {
+          "ref": "ST-E112",
+          "source": "ST-S12",
+          "locator": "The section on dating the text",
+          "paraphrase": "Mair thinks the chapter on spies was added perhaps a quarter of a century after the chapter before it."
+        }
+      ]
+    },
+    {
+      "id": "ST-C03",
+      "title": {
+        "en": "Thirteen chapters or eighty-two",
+        "zh": "十三篇還是八十二篇"
+      },
+      "text": {
+        "en": "Sima Qian speaks of thirteen chapters. The Han library catalogue lists eighty-two. The Qing editors held that later additions should not be taken for the original book. Thirteen chapters are what people read today.",
+        "zh": "司馬遷說是十三篇，漢代的書目卻列出八十二篇。清代四庫館臣認為，後人附加的部分不應當作原書。今日通行的版本是十三篇。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E113",
+          "source": "ST-S03",
+          "locator": "Chapter 65, the first meeting",
+          "paraphrase": "The king says he has read all thirteen chapters."
+        },
+        {
+          "ref": "ST-E114",
+          "source": "ST-S04",
+          "locator": "The strategists' list",
+          "paraphrase": "The catalogue lists a Sunzi of Wu in eighty-two chapters."
+        },
+        {
+          "ref": "ST-E115",
+          "source": "ST-S11",
+          "locator": "The entry on Sunzi",
+          "paraphrase": "The editors say later additions should not be taken for the original book."
+        }
+      ]
+    },
+    {
+      "id": "ST-C04",
+      "title": {
+        "en": "What the 1972 slips changed",
+        "zh": "一九七二年出土的竹簡"
+      },
+      "text": {
+        "en": "Bamboo slips from Han tombs at Yinqueshan hold the oldest known copy, with related pieces. One essay says they settle that Sun Wu wrote it in the late Spring and Autumn period. Mair discusses the same find and still puts nearly all of it in the 300s BC.",
+        "zh": "銀雀山漢墓的竹簡，有現存最早的《孫子兵法》抄本，還有相關的篇章。有文章認為，這證實了孫武在春秋晚期寫成此書。梅維恆討論過同一批竹簡，仍然認為絕大部分成於公元前四世紀。"
+      },
+      "evidence": [
+        {
+          "ref": "ST-E116",
+          "source": "ST-S12",
+          "locator": "The section on the slips",
+          "paraphrase": "Among the slips was the oldest known copy of the book, from tombs of about 140 to 118 BC."
+        },
+        {
+          "ref": "ST-E117",
+          "source": "ST-S13",
+          "locator": "On the date of the book",
+          "paraphrase": "The essay argues from the slip text Questions of Wu that the book belongs to the late Spring and Autumn period."
+        },
+        {
+          "ref": "ST-E118",
+          "source": "ST-S12",
+          "locator": "The section on dating the text",
+          "paraphrase": "Mair takes the end of the fourth century BC as the rough limit for the text, apart from chapter 13."
+        }
+      ]
+    }
+  ],
+  "voice": [
+    {
+      "en": "Short, flat statements, often in pairs that balance each other.",
+      "zh": "句子短而直接，常常兩句對稱。"
+    },
+    {
+      "en": "Counts things: five factors, seven questions, nine kinds of ground.",
+      "zh": "喜歡用數字歸納：五事、七計、九地。"
+    },
+    {
+      "en": "Explains with water, stones, birds, snakes and crossbows.",
+      "zh": "用水、石、鳥、蛇和弩來解釋道理。"
+    },
+    {
+      "en": "States a rule and seldom offers a real battle to prove it.",
+      "zh": "直接說出規則，很少舉真實的戰役來證明。"
+    },
+    {
+      "en": "Cool about death and money, and speaks of both as costs.",
+      "zh": "談到生死和金錢都很冷靜，把兩者都當作代價。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 5,
+      "why": {
+        "en": "He plans a campaign fully before it starts. Sima Qian says he told the king to wait, and Wu marched on the Chu capital about six years later. The book says little about what follows a win.",
+        "zh": "他開戰前已計劃周全。司馬遷說，他勸吳王等候，吳軍約六年後才進攻楚國首都。至於勝利之後要做甚麼，書中說得很少。"
+      },
+      "evidence": [
+        "ST-P01",
+        "ST-D02",
+        "ST-B04"
+      ]
+    },
+    "judgement": {
+      "score": 6,
+      "why": {
+        "en": "He tells a general to refuse a wrong order. In the stories he overrules the king's plea and tells him to wait. Those scenes were written down about 400 years later.",
+        "zh": "他主張將領拒絕錯誤的命令。故事裏，他不理會吳王求情，又勸吳王再等。這些情節在約四百年後才有人記下。"
+      },
+      "evidence": [
+        "ST-P11",
+        "ST-D01",
+        "ST-D02"
+      ]
+    },
+    "risk": {
+      "score": 7,
+      "why": {
+        "en": "The book makes safety the first step, counts the cost of delay and forbids fighting in anger. How the rules held in real crises is hardly recorded.",
+        "zh": "書中先求不敗，計算拖延的代價，又禁止因憤怒而開戰。至於這些規矩在真實危機中守不守得住，幾乎沒有紀錄。"
+      },
+      "evidence": [
+        "ST-P05",
+        "ST-P04",
+        "ST-P12",
+        "ST-D05"
+      ]
+    },
+    "execution": {
+      "score": 6,
+      "why": {
+        "en": "Sima Qian credits him with a part in taking the Chu capital. Wu had to leave within about a year, and the older record does not name him.",
+        "zh": "司馬遷說，吳軍攻下楚國首都，他有份參與。吳軍約一年內就要離開，而更早的史書沒有提到他。"
+      },
+      "evidence": [
+        "ST-D03",
+        "ST-P18",
+        "ST-B04"
+      ]
+    },
+    "learning": {
+      "score": 6,
+      "why": {
+        "en": "He forbids repeating a winning move and gives a new answer when conditions change. In one story he blames his own unclear orders. No source shows him revising a rule.",
+        "zh": "他說取勝的招數不要重複，形勢變了，答案也會變。有個故事說他怪自己命令不清。沒有來源顯示他修改過規則。"
+      },
+      "evidence": [
+        "ST-P08",
+        "ST-C01",
+        "ST-D01"
+      ]
+    },
+    "people": {
+      "score": 5,
+      "why": {
+        "en": "He asks for care, clear orders and fixed duties. He also keeps soldiers ignorant and drives them like sheep.",
+        "zh": "他要求愛護士兵、命令清楚、職責分明。他也把士兵蒙在鼓裏，像趕羊一樣驅使他們。"
+      },
+      "evidence": [
+        "ST-P16",
+        "ST-P17",
+        "ST-B02"
+      ]
+    }
+  }
+}

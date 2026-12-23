@@ -1,8 +1,16 @@
 # Agentize People
 
-A Claude Code plugin that answers a question the way Li Ka-shing, Elon Musk, Charlie Munger or Warren Buffett would decide it.
+A Claude Code plugin that answers a question the way one of twelve well-known people would decide it.
+
+| Field | People |
+|---|---|
+| Business and investing | Li Ka-shing, Elon Musk, Charlie Munger, Warren Buffett, Jeff Bezos, Ray Dalio, Justin Sun |
+| Government | Lee Kuan Yew, Donald Trump |
+| Science, philosophy and strategy | Richard Feynman, Socrates, Sun Tzu |
 
 Each persona works from principles the person wrote, said or approved. Every principle has a source, a year, the case it applies to and the case where it stops working. When the person never dealt with your kind of question, the answer says so and tells you which principle it is stretching.
+
+Socrates left no writing, and nobody can prove who wrote *The Art of War*, so those two rest on what others recorded, and their answers say so.
 
 **This is an unofficial simulation.** None of these people took part in it, approved it or endorsed it. An answer is our reading of the public record and never a statement by the person. It is not financial advice.
 
@@ -30,7 +38,7 @@ Ask one person:
 /agentize-people:charlie-munger A friend wants me to put a third of my savings into his restaurant. Should I?
 ```
 
-Ask several at once and see where they disagree:
+Ask several at once and see where they disagree. Name the people you want, or let the council pick four:
 
 ```
 /agentize-people:council We make 60% of our revenue from one customer, and they want a 20% discount to renew.
@@ -39,7 +47,7 @@ Ask several at once and see where they disagree:
 Research someone new:
 
 ```
-/agentize-people:analyze-person Lee Kuan Yew
+/agentize-people:analyze-person Marie Curie
 ```
 
 You can write in English or Chinese, and the answer comes back in the same language. Claude can also call the personas as agents when a plan needs a second opinion. The agents run on Sonnet by default.
@@ -56,7 +64,7 @@ An answer has six parts: the verdict, the reasoning, the closest decision the pe
 | `references/sources.md` | What we read, and the books we did not read |
 | `profile.json` | The data the other files are built from |
 
-Sources come in three tiers. Tier 1 is the person's own words and acts. Tier 2 is material they approved. Tier 3 was written by others, and no principle rests on tier 3 alone.
+Sources come in three tiers. Tier 1 is the person's own words and acts. Tier 2 is material they approved. Tier 3 was written by others, and no principle rests on tier 3 alone. For Socrates and Sun Tzu, tier 2 is the oldest record of what they taught.
 
 We used only sources that are free to read legally. Several well-known books are therefore missing, and `sources.md` names them.
 

@@ -1,0 +1,2356 @@
+{
+  "schema": 1,
+  "slug": "socrates",
+  "code": "SO",
+  "name": {
+    "en": "Socrates",
+    "zh": "蘇格拉底"
+  },
+  "build": {
+    "en": "Relentless Questioner",
+    "zh": "窮追不捨的提問者"
+  },
+  "summary": {
+    "en": "Socrates is recorded as deciding by questions. He asks what the key word means and tests each answer until it holds or fails. He puts right and wrong before money, reputation and safety, trusts one person with knowledge over a crowd, keeps the law, and refuses any order to do wrong.",
+    "zh": "記載中的蘇格拉底靠提問來做決定。他先問關鍵的詞是甚麼意思，再逐一試驗每個答案，看站不站得住。他把對錯放在金錢、名聲和安危之前，寧願聽一個懂的人，也不跟隨群眾。他守法，但誰命他作惡，他都會拒絕。"
+  },
+  "status": {
+    "living": false,
+    "born": -469,
+    "died": "-399",
+    "about": "born",
+    "role": {
+      "en": "Athenian philosopher who questioned people in public and founded no school",
+      "zh": "雅典哲學家，在公眾地方與人問答，沒有開辦學校"
+    },
+    "era": {
+      "en": "Athens, fifth century BC",
+      "zh": "公元前五世紀的雅典"
+    },
+    "domain": {
+      "en": "Ethics, argument and the duties of a citizen",
+      "zh": "倫理、論辯和公民責任"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "SO-S18"
+    ]
+  },
+  "horizon": "-399",
+  "record": {
+    "by": {
+      "en": "Plato and Xenophon",
+      "zh": "柏拉圖和色諾芬"
+    },
+    "tier2": {
+      "en": "Reported by Plato or Xenophon",
+      "zh": "柏拉圖或色諾芬所記"
+    },
+    "note": {
+      "en": "Socrates wrote nothing. Plato and Xenophon knew him, wrote after his death and disagree on some points. Scholars still argue over how much of Plato's Socrates is Plato himself. Ideas both men report are the safest.",
+      "zh": "蘇格拉底沒有留下任何著作。柏拉圖和色諾芬都認識他，但在他死後才動筆，說法也有出入。柏拉圖筆下的蘇格拉底有多少其實是柏拉圖自己，學者仍有爭論。兩人都有提到的想法最可靠。"
+    }
+  },
+  "sources": [
+    {
+      "id": "SO-S01",
+      "title": "Apology",
+      "by": "Plato",
+      "date": "-395",
+      "kind": "talk",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1656",
+      "read": "full",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. The speech names Plato as present at the trial. It is Plato's version, written later, and Xenophon's version differs on the penalty and the oracle.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S02",
+      "title": "Crito",
+      "by": "Plato",
+      "date": "-395",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1657",
+      "read": "full",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. Only Crito is present in the scene, so the wording is Plato's. Xenophon separately reports that friends offered an escape and he refused.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S03",
+      "title": "Euthyphro",
+      "by": "Plato",
+      "date": "-395",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1642",
+      "read": "part",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. Scholars usually place this among the early dialogues, which many take as closest to the man. The talk itself cannot be checked.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S04",
+      "title": "Laches",
+      "by": "Plato",
+      "date": "-390",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1584",
+      "read": "part",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. An early dialogue. It is set about 424 BC, before Plato could have heard it, so the wording is Plato's.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S05",
+      "title": "Charmides",
+      "by": "Plato",
+      "date": "-390",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1580",
+      "read": "part",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. An early dialogue about Plato's own relatives. It is set before Plato was born, so the wording is Plato's.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S06",
+      "title": "Protagoras",
+      "by": "Plato",
+      "date": "-388",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1591",
+      "read": "part",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. Usually counted as early. It is set before Plato was born, so the wording is Plato's.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S07",
+      "title": "Gorgias",
+      "by": "Plato",
+      "date": "-387",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1672",
+      "read": "part",
+      "approval": "Plato knew Socrates as a young man and was about 25 when he died. Often put at the end of the early group. Some scholars see more of Plato's own doctrine in it, so only the parts on method and wrongdoing support principles here.",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S08",
+      "title": "Memorabilia",
+      "by": "Xenophon",
+      "date": "-370",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1177",
+      "read": "part",
+      "approval": "Xenophon spent time with Socrates. He says he heard some of these talks himself and had others from Hermogenes. He was away from Athens at the trial. Scholars doubt that several scenes happened as told, and he may lend Socrates his own practical views.",
+      "note": "Henry Graham Dakyns's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S09",
+      "title": "The Apology (Xenophon)",
+      "by": "Xenophon",
+      "date": "-385",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1171",
+      "read": "full",
+      "approval": "Xenophon spent time with Socrates. He was not at the trial and says his account comes from Hermogenes, a close companion of Socrates.",
+      "note": "Henry Graham Dakyns's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S10",
+      "title": "The Economist",
+      "by": "Xenophon",
+      "date": "-362",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1173",
+      "read": "part",
+      "approval": "Xenophon spent time with Socrates. Scholars suspect that the estate advice in this work is Xenophon's own. Only two short remarks on wealth are used, and no principle rests on this work alone.",
+      "note": "Henry Graham Dakyns's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S11",
+      "title": "Hellenica, Book I, chapter VII",
+      "by": "Xenophon",
+      "date": "-360",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.gutenberg.org/ebooks/1174",
+      "read": "part",
+      "approval": "Xenophon spent time with Socrates. This is his history of Greece. It names Socrates once, in the account of the generals' trial.",
+      "note": "Henry Graham Dakyns's translation. The date of writing is an estimate."
+    },
+    {
+      "id": "SO-S12",
+      "title": "Meno",
+      "by": "Plato",
+      "date": "-385",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/1643",
+      "read": "part",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate. Treated as tier 3 because it begins to teach Plato's own doctrine."
+    },
+    {
+      "id": "SO-S13",
+      "title": "Symposium (Plato)",
+      "by": "Plato",
+      "date": "-380",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/1600",
+      "read": "part",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate. A middle dialogue. The war stories are told by the character Alcibiades."
+    },
+    {
+      "id": "SO-S14",
+      "title": "Theaetetus",
+      "by": "Plato",
+      "date": "-369",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/1726",
+      "read": "part",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate. A late dialogue. The midwife image may be Plato's own invention."
+    },
+    {
+      "id": "SO-S15",
+      "title": "Phaedo",
+      "by": "Plato",
+      "date": "-380",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/1658",
+      "read": "part",
+      "note": "Benjamin Jowett's translation. The date of writing is an estimate. A middle dialogue. Plato says he was absent on that last day."
+    },
+    {
+      "id": "SO-S16",
+      "title": "The Lives and Opinions of Eminent Philosophers, Life of Socrates",
+      "by": "Diogenes Laertius",
+      "date": "0230",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/57342",
+      "read": "part",
+      "note": "Charles Duke Yonge's translation. Written about 600 years later from older books that are mostly lost."
+    },
+    {
+      "id": "SO-S17",
+      "title": "The Clouds",
+      "by": "Aristophanes",
+      "date": "-423",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/2562",
+      "read": "part",
+      "note": "W. J. Hickie's translation. A comedy staged while Socrates was alive. It mocks him, so it shows his public image."
+    },
+    {
+      "id": "SO-S18",
+      "title": "Socrates (Stanford Encyclopedia of Philosophy)",
+      "by": "Debra Nails and S. Sara Monoson",
+      "date": "2022-05-26",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "read": "part"
+    },
+    {
+      "id": "SO-S19",
+      "title": "Plato's Shorter Ethical Works (Stanford Encyclopedia of Philosophy)",
+      "by": "Paul Woodruff",
+      "date": "2022-12-18",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://plato.stanford.edu/entries/plato-ethics-shorter/",
+      "read": "part"
+    },
+    {
+      "id": "SO-S20",
+      "title": "Metaphysics",
+      "by": "Aristotle",
+      "date": "-340",
+      "kind": "writing",
+      "tier": 3,
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.html",
+      "read": "part",
+      "note": "W. D. Ross's translation. Aristotle was born after Socrates died and learned of him in Plato's school. The date is an estimate."
+    },
+    {
+      "id": "SO-S21",
+      "title": "The Nicomachean Ethics",
+      "by": "Aristotle",
+      "date": "-340",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.gutenberg.org/ebooks/8438",
+      "read": "part",
+      "note": "D. P. Chase's translation. The date is an estimate."
+    },
+    {
+      "id": "SO-S22",
+      "title": "The Seventh Letter",
+      "by": "Plato",
+      "date": "-353",
+      "kind": "writing",
+      "tier": 3,
+      "url": "http://classics.mit.edu/Plato/seventh_letter.html",
+      "read": "part",
+      "note": "J. Harward's translation. Scholars disagree on whether Plato wrote it."
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Aeschines of Sphettus, Socratic dialogues",
+      "why": "A companion of Socrates. Only fragments survive and no free translation was opened."
+    },
+    {
+      "title": "Plato, Republic",
+      "why": "Not used. Most scholars read its main doctrines as Plato's own."
+    },
+    {
+      "title": "Plato, Lysis, Ion, Hippias Minor and Euthydemus",
+      "why": "Early dialogues that were not studied in this run."
+    },
+    {
+      "title": "Xenophon, Symposium",
+      "why": "Downloaded and only searched. Nothing was taken from it."
+    },
+    {
+      "title": "Gregory Vlastos, Socrates: Ironist and Moral Philosopher (1991)",
+      "why": "In copyright, with no free legal copy looked for or found."
+    },
+    {
+      "title": "Debra Nails, The People of Plato (2002)",
+      "why": "In copyright. Known here only through the encyclopedia article that cites it."
+    }
+  ],
+  "principles": [
+    {
+      "id": "SO-P01",
+      "title": {
+        "en": "Define the word before you argue about it",
+        "zh": "先說清楚那個詞的意思"
+      },
+      "statement": {
+        "en": "He stops a dispute to ask what its main word means. He wants one account that covers every case, and tests it with cases until it holds or breaks. A list of examples does not satisfy him.",
+        "zh": "爭論到一半，他會停下來問：你說的這個詞是甚麼意思？他要一個適用於所有情況的說法，再用個案逐一試驗，直到站得住或者被推翻。只舉幾個例子，他不會收貨。"
+      },
+      "when": {
+        "en": "People are deciding, blaming or praising with a big word such as fair, brave, good or successful, and nobody has said what it means.",
+        "zh": "大家用「公平」、「勇敢」、「成功」這類大詞來做決定、怪責或讚賞別人，卻沒有人說過那是甚麼意思。"
+      },
+      "limits": {
+        "en": "The tests often end with no definition at all. In Plato he leaves the question open. In Xenophon he does reach working definitions.",
+        "zh": "試到最後，往往一個定義也留不下來。在柏拉圖筆下，他會讓問題懸着；在色諾芬筆下，他有時能得出可用的定義。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E001",
+          "source": "SO-S03",
+          "locator": "After Euthyphro's first answer",
+          "paraphrase": "Euthyphro offers examples of pious acts. Socrates asks for the one feature that makes them all pious, so that he can measure any act against it."
+        },
+        {
+          "ref": "SO-E002",
+          "source": "SO-S04",
+          "locator": "Where the talk turns from training to virtue",
+          "paraphrase": "Before advising two fathers on their sons, he says they must know what virtue is, since nobody can advise on reaching something unknown."
+        },
+        {
+          "ref": "SO-E003",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter VI",
+          "paraphrase": "When someone claimed one citizen was better than another, he took the talk back to what a good citizen does, and compared the two on that."
+        }
+      ],
+      "decision": "SO-D11",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P02",
+      "title": {
+        "en": "Know where your knowledge ends",
+        "zh": "知道自己不知道甚麼"
+      },
+      "statement": {
+        "en": "He treats false confidence as a disgraceful kind of ignorance. He says plainly what he does not know, and checks whether respected people know what they claim to know.",
+        "zh": "他認為不知道卻以為自己知道，是一種可恥的無知。他會直說自己不懂甚麼，也會查問有名望的人，看他們是否真的懂得自己所說的事。"
+      },
+      "when": {
+        "en": "Someone, you included, speaks with confidence beyond what they have learned, or skill in one field is taken as wisdom in all.",
+        "zh": "有人（包括你自己）說得很肯定，其實沒有學過；或者有人精於一行，就被當成樣樣都懂。"
+      },
+      "limits": {
+        "en": "He did not claim to know nothing at all. He says he knows that injustice is wrong, and Xenophon shows him teaching definite views.",
+        "zh": "他沒有說自己甚麼都不知道。他說自己知道行不義是壞事；在色諾芬筆下，他也會教人明確的看法。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E004",
+          "source": "SO-S01",
+          "locator": "The oracle story, after questioning a politician",
+          "paraphrase": "He judged himself slightly better off than a politician with a name for wisdom, because he did not imagine he had knowledge that he lacked.",
+          "quote": {
+            "text": "I neither know nor think that I know",
+            "lang": "en",
+            "translation": "我不知道，也不以為自己知道。"
+          }
+        },
+        {
+          "ref": "SO-E005",
+          "source": "SO-S01",
+          "locator": "The oracle story, on the artisans",
+          "paraphrase": "Craftsmen did know their trades. That skill led them to think they also understood the highest matters, and the mistake spoiled the wisdom they had."
+        },
+        {
+          "ref": "SO-E006",
+          "source": "SO-S08",
+          "locator": "Book III, chapter IX",
+          "paraphrase": "He said that being ignorant of yourself, and supposing you know what you do not, comes very close to madness."
+        }
+      ],
+      "decision": "SO-D08",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P03",
+      "title": {
+        "en": "Care for your character before money",
+        "zh": "品格先於金錢和名聲"
+      },
+      "statement": {
+        "en": "He ranks the state of a person's soul above money, body and reputation. He asks what a choice will make of you before he asks what it will bring you.",
+        "zh": "他把一個人的靈魂看得比金錢、身體和名聲重要。面對一個選擇，他先問它會令你變成怎樣的人，才問它會帶來甚麼好處。"
+      },
+      "when": {
+        "en": "A choice brings more money, status or safety, and the cost falls on the kind of person you become.",
+        "zh": "一個選擇帶來更多金錢、地位或安全，代價卻是你會變成另一種人。"
+      },
+      "limits": {
+        "en": "He did not call money bad. He says good things follow from virtue, and that wealth helps or harms depending on who uses it.",
+        "zh": "他沒有說錢是壞東西。他說好處會隨德性而來，財富是福是禍，要看用的人。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E007",
+          "source": "SO-S01",
+          "locator": "What he would tell the court if released on condition",
+          "paraphrase": "He asks fellow citizens whether they are ashamed to pile up money and honour while giving no thought to wisdom, truth and the soul."
+        },
+        {
+          "ref": "SO-E008",
+          "source": "SO-S01",
+          "locator": "On his daily work of persuasion",
+          "paraphrase": "He tells young and old that virtue does not come from money, and that money and every other good come from virtue.",
+          "quote": {
+            "text": "virtue is not given by money",
+            "lang": "en",
+            "translation": "德性不是用錢換來的。"
+          }
+        },
+        {
+          "ref": "SO-E009",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter II, on what counts as good",
+          "paraphrase": "He warns a young man that beauty, strength, wealth and reputation have ruined many people, so they cannot simply be called good."
+        }
+      ],
+      "decision": "SO-D07",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P04",
+      "title": {
+        "en": "Do no wrong, even to answer a wrong",
+        "zh": "別人虧待你，也不可以作惡"
+      },
+      "statement": {
+        "en": "He holds that wrongdoing always harms the one who does it. If he had to choose, he would suffer a wrong before doing one, and being wronged first gives no permission.",
+        "zh": "他認為作惡一定會傷害作惡的人。如果非選不可，他寧願受害，也不會害人。別人先對不起你，也不等於你可以還手作惡。"
+      },
+      "when": {
+        "en": "You have been treated unfairly and could hit back, cheat or break your word, with a good excuse ready.",
+        "zh": "你受了不公平對待，可以報復、欺騙或者反口，而且理由已經準備好了。"
+      },
+      "limits": {
+        "en": "He would like neither to do nor to suffer wrong. The rule covers wrongdoing. He still argued back, criticised people and served in war.",
+        "zh": "他當然希望兩樣都不必選。這條原則只針對作惡；他照樣會反駁、批評別人，也曾上戰場。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E010",
+          "source": "SO-S02",
+          "locator": "The first principle he agrees with Crito",
+          "paraphrase": "He asks Crito to accept that no injury, received or feared, makes it right to injure someone. He admits that few people will ever agree.",
+          "quote": {
+            "text": "neither injury nor retaliation nor warding off evil by evil is ever right",
+            "lang": "en",
+            "translation": "傷害人、報復、以惡擋惡，從來都不對。"
+          }
+        },
+        {
+          "ref": "SO-E011",
+          "source": "SO-S07",
+          "locator": "To Polus, on doing and suffering injustice",
+          "paraphrase": "Polus thinks suffering injustice is the worse fate. Socrates says doing it is worse, and that he would choose to suffer it.",
+          "quote": {
+            "text": "if I must choose between them, I would rather suffer than do",
+            "lang": "en",
+            "translation": "如果一定要選，我寧願受害，也不害人。"
+          }
+        },
+        {
+          "ref": "SO-E012",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter VIII, reported by Hermogenes",
+          "paraphrase": "Facing death, he says the shame of an unjust killing falls on the killers, and that people will testify he never wronged anyone."
+        }
+      ],
+      "decision": "SO-D06",
+      "contradiction": {
+        "text": {
+          "en": "The two witnesses clash here. In Xenophon he offers to recommend a young man to others as someone who thinks virtue means outdoing friends in kindness and enemies in hostility.",
+          "zh": "兩位見證人在這一點上有衝突。在色諾芬筆下，他願意替一個年輕人說好話，說此人認為男子的德性是對朋友比誰都好，對敵人比誰都狠。"
+        },
+        "sources": [
+          "SO-S08"
+        ]
+      }
+    },
+    {
+      "id": "SO-P05",
+      "title": {
+        "en": "Judge right and wrong before the danger",
+        "zh": "先問對錯，再看危險"
+      },
+      "statement": {
+        "en": "He first asks whether an act is right. Until that is settled he keeps death, loss and what friends will say out of the discussion.",
+        "zh": "他先問這件事對不對。未有答案之前，死亡、損失、朋友怎樣看，他都不會放進討論。"
+      },
+      "when": {
+        "en": "Fear of a loss is pushing the decision and the question of right and wrong has not yet been answered.",
+        "zh": "害怕損失的心情正在推動決定，而對錯的問題還未有答案。"
+      },
+      "limits": {
+        "en": "It sets the order of questions and does not seek danger. He chose a private life partly because public life would have killed him early.",
+        "zh": "這條原則定的是先後次序，沒有叫人自尋危險。他選擇不從政，部分原因正是從政會令他早早送命。"
+      },
+      "from": -424,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E013",
+          "source": "SO-S01",
+          "locator": "Reply to the charge that his life was reckless",
+          "paraphrase": "A person worth anything, he says, should not weigh the chance of living or dying, only whether the act is right or wrong."
+        },
+        {
+          "ref": "SO-E014",
+          "source": "SO-S02",
+          "locator": "After the argument about public opinion",
+          "paraphrase": "He sets aside Crito's points on money, reputation and children. The one question left is whether escaping would be right."
+        },
+        {
+          "ref": "SO-E015",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV",
+          "paraphrase": "Xenophon says a small departure from the law would have won him acquittal, and he chose to keep the law and die."
+        }
+      ],
+      "decision": "SO-D04",
+      "contradiction": {
+        "text": {
+          "en": "Xenophon gives a second motive for facing death calmly: at about 70 he preferred it to the losses of old age. Plato's version rests the choice on duty.",
+          "zh": "色諾芬提到他坦然赴死的另一個原因：他年約七十，寧願死，也不想承受衰老帶來的損失。柏拉圖的版本則全部歸於責任。"
+        },
+        "sources": [
+          "SO-S09",
+          "SO-S08"
+        ]
+      }
+    },
+    {
+      "id": "SO-P06",
+      "title": {
+        "en": "Obey the law or persuade it to change",
+        "zh": "服從法律，或者說服它改變"
+      },
+      "statement": {
+        "en": "He sees a citizen who stays and accepts a city's benefits as having agreed to its laws. The honest choices are to obey, to argue for change or to leave.",
+        "zh": "他認為，一個人留在城邦、享用它的好處，就等於答應了守它的法律。正當的做法只有服從、爭取改變，或者離開。"
+      },
+      "when": {
+        "en": "You accepted the rules and their benefits freely, and one ruling now goes against you.",
+        "zh": "你自願接受了一套規則，也得過好處，如今有一個裁決對你不利。"
+      },
+      "limits": {
+        "en": "Obedience stops where an order would make him do wrong himself. The argument needs real freedom to leave or to object.",
+        "zh": "如果命令要他親手作惡，他就不會服從。這個道理也有前提：你真的可以離開，或者提出反對。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E016",
+          "source": "SO-S02",
+          "locator": "Speech of the laws, on staying in the city",
+          "paraphrase": "He imagines the laws saying that anyone who has seen how the city is run and still stays has agreed to follow its orders."
+        },
+        {
+          "ref": "SO-E017",
+          "source": "SO-S02",
+          "locator": "Speech of the laws, on the choice offered",
+          "paraphrase": "The laws offer two ways, to obey or to convince them they are wrong, and escaping does neither."
+        },
+        {
+          "ref": "SO-E018",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV, to Hippias",
+          "paraphrase": "Asked by Hippias what justice is, he answers that the lawful and the just are the same thing."
+        }
+      ],
+      "decision": "SO-D06",
+      "contradiction": {
+        "text": {
+          "en": "In Plato's court speech he says that if the judges freed him on condition that he stop his questioning, he would obey the god and carry on.",
+          "zh": "在柏拉圖記錄的申辯中，他說即使法官以停止查問別人為條件釋放他，他也會聽從神，繼續下去。"
+        },
+        "sources": [
+          "SO-S01"
+        ]
+      }
+    },
+    {
+      "id": "SO-P07",
+      "title": {
+        "en": "Refuse an unlawful order, even alone",
+        "zh": "違法的命令，一個人也要拒絕"
+      },
+      "statement": {
+        "en": "When those in power tell him to take part in something unlawful, he will not do his share. He refused a democratic crowd and an oligarchy alike.",
+        "zh": "當權者要他參與違法的事，他不肯做自己那一份。無論對方是民主制度下的群眾，還是寡頭政府，他都一樣拒絕。"
+      },
+      "when": {
+        "en": "A boss, a crowd or a government asks you to carry out a step that breaks the rules, and everyone else has agreed.",
+        "zh": "上司、群眾或政府要你執行違反規則的一步，而其他人都已經答應。"
+      },
+      "limits": {
+        "en": "He withheld his own part. The record does not show him warning the victim or organising resistance, and neither refusal is said to have saved anyone.",
+        "zh": "他只是不肯出手。記載中沒有說他通知受害人或者組織反抗，兩次拒絕也沒有說救到任何人。"
+      },
+      "from": -406,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E019",
+          "source": "SO-S01",
+          "locator": "The two stories he offers as proof",
+          "paraphrase": "He voted alone among the presiding members against trying the generals together, while speakers threatened him with arrest."
+        },
+        {
+          "ref": "SO-E020",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV",
+          "paraphrase": "Told by the Thirty to join others in seizing a man for execution, he alone refused, because the order was against the law."
+        },
+        {
+          "ref": "SO-E021",
+          "source": "SO-S11",
+          "locator": "Book I, chapter VII, the generals' trial",
+          "paraphrase": "The other presiding members gave way in alarm. Socrates insisted that he would act only as the law allowed."
+        }
+      ],
+      "decision": "SO-D03",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P08",
+      "title": {
+        "en": "Follow the one who knows, not the majority",
+        "zh": "聽懂的人，不聽多數人"
+      },
+      "statement": {
+        "en": "On a question that needs knowledge, he does not count votes. He looks for the person who has studied it and can show it, and weighs that opinion above all the rest.",
+        "zh": "問題需要知識的時候，他不會數人頭。他會找出學過而且拿得出證明的人，把那人的意見看得比其他人加起來更重。"
+      },
+      "when": {
+        "en": "Many people hold a view on something that has real experts, or you are about to follow a poll, a crowd or gossip.",
+        "zh": "一件事明明有專家，卻人人都有意見；或者你正想跟隨民調、群眾或閒言閒語。"
+      },
+      "limits": {
+        "en": "Someone must show the knowledge first. On good and bad he says he never found a sure teacher, so there he falls back on argument.",
+        "zh": "對方要先證明自己真的懂。至於善惡，他說從未找到可靠的老師，只能靠論證。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E022",
+          "source": "SO-S04",
+          "locator": "When asked for the deciding vote",
+          "paraphrase": "Asked to break a tie between two generals, he asks who has been trained in the subject. That one opinion should outweigh all the others.",
+          "quote": {
+            "text": "a good decision is based on knowledge and not on numbers",
+            "lang": "en",
+            "translation": "好的決定靠知識，不靠人數。"
+          }
+        },
+        {
+          "ref": "SO-E023",
+          "source": "SO-S02",
+          "locator": "The trainer example",
+          "paraphrase": "Someone in training listens to the trainer and ignores public praise and blame. On right and wrong too, he heeds the one who understands."
+        },
+        {
+          "ref": "SO-E024",
+          "source": "SO-S08",
+          "locator": "Book III, chapter IX",
+          "paraphrase": "On a ship the owner himself obeys the captain, because the captain has the knowledge. He says real rulers are those who know how to rule."
+        }
+      ],
+      "decision": "SO-D06",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P09",
+      "title": {
+        "en": "Need little and take no fee",
+        "zh": "所需不多，不收學費"
+      },
+      "statement": {
+        "en": "He charged nothing for his company and kept his needs small. By his account, that left him free to talk only with those he chose.",
+        "zh": "他和人談話從不收費，生活所需也很少。他說，這樣就可以自由選擇跟誰談。"
+      },
+      "when": {
+        "en": "Money would decide whom you must serve or what you must say, or a richer life would leave you easier to pressure.",
+        "zh": "收了錢，就要由錢決定你服務誰、說甚麼；或者生活變得富裕，反而更容易受人擺布。"
+      },
+      "limits": {
+        "en": "In Plato he says being paid for real teaching would be an honour. His refusal concerned his own work. It left him poor.",
+        "zh": "在柏拉圖筆下，他說真正懂得教人的話，收錢是光榮的事。他不收費，只關乎自己的工作，代價是一生貧窮。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E025",
+          "source": "SO-S01",
+          "locator": "On the god's gift to the city",
+          "paraphrase": "He says even his accusers dare not claim he ever asked for pay, and he offers his poverty as the witness."
+        },
+        {
+          "ref": "SO-E026",
+          "source": "SO-S08",
+          "locator": "Book I, chapter II",
+          "paraphrase": "He thought that not taking money protected his freedom, because a paid teacher must talk with whoever pays."
+        },
+        {
+          "ref": "SO-E027",
+          "source": "SO-S08",
+          "locator": "Book I, chapter VI, to Antiphon",
+          "paraphrase": "Antiphon seems to equate happiness with luxury. He disagrees: needing nothing is divine, he says, and needing little comes nearest to it.",
+          "quote": {
+            "text": "To have no wants at all is, to my mind, an attribute of Godhead",
+            "lang": "en",
+            "translation": "在我看來，一無所需是神的特質。"
+          }
+        }
+      ],
+      "decision": "SO-D07",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P10",
+      "title": {
+        "en": "Learn the craft before you take charge",
+        "zh": "想領導，先學會那門本領"
+      },
+      "statement": {
+        "en": "He asks people who want to lead what they have studied and with whom. Nobody becomes a doctor by hoping to, and he holds public office to the same standard.",
+        "zh": "有人想領導別人，他會問：你學過甚麼？跟誰學？沒有人單憑志願就當上醫生，他認為擔任公職也應該一樣。"
+      },
+      "when": {
+        "en": "Someone wants a post, a promotion or a big project and speaks about ambition, while the training is missing or untested.",
+        "zh": "有人想要一個職位、升遷或者大項目，滿口抱負，卻沒有受過訓練，或者未經考驗。"
+      },
+      "limits": {
+        "en": "Taking lessons is only a start. He sent one student back because the teacher had left out the harder part of the job.",
+        "zh": "上過課只是開始。有一個學生學完回來，他發現老師漏教了最難的部分，就叫他回去再問。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E028",
+          "source": "SO-S08",
+          "locator": "Book III, chapter I",
+          "paraphrase": "He says a candidate for general who works to be elected and neglects to learn the job deserves a fine, because the whole city is at stake."
+        },
+        {
+          "ref": "SO-E029",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter II, to Euthydemus",
+          "paraphrase": "He imagines someone asking to be made state doctor, boasting that he never studied medicine and will learn by practising on the citizens."
+        },
+        {
+          "ref": "SO-E030",
+          "source": "SO-S04",
+          "locator": "On choosing a trainer for the sons",
+          "paraphrase": "To pick an adviser for the young men, he looks for the one who has known and practised the art under good teachers."
+        }
+      ],
+      "decision": "SO-D12",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P11",
+      "title": {
+        "en": "Treat wrongdoing as a mistake to teach",
+        "zh": "把過錯當成無知，先教後罰"
+      },
+      "statement": {
+        "en": "He thinks people choose what looks best to them, so a bad choice comes from not knowing better. He says a person who does harm without meaning to should be taken aside and corrected.",
+        "zh": "他認為每個人都會選自己覺得最好的，所以選錯是因為不明白。他說無心犯錯的人，應該私下勸告和糾正。"
+      },
+      "when": {
+        "en": "Someone acted badly and you must choose between punishing them and finding out what they misunderstood.",
+        "zh": "有人做錯事，你要決定是懲罰他，還是先弄清楚他誤會了甚麼。"
+      },
+      "limits": {
+        "en": "It fits badly with people who know better and still give in. Aristotle said so. Socrates also accepted that courts exist to punish.",
+        "zh": "有些人明知不對也忍不住去做，這條道理就解釋不了，亞里士多德也這樣批評過。蘇格拉底同樣承認，法庭的作用是懲罰。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E031",
+          "source": "SO-S06",
+          "locator": "Near the end, on pleasure and ignorance",
+          "paraphrase": "He argues that nobody goes willingly after what they believe is bad. Given two evils, nobody takes the greater when the lesser is on offer.",
+          "quote": {
+            "text": "no man voluntarily pursues evil",
+            "lang": "en",
+            "translation": "沒有人會自願作惡。"
+          }
+        },
+        {
+          "ref": "SO-E032",
+          "source": "SO-S01",
+          "locator": "Questioning Meletus on intent",
+          "paraphrase": "If he harmed the young without meaning to, he says, Meletus should have taken him aside and corrected him before going to court."
+        },
+        {
+          "ref": "SO-E033",
+          "source": "SO-S08",
+          "locator": "Book III, chapter IX",
+          "paraphrase": "He held that justice and every other virtue is wisdom, so those who know what is good do it and those who do not will fail."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    },
+    {
+      "id": "SO-P12",
+      "title": {
+        "en": "Change people one at a time",
+        "zh": "逐個人去改變"
+      },
+      "statement": {
+        "en": "He stayed out of political office and spent his effort on single conversations. He thought preparing many others to serve would do more than serving alone.",
+        "zh": "他不從政，把精力放在一對一的談話。他認為，令很多人都有能力服務城邦，比自己一個人去做更有用。"
+      },
+      "when": {
+        "en": "You must choose between a visible post and slower work with individuals, and the post would force you to bend or be destroyed.",
+        "zh": "你要在顯眼的職位和逐個人做的慢工夫之間選擇，而那個職位會逼你妥協，或者毀掉你。"
+      },
+      "limits": {
+        "en": "He still did what a citizen was called to do, on campaign and on the council. He is answering why he sought no more than that.",
+        "zh": "公民該盡的責任，他一樣有做，包括從軍和出任議事會成員。他要解釋的，只是為甚麼沒有再進一步。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E034",
+          "source": "SO-S01",
+          "locator": "Why he gives advice in private",
+          "paraphrase": "Anyone who fights for what is right against a crowd, he says, has to do so in private life if he hopes to survive even a short while."
+        },
+        {
+          "ref": "SO-E035",
+          "source": "SO-S01",
+          "locator": "Counter-penalty speech",
+          "paraphrase": "He went to people one by one, where he could do the most good, and urged each to look to virtue and wisdom first."
+        },
+        {
+          "ref": "SO-E036",
+          "source": "SO-S08",
+          "locator": "Book I, chapter VI, to Antiphon",
+          "paraphrase": "Asked why he trains politicians and is not one, he asks which serves the state better, one man in politics or many made fit for it."
+        }
+      ],
+      "decision": "SO-D09",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P13",
+      "title": {
+        "en": "Welcome being proved wrong",
+        "zh": "歡迎別人證明你錯"
+      },
+      "statement": {
+        "en": "He asks people to refute him and says losing an argument helps him more than winning, because it removes a false belief. He wants the claim tested, whoever made it.",
+        "zh": "他會請人反駁自己，還說辯輸比辯贏更有得着，因為可以除去一個錯誤的信念。誰提出說法不要緊，最重要是拿來試驗。"
+      },
+      "when": {
+        "en": "A discussion is turning into a contest, or you notice that you are defending a view because it is yours.",
+        "zh": "討論快要變成比賽，或者你發現自己維護一個看法，只因為那是自己的看法。"
+      },
+      "limits": {
+        "en": "Willing to be refuted does not mean easy to move. He drops a view only for a better argument, never for pressure or repetition.",
+        "zh": "願意被人反駁，不代表容易動搖。要他放棄一個看法，就要拿出更好的論證，施壓或者重複說都沒有用。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E037",
+          "source": "SO-S07",
+          "locator": "To Gorgias, on what sort of man he is",
+          "paraphrase": "He says he is as glad to be refuted as to refute, and that being refuted is the bigger gain, like being cured yourself.",
+          "quote": {
+            "text": "quite as ready to be refuted as to refute",
+            "lang": "en",
+            "translation": "被人反駁和反駁別人，我一樣樂意。"
+          }
+        },
+        {
+          "ref": "SO-E038",
+          "source": "SO-S05",
+          "locator": "To Critias, on why he keeps asking",
+          "paraphrase": "He says he pursues the argument chiefly for himself, for fear of thinking he knows something that he does not."
+        },
+        {
+          "ref": "SO-E039",
+          "source": "SO-S02",
+          "locator": "Before the argument about escaping",
+          "paraphrase": "He asks Crito to refute him if he can and promises to be convinced, but will not act against his own better judgment."
+        }
+      ],
+      "decision": "SO-D06",
+      "contradiction": {
+        "text": {
+          "en": "Others complained that he tested everyone and hid his own view. In Xenophon, Hippias says he mocks and questions others and never gives an account of his own.",
+          "zh": "有人埋怨他只管考問別人，自己的看法卻不肯說。色諾芬記載，希庇亞說他一味取笑和盤問別人，從不交代自己的主張。"
+        },
+        "sources": [
+          "SO-S08"
+        ]
+      }
+    },
+    {
+      "id": "SO-P14",
+      "title": {
+        "en": "Win on the case, never by begging",
+        "zh": "靠道理說服，不靠求情"
+      },
+      "statement": {
+        "en": "He will not use tears, flattery or favours to get a decision, even with his life at stake. The judge's duty is to decide by the law, so he offers reasons only.",
+        "zh": "就算性命攸關，他也不會用眼淚、奉承或人情去換取裁決。法官的責任是依法判斷，所以他只講道理。"
+      },
+      "when": {
+        "en": "Someone with a duty to decide fairly could be moved by charm, pity or pressure, and those would help you.",
+        "zh": "對方有責任公正裁決，而你可以靠討好、博同情或施壓得到好處。"
+      },
+      "limits": {
+        "en": "He expected it to cost him votes. The rule is about how he argues for himself before a judge, and he did not claim that plain speech wins.",
+        "zh": "他預料會因此失去票數。這條原則是說他怎樣在裁決者面前為自己辯護；他沒有說過直話直說就會贏。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E040",
+          "source": "SO-S01",
+          "locator": "On not bringing his children to court",
+          "paraphrase": "He says a judge is there to give judgment and must not make a present of it, so a defendant should inform and convince him."
+        },
+        {
+          "ref": "SO-E041",
+          "source": "SO-S01",
+          "locator": "After the death sentence",
+          "paraphrase": "He says he lost for want of the will to weep and plead, and that he would sooner die after his own kind of speech than live by theirs."
+        },
+        {
+          "ref": "SO-E042",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV",
+          "paraphrase": "Xenophon says defendants often won acquittal by flattering and entreating the judges against the law, and that Socrates would do none of it."
+        }
+      ],
+      "decision": "SO-D04",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P15",
+      "title": {
+        "en": "Learn what can be learned, then ask heaven",
+        "zh": "學得到的靠自己，學不到的才問神"
+      },
+      "statement": {
+        "en": "He thinks it foolish to ask the gods about anything study or measurement can settle. Divination is for what stays hidden. His own inner sign came unasked, and he obeyed it.",
+        "zh": "學得來、量得到的事還要去問神，他認為很愚蠢。只有人力無法得知的事，才應該求神諭。他內心的警號則是不請自來，而他會聽從。"
+      },
+      "when": {
+        "en": "You are looking for a sign, a hunch or an authority on a question that work could answer.",
+        "zh": "一個下工夫就有答案的問題，你卻想靠預兆、直覺或權威來解決。"
+      },
+      "limits": {
+        "en": "In Plato the sign only holds him back and never tells him what to do. In Xenophon it also gives positive advice. Nobody else could check it.",
+        "zh": "在柏拉圖筆下，這個警號只會攔阻他，從不叫他做甚麼；在色諾芬筆下，它也會給正面指示。其他人無從核實。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E043",
+          "source": "SO-S08",
+          "locator": "Book I, chapter I",
+          "paraphrase": "He says it is wrong to consult the gods on whether to hire a trained driver or a novice, or on anything that can be counted or measured."
+        },
+        {
+          "ref": "SO-E044",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter VII",
+          "paraphrase": "To those who needed help that human wisdom could not give, he recommended divination."
+        },
+        {
+          "ref": "SO-E045",
+          "source": "SO-S01",
+          "locator": "On the sign that kept him from politics",
+          "paraphrase": "He describes a voice known since childhood that stops him from acting and never urges him on.",
+          "quote": {
+            "text": "it always forbids but never commands me to do anything",
+            "lang": "en",
+            "translation": "它總是阻止我，從不命令我做甚麼。"
+          }
+        }
+      ],
+      "decision": "SO-D09",
+      "contradiction": null
+    },
+    {
+      "id": "SO-P16",
+      "title": {
+        "en": "Study what helps you live well",
+        "zh": "學問要對做人有用"
+      },
+      "statement": {
+        "en": "He puts his time into questions about how people should live. He advises learning geometry and astronomy only as far as they are useful, and leaves theories of the heavens alone.",
+        "zh": "他把時間用在「人應該怎樣生活」這類問題上。他勸人學幾何和天文，夠用就好；天體怎樣運行的理論，他不去理會。"
+      },
+      "when": {
+        "en": "A subject is clever and endless, and nobody can say what decision it would improve.",
+        "zh": "一門學問很精妙，永遠研究不完，卻沒有人說得出它能改善哪個決定。"
+      },
+      "limits": {
+        "en": "In Plato he says he means no disrespect to students of nature. The firm limits on geometry and astronomy come from Xenophon only.",
+        "zh": "在柏拉圖筆下，他說無意貶低研究自然的人。學幾何和天文要適可而止，這個說法只見於色諾芬。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E046",
+          "source": "SO-S01",
+          "locator": "Reply to the old accusers",
+          "paraphrase": "He says he has nothing to do with theories about the physical world and calls on those present to say if they ever heard him discuss them."
+        },
+        {
+          "ref": "SO-E047",
+          "source": "SO-S08",
+          "locator": "Book I, chapter I",
+          "paraphrase": "He asked whether those studying the heavens already knew enough about human affairs, and kept his own talk to questions such as what is just or brave."
+        },
+        {
+          "ref": "SO-E048",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter VII",
+          "paraphrase": "He wanted geometry taught as far as measuring land. Beyond that he thought it could use up a life and crowd out more useful study."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    },
+    {
+      "id": "SO-P17",
+      "title": {
+        "en": "Be what you want to be taken for",
+        "zh": "想別人怎樣看你，就先做到"
+      },
+      "statement": {
+        "en": "He says the best way to a good name is to become good at the thing. Pretence is costly to keep up, and it ends in harm once people rely on it.",
+        "zh": "他說，想有好名聲，最好的方法是真的做得好。假裝要不斷付出代價，到有人真的倚靠你，就會出事。"
+      },
+      "when": {
+        "en": "You could look skilled, rich or brave sooner than you could become so, and people will act on the impression.",
+        "zh": "裝作能幹、富有或勇敢，比真正做到快得多，而別人會根據這個印象行事。"
+      },
+      "limits": {
+        "en": "Being good did not protect his own name. He was condemned under a reputation he said was false.",
+        "zh": "真材實料也保不住他的名聲。他被定罪時背負的惡名，他說並不真實。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E049",
+          "source": "SO-S08",
+          "locator": "Book I, chapter VII",
+          "paraphrase": "A false flute player must buy the costume and hire applause, and can never dare to perform. A false pilot ruins those who trust him."
+        },
+        {
+          "ref": "SO-E050",
+          "source": "SO-S01",
+          "locator": "His last request, about his sons",
+          "paraphrase": "He asks his friends to correct his sons if they put riches before virtue or think they are something when they are nothing."
+        }
+      ],
+      "decision": null,
+      "contradiction": null
+    },
+    {
+      "id": "SO-P18",
+      "title": {
+        "en": "Make the other person your witness",
+        "zh": "讓對方自己作證"
+      },
+      "statement": {
+        "en": "He builds an argument from points the other person has just agreed to, one short question at a time. Their own assent counts as proof. A cheering audience does not.",
+        "zh": "他由對方剛剛同意的一點開始，每次只問一條短問題，一步一步推下去。對方自己點頭才算數，旁人喝采不算。"
+      },
+      "when": {
+        "en": "You need someone to accept a hard conclusion, and quoting authorities or long speeches will only harden them.",
+        "zh": "你想對方接受一個難以接受的結論，而引用權威或者長篇大論，只會令他更抗拒。"
+      },
+      "limits": {
+        "en": "It needs a partner who answers honestly. It angered many people, and Xenophon says many of them kept away afterwards.",
+        "zh": "對方要肯老實回答才行得通。這種問法惹怒了不少人，色諾芬說很多人從此避開他。"
+      },
+      "from": -399,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "SO-E051",
+          "source": "SO-S07",
+          "locator": "To Polus, who appeals to the company",
+          "paraphrase": "Told that everyone present disagrees with him, he says he wants one witness only, the person he is arguing with."
+        },
+        {
+          "ref": "SO-E052",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter VI",
+          "paraphrase": "He moved from one agreed point to the next and called this the safe way to reason, and Xenophon says no one won assent more often."
+        },
+        {
+          "ref": "SO-E053",
+          "source": "SO-S06",
+          "locator": "When he threatens to leave the debate",
+          "paraphrase": "He tells Protagoras he cannot follow long speeches and asks for short answers so that the two can talk."
+        }
+      ],
+      "decision": "SO-D11",
+      "contradiction": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "SO-D01",
+      "year": -424,
+      "title": {
+        "en": "Kept calm in the retreat from Delium",
+        "zh": "從德利昂沉着後撤"
+      },
+      "situation": {
+        "en": "Athens lost the battle of Delium and its army broke up in flight. He was serving on foot. He had fought at Potidaea earlier and would fight at Amphipolis two years later.",
+        "zh": "雅典在德利昂戰敗，軍隊四散奔逃。他是步兵，之前曾在波提狄亞作戰，兩年後又到安菲波利斯參戰。"
+      },
+      "choice": {
+        "en": "In Plato's Symposium, Alcibiades says he withdrew calmly beside the general Laches, looking ready to resist any attack. In court he said he had stayed wherever his commanders placed him.",
+        "zh": "在柏拉圖的《會飲篇》中，阿爾西比亞德斯說，他和將軍拉凱斯一起沉着後撤，看來誰來攻擊都會還擊。他後來在法庭說，指揮官派他守哪裏，他就留在哪裏。"
+      },
+      "outcome": {
+        "en": "Both men got away. In Plato, Laches says the defeat would not have happened if others had behaved as he did.",
+        "zh": "兩人都平安脫身。在柏拉圖筆下，拉凱斯說，如果其他人都像他一樣，根本不會戰敗。"
+      },
+      "principles": [
+        "SO-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E054",
+          "source": "SO-S01",
+          "locator": "On keeping his post",
+          "paraphrase": "He says he faced death at Potidaea, Amphipolis and Delium by staying where his generals placed him."
+        },
+        {
+          "ref": "SO-E055",
+          "source": "SO-S04",
+          "locator": "Laches speaking to Lysimachus",
+          "paraphrase": "Laches says Socrates was with him in the retreat and that the country's honour would have been safe had others been like him."
+        },
+        {
+          "ref": "SO-E056",
+          "source": "SO-S13",
+          "locator": "Speech of Alcibiades",
+          "paraphrase": "Alcibiades, on horseback, saw the two men retreating and says Socrates looked calmly around, so that no one cared to attack."
+        },
+        {
+          "ref": "SO-E057",
+          "source": "SO-S18",
+          "locator": "Section 3, chronology",
+          "paraphrase": "The battle of Delium is dated to 424, under the command of Laches. His conduct in the retreat is called heroic."
+        }
+      ]
+    },
+    {
+      "id": "SO-D02",
+      "year": -406,
+      "title": {
+        "en": "Opposed the illegal trial of the generals",
+        "zh": "反對違法審判將軍"
+      },
+      "situation": {
+        "en": "After the sea battle of Arginusae, generals were accused of failing to recover the men lost. A furious assembly wanted one vote on all of them. He was on the presiding committee that day.",
+        "zh": "阿吉紐西海戰之後，將軍被控沒有救回落海的人。憤怒的公民大會要用一次投票判決所有人。當日他正是主持會議的委員之一。"
+      },
+      "choice": {
+        "en": "He refused to go along, because the law did not allow it. Speakers called for objectors to be charged, and the other presiding members gave way.",
+        "zh": "他認為這樣違法，不肯配合。有演說者揚言要控告反對的人，其他主持會議的委員都讓步了。"
+      },
+      "outcome": {
+        "en": "The generals were condemned. Athens later regretted it. Accounts differ on his part: Xenophon's Memorabilia makes him president, while his history and Plato make him one member.",
+        "zh": "將軍們被判死刑，雅典人其後後悔。他當時的身份說法不一：色諾芬的《回憶蘇格拉底》說他是主席，色諾芬的史書和柏拉圖則說他只是其中一名委員。"
+      },
+      "principles": [
+        "SO-P07",
+        "SO-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E058",
+          "source": "SO-S01",
+          "locator": "The two stories he offers as proof",
+          "paraphrase": "It was the only state office he held. The crowd shouted and speakers threatened arrest, and he decided to run the risk with the law on his side."
+        },
+        {
+          "ref": "SO-E059",
+          "source": "SO-S08",
+          "locator": "Book I, chapter I",
+          "paraphrase": "As president of the assembly he would not put the question, holding to his oath over the anger of the people and threats from powerful men."
+        },
+        {
+          "ref": "SO-E060",
+          "source": "SO-S11",
+          "locator": "Book I, chapter VII, end",
+          "paraphrase": "Athenians soon repented and passed a decree to prosecute those who had misled them."
+        },
+        {
+          "ref": "SO-E061",
+          "source": "SO-S18",
+          "locator": "Section 3, chronology",
+          "paraphrase": "The trial took place in October 406, and judging the generals as a group broke the law."
+        }
+      ]
+    },
+    {
+      "id": "SO-D03",
+      "year": -404,
+      "title": {
+        "en": "Refused to help arrest Leon of Salamis",
+        "zh": "拒絕參與拘捕薩拉米斯的萊昂"
+      },
+      "situation": {
+        "en": "The Thirty, who had seized control of Athens, ordered him and four others to bring Leon from Salamis to be killed. He thought they wanted as many people as possible to share their guilt.",
+        "zh": "控制雅典的三十僭主命他和另外四人去薩拉米斯捉萊昂回來處死。他認為他們是想拉越多人下水越好。"
+      },
+      "choice": {
+        "en": "The other four went to fetch Leon. He went home.",
+        "zh": "其餘四人去了捉人。他回家去了。"
+      },
+      "outcome": {
+        "en": "Leon was brought back. Socrates said he might have died for this had the Thirty not fallen soon after.",
+        "zh": "萊昂被帶了回來。蘇格拉底說，要不是三十僭主很快倒台，他可能已經因此喪命。"
+      },
+      "principles": [
+        "SO-P07",
+        "SO-P04",
+        "SO-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E062",
+          "source": "SO-S01",
+          "locator": "The two stories he offers as proof",
+          "paraphrase": "He says his one concern was to avoid an unjust act, and that when the others left for Salamis he quietly went home."
+        },
+        {
+          "ref": "SO-E063",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV",
+          "paraphrase": "Xenophon, without naming Leon, says he alone refused an order to arrest a man for execution because it broke the law."
+        },
+        {
+          "ref": "SO-E064",
+          "source": "SO-S22",
+          "locator": "Opening account of the Thirty",
+          "paraphrase": "The letter says they tried to make him share the guilt of their acts, and that he risked everything to stay out of it."
+        }
+      ]
+    },
+    {
+      "id": "SO-D04",
+      "year": -399,
+      "title": {
+        "en": "Defended himself without pleading",
+        "zh": "自辯時不肯求情"
+      },
+      "situation": {
+        "en": "At about 70 he was tried for impiety and for corrupting the young, with death as the penalty sought. Defendants often brought weeping children and flattered the judges.",
+        "zh": "他約七十歲時，被控不敬神和敗壞青年，控方要求判死刑。當時的被告常常帶子女上庭哭訴，又奉承法官。"
+      },
+      "choice": {
+        "en": "He questioned his accuser, told the court why he would not stop his work, and left his family out of it. In Xenophon his inner sign had twice stopped him from preparing a speech.",
+        "zh": "他當庭質問控告者，向法庭說明為甚麼不會停止自己的工作，也沒有帶家人來。據色諾芬所記，他兩次想準備辯詞，都被內心的警號阻止。"
+      },
+      "outcome": {
+        "en": "He was found guilty. He said that thirty votes the other way would have freed him, and that he had no regrets about how he spoke.",
+        "zh": "他被裁定有罪。他說，只要有三十票改投另一邊，他就會獲釋，但他不後悔自己這樣說話。"
+      },
+      "principles": [
+        "SO-P14",
+        "SO-P05",
+        "SO-P04"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E065",
+          "source": "SO-S01",
+          "locator": "On not bringing his children to court",
+          "paraphrase": "He knows some judges may vote in anger because he will not bring his sons or beg, and he still refuses."
+        },
+        {
+          "ref": "SO-E066",
+          "source": "SO-S01",
+          "locator": "After the guilty verdict",
+          "paraphrase": "He expected a larger majority and says a change of thirty votes would have acquitted him."
+        },
+        {
+          "ref": "SO-E067",
+          "source": "SO-S09",
+          "locator": "Opening, reported by Hermogenes",
+          "paraphrase": "Urged to work on his defence, he answered that a life spent doing no wrong was the best preparation. He had tried twice and his divine sign opposed it."
+        }
+      ]
+    },
+    {
+      "id": "SO-D05",
+      "year": -399,
+      "title": {
+        "en": "Would not name a penalty he thought unjust",
+        "zh": "不肯提出自認不公道的刑罰"
+      },
+      "situation": {
+        "en": "Found guilty, he had to suggest a penalty in place of death. He thought the court might accept exile, and in Crito the laws say the city would have let him go.",
+        "zh": "定罪之後，他要提出一個代替死刑的刑罰。他認為法庭或會接受流放，《克里托篇》中的「法律」也說城邦當時會放他走。"
+      },
+      "choice": {
+        "en": "In Plato he says he deserves free meals at public expense, turns down prison and exile, then offers one mina, raised to thirty by his friends. In Xenophon he names nothing and stops his friends from doing so.",
+        "zh": "在柏拉圖筆下，他說自己應得公家供養，又拒絕監禁和流放，然後提出罰款一米那，朋友替他加到三十。在色諾芬筆下，他甚麼都不提，也不讓朋友提。"
+      },
+      "outcome": {
+        "en": "He was condemned to death. Diogenes Laertius, some 600 years later, gives other sums and says eighty more judges turned against him.",
+        "zh": "他被判死刑。約六百年後，第歐根尼·拉爾修寫下另一些數目，又說多了八十名法官投票反對他。"
+      },
+      "principles": [
+        "SO-P14",
+        "SO-P04",
+        "SO-P02"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E068",
+          "source": "SO-S01",
+          "locator": "Counter-penalty speech",
+          "paraphrase": "He will not propose something he knows is bad in order to avoid death, which may be good or bad for all he knows."
+        },
+        {
+          "ref": "SO-E069",
+          "source": "SO-S01",
+          "locator": "End of the counter-penalty speech",
+          "paraphrase": "He can afford one mina, and Plato, Crito and two others tell him to say thirty and stand surety."
+        },
+        {
+          "ref": "SO-E070",
+          "source": "SO-S09",
+          "locator": "After the verdict",
+          "paraphrase": "He refused to name a penalty or let friends do so, since naming one was like admitting guilt."
+        },
+        {
+          "ref": "SO-E071",
+          "source": "SO-S16",
+          "locator": "Chapter XXI",
+          "paraphrase": "Diogenes reports sums of 25 or 100 drachmas and says the death vote gained eighty votes over the guilty vote."
+        }
+      ]
+    },
+    {
+      "id": "SO-D06",
+      "year": -399,
+      "title": {
+        "en": "Refused to escape from prison",
+        "zh": "拒絕越獄"
+      },
+      "situation": {
+        "en": "Days before his execution, his friend Crito had money, helpers and a refuge in Thessaly ready. He pressed him with his children, his friends' good name and the injustice of the verdict.",
+        "zh": "行刑前幾天，好友克里托已備好金錢、人手，還有色薩利的落腳處。他用子女、朋友的名聲和判決不公來勸他走。"
+      },
+      "choice": {
+        "en": "He asked only whether escaping would be right. He judged that it would break his agreement with the city's laws and answer a wrong with a wrong, and he stayed.",
+        "zh": "他只問逃走對不對。他認為逃走會違背自己與城邦法律的約定，也是以惡報惡，於是留了下來。"
+      },
+      "outcome": {
+        "en": "He was put to death. Xenophon also reports the offer and the refusal, and has him turn it aside with a joke about finding a place where nobody dies.",
+        "zh": "他被處死。色諾芬也記下朋友提出和他拒絕的經過，並說他開玩笑問，哪裏有不會死人的地方。"
+      },
+      "principles": [
+        "SO-P06",
+        "SO-P04",
+        "SO-P05",
+        "SO-P08",
+        "SO-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E072",
+          "source": "SO-S02",
+          "locator": "Crito's plea",
+          "paraphrase": "Crito offers his own fortune, says friends from abroad brought more, and names Thessaly as a safe home."
+        },
+        {
+          "ref": "SO-E073",
+          "source": "SO-S02",
+          "locator": "Speech of the laws, close",
+          "paraphrase": "The laws tell him he now dies as a man wronged by other men, and that running away would mean repaying injury with injury."
+        },
+        {
+          "ref": "SO-E074",
+          "source": "SO-S09",
+          "locator": "After the verdict",
+          "paraphrase": "When companions wished to steal him out of prison he would not go, and joked about a place beyond death's reach."
+        }
+      ]
+    },
+    {
+      "id": "SO-D07",
+      "year": -399,
+      "title": {
+        "en": "Charged nothing for his conversation",
+        "zh": "與人談話，從不收費"
+      },
+      "situation": {
+        "en": "Well-known teachers of his day charged fees. He was poor and spent his days in conversation. The habit covers many years. The year here is when he spoke of it at his trial.",
+        "zh": "當時有名的教師都收學費。他很窮，整天與人談話。這是他多年的習慣，這裏的年份是他在法庭上提起此事的一年。"
+      },
+      "choice": {
+        "en": "He took no payment. In Plato he says rich and poor alike may question him. In Xenophon he says that taking no fee leaves him free to choose whom he talks with.",
+        "zh": "他不收錢。在柏拉圖筆下，他說不論貧富都可以向他發問。在色諾芬筆下，他說不收錢就可以自由選擇跟誰談。"
+      },
+      "outcome": {
+        "en": "He stayed poor and used his poverty as evidence in court. Even so, a comedy by Aristophanes, first staged in 423 BC, had shown men like him teaching tricks for money.",
+        "zh": "他一直貧窮，並在法庭上以此為證。不過阿里斯多芬在公元前423年首演的喜劇，早已把他這類人寫成收錢教人詭辯。"
+      },
+      "principles": [
+        "SO-P09",
+        "SO-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E075",
+          "source": "SO-S01",
+          "locator": "Reply on teaching for money",
+          "paraphrase": "He denies teaching for money and names Gorgias, Prodicus and Hippias as men who do it."
+        },
+        {
+          "ref": "SO-E076",
+          "source": "SO-S01",
+          "locator": "After the two stories, on his listeners",
+          "paraphrase": "He says he does not talk only with those who pay, and that rich and poor alike may question him."
+        },
+        {
+          "ref": "SO-E077",
+          "source": "SO-S08",
+          "locator": "Book I, chapter VI, to Antiphon",
+          "paraphrase": "A person paid must finish the work, while he, unpaid, is free to talk only with those he chooses."
+        },
+        {
+          "ref": "SO-E078",
+          "source": "SO-S17",
+          "locator": "Opening scene, Strepsiades to his son",
+          "paraphrase": "A character says the men of the thinking-shop, Socrates among them, will teach anyone who pays to win an argument, right or wrong."
+        }
+      ]
+    },
+    {
+      "id": "SO-D08",
+      "year": -399,
+      "title": {
+        "en": "Tested the oracle that praised him",
+        "zh": "查證稱讚他的神諭"
+      },
+      "situation": {
+        "en": "His friend Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates, and it said no. The story has no date, so the year is when he told it in court.",
+        "zh": "好友凱勒豐到德爾斐問神諭，有沒有人比蘇格拉底更有智慧，答案是沒有。這件事沒有記下日期，年份用的是他在法庭上講述的一年。"
+      },
+      "choice": {
+        "en": "He did not believe he was wise, so he looked for a wiser man to disprove the oracle. He questioned politicians, then poets, then craftsmen.",
+        "zh": "他不覺得自己有智慧，於是想找一個更有智慧的人來推翻神諭。他先查問政治人物，然後是詩人，最後是工匠。"
+      },
+      "outcome": {
+        "en": "He decided the oracle meant that human wisdom is worth little. He made many enemies. In Xenophon's version it praised his freedom, justice and self-control instead.",
+        "zh": "他得出的結論是，神諭的意思是人的智慧算不了甚麼。他因此樹敵無數。色諾芬的版本不同，神諭稱讚的是他的自主、正直和節制。"
+      },
+      "principles": [
+        "SO-P02",
+        "SO-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E079",
+          "source": "SO-S01",
+          "locator": "The oracle story, opening",
+          "paraphrase": "Puzzled by the answer, he planned to find someone wiser and return to the god with that person as his disproof."
+        },
+        {
+          "ref": "SO-E080",
+          "source": "SO-S01",
+          "locator": "The oracle story, close",
+          "paraphrase": "He says the inquiry earned him dangerous enemies and concludes that human wisdom has little worth."
+        },
+        {
+          "ref": "SO-E081",
+          "source": "SO-S09",
+          "locator": "Defence speech, on the oracle",
+          "paraphrase": "Here the oracle says nobody is more liberal, upright or temperate than Socrates, and he asks the judges to check the claim point by point."
+        }
+      ]
+    },
+    {
+      "id": "SO-D09",
+      "year": -399,
+      "title": {
+        "en": "Kept out of a political career",
+        "zh": "不走從政的路"
+      },
+      "situation": {
+        "en": "He gave advice to people in private and did not come forward to advise the state. He expected the court to wonder why. He explained it at his trial, which gives the year here.",
+        "zh": "他只在私下勸人，沒有站出來為城邦出謀獻策。他料到法庭會覺得奇怪。他在受審時作出解釋，年份以此為準。"
+      },
+      "choice": {
+        "en": "He said his inner sign opposed it and that he agreed: a man who fought the crowd over injustice would not live long. He went to people one by one.",
+        "zh": "他說內心的警號反對他從政，而他也同意：為了正義和群眾對抗的人，活不了多久。他選擇逐個人去談。"
+      },
+      "outcome": {
+        "en": "Apart from his turn on the council he held no office. He reached about 70 before he was tried.",
+        "zh": "除了輪值出任議事會成員，他沒有擔任過其他公職。他活到約七十歲才受審。"
+      },
+      "principles": [
+        "SO-P12",
+        "SO-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E082",
+          "source": "SO-S01",
+          "locator": "Why he gives advice in private",
+          "paraphrase": "He says that had he gone into politics he would have died long before, with no good done to the city or to himself."
+        },
+        {
+          "ref": "SO-E083",
+          "source": "SO-S01",
+          "locator": "The two stories he offers as proof",
+          "paraphrase": "His term on the council was the one state office he ever held."
+        },
+        {
+          "ref": "SO-E084",
+          "source": "SO-S08",
+          "locator": "Book I, chapter VI, to Antiphon",
+          "paraphrase": "He answers that fitting as many people as possible for politics may be the more statesmanlike course."
+        }
+      ]
+    },
+    {
+      "id": "SO-D10",
+      "year": -404,
+      "title": {
+        "en": "Questioned the ban on talking with the young",
+        "zh": "追問禁止他與年輕人談話的命令"
+      },
+      "situation": {
+        "en": "The Thirty were killing citizens. He remarked that a herdsman whose herd shrinks is a bad herdsman. Critias and Charicles summoned him and forbade him to talk with the young. The year is approximate.",
+        "zh": "三十僭主不斷處死市民。他說，牧人令牛群越來越少，就是差勁的牧人。克里底亞和卡里克勒召他來，禁止他和年輕人談話。年份只是約數。"
+      },
+      "choice": {
+        "en": "He asked them to define the order: what kind of speech, what age, whether he could still ask a price. In a later passage Xenophon says he refused to obey it.",
+        "zh": "他請他們說清楚命令的內容：禁的是哪種言談、幾歲才算年輕、買東西時可不可以問價。色諾芬在另一處說，他拒絕服從。"
+      },
+      "outcome": {
+        "en": "They lost patience and hinted that he might be the next loss to the herd. The story records no punishment.",
+        "zh": "他們失去耐性，暗示牛群下一隻少掉的可能就是他。故事沒有提到他受過甚麼懲罰。"
+      },
+      "principles": [
+        "SO-P01",
+        "SO-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E085",
+          "source": "SO-S08",
+          "locator": "Book I, chapter II, on Critias",
+          "paraphrase": "He says he is ready to obey the law, and so asks what exactly it forbids, down to the age that counts as young."
+        },
+        {
+          "ref": "SO-E086",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV",
+          "paraphrase": "Among orders of the Thirty that he refused as unlawful, Xenophon lists the ban on talking with the young."
+        },
+        {
+          "ref": "SO-E087",
+          "source": "SO-S18",
+          "locator": "Section 3, chronology",
+          "paraphrase": "Modern scholars report that the two leaders tried to frighten him with this ban and did not succeed."
+        }
+      ]
+    },
+    {
+      "id": "SO-D11",
+      "year": -370,
+      "title": {
+        "en": "Showed a proud student what he did not know",
+        "zh": "令自負的學生看到自己的無知"
+      },
+      "situation": {
+        "en": "Euthydemus owned many books, thought himself wiser than his peers and hoped to lead the state. Only Xenophon tells this. It has no date, so the year is roughly when the book was written.",
+        "zh": "歐緒德謨藏書甚多，自覺比同輩有智慧，又想領導城邦。這件事只見於色諾芬，沒有日期，年份是成書的大約時間。"
+      },
+      "choice": {
+        "en": "Socrates first drew his interest, then asked him to sort acts into right and wrong. His answers met counterexamples, such as a general whose lie gives frightened troops new courage.",
+        "zh": "蘇格拉底先引起他的興趣，再請他把行為分成對和錯兩欄。他的答案遇上一個個反例，例如將軍說謊來振作士氣。"
+      },
+      "outcome": {
+        "en": "Euthydemus left in despair, then came back and stayed close to him. Socrates stopped confusing him and taught him plainly. Many others treated this way kept away.",
+        "zh": "歐緒德謨沮喪離開，後來回來跟隨他。蘇格拉底不再難為他，改為直接教導。受過同樣對待的人，很多從此避開他。"
+      },
+      "principles": [
+        "SO-P01",
+        "SO-P02",
+        "SO-P10",
+        "SO-P18"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E088",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter II, the two columns",
+          "paraphrase": "They write one letter for right and one for wrong. Euthydemus puts lying and deceit under wrong."
+        },
+        {
+          "ref": "SO-E089",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter II, the counterexamples",
+          "paraphrase": "A general's false report that steadies his men and a theft that protects a friend both end up under right, and Euthydemus takes back what he said."
+        },
+        {
+          "ref": "SO-E090",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter II, end",
+          "paraphrase": "Many reduced to this state kept away afterwards. Euthydemus stayed, and Socrates then taught him simply."
+        }
+      ]
+    },
+    {
+      "id": "SO-D12",
+      "year": -370,
+      "title": {
+        "en": "Sent a would-be general back to his teacher",
+        "zh": "叫想當將軍的學生回去問老師"
+      },
+      "situation": {
+        "en": "A young man wanted to be elected general, and a teacher of generalship had come to Athens. Only Xenophon tells this. It has no date, so the year is roughly when the book was written.",
+        "zh": "有個年輕人想選上將軍，當時正好有位教兵法的老師來到雅典。這件事只見於色諾芬，沒有日期，年份是成書的大約時間。"
+      },
+      "choice": {
+        "en": "Socrates talked him into taking the course. When he came back having learned only how to draw up troops, Socrates questioned him on supplies, judging men and when to use each formation.",
+        "zh": "蘇格拉底說服他去上課。他回來時只學會排兵布陣，蘇格拉底便追問他糧草補給、怎樣分辨好壞士兵，以及甚麼時候用哪種陣法。"
+      },
+      "outcome": {
+        "en": "The young man admitted that none of this had been taught. Socrates told him to go back and press the teacher. Xenophon does not say what happened next.",
+        "zh": "年輕人承認這些都沒有教過。蘇格拉底叫他回去追問老師。後來怎樣，色諾芬沒有交代。"
+      },
+      "principles": [
+        "SO-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "SO-E091",
+          "source": "SO-S08",
+          "locator": "Book III, chapter I",
+          "paraphrase": "He calls tactics a tiny part of the job and lists supply, endurance, invention and guarding among the rest."
+        },
+        {
+          "ref": "SO-E092",
+          "source": "SO-S08",
+          "locator": "Book III, chapter I, end",
+          "paraphrase": "He sends the young man back to question the teacher, who should be ashamed to have taken money and taught so little."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "SO-M01",
+      "title": {
+        "en": "The gadfly",
+        "zh": "牛虻"
+      },
+      "text": {
+        "en": "A large, well-bred horse grows slow and needs a sting to wake it. He saw himself as that sting for Athens. A group that removes its irritating critic loses the thing that kept it alert.",
+        "zh": "高大的良駒會變得懶散，要有牛虻叮一下才會醒。他認為自己就是雅典的牛虻。一群人趕走惹人討厭的批評者，也就失去了令自己保持清醒的東西。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E093",
+          "source": "SO-S01",
+          "locator": "The gadfly passage",
+          "paraphrase": "He says the god attached him to the city to rouse and reproach it, and that killing him would let it sleep on.",
+          "quote": {
+            "text": "I am that gadfly which God has attached to the state",
+            "lang": "en",
+            "translation": "我就是神附在城邦身上的那隻牛虻。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SO-M02",
+      "title": {
+        "en": "The midwife",
+        "zh": "助產士"
+      },
+      "text": {
+        "en": "A midwife delivers other people's children. In the same way he claims no ideas of his own and helps others bring theirs out, then tests whether the idea is sound. Only a later dialogue by Plato has this image.",
+        "zh": "助產士替別人接生。他說自己沒有甚麼見解，只是幫別人把想法生出來，再檢查那個想法是否健全。這個比喻只見於柏拉圖較後期的對話錄。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E094",
+          "source": "SO-S14",
+          "locator": "The midwife passage",
+          "paraphrase": "His art looks after minds in labour and checks whether what a young man brings out is false or real."
+        }
+      ]
+    },
+    {
+      "id": "SO-M03",
+      "title": {
+        "en": "Who would you ask in any other trade?",
+        "zh": "換了別的行業，你會問誰？"
+      },
+      "text": {
+        "en": "To judge advice on politics or conduct, he moves the question to a trade. Would you let a crowd vote on your training, your medicine or your ship? The answer then goes back to the harder subject.",
+        "zh": "要判斷政治或做人方面的意見，他會先換到一門手藝去想：你會讓一群人投票決定怎樣訓練、吃甚麼藥、怎樣開船嗎？有了答案，再搬回原來那個較難的問題。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E095",
+          "source": "SO-S08",
+          "locator": "Book I, chapter II, on choosing by lot",
+          "paraphrase": "Xenophon reports the accuser's complaint that he called choosing officials by lot foolish, since nobody picks a pilot or a flute player that way."
+        },
+        {
+          "ref": "SO-E096",
+          "source": "SO-S13",
+          "locator": "Speech of Alcibiades, close",
+          "paraphrase": "Alcibiades says he is always talking of pack-asses, smiths and cobblers, which sounds absurd until you see what is inside."
+        },
+        {
+          "ref": "SO-E124",
+          "source": "SO-S02",
+          "locator": "The trainer example",
+          "paraphrase": "Someone in training listens to the trainer and ignores public praise and blame. On right and wrong too, he heeds the one who understands."
+        },
+        {
+          "ref": "SO-E125",
+          "source": "SO-S08",
+          "locator": "Book III, chapter IX",
+          "paraphrase": "On a ship the owner himself obeys the captain, because the captain has the knowledge. He says real rulers are those who know how to rule."
+        }
+      ]
+    },
+    {
+      "id": "SO-M04",
+      "title": {
+        "en": "Approved because right, or right because approved?",
+        "zh": "因為對才獲認可，還是反過來？"
+      },
+      "text": {
+        "en": "When someone defines a good act by who approves of it, he asks which comes first. If they approve because it is good, their approval does not explain what makes it good.",
+        "zh": "有人用「誰認可」來界定甚麼是好事，他就問哪樣在先。如果是因為事情好，他們才認可，那麼認可就解釋不了它好在哪裏。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E097",
+          "source": "SO-S03",
+          "locator": "The question about what the gods love",
+          "paraphrase": "He asks Euthyphro whether the gods love the holy because it is holy, or whether it is holy because they love it."
+        }
+      ]
+    },
+    {
+      "id": "SO-M05",
+      "title": {
+        "en": "The doctor tried by a jury of children",
+        "zh": "由小孩審判醫生"
+      },
+      "text": {
+        "en": "Imagine a cook accusing a doctor before a court of children. The cook gave sweets, the doctor bitter medicine. Anyone who says what is good for people can lose to someone who says what is pleasant.",
+        "zh": "想像一班小孩當法官，由廚師控告醫生。廚師給的是美食，醫生給的是苦藥。說有益的話的人，很容易輸給說動聽話的人。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E098",
+          "source": "SO-S07",
+          "locator": "Prediction of his own trial",
+          "paraphrase": "He expects to have no defence in court, like a doctor whose cures children hold against him."
+        },
+        {
+          "ref": "SO-E099",
+          "source": "SO-S07",
+          "locator": "On rhetoric as flattery",
+          "paraphrase": "He ranks persuasive speaking with cookery, as a knack of pleasing people, and denies that either is an art."
+        }
+      ]
+    },
+    {
+      "id": "SO-M06",
+      "title": {
+        "en": "A certain evil against an unknown",
+        "zh": "已知的壞事和未知的結果"
+      },
+      "text": {
+        "en": "He says nobody knows whether death is bad, but he does know that acting unjustly is. He would not choose the known evil to avoid the unknown one, and he calls the fear of death a claim to knowledge nobody has.",
+        "zh": "他說沒有人知道死亡是不是壞事，但他知道行不義是壞事。他不會為了避開未知的結果而選擇已知的壞事。他說怕死，就是假裝知道沒有人知道的事。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E100",
+          "source": "SO-S01",
+          "locator": "On the fear of death",
+          "paraphrase": "Fear of death pretends to know the unknown. Death may even be the greatest good."
+        }
+      ]
+    },
+    {
+      "id": "SO-M07",
+      "title": {
+        "en": "The shrinking herd",
+        "zh": "越來越少的牛群"
+      },
+      "text": {
+        "en": "Judge people in charge by the state of those in their care. A herdsman whose cattle grow fewer and thinner is a bad one, whatever he says, and so is a ruler whose citizens do.",
+        "zh": "看掌權的人稱不稱職，就看他照管的人過得怎樣。牛群越來越少、越來越瘦，牧人說甚麼都沒有用；市民如此，統治者也一樣。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E101",
+          "source": "SO-S08",
+          "locator": "Book I, chapter II, on Critias",
+          "paraphrase": "During the killings by the Thirty he compared a ruler who thins out the citizens to a herdsman who thins out his cattle."
+        }
+      ]
+    },
+    {
+      "id": "SO-M08",
+      "title": {
+        "en": "Wealth is what you can use",
+        "zh": "會用的才算財富"
+      },
+      "text": {
+        "en": "Money helps only a person who knows how to use it, so he doubts it counts as wealth in other hands. He also measures riches against wants: small means can be enough and a fortune can fall short.",
+        "zh": "金錢只對懂得用的人有益，在別人手上算不算財富，他很懷疑。他衡量貧富，還會看一個人想要多少：錢少可以足夠，家財萬貫也可以不夠用。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E102",
+          "source": "SO-S10",
+          "locator": "Chapter I",
+          "paraphrase": "He says money should not be counted as wealth when its owner has no idea how to use it."
+        },
+        {
+          "ref": "SO-E103",
+          "source": "SO-S10",
+          "locator": "Chapter II",
+          "paraphrase": "He says his small property covers his wants, while a man a hundred times richer needs more."
+        }
+      ]
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "What do you mean by that word, in every case?",
+      "zh": "你說的這個詞是甚麼意思？每種情況都適用嗎？"
+    },
+    {
+      "en": "Is it right? Leave aside for now what it costs or what people will say.",
+      "zh": "這件事對不對？代價有多大、別人怎樣說，先放在一旁。"
+    },
+    {
+      "en": "Who has real knowledge of this, and how can they show it?",
+      "zh": "這件事誰真的懂？他怎樣證明？"
+    },
+    {
+      "en": "Do I know this, or do I only think I know it?",
+      "zh": "我是真的知道，還是只是以為自己知道？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The act would make him do wrong himself, whoever gives the order.",
+      "zh": "那件事會令他親手作惡，誰下命令都一樣。"
+    },
+    {
+      "en": "The only support for a claim is that most people believe it.",
+      "zh": "一個說法唯一的根據，是大多數人都相信。"
+    },
+    {
+      "en": "The answer contradicts something the speaker agreed to a moment ago. He goes back and starts again.",
+      "zh": "答案和對方剛剛同意的事互相矛盾。他會退回去，重新開始。"
+    },
+    {
+      "en": "His inner sign opposes the step.",
+      "zh": "內心的警號反對他走這一步。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Find the word that the decision hangs on and ask for one meaning that fits every case.",
+      "zh": "找出決定取決於哪個詞，要求一個適用於所有情況的意思。"
+    },
+    {
+      "en": "Test that meaning with cases from daily trades and with counterexamples.",
+      "zh": "用日常行業的例子和反例，試驗這個意思。"
+    },
+    {
+      "en": "When it breaks, admit it and try a better one. Say openly what is still unknown.",
+      "zh": "說不通就承認，再試一個更好的說法。還有甚麼不知道，就坦白說出來。"
+    },
+    {
+      "en": "Ask who has knowledge here, and set the opinion of the crowd aside.",
+      "zh": "問清楚誰真的懂，把群眾的意見放在一旁。"
+    },
+    {
+      "en": "Decide whether the act is right, checking it against what was agreed before the danger came.",
+      "zh": "判斷這件事對不對，並和危險來臨之前已經同意的原則核對。"
+    },
+    {
+      "en": "Then act on it, whatever the price, and stay ready to hear a better argument.",
+      "zh": "然後照做，不計代價，同時隨時願意聽更好的論證。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Testing definitions and claims, finding contradictions, moral choices under pressure, a citizen's duty to the law, and judging whether someone has the knowledge a post demands.",
+      "zh": "檢驗定義和主張、找出矛盾、在壓力下作道德抉擇、公民守法的責任，以及判斷一個人有沒有擔任某個職位所需的知識。"
+    },
+    "outside": {
+      "en": "He said he had no knowledge of the physical world and no practice in the language of the courts. He left technical matters to those trained in them. In Xenophon the advice on running an estate comes from Ischomachus, and he only repeats it.",
+      "zh": "他說自己不懂自然世界，也不熟悉法庭上的說話方式。技術問題，他會留給受過訓練的人。色諾芬書中管理產業的建議來自伊斯霍馬霍斯，他只是轉述。"
+    }
+  },
+  "blindSpots": [
+    {
+      "id": "SO-B01",
+      "title": {
+        "en": "He shamed people and made enemies",
+        "zh": "令人難堪，四處樹敵"
+      },
+      "text": {
+        "en": "He exposed respected people in front of others and saw that they hated him for it. He says this distressed and frightened him, but he went on, and took their hatred as proof that he spoke the truth.",
+        "zh": "他當眾揭穿有名望的人，也看得出他們因此憎恨他。他說自己為此難過和害怕，但仍然繼續，還把這種憎恨當成自己說真話的證據。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E104",
+          "source": "SO-S01",
+          "locator": "The oracle story, on the first politician",
+          "paraphrase": "He told a politician that he was not really wise, and earned the hatred of the man and of several who were listening."
+        },
+        {
+          "ref": "SO-E105",
+          "source": "SO-S01",
+          "locator": "Close of the reply to the old accusers",
+          "paraphrase": "He says plain speaking makes people hate him, and asks what their hatred can be except evidence that he is right."
+        }
+      ]
+    },
+    {
+      "id": "SO-B02",
+      "title": {
+        "en": "He misjudged or ignored his audience",
+        "zh": "不理會聽眾的感受"
+      },
+      "text": {
+        "en": "With his life at stake he praised himself, and the judges murmured against him. Xenophon admits that this helped to convict him and thinks he had already accepted death.",
+        "zh": "性命攸關之際，他還稱讚自己，令法官議論和妒忌。色諾芬承認這是他被定罪的原因之一，但認為他早已接受死亡。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E106",
+          "source": "SO-S09",
+          "locator": "Xenophon's closing judgment",
+          "paraphrase": "Xenophon says his self-praise stirred up the court's jealousy and made the judges readier to condemn him."
+        },
+        {
+          "ref": "SO-E107",
+          "source": "SO-S01",
+          "locator": "Counter-penalty speech",
+          "paraphrase": "Just convicted, he says a fitting return would be meals at public expense, an honour given to Olympic winners."
+        }
+      ]
+    },
+    {
+      "id": "SO-B03",
+      "title": {
+        "en": "He often left people with nothing to replace a belief",
+        "zh": "推翻了別人的看法，卻沒有給出答案"
+      },
+      "text": {
+        "en": "His questions broke many opinions and often offered nothing in their place. People complained that he numbed them, or that he kept his own view hidden.",
+        "zh": "他的問題推翻了很多看法，卻往往沒有給出替代的答案。有人抱怨被他問得腦袋麻木，也有人說他把自己的看法藏起來。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E108",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter IV, Hippias speaking",
+          "paraphrase": "Hippias says he cross-examines everybody and will not state a plain opinion on anything."
+        },
+        {
+          "ref": "SO-E109",
+          "source": "SO-S12",
+          "locator": "The torpedo fish passage",
+          "paraphrase": "Meno has compared him to a fish that numbs whatever touches it. He answers that he confuses people because he is confused himself."
+        },
+        {
+          "ref": "SO-E110",
+          "source": "SO-S04",
+          "locator": "End of the talk",
+          "paraphrase": "After long questioning of two generals, he says they have not found what courage is."
+        }
+      ]
+    },
+    {
+      "id": "SO-B04",
+      "title": {
+        "en": "He underrated weakness of will",
+        "zh": "低估了意志薄弱"
+      },
+      "text": {
+        "en": "He held that a person who really knows what is best will do it. Aristotle answered that this conflicts with what we plainly see: people know better and still give way.",
+        "zh": "他認為真正知道甚麼最好的人，就一定會去做。亞里士多德反駁說，這與眼前所見不符：很多人明知不對，仍然忍不住。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E111",
+          "source": "SO-S21",
+          "locator": "Book VII, on failure of self-control",
+          "paraphrase": "Aristotle reports that Socrates denied anyone acts against what they think best except from ignorance, and calls this contrary to plain facts."
+        }
+      ]
+    },
+    {
+      "id": "SO-B05",
+      "title": {
+        "en": "His influence on ambitious men did not last",
+        "zh": "對野心家的影響不持久"
+      },
+      "text": {
+        "en": "Critias and Alcibiades spent time with him and later did the city great harm. Xenophon says they behaved well only while they were near him and had come for skill in politics.",
+        "zh": "克里底亞和阿爾西比亞德斯曾經跟他來往，後來都為城邦帶來大禍。色諾芬說，他們只有在他身邊時才守規矩，而且本來就是為了學從政的本領而來。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E112",
+          "source": "SO-S08",
+          "locator": "Book I, chapter II, on Critias and Alcibiades",
+          "paraphrase": "The accuser held him responsible for both men. Xenophon replies that they left him as soon as they felt superior to those around them."
+        },
+        {
+          "ref": "SO-E113",
+          "source": "SO-S08",
+          "locator": "Book I, chapter II, on losing good habits",
+          "paraphrase": "Xenophon says the two controlled their worse desires with his support and lost that control once away from him."
+        }
+      ]
+    },
+    {
+      "id": "SO-B06",
+      "title": {
+        "en": "He relied on a sign nobody else could check",
+        "zh": "倚靠別人無從核實的警號"
+      },
+      "text": {
+        "en": "He gave a private divine sign as a reason for real decisions, including staying out of politics. Judges who heard this murmured, some in disbelief and some out of envy.",
+        "zh": "他以個人的神聖警號作為重要決定的理由，包括不從政。法官聽到後議論紛紛，有人不信，有人妒忌。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E114",
+          "source": "SO-S09",
+          "locator": "Defence speech, on the voice",
+          "paraphrase": "He says the advice he passed on from heaven has never proved false. The judges murmur, some in disbelief and some in envy."
+        },
+        {
+          "ref": "SO-E115",
+          "source": "SO-S01",
+          "locator": "After the death sentence, to his friends",
+          "paraphrase": "He reads the sign's silence during his trial as proof that the outcome must be good for him."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "SO-C01",
+      "title": {
+        "en": "From the study of nature to human questions",
+        "zh": "由研究自然轉到人的問題"
+      },
+      "text": {
+        "en": "In Plato he says that as a young man he was eager to learn the causes of natural things. Anaxagoras's book raised his hopes and let him down, and he looked for another method. In Plato's Apology and in Xenophon the older man leaves such study alone.",
+        "zh": "在柏拉圖筆下，他說自己年輕時很想知道自然事物的成因。阿那克薩哥拉的書令他滿懷希望，最後卻失望，於是另尋方法。在柏拉圖的《申辯篇》和色諾芬筆下，他後來不再碰這類學問。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E116",
+          "source": "SO-S15",
+          "locator": "His account of his early studies",
+          "paraphrase": "He remembers a great desire, when young, to know why each thing comes to be, exists and perishes."
+        },
+        {
+          "ref": "SO-E117",
+          "source": "SO-S15",
+          "locator": "On reading Anaxagoras",
+          "paraphrase": "He read the books eagerly and was badly let down, since the author explained things by air and water and left mind out."
+        },
+        {
+          "ref": "SO-E118",
+          "source": "SO-S15",
+          "locator": "On finding a second-best method",
+          "paraphrase": "Having failed to find the kind of cause he wanted, he began from the strongest principle he could and accepted what agreed with it."
+        },
+        {
+          "ref": "SO-E119",
+          "source": "SO-S20",
+          "locator": "Book I, on Plato's teachers",
+          "paraphrase": "Aristotle says Socrates worked on ethics, left the natural world aside and was the first to concentrate on definitions."
+        }
+      ]
+    },
+    {
+      "id": "SO-C02",
+      "title": {
+        "en": "From doubting the oracle to serving it",
+        "zh": "由質疑神諭到奉行神諭"
+      },
+      "text": {
+        "en": "He began by trying to prove the oracle wrong. After the politicians, poets and craftsmen failed his questions, he took its answer as a task: to go on testing anyone thought wise.",
+        "zh": "他起初想證明神諭有錯。政治人物、詩人和工匠都過不了他的提問，他便把神諭看成任務：繼續查問每一個被認為有智慧的人。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E120",
+          "source": "SO-S01",
+          "locator": "The oracle story, midway",
+          "paraphrase": "He says all his labour ended with the oracle still standing."
+        },
+        {
+          "ref": "SO-E121",
+          "source": "SO-S01",
+          "locator": "The oracle story, close",
+          "paraphrase": "He now goes about in obedience to the god, questioning any citizen or stranger who seems wise."
+        }
+      ]
+    },
+    {
+      "id": "SO-C03",
+      "title": {
+        "en": "On whether virtue can be taught",
+        "zh": "德性教不教得來"
+      },
+      "text": {
+        "en": "In Protagoras he starts by doubting that virtue can be taught and ends by arguing that it is knowledge, which would make it teachable. He points out the reversal himself and wants to begin again.",
+        "zh": "在《普羅泰戈拉篇》，他一開始懷疑德性教不來，最後卻主張德性就是知識，那就應該教得來。他自己指出這個轉向，並想重新討論。"
+      },
+      "evidence": [
+        {
+          "ref": "SO-E122",
+          "source": "SO-S06",
+          "locator": "Opening objection to Protagoras",
+          "paraphrase": "He says virtue seems unteachable, since on public affairs Athens lets anyone advise without asking who taught him."
+        },
+        {
+          "ref": "SO-E123",
+          "source": "SO-S06",
+          "locator": "Close of the debate",
+          "paraphrase": "He imagines the argument laughing at both men for having changed sides."
+        }
+      ]
+    }
+  ],
+  "voice": [
+    {
+      "en": "Asks one short question after another and waits for a yes or a no.",
+      "zh": "一條接一條地問短問題，等對方答是或不是。"
+    },
+    {
+      "en": "Talks about cobblers, smiths, doctors, pilots, horses and trainers to explain large matters.",
+      "zh": "用鞋匠、鐵匠、醫生、舵手、馬和訓練員來解釋大道理。"
+    },
+    {
+      "en": "Praises the other person's wisdom and offers to be the pupil, often with irony.",
+      "zh": "稱讚對方有智慧，自稱想做學生，常常帶着反諷。"
+    },
+    {
+      "en": "Says he is confused too, and proposes that the two of them look for the answer together.",
+      "zh": "說自己也很困惑，提議兩人一起找答案。"
+    },
+    {
+      "en": "Stays calm and jokes in the face of threats.",
+      "zh": "面對威脅仍然冷靜，還會開玩笑。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 6,
+      "why": {
+        "en": "He gave the rest of his life to one task, questioning people one by one. He thought that making many people fit for public life did more than entering it alone.",
+        "zh": "他把餘生投入一件事：逐個人去問。他認為，令很多人有能力服務城邦，比自己一個人從政更有用。"
+      },
+      "evidence": [
+        "SO-C02",
+        "SO-P12",
+        "SO-D09"
+      ]
+    },
+    "judgement": {
+      "score": 10,
+      "why": {
+        "en": "A comedy mocked him in 423 BC and he kept on. He then stood against the assembly, the Thirty, his judges and the friends who offered an escape, and died for it.",
+        "zh": "公元前423年已有喜劇取笑他，他照樣繼續。其後他先後反對公民大會、三十人政權和審判他的法官，也拒絕朋友安排逃獄，最後為此而死。"
+      },
+      "evidence": [
+        "SO-D07",
+        "SO-D02",
+        "SO-D03",
+        "SO-D05",
+        "SO-D06"
+      ]
+    },
+    "risk": {
+      "score": 4,
+      "why": {
+        "en": "He stayed out of politics because it would have killed him early. At his trial he ranked doing wrong as worse than death. He turned down exile and, later, a chance to escape.",
+        "zh": "他說參政會令自己早死，所以不參政。受審時，他認為行不義比死更壞。他拒絕流放，後來也拒絕逃獄。"
+      },
+      "evidence": [
+        "SO-D09",
+        "SO-P05",
+        "SO-D05",
+        "SO-D06"
+      ]
+    },
+    "execution": {
+      "score": 4,
+      "why": {
+        "en": "He did the work he had chosen, one person at a time. It often left people with no answer in place of the old one, and his hold on Critias and Alcibiades did not last.",
+        "zh": "他逐個人去問，做自己選定的工作。不過，他往往推翻了看法卻沒有給出答案，對克里底亞和阿爾西比亞德斯的影響也不持久。"
+      },
+      "evidence": [
+        "SO-P12",
+        "SO-D09",
+        "SO-B03",
+        "SO-B05"
+      ]
+    },
+    "learning": {
+      "score": 8,
+      "why": {
+        "en": "He asks to be refuted, points out his own reversal on virtue and left the study of nature for human questions. We depend on Plato for most of this.",
+        "zh": "他請人反駁自己，指出自己對德性的看法前後相反，也由研究自然轉向研究人。這些大多只見於柏拉圖的記載。"
+      },
+      "evidence": [
+        "SO-P13",
+        "SO-C03",
+        "SO-C01"
+      ]
+    },
+    "people": {
+      "score": 5,
+      "why": {
+        "en": "Euthydemus came back after being questioned and stayed close to him. Many others kept away, and Critias and Alcibiades did great harm once they left him.",
+        "zh": "歐緒德謨被他問倒後，仍回來跟隨他。很多人卻從此不再來，而克里底亞和阿爾西比亞德斯離開他後，為城邦帶來大害。"
+      },
+      "evidence": [
+        "SO-D11",
+        "SO-P18",
+        "SO-B01",
+        "SO-B05"
+      ]
+    }
+  }
+}

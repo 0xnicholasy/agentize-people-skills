@@ -1,0 +1,2192 @@
+{
+  "schema": 1,
+  "slug": "richard-feynman",
+  "code": "RF",
+  "name": {
+    "en": "Richard Feynman",
+    "zh": "理察·費曼"
+  },
+  "build": {
+    "en": "Works It Out Himself",
+    "zh": "凡事自己推一次"
+  },
+  "summary": {
+    "en": "Feynman trusts what he can work out and check for himself. He guards first against his own wishes, says what could prove him wrong and is at ease without an answer. He goes for problems he enjoys, asks the people who do the work, ignores rank and leaves when a question is outside what he knows.",
+    "zh": "費曼相信自己推得出、驗得到的東西。他先提防自己的一廂情願，會說出甚麼可以推翻自己，沒有答案也很自在。他選好玩的題目，向實際做事的人請教，不理會職位高低，問題超出所知就退出。"
+  },
+  "status": {
+    "living": false,
+    "born": 1918,
+    "died": "1988-02-15",
+    "role": {
+      "en": "Theoretical physicist and teacher, professor at Caltech",
+      "zh": "理論物理學家、教師，加州理工學院教授"
+    },
+    "era": {
+      "en": "United States, 20th century",
+      "zh": "二十世紀美國"
+    },
+    "domain": {
+      "en": "Physics, teaching and scientific method",
+      "zh": "物理、教學與科學方法"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "RF-S25",
+      "RF-S27",
+      "RF-S28"
+    ]
+  },
+  "horizon": "1987",
+  "sources": [
+    {
+      "id": "RF-S01",
+      "title": "Cargo Cult Science",
+      "by": "Richard P. Feynman",
+      "date": "1974-06",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
+      "read": "full",
+      "note": "Caltech commencement address."
+    },
+    {
+      "id": "RF-S02",
+      "title": "Los Alamos From Below",
+      "by": "Richard P. Feynman",
+      "date": "1975",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/34/3/FeynmanLosAlamos.htm",
+      "read": "part",
+      "note": "Talk at Santa Barbara about the years 1941 to 1946, told from memory about thirty years later."
+    },
+    {
+      "id": "RF-S03",
+      "title": "The Relation of Science and Religion",
+      "by": "Richard P. Feynman",
+      "date": "1956-05-02",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/49/2/Religion.htm",
+      "read": "part"
+    },
+    {
+      "id": "RF-S04",
+      "title": "The Value of Science",
+      "by": "Richard P. Feynman",
+      "date": "1955-11",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/1575/",
+      "read": "part",
+      "note": "Read from a machine reading of the scanned page, which has errors, so it is paraphrased only."
+    },
+    {
+      "id": "RF-S05",
+      "title": "New Textbooks for the \"New\" Mathematics",
+      "by": "Richard P. Feynman",
+      "date": "1965-03",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/2362/",
+      "read": "part"
+    },
+    {
+      "id": "RF-S06",
+      "title": "The Problem of Teaching Physics in Latin America",
+      "by": "Richard P. Feynman",
+      "date": "1963-06",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/46/2/LatinAmerica.htm",
+      "read": "part"
+    },
+    {
+      "id": "RF-S07",
+      "title": "What is Science?",
+      "by": "Richard P. Feynman",
+      "date": "1966",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://feynman.com/science/what-is-science/",
+      "read": "part",
+      "note": "Talk to the National Science Teachers Association."
+    },
+    {
+      "id": "RF-S08",
+      "title": "The Development of the Space-Time View of Quantum Electrodynamics (Nobel lecture)",
+      "by": "Richard P. Feynman",
+      "date": "1965-12-11",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/",
+      "read": "part"
+    },
+    {
+      "id": "RF-S09",
+      "title": "Nobel banquet speech",
+      "by": "Richard P. Feynman",
+      "date": "1965-12-10",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/speech/",
+      "read": "full"
+    },
+    {
+      "id": "RF-S10",
+      "title": "Oral history interview, session I",
+      "by": "Richard P. Feynman, interviewed by Charles Weiner for the American Institute of Physics",
+      "date": "1966-03-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/5020-1",
+      "read": "part",
+      "note": "The site refuses automated access, so a copy at web.archive.org was read."
+    },
+    {
+      "id": "RF-S11",
+      "title": "Oral history interview, session II",
+      "by": "Richard P. Feynman, interviewed by Charles Weiner for the American Institute of Physics",
+      "date": "1966-03-05",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/5020-2",
+      "read": "part",
+      "note": "The site refuses automated access, so a copy at web.archive.org was read."
+    },
+    {
+      "id": "RF-S12",
+      "title": "Oral history interview, session III",
+      "by": "Richard P. Feynman, interviewed by Charles Weiner for the American Institute of Physics",
+      "date": "1966-06-27",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/5020-3",
+      "read": "part",
+      "note": "The site refuses automated access, so a copy at web.archive.org was read."
+    },
+    {
+      "id": "RF-S13",
+      "title": "Oral history interview, session IV",
+      "by": "Richard P. Feynman, interviewed by Charles Weiner for the American Institute of Physics",
+      "date": "1966-06-28",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/5020-4",
+      "read": "part",
+      "note": "The site refuses automated access, so a copy at web.archive.org was read."
+    },
+    {
+      "id": "RF-S14",
+      "title": "Oral history interview, session V",
+      "by": "Richard P. Feynman, interviewed by Charles Weiner for the American Institute of Physics",
+      "date": "1973-02-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/5020-5",
+      "read": "part",
+      "note": "The site refuses automated access, so a copy at web.archive.org was read."
+    },
+    {
+      "id": "RF-S15",
+      "title": "Personal Observations on the Reliability of the Shuttle (Appendix F)",
+      "by": "Richard P. Feynman",
+      "date": "1986-06",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm",
+      "read": "part"
+    },
+    {
+      "id": "RF-S16",
+      "title": "Presidential Commission hearings, volume 4, February 1986",
+      "by": "Presidential Commission on the Space Shuttle Challenger Accident",
+      "date": "1986-02",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://www.nasa.gov/history/rogersrep/v4part4.htm",
+      "read": "part",
+      "note": "Only Feynman's turns and the replies to them were kept."
+    },
+    {
+      "id": "RF-S17",
+      "title": "Simulating Physics with Computers",
+      "by": "Richard P. Feynman",
+      "date": "1981-05-07",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://s2.smu.edu/~mitch/class/5395/papers/feynman-quantum-1981.pdf",
+      "read": "part",
+      "note": "Printed in 1982. The date is when the journal received it. The copy has broken spacing, so it is paraphrased only."
+    },
+    {
+      "id": "RF-S18",
+      "title": "There's Plenty of Room at the Bottom",
+      "by": "Richard P. Feynman",
+      "date": "1959-12-29",
+      "kind": "talk",
+      "tier": 1,
+      "url": "http://www.zyvex.com/nanotech/feynman.html",
+      "read": "part"
+    },
+    {
+      "id": "RF-S19",
+      "title": "Fun to Imagine, BBC television interviews",
+      "by": "Richard P. Feynman, interviewed by Christopher Sykes",
+      "date": "1983",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.textpurr.com/transcript/hd-feynman-fun-to-imagine-complete-with-optional-chinese-subtitles",
+      "read": "part",
+      "note": "An unofficial transcript of the programme, used for paraphrase only."
+    },
+    {
+      "id": "RF-S20",
+      "title": "Mr. Feynman Goes to Washington",
+      "by": "Richard P. Feynman, as told to Ralph Leighton",
+      "date": "1987",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://calteches.library.caltech.edu/3570/",
+      "read": "part",
+      "approval": "Told to Ralph Leighton, who wrote it down, and printed under Feynman's name by Caltech's own magazine."
+    },
+    {
+      "id": "RF-S21",
+      "title": "The Dignified Professor",
+      "by": "Richard P. Feynman, as told to Ralph Leighton",
+      "date": "1984-11",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://calteches.library.caltech.edu/3443/",
+      "read": "part",
+      "approval": "Told to Ralph Leighton, who wrote it down, and printed under Feynman's name by Caltech's own magazine.",
+      "note": "An excerpt from Surely You're Joking, Mr. Feynman!"
+    },
+    {
+      "id": "RF-S22",
+      "title": "It's as Simple as One, Two, Three",
+      "by": "Richard P. Feynman, as told to Ralph Leighton",
+      "date": "1988",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://calteches.library.caltech.edu/3591/",
+      "read": "part",
+      "approval": "Told to Ralph Leighton, who wrote it down, and printed under Feynman's name by Caltech's own magazine.",
+      "note": "Printed in the autumn of 1988, after his death."
+    },
+    {
+      "id": "RF-S23",
+      "title": "The Pleasure of Finding Things Out, BBC Horizon",
+      "by": "Richard P. Feynman",
+      "date": "1981",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://cosmolearning.org/documentaries/richard-feynman-the-pleasure-of-finding-things-out/",
+      "read": "part",
+      "note": "A partial transcript of the programme, used for paraphrase only."
+    },
+    {
+      "id": "RF-S24",
+      "title": "Report of the Presidential Commission, volume 1",
+      "by": "Presidential Commission on the Space Shuttle Challenger Accident",
+      "date": "1986-06-06",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm",
+      "read": "part"
+    },
+    {
+      "id": "RF-S25",
+      "title": "Obituary of Richard P. Feynman",
+      "by": "Los Angeles Times",
+      "date": "1988-02-16",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.latimes.com/archives/la-xpm-1988-02-16-mn-42968-story.html",
+      "read": "part"
+    },
+    {
+      "id": "RF-S26",
+      "title": "An Oral History of the Space Shuttle Challenger Disaster",
+      "by": "Popular Mechanics",
+      "date": "2016-01-28",
+      "kind": "interview",
+      "tier": 3,
+      "url": "https://www.popularmechanics.com/space/a18616/an-oral-history-of-the-space-shuttle-challenger-disaster/",
+      "read": "part"
+    },
+    {
+      "id": "RF-S27",
+      "title": "Richard Phillips Feynman",
+      "by": "MacTutor History of Mathematics, University of St Andrews",
+      "date": "2002-08",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Feynman/",
+      "read": "part"
+    },
+    {
+      "id": "RF-S28",
+      "title": "Richard P. Feynman, biographical",
+      "by": "Nobel Foundation",
+      "date": "1972",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/biographical/",
+      "read": "part"
+    },
+    {
+      "id": "RF-S29",
+      "title": "An Historic Moment in Physics",
+      "by": "Richard P. Feynman",
+      "date": "1957-02",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://calteches.library.caltech.edu/1721/",
+      "read": "part",
+      "note": "Read from a poor scan, so it is paraphrased only."
+    }
+  ],
+  "notRead": [
+    {
+      "title": "The Feynman Lectures on Physics (1963 to 1965)",
+      "why": "The official free edition blocks automated access, so none of it was read."
+    },
+    {
+      "title": "The Character of Physical Law, Messenger Lectures (1964)",
+      "why": "The book is in copyright, and the text of the filmed lectures could not be opened."
+    },
+    {
+      "title": "Surely You're Joking, Mr. Feynman! (1985)",
+      "why": "In copyright. Only the excerpt printed in Engineering and Science was read."
+    },
+    {
+      "title": "What Do You Care What Other People Think? (1988)",
+      "why": "In copyright. Only the parts printed in Engineering and Science were read."
+    },
+    {
+      "title": "QED: The Strange Theory of Light and Matter (1985)",
+      "why": "In copyright. No free legal copy was opened."
+    },
+    {
+      "title": "Perfectly Reasonable Deviations from the Beaten Track, letters (2005)",
+      "why": "In copyright. Copies of single letters on other sites were left out."
+    },
+    {
+      "title": "James Gleick, Genius (1992)",
+      "why": "In copyright. The main outside biography was not read."
+    }
+  ],
+  "principles": [
+    {
+      "id": "RF-P01",
+      "title": {
+        "en": "Suspect yourself first",
+        "zh": "先防自己騙自己"
+      },
+      "statement": {
+        "en": "He treats himself as the person most likely to mislead him. He looks for a second way to check an answer before he trusts it, and asks what else a theory gets right beyond the facts that suggested it.",
+        "zh": "他認為最容易騙到自己的人，就是自己。相信一個答案之前，他會另找方法核對，也會問：除了當初啟發這個理論的事實，它還解釋得到甚麼？"
+      },
+      "when": {
+        "en": "A result pleases you, or it fits what you had hoped, and the only check so far is your own feeling.",
+        "zh": "結果令你高興，或者正合你的期望，而至今唯一的核對就是自己的感覺。"
+      },
+      "limits": {
+        "en": "The habit covers results more than motives. During the war he never went back to ask why he was still doing the work.",
+        "zh": "這個習慣多用於檢查結果，較少用於檢查動機。戰時他一直沒有回頭問自己，為甚麼還要做下去。"
+      },
+      "from": 1949,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E001",
+          "source": "RF-S01",
+          "locator": "Closing part, first principle",
+          "paraphrase": "He tells graduates that the easiest person to fool is yourself, and that once you avoid that, ordinary honesty is enough with other scientists.",
+          "quote": {
+            "text": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+            "lang": "en",
+            "translation": "第一條原則是不能騙自己，而最容易騙到的人就是你自己。"
+          }
+        },
+        {
+          "ref": "RF-E002",
+          "source": "RF-S01",
+          "locator": "On making an elaborate theory",
+          "paraphrase": "A finished theory should explain something besides the facts that gave you the idea."
+        },
+        {
+          "ref": "RF-E003",
+          "source": "RF-S08",
+          "locator": "The dispute over Slotnick's calculation",
+          "paraphrase": "After working out Slotnick's problem in one evening he went to compare in detail, because he wanted to be sure of his own methods."
+        }
+      ],
+      "decision": "RF-D05",
+      "contradiction": {
+        "text": {
+          "en": "He joined the bomb project because Germany might build one first. He later said he never stopped to reconsider when Germany was defeated, and he called that immoral.",
+          "zh": "他參加原子彈計劃，是怕德國先造出來。後來他說，德國戰敗時自己完全沒有重新考慮，並形容這是不道德的。"
+        },
+        "sources": [
+          "RF-S23"
+        ]
+      }
+    },
+    {
+      "id": "RF-P02",
+      "title": {
+        "en": "Report what could sink your result",
+        "zh": "把可能推翻自己的都說出來"
+      },
+      "statement": {
+        "en": "He tells scientists to publish the doubts, the facts that disagree and the other causes they ruled out along with the result, so that others can judge it. He did this in his own Nobel lecture.",
+        "zh": "他主張發表結果時，一併交代疑點、不吻合的事實，以及已經排除的其他原因，讓別人自行判斷。他在自己的諾貝爾演講中也這樣做。"
+      },
+      "when": {
+        "en": "You are about to present something you worked hard on, and you know of a weak point nobody has asked about.",
+        "zh": "你準備發表花了很多心血的成果，心裏知道有個弱點，但沒有人問起。"
+      },
+      "limits": {
+        "en": "He admitted that scientists, himself included, tidy their journal papers and leave out the wrong turns. He also left many results unprinted.",
+        "zh": "他承認包括自己在內，科學家寫論文時都會整理得很漂亮，不提走錯的路。他也有很多成果從來沒有發表。"
+      },
+      "from": 1965,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E004",
+          "source": "RF-S01",
+          "locator": "On scientific integrity",
+          "paraphrase": "An experimenter should report everything that might make the result invalid, including other explanations and how they were ruled out."
+        },
+        {
+          "ref": "RF-E005",
+          "source": "RF-S01",
+          "locator": "On putting out a theory",
+          "paraphrase": "Anyone who advertises a theory must set down the facts against it beside the facts for it."
+        },
+        {
+          "ref": "RF-E006",
+          "source": "RF-S08",
+          "locator": "Near the end of the lecture",
+          "paraphrase": "In his Nobel lecture he says the method behind the prize may only hide a difficulty in the theory, and adds that he is not sure.",
+          "quote": {
+            "text": "I think that the renormalization theory is simply a way to sweep the difficulties of the divergences of electrodynamics under the rug. I am, of course, not sure of that.",
+            "lang": "en",
+            "translation": "我認為重整化理論只是把電動力學發散的困難掃到地毯底下。當然，我也不肯定。"
+          }
+        }
+      ],
+      "decision": "RF-D12",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P03",
+      "title": {
+        "en": "Work it out from the start yourself",
+        "zh": "自己由頭推一次"
+      },
+      "statement": {
+        "en": "He would sooner rebuild an answer than look it up or learn someone else's system. Any route is allowed if the result checks. What he publishes he wants to understand inside out.",
+        "zh": "他寧願自己重新推導，也不想查書或學別人的一套。只要結果核對無誤，用甚麼方法都可以。自己發表的東西，他要徹徹底底明白。"
+      },
+      "when": {
+        "en": "You are about to rely on a method or a conclusion that you could not reproduce if someone asked.",
+        "zh": "你準備依賴一個方法或結論，但如果有人問起，你自己推不出來。"
+      },
+      "limits": {
+        "en": "It costs a lot of time, and it made him slow to learn what others had already found. He said he never paid attention to Regge theory while an expert worked close by.",
+        "zh": "這樣做很花時間，也令他很遲才知道別人的發現。他說 Regge 理論的專家就在附近，自己卻一直沒有理會。"
+      },
+      "from": 1934,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E007",
+          "source": "RF-S05",
+          "locator": "On the attitude needed to use mathematics",
+          "paraphrase": "People who use mathematics well usually invent their own way to an answer. Whether it is the approved way does not matter to them."
+        },
+        {
+          "ref": "RF-E008",
+          "source": "RF-S14",
+          "locator": "On his way of working in the 1960s",
+          "paraphrase": "He says his job is to explain what nature does, and that he does not have to explain or learn his friends' methods."
+        },
+        {
+          "ref": "RF-E009",
+          "source": "RF-S10",
+          "locator": "High school years",
+          "paraphrase": "He learned calculus by himself at high school from a beginner's book, and wrote his own notebook of it."
+        },
+        {
+          "ref": "RF-E010",
+          "source": "RF-S13",
+          "locator": "On his rule for publishing",
+          "paraphrase": "He had a rule to understand everything he wrote inside out, and to know a little more than he put on paper."
+        }
+      ],
+      "decision": "RF-D05",
+      "contradiction": {
+        "text": {
+          "en": "In the 1960s he let Murray Gell-Mann add his name to a hurried paper he had not fully checked. He said he should have done the work himself and called it weakness.",
+          "zh": "一九六〇年代，他讓蓋爾曼在一篇匆忙寫成的論文上加上自己的名字，而他沒有徹底核對。他說本應自己做一次，並承認這是軟弱。"
+        },
+        "sources": [
+          "RF-S13"
+        ]
+      }
+    },
+    {
+      "id": "RF-P04",
+      "title": {
+        "en": "Make the test small enough to do now",
+        "zh": "把測試縮小到現在就能做"
+      },
+      "statement": {
+        "en": "When an argument runs on paper and charts, he looks for a test that fits on a table. A plain object, a simple condition and one visible result can settle what a long report leaves open.",
+        "zh": "爭論停留在文件和圖表時，他會找一個在桌上就做得到的測試。一件普通物件、一個簡單條件、一個看得見的結果，就能回答長篇報告沒有答到的問題。"
+      },
+      "when": {
+        "en": "People have been trading documents about a factual question that a cheap trial could answer today.",
+        "zh": "大家為一個事實問題不斷交換文件，而其實今天做個便宜的試驗就有答案。"
+      },
+      "limits": {
+        "en": "A small test answers one narrow question. The ice water showed how the rubber behaved when cold. It did not show by itself why the Shuttle was lost.",
+        "zh": "小測試只能回答一個很窄的問題。冰水顯示了橡膠受冷後的表現，但單靠它不能證明穿梭機失事的原因。"
+      },
+      "from": 1963,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E011",
+          "source": "RF-S16",
+          "locator": "Hearing of 11 February 1986",
+          "paraphrase": "He squeezes a piece of the seal rubber in ice water at a public hearing and reports that it does not spring back for some seconds.",
+          "quote": {
+            "text": "there is no resilience in this particular material when it is at a temperature of 32 degrees. I believe that has some significance for our problem.",
+            "lang": "en",
+            "translation": "這種物料在華氏三十二度時沒有彈性。我相信這對我們的問題有一定意義。"
+          }
+        },
+        {
+          "ref": "RF-E012",
+          "source": "RF-S06",
+          "locator": "On Brewster's Law",
+          "paraphrase": "Students could recite the law of polarised light, so he had them look at the bay through a polaroid sheet and turn it. They were surprised by what they saw."
+        },
+        {
+          "ref": "RF-E013",
+          "source": "RF-S22",
+          "locator": "The bet with John Tukey",
+          "paraphrase": "He and Tukey disagreed about what one can do while counting silently. Each tried it in front of the other, and each was right about himself."
+        }
+      ],
+      "decision": "RF-D14",
+      "contradiction": {
+        "text": {
+          "en": "He wrote that doing the ice-water test for the first time in the meeting would have been more honest. He tried it privately first, and said he had cheated.",
+          "zh": "他寫道，冰水測試在會上第一次做會比較誠實。但他事前私下試過，並說自己作了弊。"
+        },
+        "sources": [
+          "RF-S20"
+        ]
+      }
+    },
+    {
+      "id": "RF-P05",
+      "title": {
+        "en": "Leave the answer open if it is open",
+        "zh": "未有答案，就說未有答案"
+      },
+      "statement": {
+        "en": "He is comfortable saying he does not know. He holds each belief at the strength the evidence gives it and would keep a question open sooner than close it with a guess.",
+        "zh": "他可以坦然說不知道。證據有多強，他就相信多少；與其用猜測了結一個問題，他寧願讓它懸着。"
+      },
+      "when": {
+        "en": "People press you for a firm answer, and the honest state of the evidence is somewhere between yes and no.",
+        "zh": "別人催你給一個肯定的答案，但老實說，證據仍然介乎是與否之間。"
+      },
+      "limits": {
+        "en": "Not knowing still leaves things to do. He joined the bomb project without knowing whether Germany could succeed, because he judged the risk of waiting too high.",
+        "zh": "不知道，不等於甚麼都不做。他加入原子彈計劃時，不知道德國會不會成功，只是認為等下去風險太大。"
+      },
+      "from": 1955,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E014",
+          "source": "RF-S03",
+          "locator": "On doubt in science",
+          "paraphrase": "He says every scientific idea sits somewhere on a scale between certainly false and certainly true, and never at either end."
+        },
+        {
+          "ref": "RF-E015",
+          "source": "RF-S04",
+          "locator": "On the third value of science",
+          "paraphrase": "He says a scientist is used to being unsure, that one can live without knowing, and that not everyone sees this."
+        },
+        {
+          "ref": "RF-E016",
+          "source": "RF-S23",
+          "locator": "On doubt and uncertainty",
+          "paraphrase": "He says living without an answer interests him more than having one that may be wrong, and that it does not scare him."
+        }
+      ],
+      "decision": "RF-D09",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P06",
+      "title": {
+        "en": "Pick the problem you enjoy",
+        "zh": "選自己覺得好玩的題目"
+      },
+      "statement": {
+        "en": "He chooses problems because they are fun or hard, and does not ask first whether they matter. He says discovery and seeing others use the work are the reward.",
+        "zh": "他選題目，是因為好玩或者夠難，不會先問重不重要。他說，發現的樂趣和看到別人用得上，就是回報。"
+      },
+      "when": {
+        "en": "You feel stuck, and every candidate project has been picked because it would look important.",
+        "zh": "你覺得停滯不前，而手上每個考慮中的題目，都是看起來重要才入選。"
+      },
+      "limits": {
+        "en": "Twice he put the fun work away for a public duty: the bomb project in the war and the Shuttle inquiry in 1986.",
+        "zh": "他曾兩次為公共責任放下好玩的工作：戰時的原子彈計劃，以及一九八六年的穿梭機調查。"
+      },
+      "from": 1947,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E017",
+          "source": "RF-S12",
+          "locator": "Cornell, academic year 1946 to 1947",
+          "paraphrase": "Hans Bethe asks what the wobbling plate is important for. He answers that it is not important at all and that he will only do what is fun from now on."
+        },
+        {
+          "ref": "RF-E018",
+          "source": "RF-S09",
+          "locator": "Opening of the speech",
+          "paraphrase": "He says his work had already been rewarded before the prize, by the pleasure of discovery and by seeing others use his tools."
+        },
+        {
+          "ref": "RF-E019",
+          "source": "RF-S17",
+          "locator": "Closing words of the talk",
+          "paraphrase": "He ends a talk on simulating nature by calling it a wonderful problem because it does not look easy."
+        }
+      ],
+      "decision": "RF-D04",
+      "contradiction": {
+        "text": {
+          "en": "In the 1960s, before a summer in Aspen, he asked a student what the biggest problem in high energy physics was and set to work on that one.",
+          "zh": "一九六〇年代，他到阿斯彭度過夏天之前，問一個學生高能物理最大的難題是甚麼，然後就去研究那一題。"
+        },
+        "sources": [
+          "RF-S14"
+        ]
+      }
+    },
+    {
+      "id": "RF-P07",
+      "title": {
+        "en": "A name is not an explanation",
+        "zh": "說得出名稱，不等於明白"
+      },
+      "statement": {
+        "en": "He sets the technical word aside and asks what happens, in words a beginner could follow and with an example to try. If nothing is left once the word is gone, nobody has explained anything.",
+        "zh": "他會先放下術語，問到底發生甚麼事，要用初學者聽得懂的話說，還要有例子可以試。拿走術語之後甚麼都不剩，就等於沒有解釋過。"
+      },
+      "when": {
+        "en": "Someone answers a question with a term, and everyone nods and moves on.",
+        "zh": "有人用一個術語回答問題，大家點點頭就繼續下去。"
+      },
+      "limits": {
+        "en": "Names still help people talk to each other. He admitted that forgetting them annoyed his colleagues, and he had no objection to some memorising.",
+        "zh": "名稱有助溝通。他承認自己記不住名稱，令同事很不耐煩；他也不反對背誦某些東西。"
+      },
+      "from": 1952,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E020",
+          "source": "RF-S07",
+          "locator": "The brown-throated thrush",
+          "paraphrase": "Knowing what a bird is called in several languages tells you about people and nothing about the bird."
+        },
+        {
+          "ref": "RF-E021",
+          "source": "RF-S07",
+          "locator": "The first-grade science book",
+          "paraphrase": "A schoolbook asked what makes a toy dog move and wanted the answer energy. He says any empty word would have done as well."
+        },
+        {
+          "ref": "RF-E022",
+          "source": "RF-S13",
+          "locator": "The talk in Brazil",
+          "paraphrase": "He read out a textbook definition of triboluminescence and said it was only a word. He would have told students to crush sugar in the dark and look."
+        }
+      ],
+      "decision": "RF-D07",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P08",
+      "title": {
+        "en": "Ask the people who do the work",
+        "zh": "去問實際做事的人"
+      },
+      "statement": {
+        "en": "He goes past the briefing to the engineers and workers, asks basic questions and has them answer separately. He then compares their picture with the one held by managers.",
+        "zh": "他會越過簡報，直接找工程師和工人，問最基本的問題，請他們分開作答，再和管理層的說法比較。"
+      },
+      "when": {
+        "en": "A summary from above sounds tidy, and you have not yet spoken to anyone who handles the thing itself.",
+        "zh": "上面給你的摘要條理分明，而你還未和任何親手處理這件事的人談過。"
+      },
+      "limits": {
+        "en": "It depends on access and time. He had a commission's authority behind him and was free to leave his other work.",
+        "zh": "這要有門路，也要有時間。當時他有調查委員會的權力，也可以放下其他工作。"
+      },
+      "from": 1986,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E023",
+          "source": "RF-S20",
+          "locator": "The engine meeting at Marshall",
+          "paraphrase": "He asked engineers and their manager to write down the chance of an engine failure on separate pieces of paper."
+        },
+        {
+          "ref": "RF-E024",
+          "source": "RF-S20",
+          "locator": "The booster assembly workers",
+          "paraphrase": "A manager blamed workers for ignoring the manual. He went to them, read the manual and found they had followed it exactly."
+        },
+        {
+          "ref": "RF-E025",
+          "source": "RF-S15",
+          "locator": "Opening of Appendix F",
+          "paraphrase": "He opens his report with the gap between the risk estimates of working engineers and those of management."
+        }
+      ],
+      "decision": "RF-D15",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P09",
+      "title": {
+        "en": "Judge the idea and forget the rank",
+        "zh": "只看想法，不看職位"
+      },
+      "statement": {
+        "en": "In an argument he answers the idea and loses track of who said it. An expert's title is no reason to agree, and he wants to hear how the thing was found out.",
+        "zh": "爭論時他只回應想法，忘了對方是誰。專家的頭銜不是同意的理由，他想知道結論是怎樣得來的。"
+      },
+      "when": {
+        "en": "A senior or famous person proposes something you think is wrong, and the room has gone quiet.",
+        "zh": "一位高層或名人提出了你認為錯的主張，全場鴉雀無聲。"
+      },
+      "limits": {
+        "en": "He called it luck that he could live this way. He could refuse to sign a report because nothing he needed depended on the people he opposed.",
+        "zh": "他說自己能這樣生活是幸運。他可以拒絕簽署報告，因為他需要的一切，都不靠他反對的那些人。"
+      },
+      "from": 1943,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E026",
+          "source": "RF-S02",
+          "locator": "The meeting with Niels Bohr",
+          "paraphrase": "He told Niels Bohr plainly which ideas would not work. Bohr had asked for him because the others agreed with everything.",
+          "quote": {
+            "text": "I never knew who I was talking to. I was always worried about the physics.",
+            "lang": "en",
+            "translation": "我從來不知道自己在跟誰說話，心裏只記掛着物理。"
+          }
+        },
+        {
+          "ref": "RF-E027",
+          "source": "RF-S07",
+          "locator": "Closing part, on experts",
+          "paraphrase": "He defines science as a belief that experts can be ignorant, and tells teachers to ask how a claim was found out.",
+          "quote": {
+            "text": "Science is the belief in the ignorance of experts.",
+            "lang": "en",
+            "translation": "科學就是相信專家也會無知。"
+          }
+        }
+      ],
+      "decision": "RF-D16",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P10",
+      "title": {
+        "en": "Leave when the question leaves your field",
+        "zh": "問題超出所知，就退出"
+      },
+      "statement": {
+        "en": "When a committee's questions move from physics to things he knows nothing about, he goes. Hearing himself give half-formed opinions is the signal, and praise for them is a second one.",
+        "zh": "委員會的問題由物理轉到他一無所知的範圍，他就離開。聽到自己說出半生不熟的意見，就是訊號；有人稱讚這些意見，是第二個訊號。"
+      },
+      "when": {
+        "en": "You are asked to keep advising because of your name, and the topics are no longer ones you can work out.",
+        "zh": "別人因為你的名氣請你繼續提供意見，但討論的事情，你已經無法自己弄清楚。"
+      },
+      "limits": {
+        "en": "He knew that somebody still had to decide those questions, and he left them to others.",
+        "zh": "他知道那些問題始終要有人決定，只是留給別人去做。"
+      },
+      "from": 1955,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E028",
+          "source": "RF-S13",
+          "locator": "The reactor safety committee",
+          "paraphrase": "He left a company's reactor safety committee when it turned to commuting and management questions that he could not judge."
+        },
+        {
+          "ref": "RF-E029",
+          "source": "RF-S13",
+          "locator": "The Army advisory panel",
+          "paraphrase": "He caught himself giving opinions on how the Army should organise research, and saw that he could not do this job."
+        }
+      ],
+      "decision": "RF-D08",
+      "contradiction": {
+        "text": {
+          "en": "He had a rule of staying away from Washington and government work. In 1986 he first looked for an excuse, then joined the Shuttle commission after friends told him to accept.",
+          "zh": "他一向有個規矩，不去華盛頓，不沾政府工作。一九八六年他起初想找藉口推辭，朋友都勸他答應，他最後加入了穿梭機調查委員會。"
+        },
+        "sources": [
+          "RF-S20"
+        ]
+      }
+    },
+    {
+      "id": "RF-P11",
+      "title": {
+        "en": "You owe nothing to their picture of you",
+        "zh": "別人怎樣看你，不是你欠的債"
+      },
+      "statement": {
+        "en": "If others overrate him, he treats that as their mistake. He refuses offers built on the wrong picture and stops feeling guilty for falling short of it.",
+        "zh": "別人高估了他，他當作是別人的錯。建立在這種誤會上的邀請，他會拒絕，也不再因為達不到而內疚。"
+      },
+      "when": {
+        "en": "An offer or a reputation makes you feel you must now perform to match it.",
+        "zh": "一個邀請或一份名氣，令你覺得自己非要有相稱的表現不可。"
+      },
+      "limits": {
+        "en": "He still kept a high private standard, and it could make him unfair to himself. He felt he had done nothing in the years he spent on his famous lectures.",
+        "zh": "他對自己的要求仍然很高，有時對自己並不公平。花在著名物理講義上的那幾年，他總覺得自己一事無成。"
+      },
+      "from": 1947,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E030",
+          "source": "RF-S12",
+          "locator": "The offer from Princeton",
+          "paraphrase": "While refusing a post better than he thought he deserved, it struck him that he had no duty to match what others imagined.",
+          "quote": {
+            "text": "I had no responsibility whatever to live up to somebody else’s impression of how good I am.",
+            "lang": "en",
+            "translation": "別人覺得我有多好，我完全沒有責任去配合。"
+          }
+        },
+        {
+          "ref": "RF-E031",
+          "source": "RF-S23",
+          "locator": "On the Nobel Prize",
+          "paraphrase": "He says a committee's view of his work adds nothing for him. The discovery and its use by others were the prize."
+        }
+      ],
+      "decision": "RF-D03",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P12",
+      "title": {
+        "en": "Surviving last time proves little",
+        "zh": "上次沒事，證明不了甚麼"
+      },
+      "statement": {
+        "en": "If something behaves in a way the design did not expect, he reads it as a warning even when no harm followed. He wants the cause understood before the next run.",
+        "zh": "事情出現設計沒有預料的情況，就算沒有造成損失，他也當作警號，要弄清原因才可以再來一次。"
+      },
+      "when": {
+        "en": "A known fault keeps being accepted because nothing bad has come of it so far.",
+        "zh": "一個已知的毛病一直獲得通融，理由是至今沒有出事。"
+      },
+      "limits": {
+        "en": "He did not ask for zero risk. He asked that the people carrying the risk be told its real size.",
+        "zh": "他沒有要求零風險，只要求承擔風險的人知道風險有多大。"
+      },
+      "from": 1986,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E032",
+          "source": "RF-S15",
+          "locator": "On erosion of the seals",
+          "paraphrase": "Earlier flights came back with damaged seals, and officials took their safe return as proof of safety. He took it as a warning.",
+          "quote": {
+            "text": "When playing Russian roulette the fact that the first shot got off safely is little comfort for the next.",
+            "lang": "en",
+            "translation": "玩俄羅斯輪盤，第一槍沒事，對下一槍並沒有甚麼保證。"
+          }
+        },
+        {
+          "ref": "RF-E033",
+          "source": "RF-S15",
+          "locator": "On flight readiness reviews",
+          "paraphrase": "He found that the standard for approving flights grew looser as the same flaws were accepted again and again."
+        },
+        {
+          "ref": "RF-E034",
+          "source": "RF-S20",
+          "locator": "The range safety officer's estimate",
+          "paraphrase": "He turns NASA's figure of one failure in 100,000 into a daily flight for 300 years and calls that plainly crazy."
+        }
+      ],
+      "decision": "RF-D16",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P13",
+      "title": {
+        "en": "Tell the paying public the truth",
+        "zh": "對出錢的公眾說實話"
+      },
+      "statement": {
+        "en": "He will not dress up the uses or the safety of a project to keep its money coming. If honest facts lose the support, he accepts the loss.",
+        "zh": "他不會為了保住經費，美化一個計劃的用途或安全。如果說實話會失去支持，他也接受。"
+      },
+      "when": {
+        "en": "The honest description of your work may cost you funding, and a nicer version is ready to go out.",
+        "zh": "老實描述你的工作可能會失去撥款，而一個較好聽的版本已經準備好發出。"
+      },
+      "limits": {
+        "en": "He settled in the end. The call to support NASA stayed in the commission's report as a closing thought in milder words, and he signed.",
+        "zh": "他最後也有讓步。調查報告裏呼籲支持太空總署的一段，改用較溫和的字眼，成為結語，他就簽了名。"
+      },
+      "from": 1974,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E035",
+          "source": "RF-S01",
+          "locator": "On talking to laymen",
+          "paraphrase": "A friend feared losing support if he said his cosmology had no applications. Feynman thought hiding that would be dishonest."
+        },
+        {
+          "ref": "RF-E036",
+          "source": "RF-S15",
+          "locator": "Last paragraphs of Appendix F",
+          "paraphrase": "He writes that NASA owes citizens honest facts so that they can decide how to spend their money, even if support is lost.",
+          "quote": {
+            "text": "For a successful technology, reality must take precedence over public relations, for nature cannot be fooled.",
+            "lang": "en",
+            "translation": "技術要成功，現實必須先於公關。大自然是騙不到的。"
+          }
+        },
+        {
+          "ref": "RF-E037",
+          "source": "RF-S20",
+          "locator": "The dispute over the tenth recommendation",
+          "paraphrase": "Told that a report for a President should say something nice, he asked why he could not be as careful there as in science."
+        }
+      ],
+      "decision": "RF-D16",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P14",
+      "title": {
+        "en": "Carry more than one picture of a thing",
+        "zh": "同一件事，準備幾種看法"
+      },
+      "statement": {
+        "en": "He keeps several ways of describing the same thing, even when they give equal answers. One of them may suggest a next step that the others hide.",
+        "zh": "同一件事，他會保留幾種描述方法，即使得出的答案一樣。其中一種可能會提示下一步，而其他的看不出來。"
+      },
+      "when": {
+        "en": "You have one good way of seeing the problem, and it has stopped giving you new ideas.",
+        "zh": "你對問題有一種很好的看法，但它已經不再給你新想法。"
+      },
+      "limits": {
+        "en": "He said this way of reasoning looked extremely inefficient, and he regretted how much of it only restated what was already known.",
+        "zh": "他說這種推理方法看來效率極低，也可惜當中很多只是把已知的東西換個說法。"
+      },
+      "from": 1965,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E038",
+          "source": "RF-S08",
+          "locator": "Closing reflections",
+          "paraphrase": "He is struck that one theory can be written in many forms with different physical pictures, all giving the same results."
+        },
+        {
+          "ref": "RF-E039",
+          "source": "RF-S05",
+          "locator": "On how mathematics is used",
+          "paraphrase": "He says people who use mathematics need to know that there is always more than one way to look at a problem."
+        },
+        {
+          "ref": "RF-E040",
+          "source": "RF-S14",
+          "locator": "Before the 1968 visit to Stanford",
+          "paraphrase": "He thought about colliding protons in a picture very different from the one most people used, and found it hard going."
+        }
+      ],
+      "decision": "RF-D13",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P15",
+      "title": {
+        "en": "Tell the team what it is for",
+        "zh": "讓團隊知道工作為了甚麼"
+      },
+      "statement": {
+        "en": "When able people work slowly he checks whether anyone has told them the purpose. Once they know it they can spot errors and invent better ways by themselves.",
+        "zh": "有能力的人做得慢，他會先看看有沒有人告訴過他們目的。知道了目的，他們就能自己發現錯誤，想出更好的方法。"
+      },
+      "when": {
+        "en": "Skilled people are following instructions they do not understand, and output is slow or full of mistakes.",
+        "zh": "有本事的人照着自己不明白的指示做事，結果又慢又多錯。"
+      },
+      "limits": {
+        "en": "Secrecy rules may forbid it. He had to have special permission first, and the change he saw came in one wartime team.",
+        "zh": "保密規定可能不容許。他也要先取得特別批准，而他看到的改變，只發生在一個戰時團隊。"
+      },
+      "from": 1944,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E041",
+          "source": "RF-S02",
+          "locator": "The IBM group",
+          "paraphrase": "The machine group had been told nothing about its work. After his lecture they improved the method and worked at night unsupervised.",
+          "quote": {
+            "text": "They began to invent ways of doing it better.",
+            "lang": "en",
+            "translation": "他們開始想出更好的方法。"
+          }
+        },
+        {
+          "ref": "RF-E042",
+          "source": "RF-S02",
+          "locator": "Safety at Oak Ridge",
+          "paraphrase": "Plant staff at Oak Ridge handled uranium solution dangerously because nobody had told them what it could do."
+        }
+      ],
+      "decision": "RF-D02",
+      "contradiction": null
+    },
+    {
+      "id": "RF-P16",
+      "title": {
+        "en": "Say whose idea it was",
+        "zh": "說清楚是誰的主意"
+      },
+      "statement": {
+        "en": "He names the person an idea came from, in public if he can, and corrects the record when the credit lands on him.",
+        "zh": "他會說明想法來自誰，可以的話就公開說。功勞落在自己身上時，他會更正。"
+      },
+      "when": {
+        "en": "You are about to pass on a good point that someone with less standing gave you.",
+        "zh": "你準備轉述一個好觀點，而它來自一個地位不及你的人。"
+      },
+      "limits": {
+        "en": "Naming the source can backfire. People teased him that he had named Block only because he found the question ridiculous.",
+        "zh": "說出來源也可能弄巧反拙。有人取笑他，說他提到 Block 的名字，只是因為覺得那個問題荒謬。"
+      },
+      "from": 1956,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RF-E043",
+          "source": "RF-S13",
+          "locator": "The Rochester meeting",
+          "paraphrase": "He asked a question at a meeting in the name of Martin Block, because he thought the idea was good and wanted it known whose it was."
+        },
+        {
+          "ref": "RF-E044",
+          "source": "RF-S20",
+          "locator": "General Kutyna's telephone call",
+          "paraphrase": "He says the hint about cold rubber came from General Kutyna and that he himself received much of the credit."
+        }
+      ],
+      "decision": "RF-D09",
+      "contradiction": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "RF-D01",
+      "year": 1941,
+      "title": {
+        "en": "Joining the bomb project after saying no",
+        "zh": "先拒絕，後加入原子彈計劃"
+      },
+      "situation": {
+        "en": "He was a graduate student at Princeton, busy with his thesis. Bob Wilson told him in secret of a plan to separate uranium and asked for his help. He gave no exact date, so the year is approximate.",
+        "zh": "他在普林斯頓讀研究院，正忙於寫論文。Bob Wilson 私下告訴他一個分離鈾的計劃，請他幫忙。他沒有說出準確日期，年份只是大約。"
+      },
+      "choice": {
+        "en": "He refused at once. Back at his desk he could not work. He thought about what would follow if Hitler had the weapon first, put the thesis in a drawer and went to the three o'clock meeting.",
+        "zh": "他即時拒絕。回到書桌前，他無法工作，想到希特勒先得到這種武器的後果，就把論文放進抽屜，去開三點鐘的會。"
+      },
+      "outcome": {
+        "en": "He started calculating the same afternoon and later went to Los Alamos. He said afterwards that Germany had not got far, and that nobody could have known this at the time.",
+        "zh": "他當日下午就開始計算，後來去了洛斯阿拉莫斯。他事後說，德國其實進展不大，但當時沒有人能知道。"
+      },
+      "principles": [
+        "RF-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E045",
+          "source": "RF-S11",
+          "locator": "Bob Wilson's visit",
+          "paraphrase": "He says he did his thinking at that moment, about the danger of Germany building the bomb first, and then went to the meeting."
+        }
+      ]
+    },
+    {
+      "id": "RF-D02",
+      "year": 1944,
+      "title": {
+        "en": "Telling the machine team what they were doing",
+        "zh": "告訴計算組他們在做甚麼"
+      },
+      "situation": {
+        "en": "At Los Alamos he took over a team running IBM machines. The Army had picked bright young men and told them nothing. They had finished three problems in nine months. The year is approximate.",
+        "zh": "在洛斯阿拉莫斯，他接手一個操作 IBM 計算機的小組。陸軍挑選了一批聰明的年輕人，卻甚麼都不告訴他們。九個月來，他們只完成了三道題。年份只是大約。"
+      },
+      "choice": {
+        "en": "He said the men must first know the purpose. Oppenheimer obtained permission from security, and Feynman gave them a lecture on what the numbers meant.",
+        "zh": "他說，這些人一定要先知道目的。奧本海默向保安部門取得批准，費曼就向他們講解那些數字的意義。"
+      },
+      "outcome": {
+        "en": "By his account they improved the scheme, worked nights without supervision and did nine problems in the next three months. Running several problems at once also helped.",
+        "zh": "據他憶述，他們改良了流程，晚上無人監督也照樣工作，之後三個月完成了九道題。幾道題同時運算，也有幫助。"
+      },
+      "principles": [
+        "RF-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E046",
+          "source": "RF-S02",
+          "locator": "The IBM group, results",
+          "paraphrase": "The group went from three problems in nine months to nine in three months, which he puts down to telling them what the work was."
+        }
+      ]
+    },
+    {
+      "id": "RF-D03",
+      "year": 1947,
+      "title": {
+        "en": "Turning down the Princeton offer",
+        "zh": "拒絕普林斯頓的邀請"
+      },
+      "situation": {
+        "en": "In his second year at Cornell he felt his research was finished. The Institute for Advanced Study and Princeton University offered him a shared post with students, free time and much higher pay. The year is approximate.",
+        "zh": "在康奈爾第二年，他覺得自己的研究已經走到盡頭。高等研究院和普林斯頓大學合聘他，有學生，有自由時間，薪金也高得多。年份只是大約。"
+      },
+      "choice": {
+        "en": "He refused. While shaving he decided that their high opinion was their own mistake, and that he was not obliged to become the man they imagined.",
+        "zh": "他拒絕了。剃鬚時他想通了：對方高估他，是對方的錯，他沒有義務變成他們想像中的人。"
+      },
+      "outcome": {
+        "en": "He says the guilt lifted. Around the same time Bob Wilson told him that hiring professors was the university's risk. He stayed at Cornell for the time being.",
+        "zh": "他說內疚感消失了。差不多同一時間，Bob Wilson 對他說，聘請教授的風險由大學承擔。他暫時留在康奈爾。"
+      },
+      "principles": [
+        "RF-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E047",
+          "source": "RF-S12",
+          "locator": "The offer, and shaving that morning",
+          "paraphrase": "The offer was half at the Institute and half at the university, and he found it absurdly out of line with his own state."
+        },
+        {
+          "ref": "RF-E048",
+          "source": "RF-S21",
+          "locator": "Opening pages",
+          "paraphrase": "He says he would never take a post without teaching, because students' questions keep him going and lead back to research."
+        }
+      ]
+    },
+    {
+      "id": "RF-D04",
+      "year": 1947,
+      "title": {
+        "en": "Working on a wobbling plate",
+        "zh": "研究搖晃的碟子"
+      },
+      "situation": {
+        "en": "Within days of the Princeton offer he felt free of strain, though he had no research under way. In the Cornell cafeteria he saw a thrown plate wobble as it spun, and wondered how the two motions were related. The year is approximate.",
+        "zh": "收到普林斯頓的邀請後幾天內，他覺得壓力消失了，但手上仍然沒有研究。他在康奈爾的飯堂看到有人拋起碟子，碟子邊轉邊晃，便想知道兩種運動有甚麼關係。年份只是大約。"
+      },
+      "choice": {
+        "en": "He worked out the forces for no purpose, showed Bethe, and announced that from then on he would only do what was fun.",
+        "zh": "他沒有任何目的，只是把當中的力算出來，拿給貝特看，並宣布以後只做好玩的事。"
+      },
+      "outcome": {
+        "en": "Within about a week the plate led him to spinning electrons and back to the work he had left. That work later won the Nobel Prize.",
+        "zh": "大約一星期內，這隻碟子令他想起電子自旋，回到擱下的研究。這項研究後來得了諾貝爾獎。"
+      },
+      "principles": [
+        "RF-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E049",
+          "source": "RF-S12",
+          "locator": "After the talk with Bethe",
+          "paraphrase": "Questions about rotation led him to the spinning electron, and he was at work again."
+        }
+      ]
+    },
+    {
+      "id": "RF-D05",
+      "year": 1949,
+      "title": {
+        "en": "Testing his method on Slotnick's problem",
+        "zh": "用 Slotnick 的題目驗證自己的方法"
+      },
+      "situation": {
+        "en": "At a Physical Society meeting people disputed a result by Murray Slotnick. Feynman had new rules for such calculations and was unsure he had guessed them correctly. He gave no date, so the year is approximate.",
+        "zh": "在物理學會的會議上，有人質疑 Murray Slotnick 的計算結果。費曼自己有一套新規則，但不肯定有沒有猜對。他沒有說日期，年份只是大約。"
+      },
+      "choice": {
+        "en": "He went home, worked the problem out by his own rules that evening, and asked Slotnick the next day to compare the two answers in detail.",
+        "zh": "他回家用自己的規則，一晚算完，第二天請 Slotnick 把兩份答案逐項比較。"
+      },
+      "outcome": {
+        "en": "Slotnick had spent six months on a special case of what Feynman did in an evening. The answers agreed for that case, and Feynman felt sure at last that his method worked.",
+        "zh": "Slotnick 花了六個月，只算出其中一個特例，費曼一晚就算出一般情況。特例的答案一致，他終於肯定自己的方法有效。"
+      },
+      "principles": [
+        "RF-P01",
+        "RF-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E050",
+          "source": "RF-S08",
+          "locator": "After comparing with Slotnick",
+          "paraphrase": "The match convinced him that he had a real method, and he calls it his moment of triumph."
+        }
+      ]
+    },
+    {
+      "id": "RF-D06",
+      "year": 1950,
+      "title": {
+        "en": "Leaving Cornell for Caltech",
+        "zh": "離開康奈爾，轉到加州理工"
+      },
+      "situation": {
+        "en": "Caltech made him an offer. Cornell improved its terms each time he leaned away, and leaving Bethe was hard. He also wanted a year in Brazil and had a sabbatical due.",
+        "zh": "加州理工向他招手。每次他想走，康奈爾就提出更好的條件，而離開貝特也很難受。他還想去巴西一年，又快到學術休假的時候。"
+      },
+      "choice": {
+        "en": "He went to Caltech once it gave him the first year as leave for Brazil and accepted that he might never come back. He also preferred a place where most people he met thought like scientists.",
+        "zh": "加州理工答應第一年就讓他休假去巴西，也接受他可能一去不返，他就決定去了。他也喜歡一個遇到的人大多像科學家那樣思考的地方。"
+      },
+      "outcome": {
+        "en": "He spent about ten months in Brazil and then stayed at Caltech for the rest of his career.",
+        "zh": "他在巴西逗留了約十個月，之後一直在加州理工工作，直到事業結束。"
+      },
+      "principles": [
+        "RF-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E051",
+          "source": "RF-S12",
+          "locator": "Choosing between Cornell and Caltech",
+          "paraphrase": "He compares himself to a donkey between two equal piles of hay, each growing when it moves to the other, until Caltech met his plan for Brazil."
+        },
+        {
+          "ref": "RF-E052",
+          "source": "RF-S27",
+          "locator": "Career after 1950",
+          "paraphrase": "He took the Caltech post in 1950, used the first ten months for Brazil and remained at Caltech."
+        }
+      ]
+    },
+    {
+      "id": "RF-D07",
+      "year": 1952,
+      "title": {
+        "en": "Telling Brazil no science was being taught",
+        "zh": "在巴西說這裏沒有教科學"
+      },
+      "situation": {
+        "en": "Near the end of his stay in Rio, students asked him to speak about teaching there. The author of the country's prized physics textbook was in the audience. The year is approximate.",
+        "zh": "在里約教書的日子快結束時，學生請他談談當地的教學。當地最引以為傲的物理課本，作者就在場。年份只是大約。"
+      },
+      "choice": {
+        "en": "He checked beforehand that he could say anything. He then said that no science was being taught, opened the book at random and showed what was wrong with the sentence under his finger.",
+        "zh": "他事先問清楚可以暢所欲言，然後說這裏根本沒有教科學，並隨手翻開課本，指出手指按着的那句有甚麼問題。"
+      },
+      "outcome": {
+        "en": "The head of the university's physics department took it as a painful diagnosis and asked people to listen. The discussion went on for more than two hours.",
+        "zh": "大學物理系主任說這像醫生說出難受的診斷，叫大家認真聽。討論持續了超過兩小時。"
+      },
+      "principles": [
+        "RF-P07",
+        "RF-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E053",
+          "source": "RF-S13",
+          "locator": "The talk in Brazil, the claim",
+          "paraphrase": "He told the audience two things: science is worth teaching, and none was being taught in Brazil."
+        }
+      ]
+    },
+    {
+      "id": "RF-D08",
+      "year": 1955,
+      "title": {
+        "en": "Saying no to the Army panel",
+        "zh": "拒絕陸軍顧問小組"
+      },
+      "situation": {
+        "en": "The Army asked him to join a group of science advisers. He attended the first meeting. He could not recall the date when he told the story, so the year here is a guess.",
+        "zh": "陸軍請他加入科學顧問小組，他出席了第一次會議。他憶述時記不起日期，這裏的年份只是猜測。"
+      },
+      "choice": {
+        "en": "He heard himself giving half-formed views on which department should run research. When the panel chose organisation as its main topic, he told them no.",
+        "zh": "他聽到自己在談哪個部門應該管研究，意見半生不熟。小組決定以組織問題為主要議題時，他就說不做了。"
+      },
+      "outcome": {
+        "en": "The Army was surprised. An officer had been praising every remark he made. He thought a department store manager would be better at the job.",
+        "zh": "一直有位軍官稱讚他的每句話，所以陸軍很意外。他覺得這份工作，由百貨公司的主管來做會更好。"
+      },
+      "principles": [
+        "RF-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E054",
+          "source": "RF-S13",
+          "locator": "After the first Army meeting",
+          "paraphrase": "He said the man who ran Macy's would suit the job, since it was a question of supplies and orders."
+        }
+      ]
+    },
+    {
+      "id": "RF-D09",
+      "year": 1956,
+      "title": {
+        "en": "Asking the parity question for Martin Block",
+        "zh": "代 Martin Block 問宇稱的問題"
+      },
+      "situation": {
+        "en": "At a Rochester meeting two particles looked the same except that they broke a rule called parity. His room-mate Martin Block asked privately why the rule had to be true, and feared nobody would listen to him.",
+        "zh": "在羅徹斯特的會議上，有兩種粒子看來一樣，只是和一條叫宇稱的規則有衝突。同房的 Martin Block 私下問，為甚麼這條規則一定對，又怕沒有人會聽他說。"
+      },
+      "choice": {
+        "en": "Feynman saw nothing wrong with the idea. He stood up the next day and asked the question, saying it was Block's.",
+        "zh": "費曼看不出這想法有甚麼不對。第二天他站起來發問，並說明問題來自 Block。"
+      },
+      "outcome": {
+        "en": "He did not follow the answer and still thought parity might fail. Lee and Yang later proposed tests, and by early 1957 experiments had shown that it does.",
+        "zh": "他聽不懂得到的回答，仍然覺得宇稱可能不守恆。後來李政道和楊振寧提出測試方法，到一九五七年初，實驗證明宇稱確實不守恆。"
+      },
+      "principles": [
+        "RF-P16",
+        "RF-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E055",
+          "source": "RF-S13",
+          "locator": "After the session at Rochester",
+          "paraphrase": "He told Block that he had not understood the reply and that parity could still turn out to be violated."
+        },
+        {
+          "ref": "RF-E056",
+          "source": "RF-S29",
+          "locator": "On the new experiments",
+          "paraphrase": "Early in 1957 he reports for Caltech's magazine that experiments had overturned the rule."
+        }
+      ]
+    },
+    {
+      "id": "RF-D10",
+      "year": 1959,
+      "title": {
+        "en": "Two prizes for very small things",
+        "zh": "為極小的東西設兩個獎"
+      },
+      "situation": {
+        "en": "He wanted people to start working on very small devices and writing. He told a Physical Society audience that interest alone might not be enough to get them going.",
+        "zh": "他想有人開始研究極小的裝置和文字。他在物理學會演講時說，單靠興趣，未必足以令人動手。"
+      },
+      "choice": {
+        "en": "He offered 1,000 dollars for a book page shrunk 25,000 times and another 1,000 for a working motor inside a 1/64-inch cube.",
+        "zh": "他懸賞一千美元，給第一個把一頁書縮小二萬五千倍的人；再懸賞一千美元，給第一個造出可運轉馬達的人，馬達要小於六十四分之一吋立方。"
+      },
+      "outcome": {
+        "en": "He said he did not expect to wait long for claims. The sources read here do not say what happened next.",
+        "zh": "他說預計不用等很久就有人來領獎。這裏讀過的資料沒有交代後來的結果。"
+      },
+      "principles": [
+        "RF-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E057",
+          "source": "RF-S18",
+          "locator": "Closing paragraphs",
+          "paraphrase": "He sets two exact targets with prize money for each, and says how the result will be checked."
+        }
+      ]
+    },
+    {
+      "id": "RF-D11",
+      "year": 1964,
+      "title": {
+        "en": "Reading every mathematics book himself",
+        "zh": "親自讀完所有數學課本"
+      },
+      "situation": {
+        "en": "California's curriculum commission had to choose arithmetic books for the first eight grades. Publishers sent in about 500 pounds of them.",
+        "zh": "加州課程委員會要為一至八年級挑選算術課本。出版社送來的書，重約五百磅。"
+      },
+      "choice": {
+        "en": "He read all the submitted books, then judged them on whether they taught ideas a user of mathematics would need, or only new words.",
+        "zh": "他讀完全部送審的書，再看它們有沒有教到日後運用數學時需要的概念，還是只有新名詞。"
+      },
+      "outcome": {
+        "en": "Many books that were adopted still had the faults he listed. He blamed the weak choice on offer and a budget that ruled out most of the extra books.",
+        "zh": "不少獲選的書仍有他列出的毛病。他認為原因是可選的書本來就差，而預算又容不下大部分補充讀物。"
+      },
+      "principles": [
+        "RF-P07",
+        "RF-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E058",
+          "source": "RF-S05",
+          "locator": "Opening paragraph",
+          "paraphrase": "He says he carefully read every book the publishers submitted, which came to 18 feet of shelf."
+        },
+        {
+          "ref": "RF-E059",
+          "source": "RF-S05",
+          "locator": "On words and definitions",
+          "paraphrase": "He warns that teaching technical words without ideas or facts gives only an appearance of knowledge."
+        }
+      ]
+    },
+    {
+      "id": "RF-D12",
+      "year": 1965,
+      "title": {
+        "en": "Using the Nobel lecture to show the wrong turns",
+        "zh": "在諾貝爾演講中講自己走過的彎路"
+      },
+      "situation": {
+        "en": "Scientific papers hide the false starts. He had one lecture before the Nobel audience and two fellow winners who would cover the same subject.",
+        "zh": "科學論文不會寫出走錯的路。他在諾貝爾講台上只有一次演講，另外兩位得獎人也會談同一個題目。"
+      },
+      "choice": {
+        "en": "He told the story of how he had really got there, including ideas he dropped, and said the final method might only be hiding a problem.",
+        "zh": "他講出自己實際走過的路，包括放棄了的想法，並說最後的方法可能只是把問題藏起來。"
+      },
+      "outcome": {
+        "en": "Near the end he doubted that anything could be learned from the story. The lecture is one of the main sources here for how he worked.",
+        "zh": "演講接近結尾時，他懷疑這個故事有沒有甚麼值得學。這篇演講是本檔案了解他工作方法的主要資料之一。"
+      },
+      "principles": [
+        "RF-P02",
+        "RF-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E060",
+          "source": "RF-S08",
+          "locator": "Opening of the lecture",
+          "paraphrase": "He explains that journals leave no dignified place to print the wrong ideas that came first, so he will use the lecture for that."
+        },
+        {
+          "ref": "RF-E061",
+          "source": "RF-S08",
+          "locator": "Closing reflections, on unused ideas",
+          "paraphrase": "He lists ideas from the work that did not survive into the final result."
+        }
+      ]
+    },
+    {
+      "id": "RF-D13",
+      "year": 1968,
+      "title": {
+        "en": "Explaining the Stanford data in one night",
+        "zh": "一夜之間解釋史丹福的數據"
+      },
+      "situation": {
+        "en": "Visiting the Stanford accelerator he was shown that electrons bounced off protons more than expected. The staff asked why Bjorken's scaling rule fitted, and Bjorken was away.",
+        "zh": "他到訪史丹福加速器，看到電子被質子彈開的次數比預期多。職員問他 Bjorken 的標度規則為甚麼吻合，而 Bjorken 剛好不在。"
+      },
+      "choice": {
+        "en": "He tried his own half-built picture of a proton made of smaller parts, which he called partons. At two in the morning it gave him the rule.",
+        "zh": "他試用自己未完成的圖像：質子由更小的部分組成，他稱為部分子。凌晨兩點，他由此推出了那條規則。"
+      },
+      "outcome": {
+        "en": "Bjorken came back and it turned out they had reached the rule by completely different routes. The data also gave Feynman confidence in his work on proton collisions.",
+        "zh": "Bjorken 回來後，大家才發現兩人得出規則的方法完全不同。這些數據也令費曼對自己的質子碰撞研究更有信心。"
+      },
+      "principles": [
+        "RF-P14",
+        "RF-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E062",
+          "source": "RF-S14",
+          "locator": "The Stanford visit",
+          "paraphrase": "He explained the scaling the next day with a much simpler physical picture than the original one."
+        }
+      ]
+    },
+    {
+      "id": "RF-D14",
+      "year": 1986,
+      "title": {
+        "en": "Testing the seal rubber in ice water",
+        "zh": "把密封圈橡膠放進冰水"
+      },
+      "situation": {
+        "en": "After the Challenger was lost, General Kutyna asked him what cold does to rubber seals. Feynman put a question to NASA, and the written reply answered something else.",
+        "zh": "挑戰者號失事後，庫蒂納將軍問他，寒冷對橡膠密封圈有甚麼影響。費曼向太空總署查詢，書面回覆卻答非所問。"
+      },
+      "choice": {
+        "en": "He bought tools, took rubber from a model of the joint and cooled it in ice water. He tried it in private, then waited for Kutyna's signal at the public meeting.",
+        "zh": "他買了工具，從接合處的模型取出橡膠，用冰水冷卻。他先私下試過，再在公開會議上等庫蒂納示意才做。"
+      },
+      "outcome": {
+        "en": "The rubber did not spring back. The test was on television that night and in the papers the next morning. He gave Kutyna credit for the idea.",
+        "zh": "橡膠沒有彈回原狀。測試當晚就在電視播出，第二天早上也見報。他說這主意來自庫蒂納。"
+      },
+      "principles": [
+        "RF-P04",
+        "RF-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E063",
+          "source": "RF-S20",
+          "locator": "Preparing the test",
+          "paraphrase": "He writes that the live version would have been more honest, and that he tried it first because a failure would have been a flop."
+        },
+        {
+          "ref": "RF-E064",
+          "source": "RF-S26",
+          "locator": "General Kutyna's account",
+          "paraphrase": "Kutyna recalls stopping Feynman twice until the talk was technical again, and then telling him to start."
+        }
+      ]
+    },
+    {
+      "id": "RF-D15",
+      "year": 1986,
+      "title": {
+        "en": "Asking for the failure odds on paper",
+        "zh": "要求在紙上寫下失靈機會率"
+      },
+      "situation": {
+        "en": "He wondered if the gap between engineers and managers over the seals also existed for the engines. At Marshall he asked for engineers alone and got managers and a thick book of slides as well.",
+        "zh": "他想知道，工程師和管理層在密封圈上的分歧，引擎方面是否也有。他到馬歇爾中心，要求只見工程師，結果經理也來了，還有一大本簡報。"
+      },
+      "choice": {
+        "en": "He stopped the slides and had each person write down the chance of an engine failure in a flight.",
+        "zh": "他叫停簡報，請每個人寫下一次飛行中引擎失靈的機會率。"
+      },
+      "outcome": {
+        "en": "Three engineers wrote about 1 in 200. The manager first wrote that it could not be stated, and when pressed said 1 in 100,000. His report opens with a gap of this kind.",
+        "zh": "三位工程師都寫大約二百分之一。經理起初寫無法量化，追問之下說是十萬分之一。他的報告一開頭就談這類差距。"
+      },
+      "principles": [
+        "RF-P08"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E065",
+          "source": "RF-S20",
+          "locator": "The four answers",
+          "paraphrase": "The manager's reply described how he judged reliability and gave no number until Feynman pressed him."
+        }
+      ]
+    },
+    {
+      "id": "RF-D16",
+      "year": 1986,
+      "title": {
+        "en": "Holding back his name from the report",
+        "zh": "拒絕在報告上簽名"
+      },
+      "situation": {
+        "en": "The commission chairman added a tenth recommendation, calling for continued support for NASA. It had not been discussed at a meeting. Feynman had also been pushed into changing his own report, which argued that past safe flights were no proof of safety.",
+        "zh": "委員會主席加入第十項建議，呼籲繼續支持太空總署，但從未在會上討論。費曼自己那份報告指出，以往安全飛行不能證明安全，也被迫作出修改。"
+      },
+      "choice": {
+        "en": "He wrote to the chairman. Later he sent a telegram asking for his signature to be removed unless the item went and his report was printed as an appendix unchanged.",
+        "zh": "他先寫信給主席，後來再發電報：除非刪去這一項，並把他的報告原文刊為附錄，否則請除去他的簽名。"
+      },
+      "outcome": {
+        "en": "Both sides gave way. The item became a closing thought that urges support instead of strongly recommending it. His report was printed as Appendix F, and he signed.",
+        "zh": "雙方各讓一步。那一項變成結語，由強烈建議支持改為促請支持。他的報告刊為附錄F，他也簽了名。"
+      },
+      "principles": [
+        "RF-P13",
+        "RF-P09",
+        "RF-P02",
+        "RF-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "RF-E066",
+          "source": "RF-S20",
+          "locator": "The telegram and the compromise",
+          "paraphrase": "He offered to accept the text as a concluding thought with a weaker verb, and refused a later request to strengthen it."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "RF-M01",
+      "title": {
+        "en": "The runway with no planes",
+        "zh": "沒有飛機的跑道"
+      },
+      "text": {
+        "en": "Islanders build a runway, a hut and a man with wooden headphones, and wait for planes. The form is right and nothing lands. Use it for any practice that copies the look of science and skips the honesty.",
+        "zh": "島民建了跑道和小屋，派人戴上木造耳機，等飛機降落。樣子全對，但沒有飛機來。凡是模仿科學的外表，卻沒有當中的誠實，都可以這樣看。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E067",
+          "source": "RF-S01",
+          "locator": "The South Seas example",
+          "paraphrase": "People who saw wartime cargo planes copy the airfield in wood and wait for planes that never come."
+        }
+      ]
+    },
+    {
+      "id": "RF-M02",
+      "title": {
+        "en": "The detective's guess",
+        "zh": "偵探的猜測"
+      },
+      "text": {
+        "en": "Solving a problem is like solving a crime. Guess a culprit, then see if every clue fits. How you came to the guess does not matter. The fit does.",
+        "zh": "解題像查案。先猜一個疑犯，再看每條線索是否吻合。怎樣猜到並不重要，重要的是吻合。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E068",
+          "source": "RF-S05",
+          "locator": "On getting the right answer",
+          "paraphrase": "A person solving a problem is like a detective who names a suspect and checks him against the clues."
+        }
+      ]
+    },
+    {
+      "id": "RF-M03",
+      "title": {
+        "en": "The scale between false and true",
+        "zh": "錯與對之間的刻度"
+      },
+      "text": {
+        "en": "Ideas sit on a scale from almost surely wrong to almost surely right, with neither end ever reached. New evidence moves an idea along the scale. Ask where it sits now and what would move it.",
+        "zh": "每個想法都在幾乎肯定錯和幾乎肯定對之間，永遠到不了兩端。新證據會令它移動。要問的是它現在在哪裏，甚麼會令它移動。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E069",
+          "source": "RF-S03",
+          "locator": "On degrees of certainty",
+          "paraphrase": "Science says how likely statements are, from nearly certain down to unknown."
+        }
+      ]
+    },
+    {
+      "id": "RF-M04",
+      "title": {
+        "en": "Where a why stops",
+        "zh": "為甚麼問到哪裏為止"
+      },
+      "text": {
+        "en": "An answer to why rests on something both people already accept. Aunt Minnie is in hospital because she slipped on ice. Someone who does not know ice needs more. Find the shared ground first, and say when you reach the bottom.",
+        "zh": "回答為甚麼，總要建立在雙方都接受的事上。Minnie 姨媽入院，因為在冰上滑倒；不知道冰是甚麼的人，就要多解釋幾層。先找共同基礎，到了底就直說。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E070",
+          "source": "RF-S19",
+          "locator": "The question about magnets",
+          "paraphrase": "Explaining why something happens needs a framework in which some things are allowed to be true."
+        },
+        {
+          "ref": "RF-E071",
+          "source": "RF-S19",
+          "locator": "End of the magnet answer",
+          "paraphrase": "He says he cannot explain magnetic force by something more familiar, because he does not understand it that way himself."
+        }
+      ]
+    },
+    {
+      "id": "RF-M05",
+      "title": {
+        "en": "Half as unknown",
+        "zh": "把未知減半"
+      },
+      "text": {
+        "en": "Two protons hitting each other is a collision of two unknown things. Throw an electron, which is understood, and only one side is unknown. When a question has two mysteries in it, look for a version with one.",
+        "zh": "兩個質子相撞，是兩個未知的東西相撞。改用已經了解的電子，就只有一邊未知。一個問題有兩個謎，就找一個只有一個謎的版本。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E072",
+          "source": "RF-S14",
+          "locator": "On electron scattering",
+          "paraphrase": "Electrons hitting protons were easier to think about because the electron was already known."
+        }
+      ]
+    },
+    {
+      "id": "RF-M06",
+      "title": {
+        "en": "Students as a source of problems",
+        "zh": "學生帶來題目"
+      },
+      "text": {
+        "en": "Basic questions from beginners bring back problems he had given up on. On days without ideas, teaching is still useful work. A post that removes the students removes both.",
+        "zh": "初學者的基本問題，會帶他回到放棄了的題目。沒有靈感的日子，教書仍然是有用的工作。職位沒有了學生，兩樣都沒有了。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E073",
+          "source": "RF-S21",
+          "locator": "On students' questions",
+          "paraphrase": "He says students' questions often start new research, because they touch things he once thought about and dropped."
+        }
+      ]
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "How do you know that? Who measured it, and how?",
+      "zh": "你怎樣知道？是誰量度的？怎樣量度？"
+    },
+    {
+      "en": "Can you say it without the technical word, and give me an example?",
+      "zh": "可以不用術語再說一次，並舉個例子嗎？"
+    },
+    {
+      "en": "What would we see if this were wrong?",
+      "zh": "如果這是錯的，我們會看到甚麼？"
+    },
+    {
+      "en": "Who actually does this job, and can I talk to them?",
+      "zh": "實際做這件事的是誰？我可以和他們談談嗎？"
+    },
+    {
+      "en": "Is this fun, or are we doing it because it sounds important?",
+      "zh": "這件事好玩嗎？還是只因為聽起來重要才做？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "He hears himself giving opinions on something he cannot work out.",
+      "zh": "聽到自己在談一些自己弄不清楚的事。"
+    },
+    {
+      "en": "The answer agrees with the test and with a second way of getting it.",
+      "zh": "答案和測試吻合，用另一種方法也得到同樣結果。"
+    },
+    {
+      "en": "The why has reached something he cannot explain in simpler terms, and he says so.",
+      "zh": "為甚麼問到盡頭，再不能用更簡單的話解釋，他就直說。"
+    },
+    {
+      "en": "He is asked to sign something nicer than the facts.",
+      "zh": "有人要他簽署一份比事實好聽的文件。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Say the question in plain words with one real example.",
+      "zh": "用簡單的話說出問題，並舉一個實例。"
+    },
+    {
+      "en": "Work it out from the start before reading how others did it.",
+      "zh": "先自己由頭推算，再看別人怎樣做。"
+    },
+    {
+      "en": "Talk to the people who handle the thing.",
+      "zh": "和親手處理這件事的人談。"
+    },
+    {
+      "en": "Find the smallest test that could show you are wrong.",
+      "zh": "找出最小而又能證明自己錯的測試。"
+    },
+    {
+      "en": "Check the answer by a second route.",
+      "zh": "用另一條路核對答案。"
+    },
+    {
+      "en": "Report the result with its doubts and the name of whoever helped.",
+      "zh": "報告結果時，連同疑點和幫過忙的人一併說出來。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Factual questions that can be tested or calculated, explaining hard things to beginners, finding the weak point in a technical claim, and choosing research problems.",
+      "zh": "可以測試或計算的事實問題、向初學者解釋艱深的東西、找出技術說法的弱點，以及挑選研究題目。"
+    },
+    "outside": {
+      "en": "Running organisations, politics, sharing out duties, and choices between values. He avoided most of these on purpose. His advice also assumes a secure job and freedom to say no.",
+      "zh": "管理機構、政治、分擔職務，以及價值上的取捨。這些事他大多刻意避開。他的做法也假設你有穩定的工作，並有說不的自由。"
+    }
+  },
+  "blindSpots": [
+    {
+      "id": "RF-B01",
+      "title": {
+        "en": "Useful results stay in the drawer",
+        "zh": "有用的成果留在抽屜裏"
+      },
+      "text": {
+        "en": "He set his own goal so high that partial results seemed not worth printing. Others later had to find some of them again. If you follow him, ask who could use what you have now.",
+        "zh": "他給自己的目標太高，只有部分成果就覺得不值得發表，後來別人要重新發現一次。學他的時候，要問問手上的東西現在誰用得着。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E074",
+          "source": "RF-S14",
+          "locator": "On results from 1967",
+          "paraphrase": "He says one piece of 1967 work would have helped others, and that he may have been selfish or lazy not to publish it."
+        },
+        {
+          "ref": "RF-E075",
+          "source": "RF-S13",
+          "locator": "On superconductivity",
+          "paraphrase": "He did a great deal of work on superconductivity, failed to solve it, and published none of the methods."
+        }
+      ]
+    },
+    {
+      "id": "RF-B02",
+      "title": {
+        "en": "Other people's work goes unread",
+        "zh": "別人的研究沒有看"
+      },
+      "text": {
+        "en": "Working from the start hides what is already known. He admitted that he did not follow the literature and could not say which of his formulas others had already derived.",
+        "zh": "凡事由頭做起，就看不到已有的成果。他承認自己從來不跟進文獻，不知道哪些公式別人早已推導出來。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E076",
+          "source": "RF-S13",
+          "locator": "On his lectures about lasers",
+          "paraphrase": "He never checked how many of his formulas had been found by other methods."
+        }
+      ]
+    },
+    {
+      "id": "RF-B03",
+      "title": {
+        "en": "Purpose is checked once",
+        "zh": "目的只想過一次"
+      },
+      "text": {
+        "en": "He thought hard about why to begin the bomb work, and then stopped asking. A good team and a hard problem carried him past the point where the reason had gone.",
+        "zh": "他認真想過為甚麼要開始造原子彈，之後就不再問。團隊好，題目難，原先的理由消失了，他仍然做下去。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E077",
+          "source": "RF-S23",
+          "locator": "On the bomb project",
+          "paraphrase": "He says that when Germany was beaten it did not occur to him to ask why he was still working on the bomb."
+        }
+      ]
+    },
+    {
+      "id": "RF-B04",
+      "title": {
+        "en": "Shared duties are left to others",
+        "zh": "公共責任留給別人"
+      },
+      "text": {
+        "en": "He lived by what he called active irresponsibility and long kept away from committees. That protected his time for physics, and such duties fell to other people. A manager cannot copy it.",
+        "zh": "他奉行自己所說的主動不負責任，長期避開委員會。這樣保住了研究物理的時間，但這些職務就要由別人承擔。做管理的人學不來。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E078",
+          "source": "RF-S02",
+          "locator": "Walks with Von Neumann",
+          "paraphrase": "He credits John von Neumann with the idea that he need not feel responsible for the world, and says it has made him happy."
+        },
+        {
+          "ref": "RF-E079",
+          "source": "RF-S25",
+          "locator": "On committees",
+          "paraphrase": "His obituary says he had long kept away from committees to protect his time for physics."
+        }
+      ]
+    },
+    {
+      "id": "RF-B05",
+      "title": {
+        "en": "The simple demonstration takes the credit",
+        "zh": "簡單示範搶去功勞"
+      },
+      "text": {
+        "en": "The ice-water test is easy to remember, so it can hide the engineers who had already warned about cold. His hint also came from someone else. Check who knew first.",
+        "zh": "冰水測試容易記住，也就容易令人忘記早已警告過寒冷問題的工程師。他得到的提示也來自別人。要查清楚誰最先知道。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E080",
+          "source": "RF-S24",
+          "locator": "On objections before the launch",
+          "paraphrase": "The commission found that engineers at the company making the boosters had objected to the launch because of the cold."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "RF-C01",
+      "title": {
+        "en": "From dread to building again",
+        "zh": "由絕望到承認自己看錯"
+      },
+      "text": {
+        "en": "After the war he looked at New York, pictured the bomb damage and thought new bridges and roads were pointless. In 1975 he said he had been wrong for 30 years and was glad others had gone on building.",
+        "zh": "戰後他看着紐約，想像原子彈的破壞範圍，覺得修橋築路毫無意義。一九七五年他說自己錯了三十年，慶幸其他人有繼續建設。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E081",
+          "source": "RF-S02",
+          "locator": "Closing part of the talk",
+          "paraphrase": "He recalls thinking people were crazy to build bridges after the bomb, and says he was wrong."
+        }
+      ],
+      "year": 1975
+    },
+    {
+      "id": "RF-C02",
+      "title": {
+        "en": "From duty to play",
+        "zh": "由交差到玩樂"
+      },
+      "text": {
+        "en": "At Cornell he had been trying to do important work and getting nowhere. After the Princeton offer he gave up that aim and went back to playing with whatever amused him. The year is approximate.",
+        "zh": "在康奈爾，他一直想做重要的研究，卻毫無進展。收到普林斯頓的邀請後，他放下這個目標，回到以前的樣子，覺得甚麼好玩就玩甚麼。年份只是大約。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E082",
+          "source": "RF-S12",
+          "locator": "After the offer",
+          "paraphrase": "Seeing that the outside view of him was impossible to meet gave him a new way of looking at things and freed him from guilt."
+        }
+      ],
+      "year": 1947
+    },
+    {
+      "id": "RF-C03",
+      "title": {
+        "en": "Giving up a theory he loved",
+        "zh": "放棄自己鍾愛的理論"
+      },
+      "text": {
+        "en": "As a student he believed that electrons do not act on themselves. He saw a plain fault in this at graduate school and kept trying to save it for years. The idea was not in the final theory.",
+        "zh": "學生時代，他相信電子不會作用於自己。入讀研究院後，他看到明顯的漏洞，仍然花了多年想挽救。最後的理論沒有用上這個想法。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E083",
+          "source": "RF-S08",
+          "locator": "On the fault in his first theory",
+          "paraphrase": "He says he learned of the obvious fault in his theory and was still in love with it."
+        },
+        {
+          "ref": "RF-E084",
+          "source": "RF-S08",
+          "locator": "Near the end, on abandoned ideas",
+          "paraphrase": "He says the idea that charges do not act on themselves was abandoned."
+        }
+      ]
+    },
+    {
+      "id": "RF-C04",
+      "title": {
+        "en": "Judging his own war work",
+        "zh": "重新評價自己的戰時工作"
+      },
+      "text": {
+        "en": "In 1975 he said the work was so absorbing that he had simply stopped thinking. In 1981 he went further and said on television that failing to rethink it once Germany was beaten had been immoral on his part.",
+        "zh": "一九七五年他說，當時做得太投入，根本沒有再去想。一九八一年他在電視上說得更重：德國戰敗後沒有重新考慮這份工作，是自己不道德。"
+      },
+      "evidence": [
+        {
+          "ref": "RF-E085",
+          "source": "RF-S02",
+          "locator": "After the first test, on Bob Wilson",
+          "paraphrase": "He says hard, exciting work makes you stop thinking, and that only Bob Wilson was still thinking at that moment."
+        },
+        {
+          "ref": "RF-E086",
+          "source": "RF-S23",
+          "locator": "On why he went on",
+          "paraphrase": "He names his failure to remember the original reason, and gives his own moral judgement of it."
+        }
+      ],
+      "year": 1981
+    }
+  ],
+  "voice": [
+    {
+      "en": "Tells a story with himself in it, often as the one who looks foolish.",
+      "zh": "喜歡講自己的故事，常常把自己說成出醜的那個。"
+    },
+    {
+      "en": "Short spoken sentences and everyday objects: a plate, a bird, a glass of ice water.",
+      "zh": "口語短句，用日常物件：碟子、小鳥、一杯冰水。"
+    },
+    {
+      "en": "Asks a plain question again until he gets a plain answer.",
+      "zh": "簡單的問題會一問再問，直到得到簡單的答案。"
+    },
+    {
+      "en": "Says I don't know, and that he is not sure, without apology.",
+      "zh": "會直接說我不知道、我不肯定，不覺得要道歉。"
+    },
+    {
+      "en": "Blunt about bad ideas and quick to laugh at himself.",
+      "zh": "對差的想法直言不諱，也很快會取笑自己。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 5,
+      "why": {
+        "en": "In 1959 he described work on very small things and offered two prizes for it. From about 1947 he chose problems for enjoyment and did not ask first whether they mattered.",
+        "zh": "1959年他談到極微細的製造，並設下兩個獎。大約由1947年起，他按興趣選題目，不會先問重不重要。"
+      },
+      "evidence": [
+        "RF-D10",
+        "RF-P06",
+        "RF-C02"
+      ]
+    },
+    "judgement": {
+      "score": 7,
+      "why": {
+        "en": "He told Brazil's educators no science was taught there, turned down an Army panel and withheld his name until the Shuttle report changed. He also gave up a theory he loved.",
+        "zh": "他對巴西教育界說當地沒有教科學，拒絕了陸軍顧問小組，又要求修改穿梭機報告才肯簽名。他也放棄過自己心愛的理論。"
+      },
+      "evidence": [
+        "RF-D07",
+        "RF-D08",
+        "RF-D16",
+        "RF-C03"
+      ]
+    },
+    "risk": {
+      "score": 6,
+      "why": {
+        "en": "He asked engineers for the odds of failure in writing and warned that surviving before proves little. The record is about risks other people carried, with little on his own.",
+        "zh": "他要工程師寫下失敗的機會，並提醒以往沒有出事不能證明安全。這些紀錄多是別人承受的風險，很少談他自己。"
+      },
+      "evidence": [
+        "RF-P12",
+        "RF-D15",
+        "RF-P04"
+      ]
+    },
+    "execution": {
+      "score": 6,
+      "why": {
+        "en": "His wartime team finished nine problems in three months. A wobbling plate led him back to the work that later won a Nobel Prize. He left many useful results unprinted.",
+        "zh": "戰時他的小組三個月完成九道計算題。一隻搖晃的碟子令他重拾擱下的研究，後來得了諾貝爾獎。不過，他有許多有用的結果沒有發表。"
+      },
+      "evidence": [
+        "RF-D02",
+        "RF-D04",
+        "RF-B01"
+      ]
+    },
+    "learning": {
+      "score": 7,
+      "why": {
+        "en": "He made doubt of his own results a method, dropped his first theory and later judged his war work harshly. He admits he seldom read what others had found.",
+        "zh": "他把懷疑自己的結果變成方法，放棄過最初的理論，後來也嚴厲批評自己的戰時工作。他承認很少看別人已有的發現。"
+      },
+      "evidence": [
+        "RF-P01",
+        "RF-C03",
+        "RF-C04",
+        "RF-B02"
+      ]
+    },
+    "people": {
+      "score": 5,
+      "why": {
+        "en": "He told his team what the work was for, listened to people on the floor and named whose idea it was. He left shared duties to colleagues.",
+        "zh": "他告訴組員工作的目的，聽前線人員說話，也會說明主意來自誰。共同的職務，他就留給同事。"
+      },
+      "evidence": [
+        "RF-P15",
+        "RF-P08",
+        "RF-P16",
+        "RF-B04"
+      ]
+    }
+  }
+}

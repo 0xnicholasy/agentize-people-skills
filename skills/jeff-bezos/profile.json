@@ -1,0 +1,3192 @@
+{
+  "schema": 1,
+  "slug": "jeff-bezos",
+  "code": "JB",
+  "name": {
+    "en": "Jeff Bezos",
+    "zh": "貝索斯"
+  },
+  "build": {
+    "en": "Patient Inventor",
+    "zh": "耐心的發明家"
+  },
+  "summary": {
+    "en": "Bezos starts from what customers will still want in ten years and works back from there. He decides fast when a choice can be undone and slowly when it cannot. He runs many experiments, expects most to fail and waits years for the few that pay. He lets the share price look after itself.",
+    "zh": "貝索斯先想十年後顧客仍然想要甚麼，再倒推現在要做的事。可以回頭的決定他做得很快，不能回頭的就慢慢想。他同時做很多實驗，預計大多失敗，然後用多年等少數成功的那幾個。股價升跌，他不太理會。"
+  },
+  "status": {
+    "living": true,
+    "born": 1964,
+    "died": null,
+    "role": {
+      "en": "Executive chair of Amazon, co-chief executive of Prometheus, founder of Blue Origin, owner of The Washington Post",
+      "zh": "亞馬遜執行主席、Prometheus聯席行政總裁、Blue Origin創辦人、《華盛頓郵報》東主"
+    },
+    "era": {
+      "en": "1994 to today",
+      "zh": "1994年至今"
+    },
+    "domain": {
+      "en": "Online retail, cloud computing, devices, space and AI",
+      "zh": "網上零售、雲端運算、電子產品、太空和AI"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "JB-S35",
+      "JB-S37",
+      "JB-S42"
+    ]
+  },
+  "horizon": "2026-11",
+  "sources": [
+    {
+      "id": "JB-S01",
+      "title": "1997 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "1998",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+      "read": "full"
+    },
+    {
+      "id": "JB-S02",
+      "title": "1998 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "1999",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/Shareholderletter98.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S03",
+      "title": "1999 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2000",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/Shareholderletter99.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S04",
+      "title": "2000 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2001",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/00ar_letter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S05",
+      "title": "2001 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2002",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2001_shareholderLetter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S06",
+      "title": "2002 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2003",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2002_shareholderLetter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S07",
+      "title": "2003 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2004",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2003_-Shareholder_-Letter041304.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S08",
+      "title": "2004 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2005",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2004_shareholderLetter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S09",
+      "title": "2005 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2006",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/shareholderletter2005.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S10",
+      "title": "2006 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2007",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2020/https://s2.q4cdn.com/299287126/files/doc_financials/annual/2006.PDF",
+      "read": "full"
+    },
+    {
+      "id": "JB-S11",
+      "title": "2007 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2008-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2007letter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S12",
+      "title": "2008 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2009",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2015/http://www.sec.gov/Archives/edgar/data/1018724/000119312509081096/dex991.htm",
+      "read": "full"
+    },
+    {
+      "id": "JB-S13",
+      "title": "2009 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2010-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/AMZN_Shareholder-Letter-2009-(final).pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S14",
+      "title": "2011 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2012",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2015/http://www.sec.gov/Archives/edgar/data/1018724/000119312512161812/d329990dex991.htm",
+      "read": "full"
+    },
+    {
+      "id": "JB-S15",
+      "title": "2012 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2013-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2012-Shareholder-Letter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S16",
+      "title": "2013 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2014-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2013-Letter-to-Shareholders.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S17",
+      "title": "2014 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2015",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/AMAZON-2014-Shareholder-Letter.pdf",
+      "read": "full"
+    },
+    {
+      "id": "JB-S18",
+      "title": "2015 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2016",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/annual/2015-Letter-to-Shareholders.PDF",
+      "read": "full"
+    },
+    {
+      "id": "JB-S19",
+      "title": "2016 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2017",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+      "read": "full"
+    },
+    {
+      "id": "JB-S20",
+      "title": "2017 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2018",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders",
+      "read": "full"
+    },
+    {
+      "id": "JB-S21",
+      "title": "2018 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2019",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders",
+      "read": "full"
+    },
+    {
+      "id": "JB-S22",
+      "title": "2020 letter to shareholders",
+      "by": "Jeff Bezos",
+      "date": "2021",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders",
+      "read": "full"
+    },
+    {
+      "id": "JB-S23",
+      "title": "Statement to the U.S. House Committee on the Judiciary",
+      "by": "Jeff Bezos",
+      "date": "2020-07",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/policy-news-views/statement-by-jeff-bezos-to-the-u-s-house-committee-on-the-judiciary",
+      "read": "full"
+    },
+    {
+      "id": "JB-S24",
+      "title": "Email to employees on becoming executive chair",
+      "by": "Jeff Bezos",
+      "date": "2021-02-02",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.aboutamazon.com/news/company-news/email-from-jeff-bezos-to-employees",
+      "read": "full"
+    },
+    {
+      "id": "JB-S25",
+      "title": "Letter to the employees of The Washington Post",
+      "by": "Jeff Bezos",
+      "date": "2013-08-05",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2013/http://www.washingtonpost.com/national/jeff-bezos-on-post-purchase/2013/08/05/e5b293de-fe0d-11e2-9711-3708310f6f4d_story.html",
+      "read": "full"
+    },
+    {
+      "id": "JB-S26",
+      "title": "Conversation at the Economic Club of Washington, D.C.",
+      "by": "Jeff Bezos with David Rubenstein",
+      "date": "2018-09-13",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.economicclub.org/sites/default/files/transcripts/Jeff_Bezos_Edited_Transcript.pdf",
+      "read": "full",
+      "note": "The club's own edited transcript."
+    },
+    {
+      "id": "JB-S27",
+      "title": "Academy of Achievement interview",
+      "by": "Jeff Bezos",
+      "date": "2001",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://achievement.org/achiever/jeffrey-p-bezos/",
+      "read": "part"
+    },
+    {
+      "id": "JB-S28",
+      "title": "Baccalaureate remarks, Princeton University",
+      "by": "Jeff Bezos",
+      "date": "2010-05",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2020/https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks",
+      "read": "full"
+    },
+    {
+      "id": "JB-S29",
+      "title": "Interview at Business Insider's Ignition conference",
+      "by": "Jeff Bezos with Henry Blodget",
+      "date": "2014-12",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.businessinsider.com/amazons-jeff-bezos-on-profits-failure-succession-big-bets-2014-12",
+      "read": "full",
+      "note": "Edited excerpts."
+    },
+    {
+      "id": "JB-S30",
+      "title": "Interview with Axel Springer chief executive Mathias Döpfner",
+      "by": "Jeff Bezos",
+      "date": "2018-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.businessinsider.com/jeff-bezos-interview-axel-springer-ceo-amazon-trump-blue-origin-family-regulation-washington-post-2018-4",
+      "read": "full"
+    },
+    {
+      "id": "JB-S31",
+      "title": "Conversation at the International Space Development Conference",
+      "by": "Jeff Bezos with Alan Boyle",
+      "date": "2018-05",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2020/https://www.geekwire.com/2018/jeff-bezos-isdc-space-vision/",
+      "read": "full"
+    },
+    {
+      "id": "JB-S32",
+      "title": "Six tips from the re:MARS fireside chat",
+      "by": "Jeff Bezos, written up by Amazon",
+      "date": "2019-06",
+      "kind": "interview",
+      "tier": 2,
+      "url": "https://www.aboutamazon.com/news/innovation-at-amazon/6-tips-from-jeff-bezos-re-mars-fireside-chat",
+      "read": "full",
+      "note": "Amazon's own shortened write-up of the talk.",
+      "approval": "Amazon's own shortened write-up of his talk."
+    },
+    {
+      "id": "JB-S33",
+      "title": "Lex Fridman Podcast #405",
+      "by": "Jeff Bezos with Lex Fridman",
+      "date": "2023-12-14",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://lexfridman.com/jeff-bezos-transcript/",
+      "read": "part",
+      "note": "Transcript from the show's site. Used for paraphrase only."
+    },
+    {
+      "id": "JB-S34",
+      "title": "Conversation at Italian Tech Week",
+      "by": "Jeff Bezos with John Elkann",
+      "date": "2025-10-03",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://singjupost.com/transcript-amazon-founder-jeff-bezos-on-tech-future-ai-space-revolution-italian-tech-week-2025/",
+      "read": "full",
+      "note": "Third-party transcript. Used for paraphrase only, and only his own answers count as evidence."
+    },
+    {
+      "id": "JB-S35",
+      "title": "Squawk Box interview",
+      "by": "Jeff Bezos with Andrew Ross Sorkin",
+      "date": "2026-05-20",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-jeff-bezos-speaks-cnbcs-andrew-ross-sorkin-squawk-box",
+      "read": "full",
+      "note": "CNBC calls the transcript unofficial. Used for paraphrase only."
+    },
+    {
+      "id": "JB-S36",
+      "title": "Squawk on the Street interview",
+      "by": "Jeff Bezos and Vik Bajaj with David Faber",
+      "date": "2026-06-11",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik",
+      "read": "part",
+      "note": "CNBC calls the transcript unofficial. Used for paraphrase only."
+    },
+    {
+      "id": "JB-S37",
+      "title": "Interview at Semafor's Silicon Valley & The World",
+      "by": "Jeff Bezos and Vik Bajaj with Liz Hoffman",
+      "date": "2026-11",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://singjupost.com/transcript-jeff-bezos-interview-at-semafors-silicon-valley-the-world/",
+      "read": "full",
+      "note": "Third-party transcript. Used for paraphrase only, and only his own answers count as evidence."
+    },
+    {
+      "id": "JB-S38",
+      "title": "Report on the DealBook Summit interview",
+      "by": "Kurt Schlosser, GeekWire",
+      "date": "2024-12-04",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://web.archive.org/web/2025/https://www.geekwire.com/2024/jeff-bezos-is-very-optimistic-about-trump-and-that-blue-origin-will-be-bigger-than-amazon/",
+      "read": "full",
+      "note": "News report with quotations."
+    },
+    {
+      "id": "JB-S39",
+      "title": "Post owner Bezos defends endorsement decision",
+      "by": "Manuel Roig-Franzia, The Washington Post, in The Spokesman-Review",
+      "date": "2024-10-29",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.spokesman.com/stories/2024/oct/29/post-owner-bezos-defends-endorsement-decision/",
+      "read": "full",
+      "note": "News report that quotes his opinion article."
+    },
+    {
+      "id": "JB-S40",
+      "title": "Jeff Bezos' revamp of 'Washington Post' opinions leads editor to quit",
+      "by": "NPR",
+      "date": "2025-02-26",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.npr.org/2025/02/26/nx-s1-5309725/jeff-bezos-washington-post-opinion-section",
+      "read": "full",
+      "note": "News report that quotes his memo to staff."
+    },
+    {
+      "id": "JB-S41",
+      "title": "Report on the Special Report interview with Bret Baier",
+      "by": "Fox News",
+      "date": "2026-10-07",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.foxnews.com/media/jeff-bezos-reveals-his-vision-americas-next-frontier-ai-moon",
+      "read": "full",
+      "note": "News report with quotations."
+    },
+    {
+      "id": "JB-S42",
+      "title": "Jeff Bezos",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S43",
+      "title": "Blue Origin",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Blue_Origin",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S44",
+      "title": "New Glenn",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/New_Glenn",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S45",
+      "title": "Fire Phone",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Fire_Phone",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S46",
+      "title": "The Washington Post",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/The_Washington_Post",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S47",
+      "title": "Prometheus",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Project_Prometheus_(company)",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S48",
+      "title": "Amazon Prime",
+      "by": "Wikipedia contributors",
+      "date": "2026-12",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Amazon_Prime",
+      "read": "part",
+      "note": "Read for dates, roles and outcomes only."
+    },
+    {
+      "id": "JB-S49",
+      "title": "Amazon to close Amazon Go, Amazon Fresh locations",
+      "by": "Anne D'Innocenzio, Associated Press, on ABC7",
+      "date": "2026-01-28",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://abc7.com/post/amazon-stores-closing-close-go-fresh-locations-concentrate-foods-grocery-delivery/18486641/",
+      "read": "full",
+      "note": "News report."
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Invent and Wander: The Collected Writings of Jeff Bezos",
+      "why": "On sale only. The letters and talks it collects are cited from their original pages."
+    },
+    {
+      "title": "The Everything Store, by Brad Stone",
+      "why": "On sale only. No claim rests on it."
+    },
+    {
+      "title": "Amazon Unbound, by Brad Stone",
+      "why": "On sale only. No claim rests on it."
+    },
+    {
+      "title": "Working Backwards, by Colin Bryar and Bill Carr",
+      "why": "On sale only. No claim rests on it."
+    },
+    {
+      "title": "His October 2024 opinion article in The Washington Post",
+      "why": "The page is behind a paywall. News reports that quote it are cited in its place."
+    },
+    {
+      "title": "DealBook Summit interview, December 2024",
+      "why": "No full transcript could be opened. A news report is cited for two points."
+    },
+    {
+      "title": "Charlie Rose interviews and the 2019 Reagan forum talk",
+      "why": "Video only. No transcript could be opened."
+    },
+    {
+      "title": "Harvard Business Review interviews, 2007 and 2013",
+      "why": "The full text was not free to read."
+    }
+  ],
+  "principles": [
+    {
+      "id": "JB-P01",
+      "title": {
+        "en": "Start with the need, then learn the skill",
+        "zh": "由需要出發，不懂就學"
+      },
+      "statement": {
+        "en": "He begins with what the customer needs and works back to the product. If the company lacks a skill the product calls for, it hires people and learns, and the goal stays where it was.",
+        "zh": "他先看顧客需要甚麼，再倒推產品應該怎樣。公司不懂做，就請人來邊做邊學，目標不會降低。"
+      },
+      "when": {
+        "en": "A team asks what else it could do with the skills it already has.",
+        "zh": "團隊在想，憑現有專長還可以做甚麼。"
+      },
+      "limits": {
+        "en": "He calls building on existing skills useful too. The danger he sees is doing only that, because the skills go out of date.",
+        "zh": "他也認為善用現有專長有用，問題是只做這一種，專長遲早過時。"
+      },
+      "from": 2006,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E001",
+          "source": "JB-S09",
+          "locator": "Closing principles",
+          "paraphrase": "Amazon will begin with the customer and work back from there."
+        },
+        {
+          "ref": "JB-E002",
+          "source": "JB-S12",
+          "locator": "On two ways to grow",
+          "paraphrase": "A company that only builds on what it is already good at never learns anything new, and its skills go out of date.",
+          "quote": {
+            "text": "Eventually the existing skills will become outmoded.",
+            "lang": "en",
+            "translation": "現有的本領遲早會過時。"
+          }
+        },
+        {
+          "ref": "JB-E003",
+          "source": "JB-S12",
+          "locator": "On Kindle",
+          "paraphrase": "Amazon had never made a device. It hired hardware engineers and learned, and kept the goal as it was.",
+          "quote": {
+            "text": "rather than change the vision to accommodate our then-existing skills",
+            "lang": "en",
+            "translation": "而沒有為了遷就當時的本領去改變願景"
+          }
+        },
+        {
+          "ref": "JB-E004",
+          "source": "JB-S34",
+          "locator": "On strategy",
+          "paraphrase": "Customer needs change slowly, so a strategy built on them lasts while tools and rivals keep changing."
+        }
+      ],
+      "decision": "JB-D09",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P02",
+      "title": {
+        "en": "Put effort into what will not change",
+        "zh": "把力氣放在不變的事"
+      },
+      "statement": {
+        "en": "He looks for things customers will still want in ten years, such as low prices, wide choice and fast delivery, and keeps spending on them. How he gets there can change at any time.",
+        "zh": "他找出十年後顧客仍然想要的東西，例如價錢低、選擇多、送貨快，然後不斷投資。用甚麼方法做到，隨時可以改。"
+      },
+      "when": {
+        "en": "Technology and rivals are moving fast and it is hard to say what to back.",
+        "zh": "科技和對手變得很快，很難決定押注在哪裏。"
+      },
+      "limits": {
+        "en": "It fixes the goal and leaves the method open. He also admits that staying focused on the obvious things is hard.",
+        "zh": "它只定下目標，沒有說方法。他也承認，明知是大事，要一直專注仍然很難。"
+      },
+      "from": 2005,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E005",
+          "source": "JB-S12",
+          "locator": "On prices, choice and delivery",
+          "paraphrase": "He cannot picture customers in ten years wanting dearer goods, a smaller range or slower delivery, so he keeps investing in those three."
+        },
+        {
+          "ref": "JB-E006",
+          "source": "JB-S33",
+          "locator": "On big things and small things",
+          "paraphrase": "The big things are the ones that will be the same in ten years. They are obvious and still hard to stay focused on."
+        },
+        {
+          "ref": "JB-E007",
+          "source": "JB-S34",
+          "locator": "On vision and details",
+          "paraphrase": "He advises holding firmly to the vision and staying flexible on details."
+        }
+      ],
+      "decision": "JB-D06",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P03",
+      "title": {
+        "en": "Invent what nobody has asked for",
+        "zh": "發明沒有人要求的東西"
+      },
+      "statement": {
+        "en": "He listens to customers and then builds things they would not have thought to request. He gives little weight to market research on a product people have never seen.",
+        "zh": "他會聽顧客說甚麼，再做他們想不到要開口的東西。未有人見過的產品，他不太看重市場調查的結果。"
+      },
+      "when": {
+        "en": "Surveys show no demand for an idea the team believes in.",
+        "zh": "調查說沒有需求，團隊卻很有信心。"
+      },
+      "limits": {
+        "en": "The idea starts as a hunch and may well fail. He still tells founders to ask customers and to watch their data.",
+        "zh": "起點只是直覺，很可能失敗。他仍然叫創業者多問顧客、留意數據。"
+      },
+      "from": 2006,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E008",
+          "source": "JB-S19",
+          "locator": "On customer obsession",
+          "paraphrase": "Customers always want something better, even before they know what it is. Nobody asked Amazon for Prime.",
+          "quote": {
+            "text": "No customer ever asked Amazon to create the Prime membership program, but it sure turns out they wanted it",
+            "lang": "en",
+            "translation": "從來沒有顧客要求亞馬遜推出Prime會員計劃，但原來他們真的想要"
+          }
+        },
+        {
+          "ref": "JB-E009",
+          "source": "JB-S21",
+          "locator": "On Echo",
+          "paraphrase": "No customer was asking for a talking speaker, and market research would have said no.",
+          "quote": {
+            "text": "No customer was asking for Echo.",
+            "lang": "en",
+            "translation": "沒有顧客要求過Echo。"
+          }
+        },
+        {
+          "ref": "JB-E010",
+          "source": "JB-S34",
+          "locator": "Advice to founders",
+          "paraphrase": "Ask customers, but do more than that. They do not know to ask for the biggest advances."
+        }
+      ],
+      "decision": "JB-D07",
+      "contradiction": {
+        "text": {
+          "en": "In his letter for 2006 he said developers had asked for help in the areas AWS covered. In his letter for 2018 he said no one had asked for AWS.",
+          "zh": "他在2006年度的信說，開發人員曾就AWS涵蓋的範疇要求協助；2018年度的信卻說從來沒有人要求過AWS。"
+        },
+        "sources": [
+          "JB-S10",
+          "JB-S21"
+        ]
+      }
+    },
+    {
+      "id": "JB-P04",
+      "title": {
+        "en": "Go slowly only when you cannot go back",
+        "zh": "不能回頭的決定才慢慢想"
+      },
+      "statement": {
+        "en": "He asks if a choice can be undone. If it can, a few people decide quickly with about 70 percent of the facts they want. If it cannot, he slows it down and asks for more analysis.",
+        "zh": "他先問決定能否推翻。可以的話，幾個人有七成資料就盡快決定。不可以的話，他會放慢，要求再多分析。"
+      },
+      "when": {
+        "en": "It is unclear whether a choice could be undone, or people keep asking for more data and another meeting.",
+        "zh": "未弄清一個決定能否推翻，或者大家一直想再找資料、再開會。"
+      },
+      "limits": {
+        "en": "You have to sort the decision correctly first. He says firms that treat permanent choices lightly do not last.",
+        "zh": "先要分對類。他說，隨便處理不能回頭的決定，公司不會長久。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E011",
+          "source": "JB-S18",
+          "locator": "On two kinds of decision",
+          "paraphrase": "Choices that cannot be reversed need slow, careful thought. Most choices can be reversed and should be made quickly by a few people with good judgment."
+        },
+        {
+          "ref": "JB-E012",
+          "source": "JB-S19",
+          "locator": "On fast decisions",
+          "paraphrase": "Decide with roughly 70 percent of the facts you want. Waiting for 90 percent usually means you are too slow.",
+          "quote": {
+            "text": "most decisions should probably be made with somewhere around 70% of the information you wish you had",
+            "lang": "en",
+            "translation": "大多數決定，大概有你想要的七成資料就應該作出"
+          }
+        },
+        {
+          "ref": "JB-E013",
+          "source": "JB-S18",
+          "locator": "Footnote on decisions",
+          "paraphrase": "Companies that make permanent choices by the light method die before they get big."
+        },
+        {
+          "ref": "JB-E014",
+          "source": "JB-S33",
+          "locator": "On one-way doors",
+          "paraphrase": "As chief executive he was often the one who slowed permanent decisions down and asked for more analysis."
+        }
+      ],
+      "decision": "JB-D05",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P05",
+      "title": {
+        "en": "Disagree and commit, or send it up fast",
+        "zh": "不同意也支持，或盡快上報"
+      },
+      "statement": {
+        "en": "When a fair argument ends without agreement, he will say he disagrees and then back the other plan fully. If two teams want different things, he wants it sent up at once.",
+        "zh": "充分討論後仍有分歧，他會說明自己不同意，然後全力支持對方。兩隊人目標不同，就要馬上交上級決定。"
+      },
+      "when": {
+        "en": "A discussion has gone round several times and nobody can know who is right.",
+        "zh": "討論來回多次，誰對誰錯沒有人說得準。"
+      },
+      "limits": {
+        "en": "It is for matters that facts cannot settle. If the answer can be measured, he wants it measured and dislikes splitting the difference.",
+        "zh": "只適用於事實解決不了的問題。答案量度得到，他就要去量，不喜歡各讓一步。"
+      },
+      "from": 2000,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E015",
+          "source": "JB-S19",
+          "locator": "On disagreeing and committing",
+          "paraphrase": "He disliked an Amazon Studios proposal, told the team so and backed it at once anyway.",
+          "quote": {
+            "text": "I disagree and commit and hope it becomes the most watched thing we’ve ever made.",
+            "lang": "en",
+            "translation": "我不同意，但全力支持，希望它成為我們最多人看的作品。"
+          }
+        },
+        {
+          "ref": "JB-E016",
+          "source": "JB-S19",
+          "locator": "On deep disagreement",
+          "paraphrase": "When teams want different things, more meetings do not help. Without a quick ruling from above, the side with more stamina wins."
+        },
+        {
+          "ref": "JB-E017",
+          "source": "JB-S32",
+          "locator": "On getting support for ideas",
+          "paraphrase": "The person below often knows the facts better, so the boss should often be the one to give way and commit."
+        },
+        {
+          "ref": "JB-E018",
+          "source": "JB-S33",
+          "locator": "On backing a decision he doubts",
+          "paraphrase": "After committing he does not second-guess or say he told them so. He helps to make it work."
+        },
+        {
+          "ref": "JB-E019",
+          "source": "JB-S33",
+          "locator": "On compromise",
+          "paraphrase": "Splitting the difference is easy and does not find the truth. If a ceiling can be measured, fetch a tape measure."
+        }
+      ],
+      "decision": "JB-D02",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P06",
+      "title": {
+        "en": "Read the full memo before anyone talks",
+        "zh": "先讀完文件才開口"
+      },
+      "statement": {
+        "en": "Meetings open with everyone silently reading a six-page memo written in full sentences. He thinks slides hide weak reasoning and careful writing exposes it.",
+        "zh": "開會先由全體默讀一份六頁文件，文件要用完整句子寫成。他認為投影片會掩飾想得不清楚的地方，認真寫就藏不住。"
+      },
+      "when": {
+        "en": "A group has to judge a complicated proposal.",
+        "zh": "一組人要判斷一個複雜的方案。"
+      },
+      "limits": {
+        "en": "A good memo can take a week or more. Regular reviews of the same figures are a different kind of meeting, which can be quick and end on time.",
+        "zh": "好的文件可能要寫一星期以上。定期檢討同一批數字的會議是另一種，可以很快，準時完結。"
+      },
+      "from": 2018,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E020",
+          "source": "JB-S20",
+          "locator": "On six-page memos",
+          "paraphrase": "Amazon uses written memos of six pages in place of slides, and everyone reads in silence at the start.",
+          "quote": {
+            "text": "We silently read one at the beginning of each meeting",
+            "lang": "en",
+            "translation": "每次開會，我們一開始就默讀一份"
+          }
+        },
+        {
+          "ref": "JB-E021",
+          "source": "JB-S20",
+          "locator": "On how long a memo takes",
+          "paraphrase": "Weak memos often come from writers who think a day or two is enough. A great one can take a week or more."
+        },
+        {
+          "ref": "JB-E022",
+          "source": "JB-S33",
+          "locator": "On why they read together",
+          "paraphrase": "People asked to read in advance arrive having skimmed the paper, and then they bluff."
+        },
+        {
+          "ref": "JB-E023",
+          "source": "JB-S33",
+          "locator": "On slides",
+          "paraphrase": "Bullet points can hide poor thinking. Full sentences make that much harder."
+        },
+        {
+          "ref": "JB-E024",
+          "source": "JB-S33",
+          "locator": "On review meetings",
+          "paraphrase": "Regular reviews of the same figures can be efficient and start and end on time."
+        }
+      ],
+      "decision": "JB-D13",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P07",
+      "title": {
+        "en": "Let judgment overrule the sums on big calls",
+        "zh": "大事靠判斷，不只靠計數"
+      },
+      "statement": {
+        "en": "He uses figures wherever there is enough history to work with. For the largest choices the sums cover only the short term, so he decides by judgment and expects an argument.",
+        "zh": "有足夠往績，他就靠數據。最大的決定，計算只看到短期，他便憑判斷拍板，也預計會有爭議。"
+      },
+      "when": {
+        "en": "The model says no, but it only covers the next few months or a case nobody has tried.",
+        "zh": "模型說不行，但只計到未來幾個月，或者事情從未有人試過。"
+      },
+      "limits": {
+        "en": "Choices that data can settle are his favourite kind. He says a business that ignores its data will also lose.",
+        "zh": "數據解決得到的決定，他最喜歡。他說不看數據的生意一樣會輸。"
+      },
+      "from": 2005,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E025",
+          "source": "JB-S09",
+          "locator": "On decisions made with data",
+          "paraphrase": "Where data exists, sums settle the matter, and he likes those decisions best."
+        },
+        {
+          "ref": "JB-E026",
+          "source": "JB-S09",
+          "locator": "On lowering prices",
+          "paraphrase": "The sums always say raise prices, because they only show the short term. He lowers them on judgment.",
+          "quote": {
+            "text": "we go against the math that we can do, which always says that the smart move is to raise prices",
+            "lang": "en",
+            "translation": "我們違反自己算得出的結果，而算出來的永遠是加價才聰明"
+          }
+        },
+        {
+          "ref": "JB-E027",
+          "source": "JB-S17",
+          "locator": "On starting Prime",
+          "paraphrase": "People kept warning that Prime was risky. It cost many millions in shipping revenue in year one and no simple sum proved it would pay."
+        },
+        {
+          "ref": "JB-E028",
+          "source": "JB-S26",
+          "locator": "On how he decides",
+          "paraphrase": "He says his best decisions came from heart and instinct, with analysis used wherever it can settle things.",
+          "quote": {
+            "text": "All of my best decisions in business and in life have been made with heart, intuition, guts",
+            "lang": "en",
+            "translation": "我在生意和人生中最好的決定，都是憑心、直覺和膽量作出的"
+          }
+        },
+        {
+          "ref": "JB-E029",
+          "source": "JB-S34",
+          "locator": "On data and instinct",
+          "paraphrase": "Firms that ignore data get beaten. Firms that use only data will not win big either."
+        }
+      ],
+      "decision": "JB-D06",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P08",
+      "title": {
+        "en": "Fail bigger as you grow, never with everything",
+        "zh": "愈大愈要輸得起，但不押全部"
+      },
+      "statement": {
+        "en": "He expects many experiments to fail and wants the failures to grow with the company, because one large win pays for them. He will not make a bet that could finish the company.",
+        "zh": "他預計很多實驗會失敗，但一次大勝就補得回，所以公司愈大，失敗也應該愈大。會令公司倒閉的賭注，他不下。"
+      },
+      "when": {
+        "en": "An idea has a small chance of a very large return, or a single bet could finish the company.",
+        "zh": "一個主意成功機會很低，但回報極大；或者一次下注足以令公司倒閉。"
+      },
+      "limits": {
+        "en": "It needs a business able to absorb the loss. Each large experiment should still look like a good bet before it starts.",
+        "zh": "公司要承受得起損失。每個大實驗開始之前，仍要看得出是值得下的注。"
+      },
+      "from": 2014,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E030",
+          "source": "JB-S16",
+          "locator": "On failure",
+          "paraphrase": "Failure comes with invention, and he expects some of the big bets to fail as well."
+        },
+        {
+          "ref": "JB-E031",
+          "source": "JB-S29",
+          "locator": "On betting the company",
+          "paraphrase": "He wants many bets, some of them large. Staking the whole company is a last act of desperation."
+        },
+        {
+          "ref": "JB-E032",
+          "source": "JB-S18",
+          "locator": "On odds and payoffs",
+          "paraphrase": "A one in ten chance of winning a hundred times the stake is worth taking every time, though most tries will lose.",
+          "quote": {
+            "text": "Given a ten percent chance of a 100 times payoff, you should take that bet every time.",
+            "lang": "en",
+            "translation": "一成機會贏100倍，這樣的賭注每次都應該下。"
+          }
+        },
+        {
+          "ref": "JB-E033",
+          "source": "JB-S21",
+          "locator": "On the size of failures",
+          "paraphrase": "A bigger company needs bigger failed experiments, sometimes costing billions. Each one should still be a good bet at the start."
+        }
+      ],
+      "decision": "JB-D11",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P09",
+      "title": {
+        "en": "Ask what you would regret at 80",
+        "zh": "想想80歲時會後悔甚麼"
+      },
+      "statement": {
+        "en": "For large personal choices he pictures himself at 80, looking back. He believes people mostly regret what they never tried, so he gives that more weight than the risk of failing.",
+        "zh": "面對人生大決定，他想像自己80歲回望過去。他相信人多半後悔沒有試過的事，所以看得比失敗的風險更重。"
+      },
+      "when": {
+        "en": "A safe position makes a risky change look foolish.",
+        "zh": "現況安穩，冒險改變顯得很傻。"
+      },
+      "limits": {
+        "en": "He used it for personal choices. He also took two days to think and told investors the venture would probably fail.",
+        "zh": "他用在個人決定上。他也先想了兩天，並告訴投資者多半會失敗。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E034",
+          "source": "JB-S27",
+          "locator": "On leaving his job",
+          "paraphrase": "He pictured himself at 80. Trying and failing would not trouble him, but never having tried would."
+        },
+        {
+          "ref": "JB-E035",
+          "source": "JB-S28",
+          "locator": "On the decision to start",
+          "paraphrase": "It was a hard choice. He did not expect to regret failing and thought he would be haunted by never trying.",
+          "quote": {
+            "text": "he convinced me to think about it for 48 hours before making a final decision",
+            "lang": "en",
+            "translation": "他說服我考慮48小時才作最後決定"
+          }
+        },
+        {
+          "ref": "JB-E036",
+          "source": "JB-S30",
+          "locator": "On regret",
+          "paraphrase": "At 80, people nearly always regret the things they did not do."
+        }
+      ],
+      "decision": "JB-D01",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P10",
+      "title": {
+        "en": "Test a new business, then give it years",
+        "zh": "新業務先過關，再給時間"
+      },
+      "statement": {
+        "en": "Before entering a business he asks if it can earn well, grow large, serve people who are poorly served and be clearly different. Once in, he expects even a runaway success to need three to seven years before it matters.",
+        "zh": "入行之前，他問：回報好不好、做不做得大、現時服務是否不足、有沒有明顯分別。入行後，就算大獲成功，他也預計要三至七年才有分量。"
+      },
+      "when": {
+        "en": "Someone proposes a new line of business because the market is big.",
+        "zh": "有人說市場很大，提議開展新業務。"
+      },
+      "limits": {
+        "en": "Passing the tests does not make the first version work. Auctions and zShops both failed before Marketplace succeeded.",
+        "zh": "過了關，第一個版本也未必成功。Auctions和zShops都失敗了，之後才有Marketplace。"
+      },
+      "from": 2007,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E037",
+          "source": "JB-S10",
+          "locator": "Tests for a new business",
+          "paraphrase": "A new business must earn good returns, be able to grow large, serve an area that is poorly served and offer something clearly different."
+        },
+        {
+          "ref": "JB-E038",
+          "source": "JB-S10",
+          "locator": "On how long it takes",
+          "paraphrase": "Even a runaway success takes three to seven years to matter to the whole company."
+        },
+        {
+          "ref": "JB-E039",
+          "source": "JB-S17",
+          "locator": "On Marketplace's start",
+          "paraphrase": "Auctions and then zShops found almost no customers before Marketplace worked."
+        },
+        {
+          "ref": "JB-E040",
+          "source": "JB-S26",
+          "locator": "On shops",
+          "paraphrase": "For 20 years he answered that Amazon would open shops once it had something different to offer."
+        }
+      ],
+      "decision": "JB-D08",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P11",
+      "title": {
+        "en": "Hand savings back as lower prices",
+        "zh": "省下來的錢用來減價"
+      },
+      "statement": {
+        "en": "When scale or efficiency cuts costs, he lowers prices even though it hurts current results. He expects lower prices to bring more sales, which cut unit costs again.",
+        "zh": "規模或效率令成本下降，他就減價，就算會拖低眼前業績。他預計減價帶來銷量，單位成本再下降。"
+      },
+      "when": {
+        "en": "Costs have fallen and the company could keep the difference as profit.",
+        "zh": "成本低了，公司可以把差額留作利潤。"
+      },
+      "limits": {
+        "en": "It suits a business whose costs are largely fixed and whose owners can wait for the return.",
+        "zh": "適合成本大多固定的生意，股東也要肯等。"
+      },
+      "from": 2001,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E041",
+          "source": "JB-S05",
+          "locator": "On lower prices",
+          "paraphrase": "Lower costs allow lower prices, which bring sales, which spread the fixed costs. He told shareholders to expect it again.",
+          "quote": {
+            "text": "Please expect us to repeat this loop.",
+            "lang": "en",
+            "translation": "請預期我們會重複這個循環。"
+          }
+        },
+        {
+          "ref": "JB-E042",
+          "source": "JB-S06",
+          "locator": "On the cost of good service",
+          "paraphrase": "Amazon turns much of its service into a fixed cost, so costs shrink against sales as it grows."
+        },
+        {
+          "ref": "JB-E043",
+          "source": "JB-S07",
+          "locator": "On price cuts",
+          "paraphrase": "Cutting prices nearly always hurts results now and leaves a stronger business later."
+        },
+        {
+          "ref": "JB-E044",
+          "source": "JB-S12",
+          "locator": "On pricing",
+          "paraphrase": "He sets prices to win trust and accepts a smaller profit on each item."
+        },
+        {
+          "ref": "JB-E045",
+          "source": "JB-S15",
+          "locator": "On AWS prices",
+          "paraphrase": "Amazon cut AWS prices 27 times in seven years without waiting for rivals to force it."
+        }
+      ],
+      "decision": "JB-D04",
+      "contradiction": {
+        "text": {
+          "en": "In March 2014 Amazon raised the yearly fee for Prime in the United States from 79 to 99 dollars.",
+          "zh": "2014年3月，亞馬遜把美國Prime年費由79美元加到99美元。"
+        },
+        "sources": [
+          "JB-S48"
+        ]
+      }
+    },
+    {
+      "id": "JB-P12",
+      "title": {
+        "en": "Hire with care, and let people leave",
+        "zh": "小心請人，也讓人離開"
+      },
+      "statement": {
+        "en": "He asks if he would admire the person, if they would lift the group and where they could be outstanding. High standards can be taught, one field at a time. He would sooner pay people to leave than keep those who want to be elsewhere.",
+        "zh": "他問：會否佩服這個人？能否拉高團隊水平？在哪方面可以很出色？他相信高標準可以教，但要逐個範疇學。有人想走，他寧願付錢讓對方離開，也不勉強留住。"
+      },
+      "when": {
+        "en": "A team is growing fast and needs people now.",
+        "zh": "團隊擴張得快，急着要人。"
+      },
+      "limits": {
+        "en": "Good standards in one field do not carry over to another. He says he had to learn them for operations from his colleagues.",
+        "zh": "在一個範疇要求高，不代表其他範疇也一樣。他說營運上的高標準，是跟同事學回來的。"
+      },
+      "from": 1999,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E046",
+          "source": "JB-S02",
+          "locator": "Three hiring questions",
+          "paraphrase": "He asks if he will admire the person, if they will lift the group's average and where they could be a star.",
+          "quote": {
+            "text": "Will you admire this person?",
+            "lang": "en",
+            "translation": "你會佩服這個人嗎？"
+          }
+        },
+        {
+          "ref": "JB-E047",
+          "source": "JB-S20",
+          "locator": "On teaching high standards",
+          "paraphrase": "High standards can be taught, mostly through being around them. They must be learned again in each field."
+        },
+        {
+          "ref": "JB-E048",
+          "source": "JB-S20",
+          "locator": "On his own weak area",
+          "paraphrase": "He started with high standards for invention and service and low ones for running operations. Colleagues taught him.",
+          "quote": {
+            "text": "I had to learn and develop high standards on all of that",
+            "lang": "en",
+            "translation": "這一切的高標準，我都要慢慢學、慢慢建立"
+          }
+        },
+        {
+          "ref": "JB-E049",
+          "source": "JB-S26",
+          "locator": "On judging founders",
+          "paraphrase": "When Amazon buys a company he first asks if the founder loves the product or wants to sell the shares."
+        },
+        {
+          "ref": "JB-E191",
+          "source": "JB-S16",
+          "locator": "On why",
+          "paraphrase": "He wanted people to stop and think about what they want. Staying where you do not want to be is bad for both sides."
+        }
+      ],
+      "decision": "JB-D12",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P13",
+      "title": {
+        "en": "Work on the inputs, leave the share price",
+        "zh": "做好能控制的事，不看股價"
+      },
+      "statement": {
+        "en": "He sets goals for things staff can control, most of them about the customer's experience. He treats the share price as a result that can drift away from the business for years.",
+        "zh": "他為員工控制得到的事訂目標，大多關於顧客體驗。股價只是結果，可以多年與業務脫節。"
+      },
+      "when": {
+        "en": "People watch a result, such as quarterly profit or the share price, more closely than the work behind it.",
+        "zh": "大家盯着季度利潤、股價這類結果，多過留意背後的工作。"
+      },
+      "limits": {
+        "en": "It needs shareholders willing to wait. He gave investors about six hours a year and met only those who trade little.",
+        "zh": "股東要肯等。他每年只花約六小時見投資者，而且只見很少買賣的基金。"
+      },
+      "from": 1998,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E050",
+          "source": "JB-S01",
+          "locator": "Management approach",
+          "paraphrase": "He will invest for long-term leadership and give less weight to quarterly profit or Wall Street's reaction."
+        },
+        {
+          "ref": "JB-E051",
+          "source": "JB-S04",
+          "locator": "On the share price",
+          "paraphrase": "The shares fell more than 80 percent while the business grew stronger. He would rather build weight than win votes.",
+          "quote": {
+            "text": "We’re a company that wants to be weighed",
+            "lang": "en",
+            "translation": "我們希望別人掂量這間公司有多重"
+          }
+        },
+        {
+          "ref": "JB-E052",
+          "source": "JB-S13",
+          "locator": "On yearly goals",
+          "paraphrase": "Of 452 goals for 2010, 360 touched the customer's experience and none mentioned net income."
+        },
+        {
+          "ref": "JB-E053",
+          "source": "JB-S15",
+          "locator": "On a rising share price",
+          "paraphrase": "Staff are no smarter when the shares go up 10 percent and no dumber when they fall."
+        },
+        {
+          "ref": "JB-E054",
+          "source": "JB-S29",
+          "locator": "On investors",
+          "paraphrase": "He spent about six hours a year on investors and met only funds that hold for a long time."
+        },
+        {
+          "ref": "JB-E055",
+          "source": "JB-S34",
+          "locator": "On the 2000 crash",
+          "paraphrase": "The shares went from 113 to 6 dollars while customers and gross profit rose every month."
+        }
+      ],
+      "decision": "JB-D03",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P14",
+      "title": {
+        "en": "Build the road that others will use",
+        "zh": "先鋪路，讓其他人走"
+      },
+      "statement": {
+        "en": "He looks for heavy groundwork that a small firm cannot pay for, such as cheap access to space, and builds it. He expects others to start businesses on top of it.",
+        "zh": "他找小公司負擔不起的基建來做，例如便宜地上太空，然後期望其他人在上面創業。"
+      },
+      "when": {
+        "en": "A field has plenty of ideas but the cost of entry keeps newcomers out.",
+        "zh": "行業有很多構思，但入場成本太高，新人進不來。"
+      },
+      "limits": {
+        "en": "It takes a fortune and decades. In 2018 he was selling about 1 billion dollars of Amazon shares a year to pay for it.",
+        "zh": "要花大錢，也要幾十年。2018年他說，每年要賣約10億美元亞馬遜股份來支持。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": {
+        "en": "He long paid for Blue Origin himself. In 2026 it raised 10 billion dollars from outside investors, its first outside money.",
+        "zh": "Blue Origin長期由他自己出錢，到2026年才首次引入外來投資者，集資100億美元。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E056",
+          "source": "JB-S14",
+          "locator": "On self-service platforms",
+          "paraphrase": "Platforms open to anyone let unlikely ideas be tried, since no gatekeeper can turn them down."
+        },
+        {
+          "ref": "JB-E057",
+          "source": "JB-S31",
+          "locator": "On space and the internet",
+          "paraphrase": "Amazon could start small because post and payment already existed. Space has nothing like that yet, so he is building it."
+        },
+        {
+          "ref": "JB-E058",
+          "source": "JB-S30",
+          "locator": "On funding Blue Origin",
+          "paraphrase": "He was selling about 1 billion dollars of Amazon shares a year to pay for Blue Origin."
+        },
+        {
+          "ref": "JB-E059",
+          "source": "JB-S33",
+          "locator": "On his role in space",
+          "paraphrase": "He uses his Amazon money for heavy groundwork, so that a later generation can start space firms in a dorm room."
+        },
+        {
+          "ref": "JB-E060",
+          "source": "JB-S35",
+          "locator": "On outside investors",
+          "paraphrase": "He had paid for Blue Origin by selling Amazon shares and was now ready to bring in outside investors."
+        }
+      ],
+      "decision": "JB-D05",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P15",
+      "title": {
+        "en": "Buy only what matters and can be saved",
+        "zh": "值得救又救得活才買"
+      },
+      "statement": {
+        "en": "Before taking on a troubled institution he asks if it matters, if there is hope for it and if he brings something it lacks. A weak business that fails the first test gets a no.",
+        "zh": "接手陷入困境的機構之前，他問：它重不重要？有沒有救？自己能否補上它缺少的東西？第一關過不了，他就不買。"
+      },
+      "when": {
+        "en": "Someone offers him a struggling organisation with a famous name.",
+        "zh": "有人請他接手一間有名氣但經營困難的機構。"
+      },
+      "limits": {
+        "en": "Importance does not excuse losses for ever. He says the Post must pay its own way, because paying readers show it is useful.",
+        "zh": "重要不等於可以一直虧蝕。他說報紙要自負盈虧，有讀者付錢才證明有用。"
+      },
+      "from": 2013,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E061",
+          "source": "JB-S25",
+          "locator": "To Post staff",
+          "paraphrase": "The paper's values would stay and its duty was to readers. He would not run it day to day.",
+          "quote": {
+            "text": "The values of The Post do not need changing.",
+            "lang": "en",
+            "translation": "《華盛頓郵報》的價值觀不需要改變。"
+          }
+        },
+        {
+          "ref": "JB-E062",
+          "source": "JB-S30",
+          "locator": "On whether to buy",
+          "paraphrase": "He decided the paper was important and could recover, and that he could offer money and internet knowledge."
+        },
+        {
+          "ref": "JB-E063",
+          "source": "JB-S26",
+          "locator": "On buying the Post",
+          "paraphrase": "He asked if the paper mattered. A snack company in the same financial trouble would have got a no."
+        },
+        {
+          "ref": "JB-E064",
+          "source": "JB-S30",
+          "locator": "On the newsroom",
+          "paraphrase": "Asked about stepping in at the Post, he said he would be humiliated to interfere."
+        },
+        {
+          "ref": "JB-E065",
+          "source": "JB-S35",
+          "locator": "On whether the Post should make money",
+          "paraphrase": "He wants the Post to support itself. If readers will not pay, the product is not good enough."
+        }
+      ],
+      "decision": "JB-D10",
+      "contradiction": {
+        "text": {
+          "en": "In 2018 he said he would be humiliated to interfere in the Post's newsroom. In 2025 he set the line of its opinion pages, a separate section, and their editor resigned.",
+          "zh": "他2018年說，干預《華盛頓郵報》新聞部會令他羞愧。2025年，他為獨立於新聞部的評論版定下立場，評論版編輯辭職。"
+        },
+        "sources": [
+          "JB-S30",
+          "JB-S40"
+        ]
+      }
+    },
+    {
+      "id": "JB-P16",
+      "title": {
+        "en": "Trust the complaint over the chart",
+        "zh": "投訴和數據不符，先疑數據"
+      },
+      "statement": {
+        "en": "When customers complain and the figures look fine, he suspects the figures measure the wrong thing. He traces single complaints to the cause so that the fix covers everyone.",
+        "zh": "顧客投訴而數據正常，他會懷疑量度錯了東西。他由單一投訴追查原因，一次過為所有人解決。"
+      },
+      "when": {
+        "en": "A report shows a target being met while people keep saying otherwise.",
+        "zh": "報告說達標，用的人卻一直說不是。"
+      },
+      "limits": {
+        "en": "A complaint starts the enquiry and does not settle it. He goes back to the data to find what is being measured badly.",
+        "zh": "投訴只是追查的起點，未算答案。他會回到數據，找出哪裏量度錯了。"
+      },
+      "from": 2017,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E066",
+          "source": "JB-S19",
+          "locator": "On process and surveys",
+          "paraphrase": "A process or a survey can take the place of the result it was meant to serve. He asks who owns whom.",
+          "quote": {
+            "text": "do we own the process or does the process own us",
+            "lang": "en",
+            "translation": "是我們管程序，還是程序管我們"
+          }
+        },
+        {
+          "ref": "JB-E067",
+          "source": "JB-S26",
+          "locator": "On customer emails",
+          "paraphrase": "He picks out odd complaints from his inbox and asks for the root cause, so that every customer benefits from the fix."
+        },
+        {
+          "ref": "JB-E068",
+          "source": "JB-S33",
+          "locator": "On figures and stories",
+          "paraphrase": "When customer stories and the figures disagree, the stories are usually right and the wrong thing is being measured."
+        }
+      ],
+      "decision": "JB-D15",
+      "contradiction": null
+    },
+    {
+      "id": "JB-P17",
+      "title": {
+        "en": "Check the critic, then change or hold",
+        "zh": "批評對就改，不對就堅持"
+      },
+      "statement": {
+        "en": "When criticised he first asks if the critic is right. If so he changes. If he still believes he is right after looking hard, he accepts being misunderstood and does not move.",
+        "zh": "受到批評，他先問對方說得對不對。對就改。認真反省後仍覺得自己對，他就接受被誤解，不會動搖。"
+      },
+      "when": {
+        "en": "A decision draws public anger or attacks from rivals.",
+        "zh": "決定惹來公眾不滿或對手攻擊。"
+      },
+      "limits": {
+        "en": "It depends on judging yourself honestly. He separates critics who want the idea to work from those protecting their own business.",
+        "zh": "要對自己誠實才行。他會分清楚，誰想事情做得好，誰在維護自己的生意。"
+      },
+      "from": 2004,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E069",
+          "source": "JB-S07",
+          "locator": "On negative reviews",
+          "paraphrase": "Asked why he allowed bad reviews, he said they cost some sales now and help customers choose well."
+        },
+        {
+          "ref": "JB-E070",
+          "source": "JB-S30",
+          "locator": "On criticism",
+          "paraphrase": "Look in the mirror first and ask if the critics are right. If they are, change."
+        },
+        {
+          "ref": "JB-E071",
+          "source": "JB-S30",
+          "locator": "On being misunderstood",
+          "paraphrase": "Anyone who does something new must be able to bear being misunderstood."
+        },
+        {
+          "ref": "JB-E072",
+          "source": "JB-S30",
+          "locator": "On two kinds of critic",
+          "paraphrase": "Some critics want the idea to work. Others defend the old way they earn a living from."
+        },
+        {
+          "ref": "JB-E073",
+          "source": "JB-S21",
+          "locator": "On the 15 dollar wage",
+          "paraphrase": "Amazon raised its lowest US wage to 15 dollars. He said it was time to lead and that it seemed right."
+        },
+        {
+          "ref": "JB-E074",
+          "source": "JB-S23",
+          "locator": "On criticism",
+          "paraphrase": "Amazon changes when critics are right and apologises for mistakes. If it still thinks it is right, it should not be moved.",
+          "quote": {
+            "text": "When we think our critics are right, we change.",
+            "lang": "en",
+            "translation": "我們認為批評的人說得對，就會改。"
+          }
+        }
+      ],
+      "decision": "JB-D16",
+      "contradiction": {
+        "text": {
+          "en": "In April 2018 he defended Amazon's pay. Within a year its lowest US wage had gone up to 15 dollars, and in 2021 he wrote that it had to do better for staff.",
+          "zh": "他2018年4月為亞馬遜的薪酬辯護。一年內，公司把美國最低時薪加到15美元；2021年他又寫道，要為員工做得更好。"
+        },
+        "sources": [
+          "JB-S30",
+          "JB-S21",
+          "JB-S22"
+        ]
+      }
+    },
+    {
+      "id": "JB-P18",
+      "title": {
+        "en": "Hand over early, then go where needed",
+        "zh": "及早交棒，去更需要你的地方"
+      },
+      "statement": {
+        "en": "He thinks the chief executive of a listed company owes it full attention. When other work needs him, he plans a successor over several years, gives up the job and moves his time.",
+        "zh": "他認為上市公司行政總裁要全心投入。其他工作需要他時，他用幾年安排接班，然後放手，把時間移過去。"
+      },
+      "when": {
+        "en": "He wants to give real time to a second job while still running the first.",
+        "zh": "一邊管理公司，一邊想認真投入另一份工作。"
+      },
+      "limits": {
+        "en": "It needs a strong insider who is ready. He calls hiring an outside chief executive for a complex company a last resort.",
+        "zh": "公司內部要有合適的接班人。複雜的公司請外人做行政總裁，他視為最後一步。"
+      },
+      "from": 2021,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "JB-E075",
+          "source": "JB-S24",
+          "locator": "On leaving the top job",
+          "paraphrase": "He handed the job to Andy Jassy because being chief executive left no room for anything else."
+        },
+        {
+          "ref": "JB-E076",
+          "source": "JB-S33",
+          "locator": "On being chief executive",
+          "paraphrase": "A public company's chief executive owes it full attention. He left mainly to give time to Blue Origin."
+        },
+        {
+          "ref": "JB-E077",
+          "source": "JB-S37",
+          "locator": "On choosing a successor",
+          "paraphrase": "Amazon's handover took several years to plan. Outsiders rarely succeed as chief executive of a complex company."
+        }
+      ],
+      "decision": "JB-D14",
+      "contradiction": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "JB-D01",
+      "year": 1994,
+      "title": {
+        "en": "Left a finance job to sell books online",
+        "zh": "辭去金融工作，上網賣書"
+      },
+      "situation": {
+        "en": "He had a good job at the investment firm D.E. Shaw. He had seen that web use was growing 2,300 percent a year. His boss said the plan suited someone without a good job already.",
+        "zh": "他在投資公司D.E. Shaw有一份好工作。他看到網絡用量一年增長2,300%。上司說，這計劃較適合沒有好工作的人。"
+      },
+      "choice": {
+        "en": "After two days of thought he gave up the safe job, because he expected to regret never trying. He picked books because about 3 million were in print and the largest shops held about 150,000.",
+        "zh": "他想了兩天，知道沒試過會後悔，於是放棄安穩的工作。他選書，因為市面約有300萬種，最大的書店只放得下約15萬種。"
+      },
+      "outcome": {
+        "en": "The shop opened in July 1995 and had orders from all 50 states within 30 days. He had told early investors there was a 30 percent chance of success, by which he meant getting their money back.",
+        "zh": "網店1995年7月開業，30天內收到全美50州的訂單。他曾告訴早期投資者，成功機會只有三成，而成功是指他們取回本錢。"
+      },
+      "principles": [
+        "JB-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E078",
+          "source": "JB-S27",
+          "locator": "On web growth",
+          "paraphrase": "In 1994 he saw a figure showing web use growing by 2,300 percent a year, and began looking for a business to fit it."
+        },
+        {
+          "ref": "JB-E079",
+          "source": "JB-S27",
+          "locator": "On his boss's reply",
+          "paraphrase": "His boss thought it was a good idea for someone without a good job already, and got him to wait 48 hours."
+        },
+        {
+          "ref": "JB-E080",
+          "source": "JB-S34",
+          "locator": "On his first career",
+          "paraphrase": "He worked at D.E. Shaw before starting Amazon at 30 and learned a great deal there."
+        },
+        {
+          "ref": "JB-E081",
+          "source": "JB-S30",
+          "locator": "On choosing books",
+          "paraphrase": "He chose books because there were about 3 million in print and the largest shops held about 150,000."
+        },
+        {
+          "ref": "JB-E082",
+          "source": "JB-S27",
+          "locator": "On the first month",
+          "paraphrase": "The shop opened in July 1995 and had orders from every US state within 30 days."
+        },
+        {
+          "ref": "JB-E083",
+          "source": "JB-S33",
+          "locator": "On the odds in 1994",
+          "paraphrase": "He told early investors there was a 30 percent chance of success, meaning they would get their money back."
+        }
+      ]
+    },
+    {
+      "id": "JB-D02",
+      "year": 2000,
+      "title": {
+        "en": "Let rivals sell on Amazon's own pages",
+        "zh": "讓對手在自己的產品頁賣貨"
+      },
+      "situation": {
+        "en": "Two earlier tries at bringing in outside sellers, Auctions and zShops, had found almost no customers. Amazon's buyers warned that rivals on the same page could leave them with unsold stock.",
+        "zh": "之前兩次引入外面賣家，Auctions和zShops都幾乎沒有顧客。採購員警告，對手放在同一頁，自己可能積壓存貨。"
+      },
+      "choice": {
+        "en": "He put outside sellers on the same page as Amazon's own offer and gave up keeping that space for Amazon. If someone else had a better price, he wanted customers to see it.",
+        "zh": "他把外面的賣家放在同一頁，不再由亞馬遜獨佔。別人的價錢更好，他就想顧客看得到。"
+      },
+      "outcome": {
+        "en": "Outside sellers went from 6 percent of units in 2000 to 28 percent in 2005, and made 58 percent of merchandise sales in 2018. Many side disputes had to go to senior managers.",
+        "zh": "第三方佔銷量由2000年6%升至2005年28%，2018年佔商品銷售額58%。其間很多爭議要交高層處理。"
+      },
+      "principles": [
+        "JB-P05",
+        "JB-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E084",
+          "source": "JB-S17",
+          "locator": "On Marketplace's start",
+          "paraphrase": "Auctions and then zShops found almost no customers before Marketplace worked."
+        },
+        {
+          "ref": "JB-E085",
+          "source": "JB-S09",
+          "locator": "On the shared product page",
+          "paraphrase": "Buyers feared being left with stock if a rival won the page. He wanted customers to see any better offer."
+        },
+        {
+          "ref": "JB-E086",
+          "source": "JB-S09",
+          "locator": "On third-party growth",
+          "paraphrase": "Outside sellers grew from 6 percent of units in 2000 to 28 percent in 2005."
+        },
+        {
+          "ref": "JB-E087",
+          "source": "JB-S21",
+          "locator": "On third-party share",
+          "paraphrase": "Outside sellers made up 58 percent of merchandise sales in 2018, up from 3 percent in 1999."
+        },
+        {
+          "ref": "JB-E088",
+          "source": "JB-S19",
+          "locator": "On third-party sellers",
+          "paraphrase": "Letting outside sellers compete on Amazon's own pages split good people inside the company. Many smaller disputes went up to senior managers."
+        }
+      ]
+    },
+    {
+      "id": "JB-D03",
+      "year": 2000,
+      "title": {
+        "en": "Kept building as the shares fell",
+        "zh": "股價大跌，照樣做下去"
+      },
+      "situation": {
+        "en": "Amazon shares fell more than 80 percent in a year as the internet boom ended. Shareholders were upset and staff were nervous.",
+        "zh": "科網熱潮結束，亞馬遜股價一年跌超過八成。股東不滿，員工不安。"
+      },
+      "choice": {
+        "en": "He held to the plan, because customers and gross profit were rising and losses were shrinking against sales. He put no more money into Pets.com and living.com, which he judged would be a bigger mistake.",
+        "zh": "他沒有改變計劃，因為顧客和毛利都在上升，虧損佔銷售額的比例也在縮小。他沒有再投錢給Pets.com和living.com，認為那樣錯得更大。"
+      },
+      "outcome": {
+        "en": "Those two firms closed in 2000 and Amazon lost heavily on them. Amazon made its first quarterly profit in the last quarter of 2001.",
+        "zh": "兩間公司2000年結業，亞馬遜損失慘重。2001年第四季，亞馬遜首次錄得季度盈利。"
+      },
+      "principles": [
+        "JB-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E089",
+          "source": "JB-S04",
+          "locator": "On the share price",
+          "paraphrase": "The shares fell more than 80 percent while the business grew stronger. He would rather build weight than win votes."
+        },
+        {
+          "ref": "JB-E090",
+          "source": "JB-S34",
+          "locator": "On the 2000 crash",
+          "paraphrase": "The shares went from 113 to 6 dollars while customers and gross profit rose every month."
+        },
+        {
+          "ref": "JB-E091",
+          "source": "JB-S04",
+          "locator": "On Pets.com and living.com",
+          "paraphrase": "Both firms closed in 2000 and Amazon lost heavily on its stakes. Putting in more money would have been worse."
+        },
+        {
+          "ref": "JB-E092",
+          "source": "JB-S23",
+          "locator": "On early losses",
+          "paraphrase": "Amazon lost nearly 3 billion dollars by the end of 2001 and first made a quarterly profit in that last quarter."
+        }
+      ]
+    },
+    {
+      "id": "JB-D04",
+      "year": 2001,
+      "title": {
+        "en": "Cut book prices while still losing money",
+        "zh": "仍在虧蝕，照減書價"
+      },
+      "situation": {
+        "en": "Amazon had put growth first for four years, then spent almost two years lowering costs. It was still losing money, but could now afford to work on both.",
+        "zh": "亞馬遜先用四年專注增長，再用接近兩年減成本。當時仍在虧蝕，但已有能力兩方面兼顧。"
+      },
+      "choice": {
+        "en": "In July it took 30 percent off books over 20 dollars. He expected lower prices to bring growth, and growth to lower costs again. He later wrote that the short-term sums always argue for raising prices.",
+        "zh": "7月，20美元以上的書減價三成。他預計減價會帶來增長，增長又會再壓低成本。他後來寫道，短期的計算總是叫人加價。"
+      },
+      "outcome": {
+        "en": "Unit growth reached 23 percent in the fourth quarter, with a pro forma operating profit of 59 million dollars. He told shareholders to expect more of the same.",
+        "zh": "第四季銷量增長23%，備考經營溢利5,900萬美元。他請股東預期公司會再這樣做。"
+      },
+      "principles": [
+        "JB-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E093",
+          "source": "JB-S05",
+          "locator": "On growth and cost",
+          "paraphrase": "After years of putting growth first, Amazon could now work on cost as well. The July cut on books over 20 dollars marked the change."
+        },
+        {
+          "ref": "JB-E094",
+          "source": "JB-S05",
+          "locator": "On lower prices",
+          "paraphrase": "Lower costs allow lower prices, which bring sales, which spread the fixed costs. He told shareholders to expect it again."
+        },
+        {
+          "ref": "JB-E095",
+          "source": "JB-S09",
+          "locator": "On lowering prices",
+          "paraphrase": "The sums always say raise prices, because they only show the short term. He lowers them on judgment."
+        },
+        {
+          "ref": "JB-E096",
+          "source": "JB-S05",
+          "locator": "On the fourth quarter",
+          "paraphrase": "The fourth quarter of 2001 brought 23 percent unit growth and a pro forma operating profit of 59 million dollars."
+        }
+      ]
+    },
+    {
+      "id": "JB-D05",
+      "year": 2003,
+      "title": {
+        "en": "Chose reusable rockets after three years of study",
+        "zh": "研究三年，選定可重用火箭"
+      },
+      "situation": {
+        "en": "He founded Blue Origin in 2000. He spent the first three years studying more exotic ways to leave Earth.",
+        "zh": "他2000年創辦Blue Origin。頭三年，他研究各種較特別的升空方法。"
+      },
+      "choice": {
+        "en": "He dropped those and settled on chemical rockets, as long as they could fly again and again. Fuel choices for New Glenn later got the same slow care, since changing them would be a big setback.",
+        "zh": "他放棄那些方法，選定化學火箭，條件是可以反覆使用。後來為New Glenn選燃料，中途改變代價很大，他同樣慢慢想清楚。"
+      },
+      "outcome": {
+        "en": "New Glenn reached orbit in January 2025. In 2018 he had said 2020. One exploded in a ground test in May 2026, and in October he said flights would resume in December. Blue Origin had by then raised 10 billion dollars from outside investors.",
+        "zh": "New Glenn在2025年1月進入軌道，他2018年說的是2020年。2026年5月一枚在地面測試時爆炸，他10月說12月會恢復飛行。當時Blue Origin已向外來投資者集資100億美元。"
+      },
+      "principles": [
+        "JB-P04",
+        "JB-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E097",
+          "source": "JB-S31",
+          "locator": "On three years of study",
+          "paraphrase": "From 2000 to 2003 he studied more exotic ways off Earth, then concluded that chemical rockets were right."
+        },
+        {
+          "ref": "JB-E098",
+          "source": "JB-S31",
+          "locator": "On reuse",
+          "paraphrase": "Cheap access to orbit comes from flying the same vehicle many times with little work between flights."
+        },
+        {
+          "ref": "JB-E099",
+          "source": "JB-S33",
+          "locator": "On rocket fuel",
+          "paraphrase": "Picking the fuels for each stage was close to permanent. Changing them later would have been a very big setback."
+        },
+        {
+          "ref": "JB-E100",
+          "source": "JB-S30",
+          "locator": "On the first orbital flight",
+          "paraphrase": "In 2018 he said the large orbital rocket would first fly in 2020."
+        },
+        {
+          "ref": "JB-E101",
+          "source": "JB-S44",
+          "locator": "First launch",
+          "paraphrase": "New Glenn first flew on 16 January 2025 and reached orbit."
+        },
+        {
+          "ref": "JB-E102",
+          "source": "JB-S43",
+          "locator": "Accident",
+          "paraphrase": "A New Glenn exploded in an engine test on the ground on 28 May 2026."
+        },
+        {
+          "ref": "JB-E103",
+          "source": "JB-S41",
+          "locator": "On the return to flight",
+          "paraphrase": "He said New Glenn would fly again in December 2026."
+        },
+        {
+          "ref": "JB-E104",
+          "source": "JB-S41",
+          "locator": "On outside money",
+          "paraphrase": "He said Blue Origin had raised 10 billion dollars from outside investors for the first time. He had put in 28 billion himself."
+        }
+      ]
+    },
+    {
+      "id": "JB-D06",
+      "year": 2005,
+      "title": {
+        "en": "Launched Prime against the financial model",
+        "zh": "財務模型反對，仍推出Prime"
+      },
+      "situation": {
+        "en": "A junior software engineer suggested free shipping for a yearly fee. The financial model looked horrifying, and people kept warning him about the risk.",
+        "zh": "一名初級軟件工程師提議收年費包送貨。財務模型的結果很嚇人，不斷有人警告他風險高。"
+      },
+      "choice": {
+        "en": "He went ahead at 79 dollars a year. He relied on good results from an earlier free shipping offer and a hunch that customers would see the value. Analysis also said that scale would make fast shipping much cheaper.",
+        "zh": "他仍然以年費79美元推出Prime。他根據早前免費送貨優惠的好成績，加上直覺，相信顧客會看得出值得。分析也顯示，規模夠大，快速送貨的成本會大減。"
+      },
+      "outcome": {
+        "en": "The heaviest users came first and it cost many millions in shipping revenue in the first year. By the letter for 2020 it had more than 200 million members.",
+        "zh": "最先加入的是用得最多的人，第一年少收數以百萬計美元運費。到2020年度的信，會員已超過2億。"
+      },
+      "principles": [
+        "JB-P02",
+        "JB-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E105",
+          "source": "JB-S26",
+          "locator": "On the idea and the model",
+          "paraphrase": "The idea came from a junior software engineer. The financial model looked horrifying."
+        },
+        {
+          "ref": "JB-E106",
+          "source": "JB-S48",
+          "locator": "Launch terms",
+          "paraphrase": "Prime cost 79 dollars a year at launch in 2005 and covered two-day shipping in the mainland United States."
+        },
+        {
+          "ref": "JB-E107",
+          "source": "JB-S17",
+          "locator": "On starting Prime",
+          "paraphrase": "People kept warning that Prime was risky. It cost many millions in shipping revenue in year one and no simple sum proved it would pay."
+        },
+        {
+          "ref": "JB-E108",
+          "source": "JB-S26",
+          "locator": "On the first Prime members",
+          "paraphrase": "The heaviest users signed up first, which cost a lot, but the trend showed other customers following."
+        },
+        {
+          "ref": "JB-E109",
+          "source": "JB-S22",
+          "locator": "On Prime members",
+          "paraphrase": "Prime had more than 200 million members."
+        }
+      ]
+    },
+    {
+      "id": "JB-D07",
+      "year": 2006,
+      "title": {
+        "en": "Sold Amazon's computing services to everyone",
+        "zh": "把自己的運算服務賣給所有人"
+      },
+      "situation": {
+        "en": "Amazon's programmers and data centre staff were wasting effort on joint planning. The company built a set of shared computing services to fix it.",
+        "zh": "亞馬遜的程式員和數據中心員工花太多工夫一起規劃。公司造了一套共用的運算服務來解決。"
+      },
+      "choice": {
+        "en": "He offered the same services to any company and did not keep them for Amazon alone, because he saw that others would want them. Outsiders called it a distraction for a bookseller.",
+        "zh": "他看出其他人也需要，就把這套服務賣給任何公司，沒有留給亞馬遜獨用。外界說賣書公司不應該分心。"
+      },
+      "outcome": {
+        "en": "His letter for 2006 counted 240,000 registered developers. He says no similar rival came for seven years. By the letter for 2018, AWS was selling at a rate of 30 billion dollars a year.",
+        "zh": "2006年度的信說，AWS已有24萬名登記開發人員。他說七年都沒有同類對手。到2018年度的信，按當時速度計算，全年銷售額達300億美元。"
+      },
+      "principles": [
+        "JB-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E110",
+          "source": "JB-S26",
+          "locator": "On how AWS began",
+          "paraphrase": "Programmers and data centre staff were wasting effort on joint planning. A shared set of services fixed it, and he saw every firm would want the same."
+        },
+        {
+          "ref": "JB-E111",
+          "source": "JB-S23",
+          "locator": "On risk",
+          "paraphrase": "Observers called AWS a risky distraction for a bookseller. No one had asked for it."
+        },
+        {
+          "ref": "JB-E112",
+          "source": "JB-S10",
+          "locator": "On AWS in its first year",
+          "paraphrase": "AWS offered ten services and had more than 240,000 registered developers."
+        },
+        {
+          "ref": "JB-E113",
+          "source": "JB-S26",
+          "locator": "On AWS's rivals",
+          "paraphrase": "No similar competitor appeared for seven years, which he calls luck."
+        },
+        {
+          "ref": "JB-E114",
+          "source": "JB-S21",
+          "locator": "On AWS",
+          "paraphrase": "AWS was selling at a rate of 30 billion dollars a year."
+        }
+      ]
+    },
+    {
+      "id": "JB-D08",
+      "year": 2007,
+      "title": {
+        "en": "Refused to open shops until he had an idea",
+        "zh": "未有新構思，拒絕開實體店"
+      },
+      "situation": {
+        "en": "The year is that of the letter in which he explained it. People often asked when Amazon would open shops, and the market was very large.",
+        "zh": "年份以他寫信解釋的時間為準。經常有人問亞馬遜何時開店，實體零售的市場也非常大。"
+      },
+      "choice": {
+        "en": "He said no. He did not know how to earn high returns there with little capital, the field was well served and he had no idea for a shop that felt different.",
+        "zh": "他拒絕了。他不知道怎樣用少量資金賺取高回報，市場已有很多選擇，他也未想到怎樣做得與別不同。"
+      },
+      "outcome": {
+        "en": "Amazon Go came later, built on the idea of a shop without checkouts, and had 10 shops by the letter for 2018. In January 2026 Amazon said it would close all its Go and Fresh shops.",
+        "zh": "後來有了Amazon Go，構思是不用排隊付款，到2018年度的信有10間。2026年1月，亞馬遜宣布關閉所有Go和Fresh商店。"
+      },
+      "principles": [
+        "JB-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E115",
+          "source": "JB-S10",
+          "locator": "On physical stores",
+          "paraphrase": "Shops failed all but one of his tests. He had no idea yet for one that would be different.",
+          "quote": {
+            "text": "It fails all but one of the tests outlined above.",
+            "lang": "en",
+            "translation": "上述條件，它只通過一項。"
+          }
+        },
+        {
+          "ref": "JB-E116",
+          "source": "JB-S21",
+          "locator": "On Amazon Go",
+          "paraphrase": "Amazon waited until it could remove the checkout line. It had 10 Go shops when he wrote."
+        },
+        {
+          "ref": "JB-E117",
+          "source": "JB-S49",
+          "locator": "Report",
+          "paraphrase": "Amazon announced in January 2026 that it would close its Go and Fresh shops."
+        }
+      ]
+    },
+    {
+      "id": "JB-D09",
+      "year": 2007,
+      "title": {
+        "en": "Built the Kindle without knowing how",
+        "zh": "不懂造電子產品，仍做Kindle"
+      },
+      "situation": {
+        "en": "Amazon had never designed or built a device. He wanted every book ever printed to be available in under 60 seconds.",
+        "zh": "亞馬遜從未設計或製造過電子產品。他想做到任何印過的書，60秒內都買得到。"
+      },
+      "choice": {
+        "en": "He hired hardware engineers and spent three years learning. He refused to shrink the goal to fit the skills the company had.",
+        "zh": "他請來硬件工程師，用三年邊做邊學，不肯為了遷就公司的本領而降低目標。"
+      },
+      "outcome": {
+        "en": "Kindle came out in November 2007 and sold out in five and a half hours. By the end of 2014 it was in its seventh generation.",
+        "zh": "Kindle在2007年11月推出，五個半小時賣光。到2014年底已出到第七代。"
+      },
+      "principles": [
+        "JB-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E118",
+          "source": "JB-S12",
+          "locator": "On Kindle",
+          "paraphrase": "Amazon had never made a device. It hired hardware engineers and learned, and kept the goal as it was."
+        },
+        {
+          "ref": "JB-E119",
+          "source": "JB-S11",
+          "locator": "On the Kindle launch",
+          "paraphrase": "Kindle came out on 19 November 2007 after three years of work and sold out in five and a half hours."
+        },
+        {
+          "ref": "JB-E120",
+          "source": "JB-S29",
+          "locator": "On devices",
+          "paraphrase": "By December 2014 the Kindle had reached its seventh generation."
+        }
+      ]
+    },
+    {
+      "id": "JB-D10",
+      "year": 2013,
+      "title": {
+        "en": "Bought The Washington Post",
+        "zh": "收購《華盛頓郵報》"
+      },
+      "situation": {
+        "en": "Don Graham, whom he had known for 15 years, wanted a new owner for a paper in financial trouble. Bezos had never thought of buying one and first said he was the wrong person.",
+        "zh": "《華盛頓郵報》財政困難，相識15年的Don Graham想找新東主。貝索斯從未想過買報紙，起初說自己不適合。"
+      },
+      "choice": {
+        "en": "He bought it after deciding that it was important, could recover and could use his knowledge of the internet. He says a snack company in the same state would have got a no.",
+        "zh": "他認為報紙重要、有救，自己的互聯網知識也幫得上忙，於是買下。他說換了是同樣處境的零食公司，他不會買。"
+      },
+      "outcome": {
+        "en": "He says it was profitable for six years and then failed to adapt. The New York Times reported a 100 million dollar loss ahead for 2023. In May 2026 an interviewer said it had cut about 30 percent of its staff, and he agreed.",
+        "zh": "他說報紙賺錢六年，後來跟不上轉變。《紐約時報》報道，2023年料虧蝕1億美元。2026年5月，訪問者說報社裁減約三成員工，他也同意。"
+      },
+      "principles": [
+        "JB-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E121",
+          "source": "JB-S30",
+          "locator": "On the offer",
+          "paraphrase": "He had known Don Graham for 15 years and told him he was the wrong buyer, since he knew nothing about newspapers."
+        },
+        {
+          "ref": "JB-E122",
+          "source": "JB-S30",
+          "locator": "On whether to buy",
+          "paraphrase": "He decided the paper was important and could recover, and that he could offer money and internet knowledge."
+        },
+        {
+          "ref": "JB-E123",
+          "source": "JB-S26",
+          "locator": "On buying the Post",
+          "paraphrase": "He asked if the paper mattered. A snack company in the same financial trouble would have got a no."
+        },
+        {
+          "ref": "JB-E124",
+          "source": "JB-S35",
+          "locator": "On the Post's results",
+          "paraphrase": "He says the Post became profitable in two years and stayed so for six, then failed to adapt."
+        },
+        {
+          "ref": "JB-E125",
+          "source": "JB-S46",
+          "locator": "Results in 2023",
+          "paraphrase": "The New York Times reported that the Post was heading for a 100 million dollar loss in 2023."
+        },
+        {
+          "ref": "JB-E126",
+          "source": "JB-S35",
+          "locator": "Question about layoffs",
+          "paraphrase": "An interviewer said the Post had cut about 30 percent of its staff, and he agreed."
+        }
+      ]
+    },
+    {
+      "id": "JB-D11",
+      "year": 2014,
+      "title": {
+        "en": "Moved the Fire Phone team to Echo",
+        "zh": "把Fire Phone團隊轉去做Echo"
+      },
+      "situation": {
+        "en": "Amazon developed a phone and a talking speaker at about the same time. The phone failed, and in October 2014 Amazon reported a cost of 170 million dollars.",
+        "zh": "亞馬遜差不多同時開發手機和會說話的喇叭。手機失敗，2014年10月公布損失1.7億美元。"
+      },
+      "choice": {
+        "en": "He put the phone's developers and lessons into Echo, though no customer had asked for one. He refused to treat the loss as a reason to stop making large bets.",
+        "zh": "他把手機的開發人員和經驗轉到Echo，雖然沒有顧客要求過。他也沒有因為這次損失而停止大膽下注。"
+      },
+      "outcome": {
+        "en": "Amazon stopped making the phone in August 2015. By the letter for 2018 customers had bought more than 100 million devices with Alexa.",
+        "zh": "手機在2015年8月停產。到2018年度的信，顧客已買了超過1億部有Alexa的裝置。"
+      },
+      "principles": [
+        "JB-P08",
+        "JB-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E127",
+          "source": "JB-S45",
+          "locator": "Write-down",
+          "paraphrase": "In October 2014 Amazon reported a cost of 170 million dollars tied to the phone."
+        },
+        {
+          "ref": "JB-E128",
+          "source": "JB-S21",
+          "locator": "On the Fire Phone",
+          "paraphrase": "The phone failed. Its lessons and its developers went into Echo and Alexa."
+        },
+        {
+          "ref": "JB-E129",
+          "source": "JB-S21",
+          "locator": "On Echo",
+          "paraphrase": "No customer was asking for a talking speaker, and market research would have said no."
+        },
+        {
+          "ref": "JB-E130",
+          "source": "JB-S29",
+          "locator": "On betting the company",
+          "paraphrase": "He wants many bets, some of them large. Staking the whole company is a last act of desperation."
+        },
+        {
+          "ref": "JB-E131",
+          "source": "JB-S45",
+          "locator": "End of the phone",
+          "paraphrase": "Amazon stopped making the phone in August 2015."
+        },
+        {
+          "ref": "JB-E132",
+          "source": "JB-S21",
+          "locator": "On Echo sales",
+          "paraphrase": "Customers had bought more than 100 million devices with Alexa."
+        }
+      ]
+    },
+    {
+      "id": "JB-D12",
+      "year": 2014,
+      "title": {
+        "en": "Offered warehouse staff money to quit",
+        "zh": "付錢請倉庫員工考慮辭職"
+      },
+      "situation": {
+        "en": "The year is that of the letter in which he described it. Zappos had invented the idea, and Amazon's warehouses had been adapting it.",
+        "zh": "年份以他寫信交代的時間為準。這個主意來自Zappos，亞馬遜的倉庫一直在改良。"
+      },
+      "choice": {
+        "en": "Once a year staff were offered 2,000 dollars to leave, rising by 1,000 a year up to 5,000. He chose this over keeping people who wanted to be elsewhere, and hoped they would refuse.",
+        "zh": "每年一次，員工可以拿2,000美元離職，金額逐年加1,000，最多5,000。他寧願這樣做，也不想留住想走的人，同時希望大家拒絕。"
+      },
+      "outcome": {
+        "en": "The letter does not say how many people took the money, so the result cannot be judged from it.",
+        "zh": "信中沒有交代有多少人接受，所以無法由此判斷成效。"
+      },
+      "principles": [
+        "JB-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E133",
+          "source": "JB-S16",
+          "locator": "On Pay to Quit",
+          "paraphrase": "Each year warehouse staff were offered money to leave, from 2,000 up to 5,000 dollars. The idea came from Zappos."
+        },
+        {
+          "ref": "JB-E134",
+          "source": "JB-S16",
+          "locator": "On why",
+          "paraphrase": "He wanted people to stop and think about what they want. Staying where you do not want to be is bad for both sides."
+        }
+      ]
+    },
+    {
+      "id": "JB-D13",
+      "year": 2018,
+      "title": {
+        "en": "Replaced slide shows with written memos",
+        "zh": "用文件取代投影片"
+      },
+      "situation": {
+        "en": "The year is that of the letter in which he described it. He says people asked to read papers in advance only skim them, and that slides are easy to write and hard to follow.",
+        "zh": "年份以他寫信交代的時間為準。他說叫人預先看文件，大家只會匆匆掃過；投影片則容易寫，難明白。"
+      },
+      "choice": {
+        "en": "Amazon gave up slides. Meetings start with a six-page memo that everyone reads in silence for about 30 minutes.",
+        "zh": "亞馬遜不用投影片。開會先由全體默讀一份六頁文件，約30分鐘。"
+      },
+      "outcome": {
+        "en": "He says the quality still varies a good deal, often because writers allow too little time. Blue Origin uses the same method.",
+        "zh": "他說文件質素仍然參差，多半因為作者預留的時間太少。Blue Origin也用同一方法。"
+      },
+      "principles": [
+        "JB-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E135",
+          "source": "JB-S20",
+          "locator": "On six-page memos",
+          "paraphrase": "Amazon uses written memos of six pages in place of slides, and everyone reads in silence at the start."
+        },
+        {
+          "ref": "JB-E136",
+          "source": "JB-S33",
+          "locator": "On why they read together",
+          "paraphrase": "People asked to read in advance arrive having skimmed the paper, and then they bluff."
+        },
+        {
+          "ref": "JB-E137",
+          "source": "JB-S33",
+          "locator": "On who slides suit",
+          "paraphrase": "Slides are easy for the writer and hard for the audience. A memo is the reverse."
+        },
+        {
+          "ref": "JB-E138",
+          "source": "JB-S20",
+          "locator": "On how long a memo takes",
+          "paraphrase": "Weak memos often come from writers who think a day or two is enough. A great one can take a week or more."
+        },
+        {
+          "ref": "JB-E139",
+          "source": "JB-S33",
+          "locator": "On how meetings run",
+          "paraphrase": "Meetings at Amazon and Blue Origin open with about 30 minutes of silent reading, then discussion."
+        }
+      ]
+    },
+    {
+      "id": "JB-D14",
+      "year": 2021,
+      "title": {
+        "en": "Gave up the top job at Amazon",
+        "zh": "卸任亞馬遜行政總裁"
+      },
+      "situation": {
+        "en": "He found that being chief executive left no room for other work. Blue Origin needed more of his time.",
+        "zh": "他發現做行政總裁就沒有空間做其他事，而Blue Origin需要他多花時間。"
+      },
+      "choice": {
+        "en": "He handed the job to Andy Jassy, a long-serving insider, and became executive chair. He kept new products and early projects for himself.",
+        "zh": "他把職位交給在公司多年的Andy Jassy，自己任執行主席，專注新產品和剛起步的項目。"
+      },
+      "outcome": {
+        "en": "The change took effect on 5 July 2021. By November 2025 he was co-chief executive of Prometheus, and in June 2026 he said it took most of his time.",
+        "zh": "交接在2021年7月5日生效。到2025年11月，他已是Prometheus聯席行政總裁，2026年6月說大部分時間都花在那裏。"
+      },
+      "principles": [
+        "JB-P18"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E140",
+          "source": "JB-S24",
+          "locator": "On leaving the top job",
+          "paraphrase": "He handed the job to Andy Jassy because being chief executive left no room for anything else."
+        },
+        {
+          "ref": "JB-E141",
+          "source": "JB-S24",
+          "locator": "On his new role",
+          "paraphrase": "As executive chair he would work on new products and early projects."
+        },
+        {
+          "ref": "JB-E142",
+          "source": "JB-S33",
+          "locator": "On being chief executive",
+          "paraphrase": "A public company's chief executive owes it full attention. He left mainly to give time to Blue Origin."
+        },
+        {
+          "ref": "JB-E143",
+          "source": "JB-S42",
+          "locator": "Change of chief executive",
+          "paraphrase": "Andy Jassy took over as chief executive on 5 July 2021."
+        },
+        {
+          "ref": "JB-E144",
+          "source": "JB-S47",
+          "locator": "Founding",
+          "paraphrase": "Wikipedia dates the founding of Prometheus to November 2025 and names Bezos as co-chief executive."
+        },
+        {
+          "ref": "JB-E145",
+          "source": "JB-S36",
+          "locator": "On his time",
+          "paraphrase": "In June 2026 he said Prometheus took most of his time."
+        }
+      ]
+    },
+    {
+      "id": "JB-D15",
+      "year": 2023,
+      "title": {
+        "en": "Rang his own helpline in a meeting",
+        "zh": "開會時打自己公司的熱線"
+      },
+      "situation": {
+        "en": "The year is when he told the story, which is from Amazon's earlier days. Figures said phone customers waited under a minute, and customers said it was longer.",
+        "zh": "年份是他憶述的時間，事情發生在亞馬遜較早期。數據說致電的顧客等不足一分鐘，顧客卻說不止。"
+      },
+      "choice": {
+        "en": "The head of customer service was defending the number in a weekly review. Bezos did not argue over the report. He dialled the helpline and let the room wait.",
+        "zh": "每周檢討會上，客戶服務主管為數據辯護。貝索斯沒有爭論報告，直接打電話去熱線，讓全場一起等。"
+      },
+      "outcome": {
+        "en": "The wait lasted many minutes. It showed that the data was being collected wrongly, and the company began to measure it properly.",
+        "zh": "等了很多分鐘才有人接聽。這證明收集數據的方法有錯，公司開始重新量度。"
+      },
+      "principles": [
+        "JB-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E146",
+          "source": "JB-S33",
+          "locator": "On phone waiting times",
+          "paraphrase": "Figures showed waits under a minute. He dialled the number in the meeting and the room sat through many minutes."
+        },
+        {
+          "ref": "JB-E147",
+          "source": "JB-S33",
+          "locator": "On what followed",
+          "paraphrase": "The call showed that the collection of data was wrong, and the company began to measure the wait properly."
+        }
+      ]
+    },
+    {
+      "id": "JB-D16",
+      "year": 2024,
+      "title": {
+        "en": "Ended the Post's presidential endorsements",
+        "zh": "停止報紙在總統選舉表態"
+      },
+      "situation": {
+        "en": "A draft endorsing Kamala Harris had been written for the Post's editorial board. The publisher said Bezos had not seen it, and Bezos did not say either way. He thought endorsements changed no votes and made readers see bias.",
+        "zh": "《華盛頓郵報》社論委員會支持賀錦麗的草稿已經寫好。出版人說貝索斯沒有看過，貝索斯自己沒有交代。他認為表態改變不了選票，只會令人覺得報紙偏頗。"
+      },
+      "choice": {
+        "en": "He ended the practice shortly before the vote and did not let the paper endorse anyone. He said it was his principle and wished he had done it earlier.",
+        "zh": "他在投票前不久停止這個做法，不讓報紙支持任何人。他說這是出於原則，並希望當初早一點做。"
+      },
+      "outcome": {
+        "en": "More than 300,000 readers cancelled digital subscriptions within days. That December he said he was proud of the decision.",
+        "zh": "幾日內超過30萬名讀者取消網上訂閱。同年12月，他說為這個決定自豪。"
+      },
+      "principles": [
+        "JB-P17"
+      ],
+      "evidence": [
+        {
+          "ref": "JB-E148",
+          "source": "JB-S39",
+          "locator": "On the draft",
+          "paraphrase": "A draft of the editorial board's planned endorsement of Kamala Harris had already been written."
+        },
+        {
+          "ref": "JB-E149",
+          "source": "JB-S39",
+          "locator": "On ending endorsements",
+          "paraphrase": "He ended the paper's presidential endorsements, which he said change no votes and make readers see bias."
+        },
+        {
+          "ref": "JB-E150",
+          "source": "JB-S39",
+          "locator": "On the timing",
+          "paraphrase": "He wished the change had come earlier, away from the election, and called the timing poor planning."
+        },
+        {
+          "ref": "JB-E151",
+          "source": "JB-S40",
+          "locator": "On cancelled subscriptions",
+          "paraphrase": "More than 300,000 people cancelled digital subscriptions within days."
+        },
+        {
+          "ref": "JB-E152",
+          "source": "JB-S38",
+          "locator": "On the endorsement decision",
+          "paraphrase": "In December 2024 he said he was proud of the decision and that it was far from cowardly."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "JB-M01",
+      "title": {
+        "en": "Day 1 and Day 2",
+        "zh": "第一天和第二天"
+      },
+      "text": {
+        "en": "Day 1 is the energy of a new company. Day 2 is standing still, followed by slow decline. He uses the pair to ask if staff still start from the customer or only follow old habits.",
+        "zh": "「第一天」是新公司的幹勁，「第二天」是停滯，然後慢慢衰落。他用這個說法提醒員工：是仍然由顧客出發，還是只跟舊習慣？"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E153",
+          "source": "JB-S19",
+          "locator": "On Day 2",
+          "paraphrase": "Day 2 means standing still, then slow and painful decline. That is why it must stay Day 1.",
+          "quote": {
+            "text": "Day 2 is stasis.",
+            "lang": "en",
+            "translation": "「第二天」就是停滯。"
+          }
+        },
+        {
+          "ref": "JB-E154",
+          "source": "JB-S33",
+          "locator": "On Day 1",
+          "paraphrase": "Each day is a fresh start, and past choices should not trap you."
+        }
+      ]
+    },
+    {
+      "id": "JB-M02",
+      "title": {
+        "en": "Voting machine and weighing machine",
+        "zh": "投票機和磅秤"
+      },
+      "text": {
+        "en": "The image comes from Benjamin Graham. In the short run the market counts votes, and in the long run it weighs. His job is to make the company heavier.",
+        "zh": "這個比喻來自格雷厄姆。短期而言，市場在數票；長期而言，市場在秤重。他的工作是令公司更重。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E155",
+          "source": "JB-S04",
+          "locator": "On the share price",
+          "paraphrase": "The shares fell more than 80 percent while the business grew stronger. He would rather build weight than win votes."
+        },
+        {
+          "ref": "JB-E156",
+          "source": "JB-S15",
+          "locator": "On a rising share price",
+          "paraphrase": "Staff are no smarter when the shares go up 10 percent and no dumber when they fall."
+        }
+      ]
+    },
+    {
+      "id": "JB-M03",
+      "title": {
+        "en": "Owners and tenants",
+        "zh": "業主和租客"
+      },
+      "text": {
+        "en": "Tenants think about today, and owners think about the years ahead. He applies this to investors and to staff, who are paid partly in shares.",
+        "zh": "租客只顧眼前，業主會作長遠打算。他用來看投資者，也用來看員工，所以員工部分報酬是股份。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E157",
+          "source": "JB-S07",
+          "locator": "On owners and tenants",
+          "paraphrase": "Tenants nailed a Christmas tree to a wooden floor. An owner would never do it, and many investors behave like tenants."
+        },
+        {
+          "ref": "JB-E158",
+          "source": "JB-S01",
+          "locator": "On staff shares",
+          "paraphrase": "Staff are paid partly in shares so that they think like owners."
+        }
+      ]
+    },
+    {
+      "id": "JB-M04",
+      "title": {
+        "en": "A swing that can score a thousand",
+        "zh": "一棒可以得一千分"
+      },
+      "text": {
+        "en": "In baseball the best hit scores four. In business one hit can score a thousand, so a few large wins pay for a great many misses.",
+        "zh": "棒球最好的一棒得四分，做生意一棒可以得一千分，所以幾次大勝就補得回很多次失手。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E159",
+          "source": "JB-S18",
+          "locator": "On baseball and business",
+          "paraphrase": "A baseball swing can score four at most. In business one swing can score far more, so boldness pays."
+        },
+        {
+          "ref": "JB-E160",
+          "source": "JB-S26",
+          "locator": "On failed experiments",
+          "paraphrase": "Amazon has had thousands of failed experiments, and the big winners pay for them."
+        }
+      ]
+    },
+    {
+      "id": "JB-M05",
+      "title": {
+        "en": "The price and cost loop",
+        "zh": "減價和成本的循環"
+      },
+      "text": {
+        "en": "Lower prices bring more sales. More sales spread the fixed costs, which allows prices to fall again. He says this hurts results now and leaves a stronger business later.",
+        "zh": "減價帶來銷量，銷量攤薄固定成本，價錢就可以再減。他說這會拖低眼前業績，但日後生意更穩固。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E161",
+          "source": "JB-S05",
+          "locator": "On lower prices",
+          "paraphrase": "Lower costs allow lower prices, which bring sales, which spread the fixed costs. He told shareholders to expect it again."
+        },
+        {
+          "ref": "JB-E162",
+          "source": "JB-S07",
+          "locator": "On price cuts",
+          "paraphrase": "Cutting prices nearly always hurts results now and leaves a stronger business later."
+        }
+      ]
+    },
+    {
+      "id": "JB-M06",
+      "title": {
+        "en": "Wandering",
+        "zh": "漫遊"
+      },
+      "text": {
+        "en": "When you know the way, be efficient. When you do not, explore by hunch and curiosity. He thinks the largest discoveries usually need the second.",
+        "zh": "知道路，就要有效率。不知道，就憑直覺和好奇心探索。他認為最大的發現多半靠後者。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E163",
+          "source": "JB-S21",
+          "locator": "On wandering",
+          "paraphrase": "Wandering is inefficient but guided by hunch and curiosity. Big discoveries usually need it."
+        },
+        {
+          "ref": "JB-E164",
+          "source": "JB-S34",
+          "locator": "On wandering",
+          "paraphrase": "Going straight there works only if you know the way. Wandering admits that you do not."
+        }
+      ]
+    },
+    {
+      "id": "JB-M07",
+      "title": {
+        "en": "The four marks of a dreamy business",
+        "zh": "夢想生意的四個特徵"
+      },
+      "text": {
+        "en": "Customers love it, it can grow very large, it earns well on capital and it can last for decades. He says to commit when you find one.",
+        "zh": "顧客喜愛、可以做得很大、資本回報高、能維持幾十年。他說找到了就要認定它。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E165",
+          "source": "JB-S17",
+          "locator": "On the best businesses",
+          "paraphrase": "The best business is loved by customers, can grow very large, earns well on capital and lasts for decades."
+        },
+        {
+          "ref": "JB-E166",
+          "source": "JB-S10",
+          "locator": "Tests for a new business",
+          "paraphrase": "A new business must earn good returns, be able to grow large, serve an area that is poorly served and offer something clearly different."
+        }
+      ]
+    },
+    {
+      "id": "JB-M08",
+      "title": {
+        "en": "Cash ahead of earnings",
+        "zh": "現金先於盈利"
+      },
+      "text": {
+        "en": "A share is worth the cash the business will produce. Reported profit can rise while value falls, if growth uses up too much capital.",
+        "zh": "股份的價值在於生意將來產生多少現金。增長如果太花資本，帳面盈利上升，價值也可以下跌。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E167",
+          "source": "JB-S01",
+          "locator": "On accounts and cash",
+          "paraphrase": "Given a choice between good-looking accounts and more future cash, he takes the cash.",
+          "quote": {
+            "text": "we’ll take the cash flows",
+            "lang": "en",
+            "translation": "我們會選現金流"
+          }
+        },
+        {
+          "ref": "JB-E168",
+          "source": "JB-S08",
+          "locator": "On earnings",
+          "paraphrase": "A company can grow its earnings and still destroy value if growth eats too much capital."
+        }
+      ]
+    }
+  ],
+  "blindSpots": [
+    {
+      "id": "JB-B01",
+      "title": {
+        "en": "Rushed into other people's internet shops",
+        "zh": "急於投資其他網店"
+      },
+      "text": {
+        "en": "He believed the internet was a race for territory and backed Pets.com and living.com. He later wrote that he misjudged how much time there was and how hard it was for small shops to survive.",
+        "zh": "他相信互聯網要搶地盤，投資了Pets.com和living.com。後來他承認，低估了還有多少時間，也低估了小型網店有多難生存。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E169",
+          "source": "JB-S04",
+          "locator": "On Pets.com and living.com",
+          "paraphrase": "Both firms closed in 2000 and Amazon lost heavily on its stakes. Putting in more money would have been worse."
+        },
+        {
+          "ref": "JB-E170",
+          "source": "JB-S04",
+          "locator": "On the land rush idea",
+          "paraphrase": "Seeing the internet as a race for territory helped from 1994, then stopped being useful. He misjudged how much time there was."
+        }
+      ],
+      "year": 2000
+    },
+    {
+      "id": "JB-B02",
+      "title": {
+        "en": "More ideas than people could carry",
+        "zh": "主意多到團隊吃不消"
+      },
+      "text": {
+        "en": "Early on he handed out ideas faster than Amazon could act on them. A senior manager told him he had enough ideas to destroy the company, because they piled up and distracted people.",
+        "zh": "早年他提出主意的速度，比亞馬遜做得到的快。一名高層告訴他，他的主意多到足以毀掉公司，因為做不完只會積壓，令人分心。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E171",
+          "source": "JB-S34",
+          "locator": "On too many ideas",
+          "paraphrase": "A manager told him he had enough ideas to destroy Amazon. He learned to hold ideas back until people could take them on."
+        }
+      ]
+    },
+    {
+      "id": "JB-B03",
+      "title": {
+        "en": "Proud of conditions, then a new goal for staff",
+        "zh": "先感自豪，後為員工訂新目標"
+      },
+      "text": {
+        "en": "He was proud of working conditions in 2018. In his last letter as chief executive, in 2021, he wrote that Amazon needed a better vision for its employees.",
+        "zh": "2018年他仍對工作環境感到自豪。2021年，他在行政總裁任內最後一封信寫道，亞馬遜要為員工訂出更好的願景。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E172",
+          "source": "JB-S30",
+          "locator": "On pay and conditions",
+          "paraphrase": "In April 2018 he said he was proud of Amazon's pay and working conditions."
+        },
+        {
+          "ref": "JB-E173",
+          "source": "JB-S22",
+          "locator": "After the Bessemer union vote",
+          "paraphrase": "He took no comfort in winning the vote and wrote that Amazon must do better for its staff.",
+          "quote": {
+            "text": "I think we need to do a better job for our employees.",
+            "lang": "en",
+            "translation": "我認為我們要為員工做得更好。"
+          }
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "id": "JB-B04",
+      "title": {
+        "en": "An awkward owner for a newspaper",
+        "zh": "身分尷尬的報紙東主"
+      },
+      "text": {
+        "en": "His other businesses invite doubt about his motives at the Post. He admitted this in 2024 and admitted that the timing of his endorsement decision was badly planned.",
+        "zh": "他有其他生意，外界自然懷疑他對《華盛頓郵報》的動機。他2024年承認這一點，也承認停止表態的時機計劃不周。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E174",
+          "source": "JB-S39",
+          "locator": "On his other businesses",
+          "paraphrase": "He accepted that his other businesses make him an awkward owner for the paper."
+        },
+        {
+          "ref": "JB-E175",
+          "source": "JB-S39",
+          "locator": "On the timing",
+          "paraphrase": "He wished the change had come earlier, away from the election, and called the timing poor planning."
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "id": "JB-B05",
+      "title": {
+        "en": "Too optimistic about rocket dates",
+        "zh": "對火箭日期過分樂觀"
+      },
+      "text": {
+        "en": "In 2018 he expected the large rocket to fly in 2020. It flew in January 2025. In 2023 he said the company had to move much faster.",
+        "zh": "他2018年預計大型火箭2020年升空，結果是2025年1月。2023年他說公司要快很多。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E176",
+          "source": "JB-S30",
+          "locator": "On the first orbital flight",
+          "paraphrase": "In 2018 he said the large orbital rocket would first fly in 2020."
+        },
+        {
+          "ref": "JB-E177",
+          "source": "JB-S44",
+          "locator": "First launch",
+          "paraphrase": "New Glenn first flew on 16 January 2025 and reached orbit."
+        },
+        {
+          "ref": "JB-E178",
+          "source": "JB-S33",
+          "locator": "On Blue Origin's pace",
+          "paraphrase": "Blue Origin needed to be much faster and to become very quick at making decisions."
+        }
+      ],
+      "year": 2023
+    }
+  ],
+  "changes": [
+    {
+      "id": "JB-C01",
+      "title": {
+        "en": "From growth first to growth and cost",
+        "zh": "由增長為先到兼顧成本"
+      },
+      "text": {
+        "en": "In the 1990s he saw the internet as a race for territory. By 2001 he said the idea had stopped being useful. After almost two years of cutting costs, Amazon began to balance the two.",
+        "zh": "1990年代，他把互聯網看成搶地盤。到2001年，他說這個想法已不適用。亞馬遜用接近兩年減成本，之後開始兩者並重。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E179",
+          "source": "JB-S03",
+          "locator": "On the platform",
+          "paraphrase": "He wrote that Amazon could now launch new online businesses faster than any other company."
+        },
+        {
+          "ref": "JB-E180",
+          "source": "JB-S04",
+          "locator": "On the land rush idea",
+          "paraphrase": "Seeing the internet as a race for territory helped from 1994, then stopped being useful. He misjudged how much time there was."
+        },
+        {
+          "ref": "JB-E181",
+          "source": "JB-S05",
+          "locator": "On growth and cost",
+          "paraphrase": "After years of putting growth first, Amazon could now work on cost as well. The July cut on books over 20 dollars marked the change."
+        }
+      ],
+      "year": 2001
+    },
+    {
+      "id": "JB-C02",
+      "title": {
+        "en": "Holding ideas back",
+        "zh": "學會把主意留住"
+      },
+      "text": {
+        "en": "He used to share ideas as they came. After a manager's warning he learned to release them only as fast as the organisation could take them on.",
+        "zh": "他以前一想到就說。經主管提醒後，他學會按公司應付得到的速度，逐個推出。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E182",
+          "source": "JB-S34",
+          "locator": "On too many ideas",
+          "paraphrase": "A manager told him he had enough ideas to destroy Amazon. He learned to hold ideas back until people could take them on."
+        }
+      ]
+    },
+    {
+      "id": "JB-C03",
+      "title": {
+        "en": "A second goal for Amazon, about staff",
+        "zh": "為亞馬遜加上關於員工的目標"
+      },
+      "text": {
+        "en": "Amazon's stated aim had been to put customers first. In 2021 he added a second one, to be the best employer and the safest workplace.",
+        "zh": "亞馬遜一向的目標是以顧客為先。2021年，他加上第二個：做最好的僱主和最安全的工作地方。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E183",
+          "source": "JB-S22",
+          "locator": "On a second goal",
+          "paraphrase": "He added a new goal for Amazon, to be the best employer and the safest workplace on Earth."
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "id": "JB-C04",
+      "title": {
+        "en": "A set line for the Post's opinion pages",
+        "zh": "為報紙評論版定立場"
+      },
+      "text": {
+        "en": "He let the paper endorse presidential candidates in his first two campaigns as owner. He ended that in 2024, and in 2025 told its opinion pages to defend personal liberties and free markets.",
+        "zh": "他入主後的兩屆總統選舉，都沒有阻止報紙表態。2024年他停止這個做法，2025年又要求評論版捍衞個人自由和自由市場。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E184",
+          "source": "JB-S39",
+          "locator": "Background",
+          "paraphrase": "He had not blocked presidential endorsements in the two earlier campaigns under his ownership."
+        },
+        {
+          "ref": "JB-E185",
+          "source": "JB-S40",
+          "locator": "Memo to staff",
+          "paraphrase": "He told staff the opinion pages would defend personal liberties and free markets and leave opposing views to others."
+        },
+        {
+          "ref": "JB-E186",
+          "source": "JB-S40",
+          "locator": "On the opinions editor",
+          "paraphrase": "The opinions editor, David Shipley, resigned and did not stay to run the new pages."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "JB-C05",
+      "title": {
+        "en": "Back to running a company",
+        "zh": "再次管理公司"
+      },
+      "text": {
+        "en": "He gave up a chief executive's job in 2021. He put early money into Prometheus in late 2024 and grew so interested that in 2025 he became its co-chief executive. Reports also name him as a founder.",
+        "zh": "他2021年放下行政總裁職務。2024年底，他投資剛起步的Prometheus，愈來愈有興趣，2025年出任聯席行政總裁。報道也稱他為創辦人。"
+      },
+      "evidence": [
+        {
+          "ref": "JB-E187",
+          "source": "JB-S24",
+          "locator": "On his new role",
+          "paraphrase": "As executive chair he would work on new products and early projects."
+        },
+        {
+          "ref": "JB-E188",
+          "source": "JB-S37",
+          "locator": "On joining Prometheus",
+          "paraphrase": "He first put money into Prometheus in late 2024, and became too interested to stay on the sidelines."
+        },
+        {
+          "ref": "JB-E189",
+          "source": "JB-S47",
+          "locator": "Founding",
+          "paraphrase": "Wikipedia dates the founding of Prometheus to November 2025 and names Bezos as co-chief executive."
+        },
+        {
+          "ref": "JB-E190",
+          "source": "JB-S35",
+          "locator": "On splitting his time",
+          "paraphrase": "He was working at Amazon, Prometheus and Blue Origin at once, mostly on AI in all three."
+        }
+      ],
+      "year": 2025
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "What does the customer need, and will they still need it in ten years?",
+      "zh": "顧客需要甚麼？十年後還會需要嗎？"
+    },
+    {
+      "en": "If this goes wrong, can we go back?",
+      "zh": "如果錯了，可以回頭嗎？"
+    },
+    {
+      "en": "If it works, how large could it become?",
+      "zh": "如果成功，可以做到多大？"
+    },
+    {
+      "en": "What would I regret not having tried?",
+      "zh": "甚麼事沒有試過，我會後悔？"
+    },
+    {
+      "en": "Are we measuring the right thing?",
+      "zh": "我們量度的是不是對的東西？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The last person with good judgment who believed in the idea has given up on it.",
+      "zh": "最後一個有判斷力又相信這主意的人，也放棄了。"
+    },
+    {
+      "en": "It would copy what others already do well, with nothing different to offer.",
+      "zh": "只是照抄別人已做得好的東西，沒有任何分別。"
+    },
+    {
+      "en": "Losing the bet could finish the whole company.",
+      "zh": "輸了會令整間公司倒閉。"
+    },
+    {
+      "en": "Keeping it alive would take more money than it is likely to earn back.",
+      "zh": "要維持下去，花的錢多過賺得回的。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Name the customer and the need that will last.",
+      "zh": "說清楚顧客是誰，哪個需要會長久存在。"
+    },
+    {
+      "en": "Write the idea out in full sentences, and have everyone read it before talking.",
+      "zh": "用完整句子寫下構思，大家讀完才討論。"
+    },
+    {
+      "en": "Decide if the choice can be undone. If it can, hand it to a few people and move at about 70 percent of the facts.",
+      "zh": "判斷能否回頭。可以的話，交給幾個人，有約七成資料就行動。"
+    },
+    {
+      "en": "If it cannot, slow down and look for more ways to test the reasoning.",
+      "zh": "不能回頭的話，就放慢，多找幾個方法驗證想法。"
+    },
+    {
+      "en": "Argue openly. Then commit, or send the dispute up at once.",
+      "zh": "公開爭論，之後全力支持，或者馬上交上級決定。"
+    },
+    {
+      "en": "Start small, allow several years, and grow what customers love.",
+      "zh": "由小做起，給它幾年，顧客喜愛的就擴大。"
+    },
+    {
+      "en": "Check complaints against the figures, and return savings as lower prices.",
+      "zh": "用投訴核對數據，省下來的錢用來減價。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Finding lasting customer needs, starting new lines of business inside a large company, setting up how decisions are made, and waiting through years of losses.",
+      "zh": "找出長久不變的顧客需要、在大公司內開創新業務、設計公司怎樣作決定，以及捱過多年虧蝕。"
+    },
+    "outside": {
+      "en": "Predicting dates for rockets, copying established kinds of shop, and owning a newspaper while his other companies deal with the government.",
+      "zh": "預測火箭的日期、照抄現成的店舖模式，以及一邊與政府做生意、一邊擁有報紙。"
+    }
+  },
+  "voice": [
+    {
+      "en": "Plain and cheerful, with short rules he repeats for decades.",
+      "zh": "語氣直白開朗，同一句短短的準則可以說幾十年。"
+    },
+    {
+      "en": "Uses homely pictures: doors, tenants, seeds, baseball, a buffet.",
+      "zh": "愛用生活化的比喻：門、租客、種子、棒球、自助餐。"
+    },
+    {
+      "en": "Tells stories against himself, such as wanting knee pads when the team needed tables.",
+      "zh": "會拿自己開玩笑，例如團隊需要桌子，他卻想買護膝。"
+    },
+    {
+      "en": "Says a rule is Amazon's own way and may not suit other firms.",
+      "zh": "會說明這只是亞馬遜的做法，未必適合其他公司。"
+    },
+    {
+      "en": "Answers a hostile question by calling scrutiny normal, then returns to customers.",
+      "zh": "遇到尖銳提問，他會說受監察很正常，然後把話題帶回顧客。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 9,
+      "why": {
+        "en": "He bet on internet shopping in 1994, on selling computing services in 2006 and on reusable rockets, each years before the return. The rockets still have to prove themselves.",
+        "zh": "1994年網上購物、2006年雲端運算服務、可重用火箭，他都在回報出現前多年已投入。火箭能否成功，仍有待證明。"
+      },
+      "evidence": [
+        "JB-D01",
+        "JB-D07",
+        "JB-D05",
+        "JB-P14"
+      ]
+    },
+    "judgement": {
+      "score": 8,
+      "why": {
+        "en": "He kept building while the shares fell and sold computing services when outsiders called it a distraction. In the 1990s he shared the rush to claim territory, and it cost him.",
+        "zh": "股價大跌時他繼續投入，外人說雲端服務是不務正業，他仍然推出。1990年代他也跟着搶佔市場，為此付出代價。"
+      },
+      "evidence": [
+        "JB-D03",
+        "JB-D07",
+        "JB-P17",
+        "JB-B01"
+      ]
+    },
+    "risk": {
+      "score": 7,
+      "why": {
+        "en": "He slows down for choices that cannot be undone and never bets the whole company on one trial. He still lost heavily on other people's internet shops.",
+        "zh": "不能回頭的決定，他會放慢；試驗再大，也不會押上整間公司。不過，他投資別人的網上商店，仍然損失慘重。"
+      },
+      "evidence": [
+        "JB-P04",
+        "JB-P08",
+        "JB-B01"
+      ]
+    },
+    "execution": {
+      "score": 9,
+      "why": {
+        "en": "He built a shop, a marketplace, cloud services and devices at large scale, and checked details himself. The phone failed and the large rocket came years late.",
+        "zh": "網店、開放市場、雲端服務和電子產品，他都做到大規模，也會親自查細節。手機失敗了，大型火箭則遲了幾年。"
+      },
+      "evidence": [
+        "JB-D01",
+        "JB-D02",
+        "JB-D07",
+        "JB-D09",
+        "JB-D11",
+        "JB-D15",
+        "JB-B05"
+      ]
+    },
+    "learning": {
+      "score": 8,
+      "why": {
+        "en": "He dropped the race for territory by 2001, held back ideas after a warning and put the phone's lessons into Echo. He set a new goal for staff only in 2021, and his 2020 rocket date slipped to 2025.",
+        "zh": "2001年他放棄搶佔市場的想法，聽了提醒後不再一次拋出太多主意，又把手機的經驗用於Echo。他到2021年才為員工訂新目標，火箭也由2020年拖到2025年。"
+      },
+      "evidence": [
+        "JB-C01",
+        "JB-C02",
+        "JB-D11",
+        "JB-B03",
+        "JB-B05"
+      ]
+    },
+    "people": {
+      "score": 7,
+      "why": {
+        "en": "He gives leaders real freedom, lets them overrule him and handed Amazon to a long-serving insider. He wrote in 2021 that the company needed to do better for its staff.",
+        "zh": "他給主管真正的自主，容許他們推翻自己的意見，並把亞馬遜交給資深同事。2021年他寫道，公司要對員工更好。"
+      },
+      "evidence": [
+        "JB-P05",
+        "JB-P18",
+        "JB-D14",
+        "JB-B03"
+      ]
+    }
+  }
+}

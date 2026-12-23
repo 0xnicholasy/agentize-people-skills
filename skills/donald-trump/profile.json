@@ -1,0 +1,3019 @@
+{
+  "schema": 1,
+  "slug": "donald-trump",
+  "code": "DT",
+  "name": {
+    "en": "Donald Trump",
+    "zh": "唐納德·特朗普"
+  },
+  "build": {
+    "en": "Leverage Dealmaker",
+    "zh": "籌碼談判者"
+  },
+  "summary": {
+    "en": "Trump treats most decisions as a negotiation. He asks for a great deal, gives the other side a reason to fear saying no, keeps his plan to himself and stays ready to leave. He values attention and the use of his name, answers attacks in public and will change position for a better trade.",
+    "zh": "特朗普把大部分決定當成談判。他開出很高的條件，令對方不敢輕易拒絕，不透露自己的計劃，並隨時準備離場。他重視關注和自己名字的價值，受到攻擊會公開還擊，有更好的交換就會改變立場。"
+  },
+  "status": {
+    "living": true,
+    "born": 1946,
+    "died": null,
+    "role": {
+      "en": "47th president of the United States, in his second term. He was also the 45th president, from 2017 to 2021.",
+      "zh": "美國第47任總統，正值第二任期。2017至2021年曾任第45任總統。"
+    },
+    "era": {
+      "en": "1970s to today",
+      "zh": "1970年代至今"
+    },
+    "domain": {
+      "en": "Property, casinos, licensing, television and politics",
+      "zh": "地產、賭場、授權生意、電視和政治"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "DT-S55",
+      "DT-S56"
+    ]
+  },
+  "horizon": "2026-11-08",
+  "sources": [
+    {
+      "id": "DT-S01",
+      "title": "Interview with Rona Barrett, 1980",
+      "by": "Donald Trump",
+      "date": "1980",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Rona%20Barrett%201980%20interview%20of%20Donald%20Trump.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S02",
+      "title": "Sworn testimony to the New Jersey Casino Control Commission, Trump Plaza licence renewal",
+      "by": "Donald Trump",
+      "date": "1987-04-20",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Atlantic%20City%20casinos%20%20DJT%20Transcript%2C%20Apr.%2020%2C%201987%2C%20Plaza%20Renewal%20hearing.pdf",
+      "read": "part",
+      "note": "Scanned transcript read by machine, with some misread letters."
+    },
+    {
+      "id": "DT-S03",
+      "title": "Larry King interview, 2 September 1987",
+      "by": "Donald Trump",
+      "date": "1987-09-02",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2021/https://factba.se/transcript/donald-trump-interview-larry-king-september-2-1987",
+      "read": "part"
+    },
+    {
+      "id": "DT-S04",
+      "title": "Playboy interview with Glenn Plaskin",
+      "by": "Donald Trump",
+      "date": "1990-03-01",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2021/https://factba.se/transcript/donald-trump-interview-playboy-march-1-1990",
+      "read": "part"
+    },
+    {
+      "id": "DT-S05",
+      "title": "Testimony to a House Budget Committee task force on the property slump",
+      "by": "Donald Trump",
+      "date": "1991-11-21",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2021/https://factba.se/transcript/donald-trump-testimony-congress-november-21-1991",
+      "read": "part"
+    },
+    {
+      "id": "DT-S06",
+      "title": "Meet the Press with Tim Russert",
+      "by": "Donald Trump",
+      "date": "1999-10-24",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2021/https://factba.se/transcript/donald-trump-interview-meet-the-press-october-24-1999",
+      "read": "part"
+    },
+    {
+      "id": "DT-S07",
+      "title": "Larry King Live, 18 April 2004",
+      "by": "Donald Trump",
+      "date": "2004-04-18",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://transcripts.cnn.com/show/lkl/date/2004-04-18/segment/00",
+      "read": "part"
+    },
+    {
+      "id": "DT-S08",
+      "title": "Larry King Live, 24 November 2004",
+      "by": "Donald Trump",
+      "date": "2004-11-24",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://transcripts.cnn.com/show/lkl/date/2004-11-24/segment/01",
+      "read": "part"
+    },
+    {
+      "id": "DT-S09",
+      "title": "Deposition in his suit against Timothy O'Brien, published excerpts",
+      "by": "Donald Trump",
+      "date": "2007-12-20",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2013/http://money.cnn.com/2011/04/21/news/companies/donald_trump_excerpts/index.htm",
+      "read": "part",
+      "note": "CNNMoney chose the excerpts. The full transcript was not read."
+    },
+    {
+      "id": "DT-S10",
+      "title": "Washington Post interview, 13 May 2016",
+      "by": "Donald Trump",
+      "date": "2016-05-13",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Donald%20Trump%20Interview%20May%2013%202016%20with%20O%27Harrow%20Harwell%20Boburg.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S11",
+      "title": "Deposition in ALM Unlimited v. Trump, a licensing dispute",
+      "by": "Donald Trump",
+      "date": "2011-06-15",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Depositions%20%20Donald%20Trump%20Deposition%20in%20ALM%20Licensing%20case%20June%2015%202011.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S12",
+      "title": "Rally remarks on the Trump University suits, transcribed in a court filing",
+      "by": "Donald Trump",
+      "date": "2016-02-26",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Depositions%20%20Trump-Deposition-Trump-University-Lawsuit.pdf",
+      "read": "part",
+      "note": "Filed in court on 3 March 2016 with his deposition in the same case."
+    },
+    {
+      "id": "DT-S13",
+      "title": "Remarks announcing his candidacy for president",
+      "by": "Donald Trump",
+      "date": "2015-06-16",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-announcing-candidacy-for-president-new-york-city",
+      "read": "part"
+    },
+    {
+      "id": "DT-S14",
+      "title": "Meeting with the Washington Post editorial board",
+      "by": "Donald Trump",
+      "date": "2016-03-21",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2016/https://www.washingtonpost.com/blogs/post-partisan/wp/2016/03/21/a-transcript-of-donald-trumps-meeting-with-the-washington-post-editorial-board/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S15",
+      "title": "New York Times foreign policy interviews",
+      "by": "Donald Trump",
+      "date": "2016-03-27",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2016/https://www.nytimes.com/2016/03/27/us/politics/donald-trump-transcript.html",
+      "read": "part"
+    },
+    {
+      "id": "DT-S16",
+      "title": "Interview with Bob Woodward and Robert Costa",
+      "by": "Donald Trump",
+      "date": "2016-03-31",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Donald%20Trump%20interview%20with%20Bob%20Woodward%20and%20Robert%20Costa.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S17",
+      "title": "Interview with Marc Fisher and Michael Kranish, April 2016",
+      "by": "Donald Trump",
+      "date": "2016-04-21",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Donald%20Trump%20interview%20with%20Marc%20Fisher%20and%20Michael%20Kranish%20April%2021%202016.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S18",
+      "title": "Washington Post interview on his finances around 1990",
+      "by": "Donald Trump",
+      "date": "2016-05-18",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Donald%20Trump%20interview%20with%20Shawn%20Boburg%20Robert%20O%27Harrrow%20Drew%20Harwell%20Amy%20Goldstein%20Jerry%20Markon%20May%2018%202016.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S19",
+      "title": "Washington Post interview, 6 June 2016",
+      "by": "Donald Trump",
+      "date": "2016-06-06",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Donald%20Trump%20interview%20with%20Robert%20O%27Harrrow%20and%20Shawn%20Boburg%20June%206.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S20",
+      "title": "Interview with Marc Fisher and Michael Kranish, June 2016",
+      "by": "Donald Trump",
+      "date": "2016-06-09",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Interview%20transcripts%20%20Donald%20Trump%20interview%20with%20Marc%20Fisher%20and%20Michael%20Kranish%20June%209%202016.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S21",
+      "title": "New York Times interview as president-elect",
+      "by": "Donald Trump",
+      "date": "2016-11-22",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2016/https://www.nytimes.com/2016/11/23/us/politics/trump-new-york-times-interview-transcript.html",
+      "read": "part"
+    },
+    {
+      "id": "DT-S22",
+      "title": "Associated Press Oval Office interview",
+      "by": "Donald Trump",
+      "date": "2017-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2018/https://apnews.com/article/c810d7de280a47e88848b0ac74690c83",
+      "read": "part"
+    },
+    {
+      "id": "DT-S23",
+      "title": "Remarks on leaving the Paris climate accord",
+      "by": "Donald Trump",
+      "date": "2017-06-01",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-announcing-united-states-withdrawal-from-the-united-nations-framework-convention",
+      "read": "part"
+    },
+    {
+      "id": "DT-S24",
+      "title": "Remarks on the United States-Mexico-Canada Agreement",
+      "by": "Donald Trump",
+      "date": "2018-10-01",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-united-states-mexico-canada-agreement/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S25",
+      "title": "Oval Office meeting with Chuck Schumer and Nancy Pelosi",
+      "by": "Donald Trump",
+      "date": "2018-12-11",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-meeting-senate-minority-leader-chuck-schumer-house-speaker-designate-nancy-pelosi/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S26",
+      "title": "Remarks on ending the government shutdown",
+      "by": "Donald Trump",
+      "date": "2019-01-25",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-government-shutdown/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S27",
+      "title": "Hanoi press conference after the second summit with Kim Jong Un",
+      "by": "Donald Trump",
+      "date": "2019-02-28",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-press-conference-hanoi-vietnam/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S28",
+      "title": "TIME interviews, April 2024",
+      "by": "Donald Trump",
+      "date": "2024-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://time.com/6972022/donald-trump-transcript-2024-election/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S29",
+      "title": "Lex Fridman Podcast",
+      "by": "Donald Trump",
+      "date": "2024-09",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://lexfridman.com/donald-trump-transcript/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S30",
+      "title": "TIME Person of the Year interview",
+      "by": "Donald Trump",
+      "date": "2024-12",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://time.com/7201565/person-of-the-year-2024-donald-trump-transcript/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S31",
+      "title": "Executive Order 14266, modifying reciprocal tariff rates",
+      "by": "Donald Trump",
+      "date": "2025-04-09",
+      "kind": "decision",
+      "tier": 1,
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S32",
+      "title": "Commencement address at the University of Alabama",
+      "by": "Donald Trump",
+      "date": "2025-05-01",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202500550/html/DCPD-202500550.htm",
+      "read": "part"
+    },
+    {
+      "id": "DT-S33",
+      "title": "Meet the Press with Kristen Welker",
+      "by": "Donald Trump",
+      "date": "2025-05-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.nbcnews.com/politics/trump-administration/read-full-tran-president-donald-trump-interviewed-meet-press-mod-rcna203514",
+      "read": "part"
+    },
+    {
+      "id": "DT-S34",
+      "title": "60 Minutes with Norah O'Donnell",
+      "by": "Donald Trump",
+      "date": "2025-11",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump",
+      "read": "part"
+    },
+    {
+      "id": "DT-S35",
+      "title": "New York Times Oval Office interview",
+      "by": "Donald Trump",
+      "date": "2026-01-07",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.presidency.ucsb.edu/node/385865",
+      "read": "part"
+    },
+    {
+      "id": "DT-S36",
+      "title": "NBC News interview with Tom Llamas",
+      "by": "Donald Trump",
+      "date": "2026-02",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-interview-nbc-news-extend-transcript-tom-llamas-super-bowl-2026-rcna257410",
+      "read": "part"
+    },
+    {
+      "id": "DT-S37",
+      "title": "Axios interview with Marc Caputo",
+      "by": "Donald Trump",
+      "date": "2026-06",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.axios.com/2026/06/19/trump-axios-show-interview-transcript-marc-caputo",
+      "read": "part"
+    },
+    {
+      "id": "DT-S38",
+      "title": "CNBC interview with Joe Kernen",
+      "by": "Donald Trump",
+      "date": "2026-07-02",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2026/https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-joe-kernen-interviews-president-trump-for-cnbc-in-the-oval-office-7226",
+      "read": "part"
+    },
+    {
+      "id": "DT-S39",
+      "title": "TIME interview, September 2026",
+      "by": "Donald Trump",
+      "date": "2026-09-26",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2026/https://rollcall.com/factbase/trump/transcript/donald-trump-interview-eric-corellessa-sam-jacobs-time-magazine-september-26-2026/",
+      "read": "part"
+    },
+    {
+      "id": "DT-S40",
+      "title": "60 Minutes extended interview with Ross Douthat",
+      "by": "Donald Trump",
+      "date": "2026-11-08",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://singjupost.com/?p=65184",
+      "read": "part",
+      "note": "Third-party transcript. Used for paraphrase only, because some speaker labels look wrong."
+    },
+    {
+      "id": "DT-S41",
+      "title": "Report on the financial position of Donald J. Trump",
+      "by": "New Jersey Casino Control Commission staff",
+      "date": "1991-04-11",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://archive.org/download/DonaldTrumpArchive/Atlantic%20City%20casinos%20%20Report%20on%20the%20Financial%20Condition%20of%20Donald%20J.%20Trump%20C-5%204-15-1991_text.pdf",
+      "read": "part"
+    },
+    {
+      "id": "DT-S42",
+      "title": "United States Football League",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/United_States_Football_League",
+      "read": "part"
+    },
+    {
+      "id": "DT-S43",
+      "title": "Wollman Rink",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Wollman_Rink",
+      "read": "part"
+    },
+    {
+      "id": "DT-S44",
+      "title": "Trump Shuttle",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Trump_Shuttle",
+      "read": "part"
+    },
+    {
+      "id": "DT-S45",
+      "title": "Riverside South, Manhattan",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Riverside_South,_Manhattan",
+      "read": "part"
+    },
+    {
+      "id": "DT-S46",
+      "title": "Trump Entertainment Resorts",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Trump_Entertainment_Resorts",
+      "read": "part"
+    },
+    {
+      "id": "DT-S47",
+      "title": "Hyatt Grand Central New York",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Grand_Hyatt_New_York",
+      "read": "part"
+    },
+    {
+      "id": "DT-S48",
+      "title": "Trump University",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Trump_University",
+      "read": "part"
+    },
+    {
+      "id": "DT-S49",
+      "title": "Personal and business legal affairs of Donald Trump",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Personal_and_business_legal_affairs_of_Donald_Trump",
+      "read": "part"
+    },
+    {
+      "id": "DT-S50",
+      "title": "The Apprentice (American TV series)",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/The_Apprentice_(American_TV_series)",
+      "read": "part"
+    },
+    {
+      "id": "DT-S51",
+      "title": "Liberation Day tariffs",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Liberation_Day_tariffs",
+      "read": "part"
+    },
+    {
+      "id": "DT-S52",
+      "title": "United States-Mexico-Canada Agreement",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93Mexico%E2%80%93Canada_Agreement",
+      "read": "part"
+    },
+    {
+      "id": "DT-S53",
+      "title": "Appeals court throws out the civil fraud penalty",
+      "by": "Associated Press, via PBS News",
+      "date": "2025-08-21",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.pbs.org/newshour/politics/trumps-massive-civil-fraud-penalty-for-exaggerating-financial-statements-is-thrown-out-by-appeals-court",
+      "read": "part",
+      "note": "Both sides then went to New York's highest court. No decision was found by 23 December 2026."
+    },
+    {
+      "id": "DT-S54",
+      "title": "Interview article on his economic strategy",
+      "by": "Alyson Shontell, Fortune",
+      "date": "2026-05-18",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://fortune.com/2026/05/18/trump-interview-economic-strategy-tariffs-ai-dealmaking-china-summit/",
+      "read": "part",
+      "note": "A journalist's article that quotes him."
+    },
+    {
+      "id": "DT-S55",
+      "title": "Sale of the Red Cross headquarters to the Trump library foundation",
+      "by": "Eric Mack, Fox News",
+      "date": "2026-12-22",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+      "read": "part"
+    },
+    {
+      "id": "DT-S56",
+      "title": "Donald Trump",
+      "by": "Wikipedia contributors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "read": "part"
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Trump: The Art of the Deal (1987, with Tony Schwartz)",
+      "why": "In copyright, and no free legal copy was found. Schwartz disputes how much Trump wrote. Nothing here rests on it."
+    },
+    {
+      "title": "Trump: Surviving at the Top (1990, with Charles Leerhsen)",
+      "why": "In copyright, and no free legal copy was found. It would add his view of the debt crisis as it happened."
+    },
+    {
+      "title": "Trump: The Art of the Comeback (1997, with Kate Bohner)",
+      "why": "In copyright, and no free legal copy was found. The 1990s here rest on testimony, reports and later interviews."
+    },
+    {
+      "title": "Trump: How to Get Rich (2004, with Meredith McIver)",
+      "why": "In copyright, and no free legal copy was found."
+    },
+    {
+      "title": "Annual reports of Trump Hotels & Casino Resorts",
+      "why": "The SEC site refused the download, so his letters and the company accounts were not read."
+    },
+    {
+      "title": "Interviews with Oprah Winfrey (1988), Larry King (1989, 1999) and Charlie Rose (1992)",
+      "why": "No readable transcript was found."
+    }
+  ],
+  "principles": [
+    {
+      "id": "DT-P01",
+      "title": {
+        "en": "Choose the big project",
+        "zh": "要做就做大的"
+      },
+      "statement": {
+        "en": "He picks the largest version of a project that he can plausibly get approved. He believes a big plan takes about as much effort as a small one and draws more interest from officials and lenders.",
+        "zh": "只要有機會獲批，他就選最大的版本。他認為大計劃花的力氣和小計劃差不多，官員和銀行卻更願意理會。"
+      },
+      "when": {
+        "en": "You can choose the scale, and other people's approval or money decides whether it happens.",
+        "zh": "規模可以由你決定，而事情成不成要靠別人批准或出錢。"
+      },
+      "limits": {
+        "en": "He tells graduates to think big when possible and says a smaller goal is fine if they love the work. His largest plans in Manhattan were cut down or sold.",
+        "zh": "他對畢業生說，可以的話才往大處想，喜歡的工作規模小也無妨。他在曼哈頓最大的計劃，後來縮小或賣掉了。"
+      },
+      "from": 1980,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E001",
+          "source": "DT-S01",
+          "locator": "Answer on large and small projects",
+          "paraphrase": "He finds a monumental deal easier to do than a small one. City officials and lenders responded to his large hotel project and had little interest in his friends' small shopping centres."
+        },
+        {
+          "ref": "DT-E002",
+          "source": "DT-S32",
+          "locator": "Third piece of advice to graduates",
+          "paraphrase": "He tells graduates that a small problem takes as much energy as a big one and gives a smaller result, so they should think big where they can.",
+          "quote": {
+            "text": "it's just as hard to solve a small problem as a big problem",
+            "lang": "en",
+            "translation": "解決小問題，和解決大問題一樣難。"
+          }
+        }
+      ],
+      "decision": "DT-D01",
+      "contradiction": {
+        "text": {
+          "en": "His plan for the West Side rail yards stalled for years. He accepted a smaller plan and sold control in 1994.",
+          "zh": "他的西城鐵路用地計劃拖了多年，最後接受較小的方案，並在1994年賣出控制權。"
+        },
+        "sources": [
+          "DT-S45"
+        ]
+      }
+    },
+    {
+      "id": "DT-P02",
+      "title": {
+        "en": "Ask for all you can get",
+        "zh": "能要多少就要多少"
+      },
+      "statement": {
+        "en": "His first request is the most he thinks he could get. He presses until the other side is near its limit, then takes the deal.",
+        "zh": "他一開口就提出自己認為最多能拿到的條件，然後一直施壓，到對方接近極限時才成交。"
+      },
+      "when": {
+        "en": "The other side needs something from you and has not shown how much it would give up.",
+        "zh": "對方有求於你，而你還不知道對方願意讓步到甚麼程度。"
+      },
+      "limits": {
+        "en": "If the other side leaves because he pushed too far, he counts it as his own mistake.",
+        "zh": "如果逼得太緊而令對方離開，他會算作自己的錯。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E003",
+          "source": "DT-S04",
+          "locator": "Answer on pushing adversaries",
+          "paraphrase": "He asks for everything he can get and pushes the other side to the most it can stand without breaking.",
+          "quote": {
+            "text": "I will demand anything I can get.",
+            "lang": "en",
+            "translation": "能要的我都會要。"
+          }
+        },
+        {
+          "ref": "DT-E004",
+          "source": "DT-S04",
+          "locator": "Next answer, on losing a deal by pushing",
+          "paraphrase": "If pushing loses the deal, he would count that as his mistake. He says he goes to the limit and comes away with a better deal than the other man."
+        },
+        {
+          "ref": "DT-E005",
+          "source": "DT-S38",
+          "locator": "Answer on government stakes in companies",
+          "paraphrase": "He told Intel's chief that he could solve his problem but wanted ten percent of the company."
+        }
+      ],
+      "decision": "DT-D16",
+      "contradiction": {
+        "text": {
+          "en": "When he asked Intel for ten percent in 2025, its chief executive agreed at once. By his own account he then thought that he should have asked for more.",
+          "zh": "2025年他向Intel要求一成股份，行政總裁立即答應。據他自己說，他隨即覺得應該要求更多。"
+        },
+        "sources": [
+          "DT-S54"
+        ]
+      }
+    },
+    {
+      "id": "DT-P03",
+      "title": {
+        "en": "Start with the worst case",
+        "zh": "先想最壞的情況"
+      },
+      "statement": {
+        "en": "Before he looks at the profit he asks what happens if everything goes wrong. He prefers deals in which a failure costs him little of his own money.",
+        "zh": "他未看利潤，先問如果全部出錯會怎樣。他喜歡即使失敗，自己也不用賠很多錢的交易。"
+      },
+      "when": {
+        "en": "A deal looks attractive and people are talking mostly about how much it could make.",
+        "zh": "交易看來很吸引，大家談的多半是可以賺多少。"
+      },
+      "limits": {
+        "en": "It protects him only if the worst case is judged correctly. Money lent by banks still has to be repaid, and he had given personal guarantees.",
+        "zh": "最壞的情況要估計正確，這個方法才有用。向銀行借的錢始終要還，而他當年還作了個人擔保。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E006",
+          "source": "DT-S04",
+          "locator": "Answer on using confidence in a deal",
+          "paraphrase": "He wants to know how bad a deal could get before he thinks about how good it could be. If he could not live with the worst case, he does not do the deal.",
+          "quote": {
+            "text": "My attitude is to focus on the down side because the up side will always take care of itself.",
+            "lang": "en",
+            "translation": "我的態度是盯住壞的一面，因為好的一面自然不用操心。"
+          }
+        },
+        {
+          "ref": "DT-E007",
+          "source": "DT-S18",
+          "locator": "Answer on bank lending in the 1980s",
+          "paraphrase": "He took loans above the full price of a deal when banks offered them, reasoning that if it failed he had put no money in."
+        },
+        {
+          "ref": "DT-E008",
+          "source": "DT-S20",
+          "locator": "Answer on why he had a good life before running",
+          "paraphrase": "He calls licensing deals the best kind, because he has no money at risk and takes a share of every project that gets built.",
+          "quote": {
+            "text": "You don't have any risk and you get big chunks of every deal that goes up.",
+            "lang": "en",
+            "translation": "你不用承擔任何風險，每個建成的項目都可以分到一大份。"
+          }
+        }
+      ],
+      "decision": "DT-D06",
+      "contradiction": {
+        "text": {
+          "en": "By the early 1990s he was, in his words, negative 900 million dollars, and the airline he had bought with bank loans defaulted.",
+          "zh": "到1990年代初，他說自己的淨資產是負9億美元，用銀行貸款買下的航空公司也欠債違約。"
+        },
+        "sources": [
+          "DT-S20",
+          "DT-S44"
+        ]
+      }
+    },
+    {
+      "id": "DT-P04",
+      "title": {
+        "en": "Create a cost for refusing",
+        "zh": "令對方拒絕也要付代價"
+      },
+      "statement": {
+        "en": "Before or during talks he puts something in place that the other side will pay for if it says no, often a tariff. He then offers to remove or reduce it in return for a deal.",
+        "zh": "談判之前或期間，他先令對方一旦拒絕就要付代價，常用的是關稅。之後他以取消或減低作交換。"
+      },
+      "when": {
+        "en": "The other side is content with things as they are and has no reason to talk.",
+        "zh": "對方滿足於現狀，沒有理由跟你談。"
+      },
+      "limits": {
+        "en": "It works on those who depend on the thing you control. He said he dealt with Russia differently, partly because it does little business with the United States. The legal power must also exist.",
+        "zh": "對方要依賴你手上的東西，這招才有效。他說對俄羅斯用了不同做法，部分原因是兩國生意往來不多。此外，你必須有法律權力這樣做。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E009",
+          "source": "DT-S24",
+          "locator": "Aside on tariffs",
+          "paraphrase": "He says the new agreement would not have been reached without tariffs."
+        },
+        {
+          "ref": "DT-E010",
+          "source": "DT-S34",
+          "locator": "Answer on rare earths",
+          "paraphrase": "When China restricted rare earths he added a 100 percent tariff, and says China then came to the table at once.",
+          "quote": {
+            "text": "And when I did that, they immediately came to the table.",
+            "lang": "en",
+            "translation": "我一這樣做，他們立即願意談判。"
+          }
+        },
+        {
+          "ref": "DT-E011",
+          "source": "DT-S15",
+          "locator": "Final answers",
+          "paraphrase": "Asked whether he would cut trade with China in return, he says he would use trade as the means to negotiate."
+        },
+        {
+          "ref": "DT-E012",
+          "source": "DT-S04",
+          "locator": "Answer on what he would do as president",
+          "paraphrase": "As president he would tax every imported Mercedes and all Japanese products, and he expects that would make allies cooperative."
+        },
+        {
+          "ref": "DT-E013",
+          "source": "DT-S35",
+          "locator": "Answer on drug prices",
+          "paraphrase": "He says countries that had refused for years agreed on drug prices because of the threat of tariffs, which he did not have to carry out."
+        },
+        {
+          "ref": "DT-E014",
+          "source": "DT-S29",
+          "locator": "Answer on negotiating with leaders",
+          "paraphrase": "He says it depends on the person whether reward or threat works, and that threat is probably more successful in general."
+        }
+      ],
+      "decision": "DT-D11",
+      "contradiction": {
+        "text": {
+          "en": "The Supreme Court held in February 2026 that his use of emergency powers for the April 2025 tariffs was not legal.",
+          "zh": "2026年2月，最高法院裁定，他引用緊急權力實施2025年4月的關稅並不合法。"
+        },
+        "sources": [
+          "DT-S51"
+        ]
+      }
+    },
+    {
+      "id": "DT-P05",
+      "title": {
+        "en": "Be ready to leave the table",
+        "zh": "隨時準備離場"
+      },
+      "statement": {
+        "en": "He treats leaving as a normal step in a negotiation. He would sooner go home with nothing than sign terms he thinks are poor, and he keeps the door open for later.",
+        "zh": "他把離場當成談判的正常一步。條件不好，他寧願空手而回也不簽，但會留有餘地，以後再談。"
+      },
+      "when": {
+        "en": "A meeting or deadline is pressing you to sign, and the main point is still unsettled.",
+        "zh": "會議或限期逼着你簽字，但最重要的一點仍未談妥。"
+      },
+      "limits": {
+        "en": "Leaving gets nothing by itself. He left Hanoi on friendly terms, and he says the relationship mattered more than who made the decision.",
+        "zh": "離場本身不會帶來成果。他離開河內時氣氛友好，並說維持關係比說明由誰決定更重要。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E015",
+          "source": "DT-S27",
+          "locator": "Opening statement",
+          "paraphrase": "He left the Hanoi summit without signing anything, saying that sometimes you have to walk.",
+          "quote": {
+            "text": "But sometimes you have to walk, and this was just one of those times.",
+            "lang": "en",
+            "translation": "但有時必須離場，這次就是。"
+          }
+        },
+        {
+          "ref": "DT-E016",
+          "source": "DT-S16",
+          "locator": "Answer on how long trade deals take",
+          "paraphrase": "He expects to redo trade deals quickly, and says a negotiator has to be able to walk."
+        },
+        {
+          "ref": "DT-E017",
+          "source": "DT-S15",
+          "locator": "Answer on the Iran nuclear talks",
+          "paraphrase": "He says the negotiators with Iran should have walked out, doubled sanctions and then made a better deal."
+        },
+        {
+          "ref": "DT-E018",
+          "source": "DT-S22",
+          "locator": "Answer on NAFTA",
+          "paraphrase": "He says he will either renegotiate NAFTA or end it, and that he has the right to end it with six months' notice."
+        },
+        {
+          "ref": "DT-E019",
+          "source": "DT-S23",
+          "locator": "Middle of the address",
+          "paraphrase": "He says he had promised to leave or renegotiate any deal that does not serve the country's interests."
+        }
+      ],
+      "decision": "DT-D13",
+      "contradiction": {
+        "text": {
+          "en": "In January 2019, after about five weeks of shutdown, he agreed to reopen the government for three weeks with the border dispute still unsettled.",
+          "zh": "2019年1月，政府停擺約五星期後，他同意重開三星期，而邊境問題仍未解決。"
+        },
+        "sources": [
+          "DT-S26"
+        ]
+      }
+    },
+    {
+      "id": "DT-P06",
+      "title": {
+        "en": "Do not reveal the plan",
+        "zh": "不要透露計劃"
+      },
+      "statement": {
+        "en": "He refuses to say what he would do or how long a measure will last. He thinks a plan loses its value once the other side knows it, and that being predictable is bad.",
+        "zh": "他不肯說自己會怎樣做，或措施會維持多久。他認為計劃一旦給對方知道，就沒有價值，而行動讓人預料得到並不是好事。"
+      },
+      "when": {
+        "en": "Someone asks in public what you would accept or what you would do next, and the other side is listening.",
+        "zh": "有人公開問你接受甚麼條件、下一步怎樣做，而對方正在聽。"
+      },
+      "limits": {
+        "en": "People who must plan around him, such as companies and allies, are also left without an answer.",
+        "zh": "需要配合他作安排的人，例如企業和盟友，同樣得不到答案。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E020",
+          "source": "DT-S15",
+          "locator": "Final answers",
+          "paraphrase": "He refuses to say what he would do over the dispute with China, because he does not want rivals to know what he is thinking.",
+          "quote": {
+            "text": "I don't want them to know what I'm thinking.",
+            "lang": "en",
+            "translation": "我不想他們知道我在想甚麼。"
+          }
+        },
+        {
+          "ref": "DT-E021",
+          "source": "DT-S14",
+          "locator": "Answer on China in the South China Sea",
+          "paraphrase": "He thinks the country is too predictable and dislikes laying out his own views where the other side can study them."
+        },
+        {
+          "ref": "DT-E022",
+          "source": "DT-S30",
+          "locator": "Answer on Ukraine",
+          "paraphrase": "He declines to describe his plan for Ukraine, because a plan loses almost all its value once it is made public."
+        },
+        {
+          "ref": "DT-E024",
+          "source": "DT-S33",
+          "locator": "Answer on whether tariffs are permanent",
+          "paraphrase": "He will not say the tariffs could end, because companies would then have no reason to build in the United States."
+        }
+      ],
+      "decision": "DT-D15",
+      "contradiction": {
+        "text": {
+          "en": "In the 2025 interview in which he would not say whether tariffs could end, he said he would lower those on China at some point.",
+          "zh": "2025年的訪問中，他不肯說關稅會否取消，卻又說遲早會降低對華關稅。"
+        },
+        "sources": [
+          "DT-S33"
+        ]
+      }
+    },
+    {
+      "id": "DT-P07",
+      "title": {
+        "en": "Drop a position for a better trade",
+        "zh": "有更好的交換就改變立場"
+      },
+      "statement": {
+        "en": "He treats a stated position as something he can exchange. If holding to it would block a result he wants more, he changes it and says so.",
+        "zh": "他把公開立場當成可以交換的東西。如果堅持下去會妨礙他更想要的結果，他就改變，並會說出來。"
+      },
+      "when": {
+        "en": "New facts or a more important goal make an earlier promise expensive to keep.",
+        "zh": "出現新情況或更重要的目標，令堅持先前的承諾代價很大。"
+      },
+      "limits": {
+        "en": "He did not carry this over to every subject. After hearing General Mattis on interrogation he was impressed, yet said his view had not changed.",
+        "zh": "他並非事事如此。聽過馬蒂斯將軍談審訊方法後，他很佩服，但說自己的看法沒有改變。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E025",
+          "source": "DT-S22",
+          "locator": "Answer on calling China a currency manipulator",
+          "paraphrase": "He dropped the plan to label China a currency manipulator. He said it had stopped since he took office and, more important, that he wanted its president to help with North Korea.",
+          "quote": {
+            "text": "So you have to have a certain flexibility",
+            "lang": "en",
+            "translation": "所以必須有一定彈性。"
+          }
+        },
+        {
+          "ref": "DT-E026",
+          "source": "DT-S21",
+          "locator": "Answer on climate policy",
+          "paraphrase": "Two weeks after the election he says he has an open mind about climate policy and will look at it closely."
+        },
+        {
+          "ref": "DT-E027",
+          "source": "DT-S31",
+          "locator": "Section 1",
+          "paraphrase": "He suspends the country-specific tariffs for 90 days, except for China, and keeps a lower rate on everyone else."
+        },
+        {
+          "ref": "DT-E028",
+          "source": "DT-S33",
+          "locator": "Answer on tariffs against China",
+          "paraphrase": "In the same interview he says he will lower the tariffs on China at some point, because no business could be done otherwise."
+        }
+      ],
+      "decision": "DT-D15",
+      "contradiction": null
+    },
+    {
+      "id": "DT-P08",
+      "title": {
+        "en": "Hit back when attacked",
+        "zh": "受到攻擊就還擊"
+      },
+      "statement": {
+        "en": "When someone attacks him he answers in public and more forcefully. He presents himself as the one who was hit first.",
+        "zh": "有人攻擊他，他會公開還擊，而且力度更大。他會說是對方先動手。"
+      },
+      "when": {
+        "en": "A rival, critic or reporter has attacked you by name, and others are watching how you respond.",
+        "zh": "對手、批評者或記者點名攻擊你，而其他人正在看你怎樣回應。"
+      },
+      "limits": {
+        "en": "He says true criticism does not bother him. His family urged him to be more restrained in debates, and he agreed to try.",
+        "zh": "他說批評只要屬實，他就不介意。家人勸他在辯論時克制一點，他答應試試。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E029",
+          "source": "DT-S04",
+          "locator": "Answer on revenge",
+          "paraphrase": "He considers himself fair in business, but says he fights back harder than anyone he knows if somebody tries to wrong him."
+        },
+        {
+          "ref": "DT-E030",
+          "source": "DT-S14",
+          "locator": "Answer on personal attacks in the campaign",
+          "paraphrase": "He describes himself as a counterpuncher and says his rivals hit him first."
+        },
+        {
+          "ref": "DT-E031",
+          "source": "DT-S16",
+          "locator": "Answer on being presidential",
+          "paraphrase": "His family asked him to be more presidential in debates. He answered that he would hit back if hit, though he agreed to try.",
+          "quote": {
+            "text": "If I get hit, I'm going to hit back.",
+            "lang": "en",
+            "translation": "有人打我，我就會還手。"
+          }
+        },
+        {
+          "ref": "DT-E032",
+          "source": "DT-S19",
+          "locator": "Answer on a book about him",
+          "paraphrase": "He says that when people publish false stories about him, he brings lawsuits."
+        }
+      ],
+      "decision": "DT-D08",
+      "contradiction": null
+    },
+    {
+      "id": "DT-P09",
+      "title": {
+        "en": "Use lawsuits as a business tool",
+        "zh": "把訴訟當成做生意的工具"
+      },
+      "statement": {
+        "en": "He files suits to press an opponent or answer a claim, and has said he enjoyed one for what it cost the other side. He resists settling, because he thinks one settlement invites more suits.",
+        "zh": "他提出訴訟，用來向對手施壓或反駁某種說法，並說過有一宗官司令對方花了不少錢，他很高興。他抗拒和解，認為和解一次就會引來更多官司。"
+      },
+      "when": {
+        "en": "Someone's words or conduct cost you money, and a court case would also cost them.",
+        "zh": "別人的言行令你損失金錢，而打官司對方也要付出代價。"
+      },
+      "limits": {
+        "en": "He admits that some of his suits were better not filed. Courts dismissed the one he brought over a 2005 book about his wealth.",
+        "zh": "他承認有些官司當初不提出更好。他就一本2005年談及他身家的書提出訴訟，被法庭撤銷。"
+      },
+      "from": 2006,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E033",
+          "source": "DT-S18",
+          "locator": "Answer on lawsuits",
+          "paraphrase": "He calls lawsuits a business tool and admits that he would have been better off not filing some of them."
+        },
+        {
+          "ref": "DT-E034",
+          "source": "DT-S10",
+          "locator": "Answer on the O'Brien suit",
+          "paraphrase": "He says a suit like the one against O'Brien cannot be won, but that he enjoyed bringing it because it cost the author a lot of money."
+        },
+        {
+          "ref": "DT-E035",
+          "source": "DT-S17",
+          "locator": "Answer on suing O'Brien",
+          "paraphrase": "He sued the author although he knew such cases cannot be won, because he thought the account was dishonest."
+        },
+        {
+          "ref": "DT-E036",
+          "source": "DT-S12",
+          "locator": "Rally clips filed as Exhibit 1",
+          "paraphrase": "He says he avoids settling because it brings more suits from other people."
+        }
+      ],
+      "decision": "DT-D08",
+      "contradiction": {
+        "text": {
+          "en": "Nine months after telling a rally that he could not bring himself to settle the Trump University cases, he settled them for 25 million dollars and admitted no wrongdoing.",
+          "zh": "他在集會上說心理上做不到就Trump University案和解，約九個月後卻以2,500萬美元和解，但沒有承認過失。"
+        },
+        "sources": [
+          "DT-S12",
+          "DT-S48"
+        ]
+      }
+    },
+    {
+      "id": "DT-P10",
+      "title": {
+        "en": "License the name and let others pay",
+        "zh": "授權用名，由別人出錢"
+      },
+      "statement": {
+        "en": "He lets other people use the Trump name for a fee or a share. They supply the money and carry the loss if the project fails.",
+        "zh": "他讓別人使用Trump這個名字，收取費用或分成。資金由對方出，項目失敗也由對方承擔。"
+      },
+      "when": {
+        "en": "Your name or reputation adds value to something that another person wants to build or sell.",
+        "zh": "別人想興建或出售某樣東西，而你的名字或聲譽能令它升值。"
+      },
+      "limits": {
+        "en": "The name must be in demand, and he links its spread beyond property to television. He still owned some golf courses outright.",
+        "zh": "名字要有人想用。他說授權能擴展到地產以外，與電視節目有關。部分高爾夫球場仍由他全資擁有。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E037",
+          "source": "DT-S20",
+          "locator": "Answer on why he had a good life before running",
+          "paraphrase": "He calls licensing deals the best kind, because he has no money at risk and takes a share of every project that gets built."
+        },
+        {
+          "ref": "DT-E038",
+          "source": "DT-S11",
+          "locator": "Answer on how licensing began",
+          "paraphrase": "He says licensing beyond property took off when The Apprentice became a television success. Callers asked to use his name, and he says the idea was his."
+        },
+        {
+          "ref": "DT-E039",
+          "source": "DT-S04",
+          "locator": "Answer on putting his name on buildings",
+          "paraphrase": "He says his name on a building helps sales, and that Trump Palace would fetch hundreds of dollars less per square foot under another name."
+        },
+        {
+          "ref": "DT-E040",
+          "source": "DT-S17",
+          "locator": "Same answer, on the West Side rail yards",
+          "paraphrase": "He says his Chinese partners on the West Side site put up all the money."
+        }
+      ],
+      "decision": "DT-D07",
+      "contradiction": {
+        "text": {
+          "en": "Forty of the licensed property projects he announced in the 2000s were not completed, and they carried his name.",
+          "zh": "他在2000年代宣布的授權地產項目，有40個沒有完成，而這些項目都用他的名字。"
+        },
+        "sources": [
+          "DT-S56"
+        ]
+      }
+    },
+    {
+      "id": "DT-P11",
+      "title": {
+        "en": "Go to your lenders before you have to",
+        "zh": "未到絕路就找債主談"
+      },
+      "statement": {
+        "en": "When he sees trouble coming he goes to his lenders for new terms. By his account he was the first borrower to do so in 1990, while he could still have lasted over a year and before the banks grew strict.",
+        "zh": "他一看到有麻煩，就去找銀行改條件。據他自己說，1990年他還可以多撐一年以上，並趕在銀行收緊之前，做第一個上門的借款人。"
+      },
+      "when": {
+        "en": "You owe more than you will be able to repay, and lenders have not yet reacted.",
+        "zh": "你的債務將來會還不起，而債主還未有動作。"
+      },
+      "limits": {
+        "en": "Lenders agree because a default would hurt them too. It took deferred interest and new loans, and his casino companies still went through bankruptcy court.",
+        "zh": "債主肯答應，是因為你違約對他們也不利。當年要延遲付息，又要再借錢，而他的賭場公司後來仍然要申請破產保護。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E041",
+          "source": "DT-S18",
+          "locator": "Answer on the 1990 bank talks",
+          "paraphrase": "He says it worked out because he went to the banks early, though he could have lasted another year and a half or more."
+        },
+        {
+          "ref": "DT-E042",
+          "source": "DT-S18",
+          "locator": "Later answer on the same talks",
+          "paraphrase": "He names being the first borrower to ask as the key, because the banks later grew tougher and ran short of money.",
+          "quote": {
+            "text": "The key to what I did, frankly, was being the first one.",
+            "lang": "en",
+            "translation": "老實說，關鍵就是我第一個去做。"
+          }
+        },
+        {
+          "ref": "DT-E043",
+          "source": "DT-S20",
+          "locator": "Answer on Atlantic City bankruptcies",
+          "paraphrase": "He calls bankruptcy a tool and stresses that he never went bankrupt personally."
+        }
+      ],
+      "decision": "DT-D05",
+      "contradiction": {
+        "text": {
+          "en": "Bankers told the Washington Post that they began the talks because they were worried about his payments, which he disputes. A casino regulator's report says the 1990 deal followed severe cash flow difficulties.",
+          "zh": "有銀行家對《華盛頓郵報》說，談判是他們提出的，因為擔心他還不起錢，他否認。賭場監管機構的報告說，1990年的協議源於他現金周轉嚴重困難。"
+        },
+        "sources": [
+          "DT-S18",
+          "DT-S41"
+        ]
+      }
+    },
+    {
+      "id": "DT-P12",
+      "title": {
+        "en": "Treat attention as something of value",
+        "zh": "把關注當成有價值的東西"
+      },
+      "statement": {
+        "en": "He puts a price on being talked about. He names things and stages events so that reporters come, and he counts even hostile coverage as useful if it raises interest.",
+        "zh": "他會為受人談論這件事估價。他起名字、辦活動，都是要吸引記者。即使是負面報道，只要引起興趣，他也認為有用。"
+      },
+      "when": {
+        "en": "You have something to sell and little money for advertising, or a dispute has already drawn a crowd.",
+        "zh": "你有東西要賣而宣傳費不多，或者一場爭論已經引來很多人關注。"
+      },
+      "limits": {
+        "en": "He draws a line at reports he considers false, and those he fights.",
+        "zh": "他認為失實的報道是例外，他會反擊。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E044",
+          "source": "DT-S04",
+          "locator": "Answer on the Tour de Trump",
+          "paraphrase": "He credits the name Tour de Trump for 473 reporters turning up to a press conference about a bicycle race."
+        },
+        {
+          "ref": "DT-E045",
+          "source": "DT-S04",
+          "locator": "Answer on Malcolm Forbes's birthday party",
+          "paraphrase": "He calls Malcolm Forbes's costly party a great investment, because he puts the free publicity at 50 million dollars."
+        },
+        {
+          "ref": "DT-E046",
+          "source": "DT-S08",
+          "locator": "Answer on the casino refinancing",
+          "paraphrase": "He says few people would have talked about his Atlantic City debt talks without The Apprentice."
+        },
+        {
+          "ref": "DT-E047",
+          "source": "DT-S20",
+          "locator": "Same answer, on Univision",
+          "paraphrase": "He thinks the public row over Univision dropping the pageant raised the sum he received."
+        },
+        {
+          "ref": "DT-E048",
+          "source": "DT-S29",
+          "locator": "Answer on winning people over",
+          "paraphrase": "He says you have to keep getting the word out, and counts long podcasts among the ways to do it."
+        },
+        {
+          "ref": "DT-E049",
+          "source": "DT-S17",
+          "locator": "Answer on bad publicity",
+          "paraphrase": "He says he does not mind bad publicity when it is true. False reports are what upset him."
+        }
+      ],
+      "decision": "DT-D03",
+      "contradiction": {
+        "text": {
+          "en": "In 2026 he spoke about the economy constantly and held many rallies. After his party lost the midterms, he said the message had not got through.",
+          "zh": "2026年，他不停談經濟，又辦了很多集會。所屬政黨中期選舉失利後，他說訊息沒有傳達出去。"
+        },
+        "sources": [
+          "DT-S40"
+        ]
+      }
+    },
+    {
+      "id": "DT-P13",
+      "title": {
+        "en": "Wait for the low point",
+        "zh": "等到低潮才出手"
+      },
+      "statement": {
+        "en": "He expects markets and cities to move in cycles. He holds back a purchase or a request until the other side is weak, because terms are better then.",
+        "zh": "他認為市場和城市都有週期。他會等到對方處於弱勢，才買入或提出要求，因為那時條件較好。"
+      },
+      "when": {
+        "en": "Prices or demands are high now, and you can afford to wait.",
+        "zh": "目前價錢或對方的要求偏高，而你等得起。"
+      },
+      "limits": {
+        "en": "You need money or patience left when the slump comes. He says he did better in a later crash because he was focused.",
+        "zh": "低潮來到時，你手上要還有錢，或者還有耐性。他說在後來一次跌市中表現較好，是因為夠專注。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E050",
+          "source": "DT-S04",
+          "locator": "Answer on when he will build Trump City",
+          "paraphrase": "He may wait for a downturn in New York before asking for zoning on the West Side site, because a city at a low point would need the project."
+        },
+        {
+          "ref": "DT-E051",
+          "source": "DT-S05",
+          "locator": "Answer on interest in property",
+          "paraphrase": "He tells Congress that this is a bad year for property and that everyone may want it again within two years, because it moves in cycles."
+        },
+        {
+          "ref": "DT-E052",
+          "source": "DT-S18",
+          "locator": "Answer on slumps",
+          "paraphrase": "He likes to invest in falling markets and says he has always made money in them."
+        }
+      ],
+      "decision": "DT-D01",
+      "contradiction": {
+        "text": {
+          "en": "In the late 1980s, before the slump, he bought the Plaza Hotel. He later agreed that he had paid too much, for historic and artistic reasons.",
+          "zh": "1980年代後期，樓市未跌，他買下廣場酒店。後來他承認，因為歷史和藝術價值而出價過高。"
+        },
+        "sources": [
+          "DT-S18"
+        ]
+      }
+    },
+    {
+      "id": "DT-P14",
+      "title": {
+        "en": "Buy good assets that are badly run",
+        "zh": "買資產好但管理差的公司"
+      },
+      "statement": {
+        "en": "He looks for a business whose property is worth more than its share price because the managers are weak. A change of management, or only the hope of one, can lift the value.",
+        "zh": "他找一些因為管理差，股價低於資產價值的公司。換管理層，甚至只是有這個期望，就能令價值上升。"
+      },
+      "when": {
+        "en": "Something useful is cheap, and the cause looks like the people running it.",
+        "zh": "某樣有用的東西很便宜，而原因看來出在管理的人身上。"
+      },
+      "limits": {
+        "en": "He did not need to take control to profit. When Bally's board resisted, he sold his shares back to the company.",
+        "zh": "他不一定要取得控制權才有利潤。Bally的董事會抗拒，他就把股份賣回給公司。"
+      },
+      "from": 1986,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E053",
+          "source": "DT-S02",
+          "locator": "Transcript pages 47 to 49",
+          "paraphrase": "He says under oath that he bought Holiday stock as an investment because he thought the company was undervalued."
+        },
+        {
+          "ref": "DT-E054",
+          "source": "DT-S02",
+          "locator": "Transcript page 59",
+          "paraphrase": "Explaining the Holiday purchase, he calls good assets with poor management a great combination, because a change of management could lift the share price sharply.",
+          "quote": {
+            "text": "I think they had good assets and not good management. That's a great combination.",
+            "lang": "en",
+            "translation": "我認為他們資產好，管理不好。這是絕佳組合。"
+          }
+        },
+        {
+          "ref": "DT-E055",
+          "source": "DT-S02",
+          "locator": "Transcript pages 59 and 60",
+          "paraphrase": "He would rather own that than a company with bad assets, good management and a high share price."
+        },
+        {
+          "ref": "DT-E056",
+          "source": "DT-S02",
+          "locator": "Transcript pages 49 and 50",
+          "paraphrase": "He bought up to 9.9 percent of Bally, also as an undervalued company, and asked its chairman over breakfast about a friendly merger."
+        },
+        {
+          "ref": "DT-E057",
+          "source": "DT-S20",
+          "locator": "Answer on the Miss Universe pageant",
+          "paraphrase": "He bought the pageant for two million dollars when it was in poor shape, ran it for years and then sold it."
+        }
+      ],
+      "decision": "DT-D04",
+      "contradiction": null
+    },
+    {
+      "id": "DT-P15",
+      "title": {
+        "en": "Enter only a race you can win",
+        "zh": "贏得到才參賽"
+      },
+      "statement": {
+        "en": "He looks at a contest for years, tests interest in public, and stays out until he thinks he can win. A respectable loss has no appeal for him.",
+        "zh": "他會用多年時間觀察一場競爭，公開試探反應，認為有機會贏才參加。雖敗猶榮，對他沒有吸引力。"
+      },
+      "when": {
+        "en": "You are tempted to run for something or enter a market, partly for the exposure.",
+        "zh": "你想參選或進入某個市場，部分原因是為了曝光。"
+      },
+      "limits": {
+        "en": "The judgement is his own. Polls in 1999 said most people would not vote for him, and he questioned them.",
+        "zh": "有沒有機會贏，由他自己判斷。1999年有民調顯示，大部分人不會投票給他，他就質疑民調。"
+      },
+      "from": 1999,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E058",
+          "source": "DT-S06",
+          "locator": "About three minutes in",
+          "paraphrase": "He would run for president only if he felt he could win."
+        },
+        {
+          "ref": "DT-E059",
+          "source": "DT-S06",
+          "locator": "About eight minutes in",
+          "paraphrase": "He says he will either run and win or not run at all, and is happy to stay in his office at Trump Tower.",
+          "quote": {
+            "text": "But either I run and win or I just don't want to run at all.",
+            "lang": "en",
+            "translation": "要麼參選而且贏，要麼我根本不想參選。"
+          }
+        },
+        {
+          "ref": "DT-E060",
+          "source": "DT-S20",
+          "locator": "Answer on extra seasons of the show",
+          "paraphrase": "NBC wanted him to continue The Apprentice after 14 seasons. He refused and told an executive he was fairly sure he would run for president."
+        }
+      ],
+      "decision": "DT-D09",
+      "contradiction": {
+        "text": {
+          "en": "He was a candidate for the Reform Party's presidential nomination for three months and withdrew in February 2000.",
+          "zh": "他曾參加改革黨的總統初選，參選三個月後，在2000年2月退出。"
+        },
+        "sources": [
+          "DT-S56"
+        ]
+      }
+    },
+    {
+      "id": "DT-P16",
+      "title": {
+        "en": "Test people and value loyalty",
+        "zh": "考驗別人，看重忠誠"
+      },
+      "statement": {
+        "en": "He starts from mistrust and checks people, sometimes by setting a test. He says he puts great value on loyalty and discretion, and that he may dismiss those who do not follow his orders.",
+        "zh": "他先假設別人不可信，再去考驗，有時會設局測試。他說自己很重視忠誠和守口如瓶，而不聽指示的人可能被辭退。"
+      },
+      "when": {
+        "en": "You are choosing people for posts where they could work against you.",
+        "zh": "你要選人出任某些職位，而這些人有能力暗中對付你。"
+      },
+      "limits": {
+        "en": "Asked about Supreme Court justices in 2026, he first said he likes loyalty, then that he wants good decisions and not loyalty. He also complained that those he appointed voted against him too often.",
+        "zh": "2026年談到最高法院法官，他先說喜歡忠誠，再說要的是好的裁決，不是忠誠。他又抱怨自己任命的法官太常投票反對他。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E061",
+          "source": "DT-S04",
+          "locator": "Answer on testing friendship",
+          "paraphrase": "He says he constantly tests the people who work for him, even sending others to offer his buyers trips to see who accepts."
+        },
+        {
+          "ref": "DT-E062",
+          "source": "DT-S16",
+          "locator": "Answer on discretion and loyalty",
+          "paraphrase": "He says he puts great value on loyalty and discretion in his business."
+        },
+        {
+          "ref": "DT-E063",
+          "source": "DT-S30",
+          "locator": "Answer on a loyalty pledge",
+          "paraphrase": "He expects to be able to tell which appointees are loyal, and wants loyalty to policy and to the country. He may fire those who do not follow orders."
+        }
+      ],
+      "decision": "DT-D14",
+      "contradiction": null
+    },
+    {
+      "id": "DT-P17",
+      "title": {
+        "en": "Decide in person and from short briefings",
+        "zh": "親自決定，只看簡短匯報"
+      },
+      "statement": {
+        "en": "He keeps the last word himself and asks for a few pages or a spoken summary instead of a long report. On his television show he heard from two trusted aides and then, he said, went by instinct.",
+        "zh": "他把最後決定權留在自己手上，不看長篇報告，只要幾頁紙或口頭匯報。談到電視節目時，他說會先聽兩名親信的意見，再憑直覺決定。"
+      },
+      "when": {
+        "en": "A choice is waiting, the paperwork is long, and speed matters more than detail.",
+        "zh": "有事情等着決定，文件很長，而速度比細節重要。"
+      },
+      "limits": {
+        "en": "Instinct needs experience in the subject. He says ability matters far more to him than experience.",
+        "zh": "憑直覺決定，需要對該範疇有經驗。但他說，能力遠比經驗重要。"
+      },
+      "from": 2004,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "DT-E064",
+          "source": "DT-S07",
+          "locator": "Answer on who stays and who goes",
+          "paraphrase": "He decides whom to fire on the show by instinct, after watching and after hearing from two trusted aides who followed the teams."
+        },
+        {
+          "ref": "DT-E065",
+          "source": "DT-S20",
+          "locator": "Answer on an expert's report",
+          "paraphrase": "Offered a report of hundreds of pages, he asked for three pages and said he would be content to hear it aloud."
+        },
+        {
+          "ref": "DT-E067",
+          "source": "DT-S21",
+          "locator": "Answer on General Mattis",
+          "paraphrase": "He asked General Mattis about waterboarding and was surprised and impressed when Mattis said it was not useful. He adds that it had not changed his mind."
+        },
+        {
+          "ref": "DT-E068",
+          "source": "DT-S09",
+          "locator": "Exchange on his golf courses",
+          "paraphrase": "Asked if he had ever compared the cash he put into his golf courses with what they made, he said he had not, and that his forecasts were mental ones."
+        }
+      ],
+      "decision": "DT-D16",
+      "contradiction": {
+        "text": {
+          "en": "Under oath in 2007 he said he had never compared the cash put into his golf courses with what they earned. His forecasts were in his head.",
+          "zh": "2007年他宣誓作供時說，從來沒有比較過投入高爾夫球場的現金和收入，預測只在腦中做。"
+        },
+        "sources": [
+          "DT-S09"
+        ]
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DT-D01",
+      "year": 1975,
+      "title": {
+        "en": "Rebuild the Commodore Hotel",
+        "zh": "改建Commodore酒店"
+      },
+      "situation": {
+        "en": "The Commodore Hotel beside Grand Central was losing money, and many people doubted that New York would recover.",
+        "zh": "紐約中央車站旁的Commodore酒店經營不善，很多人懷疑紐約能否復甦。"
+      },
+      "choice": {
+        "en": "With Hyatt he offered to take it over and rebuild it, provided the city gave a tax abatement.",
+        "zh": "他與Hyatt合作，提出接手改建，條件是市政府減稅。"
+      },
+      "outcome": {
+        "en": "The Grand Hyatt opened in 1980 after work costing 100 million dollars. His relations with Hyatt soured, and its owners bought his share in 1996.",
+        "zh": "改建耗資1億美元，Grand Hyatt在1980年開業。後來他與Hyatt關係轉差，對方的擁有人在1996年買下他的股份。"
+      },
+      "principles": [
+        "DT-P01",
+        "DT-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E069",
+          "source": "DT-S47",
+          "locator": "Introduction",
+          "paraphrase": "Trump and Hyatt offered in 1975 to take over the failing Commodore Hotel. They rebuilt it with a city tax abatement by 1980 for 100 million dollars."
+        },
+        {
+          "ref": "DT-E070",
+          "source": "DT-S01",
+          "locator": "Answer on large and small projects",
+          "paraphrase": "He finds a monumental deal easier to do than a small one. City officials and lenders responded to his large hotel project and had little interest in his friends' small shopping centres."
+        },
+        {
+          "ref": "DT-E071",
+          "source": "DT-S47",
+          "locator": "Introduction",
+          "paraphrase": "His partnership with Hyatt got worse, and Hyatt's owners bought his share in 1996."
+        }
+      ]
+    },
+    {
+      "id": "DT-D02",
+      "year": 1984,
+      "title": {
+        "en": "Move the USFL to autumn and sue the NFL",
+        "zh": "推動USFL改到秋季並控告NFL"
+      },
+      "situation": {
+        "en": "He owned a team in a new American football league that played in spring, away from the older NFL.",
+        "zh": "他擁有一支美式足球隊，所屬的新聯盟在春季作賽，避開歷史較長的NFL。"
+      },
+      "choice": {
+        "en": "He and a few owners pushed for an autumn season, and the league sued the NFL. They hoped to force a merger.",
+        "zh": "他與幾名班主力主改在秋季作賽，聯盟又控告NFL，希望逼使兩者合併。"
+      },
+      "outcome": {
+        "en": "The jury found a violation but awarded one dollar, tripled to three. The league did not play again and had lost over 163 million dollars.",
+        "zh": "陪審團裁定NFL違法，但只判賠1美元，三倍後為3美元。聯盟沒有再作賽，累計虧損超過1.63億美元。"
+      },
+      "principles": [
+        "DT-P04",
+        "DT-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E072",
+          "source": "DT-S42",
+          "locator": "Introduction",
+          "paraphrase": "In August 1984 the league voted to move to autumn and compete with the NFL, urged by Trump and a few other owners who hoped to force a merger."
+        },
+        {
+          "ref": "DT-E073",
+          "source": "DT-S42",
+          "locator": "Introduction",
+          "paraphrase": "The jury found that the NFL had broken antitrust law but awarded one dollar, tripled to three. The league never played again."
+        }
+      ]
+    },
+    {
+      "id": "DT-D03",
+      "year": 1986,
+      "title": {
+        "en": "Take over the Wollman Rink repairs",
+        "zh": "接手維修Wollman溜冰場"
+      },
+      "situation": {
+        "en": "New York had spent years and millions of dollars on a skating rink in Central Park that was still closed.",
+        "zh": "紐約市政府花了多年時間和過千萬美元，中央公園的溜冰場仍未重開。"
+      },
+      "choice": {
+        "en": "He offered in public to finish it within six months. The city agreed to repay his costs up to a limit.",
+        "zh": "他公開提出六個月內完工，市政府同意付還成本，但設上限。"
+      },
+      "outcome": {
+        "en": "It was done two months early and below the estimate. A parks official later said most work was complete before he came and that the city paid the contractors.",
+        "zh": "工程提早兩個月完成，費用低於預算。一名公園官員後來說，他接手前已大致完成，承建商也由市政府付款。"
+      },
+      "principles": [
+        "DT-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E074",
+          "source": "DT-S43",
+          "locator": "Renovation, 1980 to 1986",
+          "paraphrase": "Trump publicly offered to finish the city's delayed ice rink within six months. The mayor agreed that the city would repay his costs up to a limit."
+        },
+        {
+          "ref": "DT-E075",
+          "source": "DT-S43",
+          "locator": "Renovation, 1980 to 1986",
+          "paraphrase": "The work ended two months early and 750,000 dollars under the estimate. A parks official said most of it was done before Trump arrived, and that the city paid the contractors."
+        }
+      ]
+    },
+    {
+      "id": "DT-D04",
+      "year": 1986,
+      "title": {
+        "en": "Buy stakes in Holiday and Bally",
+        "zh": "買入Holiday和Bally的股份"
+      },
+      "situation": {
+        "en": "Holiday had been his casino partner. He thought its shares, and those of Bally, were too cheap for the assets they held.",
+        "zh": "Holiday曾是他的賭場合作夥伴。他認為Holiday和Bally的股價，都低於手上資產的價值。"
+      },
+      "choice": {
+        "en": "He bought shares in both, and asked Bally's chairman for a friendly merger.",
+        "zh": "他買入兩間公司的股票，並向Bally主席提出友好合併。"
+      },
+      "outcome": {
+        "en": "He sold the Holiday shares within months. Bally strengthened its defences and bought another casino, so he sold that stake back to it.",
+        "zh": "他幾個月內賣出Holiday的股票。Bally加強防禦，又買下另一間賭場，他就把股份賣回給Bally。"
+      },
+      "principles": [
+        "DT-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E076",
+          "source": "DT-S02",
+          "locator": "Transcript page 59",
+          "paraphrase": "Explaining the Holiday purchase, he calls good assets with poor management a great combination, because a change of management could lift the share price sharply."
+        },
+        {
+          "ref": "DT-E077",
+          "source": "DT-S02",
+          "locator": "Transcript pages 49 and 50",
+          "paraphrase": "He bought up to 9.9 percent of Bally, also as an undervalued company, and asked its chairman over breakfast about a friendly merger."
+        },
+        {
+          "ref": "DT-E078",
+          "source": "DT-S02",
+          "locator": "Transcript pages 51 and 52",
+          "paraphrase": "He sold back his Bally stock once a stronger poison pill and the purchase of the Golden Nugget showed him that no friendly deal was coming."
+        }
+      ]
+    },
+    {
+      "id": "DT-D05",
+      "year": 1990,
+      "title": {
+        "en": "Renegotiate his debts with the banks",
+        "zh": "與銀行重新談判債務"
+      },
+      "situation": {
+        "en": "Property had slumped, and he owed banks large sums, part of them under personal guarantees.",
+        "zh": "樓市下跌，他欠銀行大筆款項，部分有他的個人擔保。"
+      },
+      "choice": {
+        "en": "He negotiated new terms with his lenders before a general default. He says he called them, while bankers say they began it.",
+        "zh": "他在全面違約之前與債權人談好新條件。他說是自己致電銀行，銀行家則說是他們主動。"
+      },
+      "outcome": {
+        "en": "In August 1990 he received a 65 million dollar facility, deferred interest and a five-year halt on most personal claims. He gave up assets in the years that followed.",
+        "zh": "1990年8月，他取得6,500萬美元信貸，可延遲付息，大部分個人追討暫停五年。其後幾年他交出部分資產。"
+      },
+      "principles": [
+        "DT-P11",
+        "DT-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E079",
+          "source": "DT-S41",
+          "locator": "Section on the 1990 agreement",
+          "paraphrase": "In August 1990 lenders gave him a 65 million dollar facility, deferred interest and a five-year halt, with exceptions, on claims against him personally."
+        },
+        {
+          "ref": "DT-E080",
+          "source": "DT-S18",
+          "locator": "Answer on the 1990 bank talks",
+          "paraphrase": "He says it worked out because he went to the banks early, though he could have lasted another year and a half or more."
+        },
+        {
+          "ref": "DT-E081",
+          "source": "DT-S18",
+          "locator": "Exchange on who began the bank talks",
+          "paraphrase": "The interviewer reports that bankers say they started the talks because they were worried about his payments. He replies that he called them."
+        },
+        {
+          "ref": "DT-E082",
+          "source": "DT-S44",
+          "locator": "History",
+          "paraphrase": "He agreed to pay 365 million dollars for the Eastern shuttle in 1988 with bank loans. The airline ran out of cash and defaulted in September 1990."
+        },
+        {
+          "ref": "DT-E083",
+          "source": "DT-S46",
+          "locator": "Financial troubles",
+          "paraphrase": "The casino company and its forerunners filed for Chapter 11 protection in 1991, 2004, 2009 and 2014."
+        }
+      ]
+    },
+    {
+      "id": "DT-D06",
+      "year": 1994,
+      "title": {
+        "en": "Bring in partners for the West Side site",
+        "zh": "為西城地盤引入合夥人"
+      },
+      "situation": {
+        "en": "His large plan for the Manhattan rail yards had stalled, and he could not find new loans in the United States.",
+        "zh": "他在曼哈頓鐵路用地的龐大計劃停滯不前，在美國又找不到新貸款。"
+      },
+      "choice": {
+        "en": "In June 1994 he sold control to developers from Hong Kong and mainland China.",
+        "zh": "1994年6月，他把控制權賣給香港和內地的發展商。"
+      },
+      "outcome": {
+        "en": "The partners paid 90 million dollars to settle the debt, and building began in 1997 on a smaller plan. They sold the unfinished part in 2005.",
+        "zh": "合夥人付出9,000萬美元清還債務，1997年按較小的方案動工，2005年賣出未完成的部分。"
+      },
+      "principles": [
+        "DT-P03",
+        "DT-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E084",
+          "source": "DT-S45",
+          "locator": "Sale in 1994",
+          "paraphrase": "After failing to refinance in the United States he sold control of the West Side project in June 1994 to developers from Hong Kong and mainland China."
+        },
+        {
+          "ref": "DT-E085",
+          "source": "DT-S45",
+          "locator": "Sale in 1994",
+          "paraphrase": "The new partners paid Chase 90 million dollars to settle the debt on the project, plus about 20 million in taxes and fees."
+        },
+        {
+          "ref": "DT-E086",
+          "source": "DT-S17",
+          "locator": "Same answer, on the West Side rail yards",
+          "paraphrase": "He says his Chinese partners on the West Side site put up all the money."
+        }
+      ]
+    },
+    {
+      "id": "DT-D07",
+      "year": 2004,
+      "title": {
+        "en": "Use The Apprentice to widen licensing",
+        "zh": "借《The Apprentice》擴大授權生意"
+      },
+      "situation": {
+        "en": "He was offered the role of himself in a reality show while his casino company was short of money.",
+        "zh": "有人邀請他在真人騷中扮演自己，當時他的賭場公司正缺錢。"
+      },
+      "choice": {
+        "en": "He presented and co-produced it, then licensed his name to products beyond property as callers asked for it.",
+        "zh": "他主持並參與製作節目，之後有人來電查詢，他就把名字授權給地產以外的產品。"
+      },
+      "outcome": {
+        "en": "The show ran for 14 seasons with him. Licensing grew, though 40 of the property projects announced in the 2000s were never completed.",
+        "zh": "他主持了14季。授權生意擴大，但2000年代宣布的地產項目有40個始終沒有完成。"
+      },
+      "principles": [
+        "DT-P10",
+        "DT-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E087",
+          "source": "DT-S11",
+          "locator": "Answer on how licensing began",
+          "paraphrase": "He says licensing beyond property took off when The Apprentice became a television success. Callers asked to use his name, and he says the idea was his."
+        },
+        {
+          "ref": "DT-E088",
+          "source": "DT-S50",
+          "locator": "Introduction",
+          "paraphrase": "The show ran on NBC from 2004. Trump presented the first 14 seasons and was also a producer."
+        },
+        {
+          "ref": "DT-E089",
+          "source": "DT-S08",
+          "locator": "Answer on the casino refinancing",
+          "paraphrase": "He says few people would have talked about his Atlantic City debt talks without The Apprentice."
+        },
+        {
+          "ref": "DT-E090",
+          "source": "DT-S56",
+          "locator": "Licensing the Trump name",
+          "paraphrase": "Forty of the licensed property projects he announced in the 2000s were not completed."
+        }
+      ]
+    },
+    {
+      "id": "DT-D08",
+      "year": 2006,
+      "title": {
+        "en": "Sue the author Timothy O'Brien",
+        "zh": "控告作者Timothy O'Brien"
+      },
+      "situation": {
+        "en": "A 2005 book put his net worth at 150 to 250 million dollars, far below the billions he claimed.",
+        "zh": "2005年出版的一本書估計他的身家是1.5億至2.5億美元，遠低於他所說的數十億。"
+      },
+      "choice": {
+        "en": "He sued the author and publisher for five billion dollars, although he later said he knew such cases cannot be won.",
+        "zh": "他向作者和出版社索償50億美元，雖然後來說自己知道這類官司贏不了。"
+      },
+      "outcome": {
+        "en": "The case was dismissed, and an appeals court upheld that in 2011. He said he had enjoyed what it cost the author.",
+        "zh": "案件被撤銷，2011年上訴庭維持原判。他說作者為此花了不少錢，令他高興。"
+      },
+      "principles": [
+        "DT-P08",
+        "DT-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E091",
+          "source": "DT-S49",
+          "locator": "Defamation cases",
+          "paraphrase": "In 2006 he sued O'Brien and his publisher for five billion dollars over an estimate of his net worth."
+        },
+        {
+          "ref": "DT-E092",
+          "source": "DT-S17",
+          "locator": "Answer on suing O'Brien",
+          "paraphrase": "He sued the author although he knew such cases cannot be won, because he thought the account was dishonest."
+        },
+        {
+          "ref": "DT-E093",
+          "source": "DT-S10",
+          "locator": "Answer on the O'Brien suit",
+          "paraphrase": "He says a suit like the one against O'Brien cannot be won, but that he enjoyed bringing it because it cost the author a lot of money."
+        },
+        {
+          "ref": "DT-E094",
+          "source": "DT-S49",
+          "locator": "Defamation cases",
+          "paraphrase": "The suit was dismissed, and an appeals court upheld the dismissal in 2011."
+        }
+      ]
+    },
+    {
+      "id": "DT-D09",
+      "year": 2015,
+      "title": {
+        "en": "Leave television and run for president",
+        "zh": "離開電視，競選總統"
+      },
+      "situation": {
+        "en": "He had been asked about running since 1980. NBC wanted more seasons of The Apprentice.",
+        "zh": "自1980年起，一直有人問他會否參選。NBC則希望他繼續主持《The Apprentice》。"
+      },
+      "choice": {
+        "en": "He turned down the renewal and announced his candidacy on 16 June 2015.",
+        "zh": "他拒絕續約，並在2015年6月16日宣布參選。"
+      },
+      "outcome": {
+        "en": "NBC ended its ties with him over his announcement remarks about Mexican immigrants. He won the 2016 election.",
+        "zh": "他宣布參選時談及墨西哥移民，NBC因此與他終止合作。他在2016年當選。"
+      },
+      "principles": [
+        "DT-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E095",
+          "source": "DT-S20",
+          "locator": "Answer on extra seasons of the show",
+          "paraphrase": "NBC wanted him to continue The Apprentice after 14 seasons. He refused and told an executive he was fairly sure he would run for president."
+        },
+        {
+          "ref": "DT-E096",
+          "source": "DT-S13",
+          "locator": "The announcement",
+          "paraphrase": "He declares that he is running for president."
+        },
+        {
+          "ref": "DT-E097",
+          "source": "DT-S50",
+          "locator": "Introduction",
+          "paraphrase": "NBC cut ties with him in 2015 over his remarks about Mexican immigrants when he announced his candidacy."
+        },
+        {
+          "ref": "DT-E098",
+          "source": "DT-S01",
+          "locator": "Answer on becoming president",
+          "paraphrase": "Asked in 1980 if he would like to be president, he says he does not believe he would, but he wants someone capable in the job."
+        }
+      ]
+    },
+    {
+      "id": "DT-D10",
+      "year": 2016,
+      "title": {
+        "en": "Settle the Trump University cases",
+        "zh": "就Trump University案和解"
+      },
+      "situation": {
+        "en": "Former students and New York State had sued over his real estate courses. In February he told a rally that he does not settle.",
+        "zh": "舊學員和紐約州就他的房地產課程提出訴訟。2月時他在集會上說自己不和解。"
+      },
+      "choice": {
+        "en": "In November, days after his election, he agreed to pay 25 million dollars.",
+        "zh": "11月當選後不久，他同意支付2,500萬美元。"
+      },
+      "outcome": {
+        "en": "The three cases ended without a trial and without an admission of wrongdoing. The court approved the settlement in March 2017.",
+        "zh": "三宗案件沒有開審就結束，他沒有承認過失。法庭在2017年3月批准和解。"
+      },
+      "principles": [
+        "DT-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E099",
+          "source": "DT-S12",
+          "locator": "Rally clips filed as Exhibit 1",
+          "paraphrase": "He says he avoids settling because it brings more suits from other people."
+        },
+        {
+          "ref": "DT-E100",
+          "source": "DT-S12",
+          "locator": "Rally clips filed as Exhibit 1",
+          "paraphrase": "He admits that settling the Trump University case would probably have been cheaper, but says he could not bring himself to do it.",
+          "quote": {
+            "text": "Probably should have settled it, but I just can't do that.",
+            "lang": "en",
+            "translation": "大概應該和解，但我就是做不到。"
+          }
+        },
+        {
+          "ref": "DT-E101",
+          "source": "DT-S48",
+          "locator": "Settlement",
+          "paraphrase": "He settled the three Trump University cases for 25 million dollars in November 2016, without admitting wrongdoing."
+        }
+      ]
+    },
+    {
+      "id": "DT-D11",
+      "year": 2017,
+      "title": {
+        "en": "Replace NAFTA",
+        "zh": "取代北美自由貿易協定"
+      },
+      "situation": {
+        "en": "He had long called the trade agreement with Canada and Mexico a bad deal.",
+        "zh": "他長期批評美國與加拿大、墨西哥的貿易協定是壞交易。"
+      },
+      "choice": {
+        "en": "He said he would renegotiate it or end it, and used tariffs during the talks.",
+        "zh": "他說要麼重新談判，要麼終止，並在談判期間使用關稅。"
+      },
+      "outcome": {
+        "en": "The new agreement took effect in July 2020. In July 2026 his own government declined to renew it, so it is now reviewed each year.",
+        "zh": "新協定在2020年7月生效。2026年7月，他的政府宣布不續期，現在改為每年檢討。"
+      },
+      "principles": [
+        "DT-P04",
+        "DT-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E102",
+          "source": "DT-S22",
+          "locator": "Answer on NAFTA",
+          "paraphrase": "He says he will either renegotiate NAFTA or end it, and that he has the right to end it with six months' notice."
+        },
+        {
+          "ref": "DT-E103",
+          "source": "DT-S24",
+          "locator": "Aside on tariffs",
+          "paraphrase": "He says the new agreement would not have been reached without tariffs."
+        },
+        {
+          "ref": "DT-E104",
+          "source": "DT-S52",
+          "locator": "Introduction",
+          "paraphrase": "The agreement took effect on 1 July 2020. On 1 July 2026 the United States declined to renew it, which leads to yearly reviews."
+        }
+      ]
+    },
+    {
+      "id": "DT-D12",
+      "year": 2018,
+      "title": {
+        "en": "Shut down the government over the border wall",
+        "zh": "為邊境圍牆令政府停擺"
+      },
+      "situation": {
+        "en": "Congress had not agreed to the money he wanted for a wall, and government funding was about to end.",
+        "zh": "國會沒有同意他要的圍牆撥款，而政府撥款即將到期。"
+      },
+      "choice": {
+        "en": "He said on camera that he would be proud to close the government and would take responsibility for it.",
+        "zh": "他在鏡頭前說，令政府停擺他感到自豪，並會承擔責任。"
+      },
+      "outcome": {
+        "en": "After about five weeks he signed a bill to reopen for three weeks. He said he held another option in reserve.",
+        "zh": "約五星期後，他簽署法案重開政府三星期，並說自己另有方案。"
+      },
+      "principles": [
+        "DT-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E105",
+          "source": "DT-S25",
+          "locator": "End of the public exchange",
+          "paraphrase": "In front of cameras he says he would be proud to shut down the government for border security and will not blame the other side."
+        },
+        {
+          "ref": "DT-E106",
+          "source": "DT-S26",
+          "locator": "Middle of the remarks",
+          "paraphrase": "After about five weeks he agrees to reopen the government for three weeks while talks on the border continue."
+        },
+        {
+          "ref": "DT-E107",
+          "source": "DT-S26",
+          "locator": "Opening of the remarks",
+          "paraphrase": "He says he has a powerful alternative that he prefers not to use yet."
+        }
+      ]
+    },
+    {
+      "id": "DT-D13",
+      "year": 2019,
+      "title": {
+        "en": "Leave Hanoi without an agreement",
+        "zh": "不簽協議離開河內"
+      },
+      "situation": {
+        "en": "At their second summit, by his account, Kim Jong Un wanted all sanctions lifted and offered to give up a large part, but not all, of the nuclear areas the United States wanted.",
+        "zh": "第二次峰會上，據他所述，金正恩要求解除全部制裁，並願意放棄美方所要求的大部分核設施，但未包括全部。"
+      },
+      "choice": {
+        "en": "He could have signed something that day and chose to go home, while keeping the tone friendly.",
+        "zh": "他本來可以當天簽署文件，但選擇離開，同時保持友好。"
+      },
+      "outcome": {
+        "en": "Sanctions stayed in place. He said then that he expected the gap to close with time.",
+        "zh": "制裁維持不變。他當時說，預計分歧會隨時間縮小。"
+      },
+      "principles": [
+        "DT-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E108",
+          "source": "DT-S27",
+          "locator": "Opening statement",
+          "paraphrase": "He left the Hanoi summit without signing anything, saying that sometimes you have to walk."
+        },
+        {
+          "ref": "DT-E109",
+          "source": "DT-S27",
+          "locator": "Answer on sanctions",
+          "paraphrase": "He says North Korea wanted all sanctions lifted and that the United States could not agree to that."
+        },
+        {
+          "ref": "DT-E110",
+          "source": "DT-S27",
+          "locator": "Answer on the mood as talks ended",
+          "paraphrase": "He describes a friendly end with handshakes, and says he wants the relationship to last."
+        }
+      ]
+    },
+    {
+      "id": "DT-D14",
+      "year": 2024,
+      "title": {
+        "en": "Choose second-term officials he judges loyal",
+        "zh": "第二任期選用他認為忠誠的人"
+      },
+      "situation": {
+        "en": "After winning again he had to fill his government. He said that he, like every president, had had disloyal people.",
+        "zh": "他再次當選，要重新組成政府。他說自己和歷任總統一樣，曾經遇過不忠誠的人。"
+      },
+      "choice": {
+        "en": "He said he would not need a formal pledge and could tell for himself who was loyal to his policies.",
+        "zh": "他認為不用正式宣誓，靠自己判斷誰忠於他的政策。"
+      },
+      "outcome": {
+        "en": "In November 2026, after the midterms, he praised his cabinet and said he would make a few changes.",
+        "zh": "2026年11月中期選舉後，他稱讚內閣，並說會作幾項人事變動。"
+      },
+      "principles": [
+        "DT-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E111",
+          "source": "DT-S30",
+          "locator": "Answer on a loyalty pledge",
+          "paraphrase": "He expects to be able to tell which appointees are loyal, and wants loyalty to policy and to the country. He may fire those who do not follow orders."
+        },
+        {
+          "ref": "DT-E112",
+          "source": "DT-S40",
+          "locator": "Section on the cabinet",
+          "paraphrase": "He expects to make a few changes to his team after the midterms."
+        }
+      ]
+    },
+    {
+      "id": "DT-D15",
+      "year": 2025,
+      "title": {
+        "en": "Pause most of the April tariffs",
+        "zh": "暫停大部分4月關稅"
+      },
+      "situation": {
+        "en": "He had set higher tariffs country by country on 2 April. Shares, the dollar and bonds then fell.",
+        "zh": "他在4月2日按國家訂出較高關稅。其後股票、美元和債券下跌。"
+      },
+      "choice": {
+        "en": "On 9 April he paused the higher rates for 90 days, except on China, and kept a 10 percent rate.",
+        "zh": "4月9日，他把較高的關稅暫停90天，中國除外，並保留10%的稅率。"
+      },
+      "outcome": {
+        "en": "In February 2026 the Supreme Court ruled that emergency powers did not cover these tariffs, and refunds followed. Before the ruling he had said he would look for another way.",
+        "zh": "2026年2月，最高法院裁定緊急權力不涵蓋這些關稅，其後當局退還稅款。他在裁決前說過，敗訴便會另找方法。"
+      },
+      "principles": [
+        "DT-P04",
+        "DT-P06",
+        "DT-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E113",
+          "source": "DT-S31",
+          "locator": "Section 1",
+          "paraphrase": "He suspends the country-specific tariffs for 90 days, except for China, and keeps a lower rate on everyone else."
+        },
+        {
+          "ref": "DT-E114",
+          "source": "DT-S51",
+          "locator": "Effect on markets",
+          "paraphrase": "On 9 April 2025, after shares, the dollar and bonds had fallen, he announced a 90-day pause on the higher rates for all countries except China."
+        },
+        {
+          "ref": "DT-E115",
+          "source": "DT-S33",
+          "locator": "Answer on whether tariffs are permanent",
+          "paraphrase": "He will not say the tariffs could end, because companies would then have no reason to build in the United States."
+        },
+        {
+          "ref": "DT-E116",
+          "source": "DT-S51",
+          "locator": "Introduction",
+          "paraphrase": "In February 2026 the Supreme Court held that his use of emergency powers for these tariffs was not legal."
+        },
+        {
+          "ref": "DT-E117",
+          "source": "DT-S35",
+          "locator": "Answer on the pending Supreme Court case",
+          "paraphrase": "Before the ruling he says he would respect a loss and look for another, less tidy way to impose tariffs."
+        }
+      ]
+    },
+    {
+      "id": "DT-D16",
+      "year": 2025,
+      "title": {
+        "en": "Take a public stake in Intel",
+        "zh": "為政府取得Intel股份"
+      },
+      "situation": {
+        "en": "Intel was losing ground, and federal grants promised to it had not yet been paid.",
+        "zh": "Intel市場份額下跌，而聯邦政府承諾的資助仍未發放。"
+      },
+      "choice": {
+        "en": "He asked its chief executive for ten percent of the company, and the grants were turned into shares.",
+        "zh": "他向行政總裁要求一成股份，把資助轉為持股。"
+      },
+      "outcome": {
+        "en": "The government received 9.9 percent. In 2026 he said the stake had come to be worth more than 50 billion dollars in eight months, and that he should have asked for more.",
+        "zh": "政府取得9.9%股權。他在2026年說，這批股份八個月後價值已超過500億美元，又說當初應該要求更多。"
+      },
+      "principles": [
+        "DT-P02",
+        "DT-P17"
+      ],
+      "evidence": [
+        {
+          "ref": "DT-E118",
+          "source": "DT-S38",
+          "locator": "Answer on government stakes in companies",
+          "paraphrase": "He told Intel's chief that he could solve his problem but wanted ten percent of the company."
+        },
+        {
+          "ref": "DT-E119",
+          "source": "DT-S54",
+          "locator": "Section on equity stakes",
+          "paraphrase": "The government took 9.9 percent of Intel in 2025, using grants that had been promised and not yet paid. Trump told the reporter he should have asked for more."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "DT-M01",
+      "title": {
+        "en": "One side gets the better deal",
+        "zh": "總有一方佔便宜"
+      },
+      "text": {
+        "en": "He judges an agreement by who came out ahead. He says he pushes to the limit and gets the better terms, and he applies the same test to trade between countries.",
+        "zh": "他看一份協議，先看哪一方佔優。他說自己會推到極限，取得較好的條件。國與國的貿易，他也用同一標準去看。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E120",
+          "source": "DT-S04",
+          "locator": "Next answer, on losing a deal by pushing",
+          "paraphrase": "If pushing loses the deal, he would count that as his mistake. He says he goes to the limit and comes away with a better deal than the other man."
+        },
+        {
+          "ref": "DT-E121",
+          "source": "DT-S23",
+          "locator": "Middle of the address",
+          "paraphrase": "He says he had promised to leave or renegotiate any deal that does not serve the country's interests."
+        }
+      ]
+    },
+    {
+      "id": "DT-M02",
+      "title": {
+        "en": "Protection is a service with a price",
+        "zh": "保護是要付費的服務"
+      },
+      "text": {
+        "en": "If one party defends another, the one defended should pay. He said this about Japan and Saudi Arabia in 1987, long before he held office.",
+        "zh": "一方保護另一方，受保護的便應付錢。早在1987年，他還未擔任公職時，已這樣談論日本和沙特阿拉伯。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E122",
+          "source": "DT-S03",
+          "locator": "About three minutes in",
+          "paraphrase": "He says Japan should contribute to the cost of its defence, because the United States provides it for next to nothing.",
+          "quote": {
+            "text": "I think Japan should certainly make a contribution.",
+            "lang": "en",
+            "translation": "我認為日本當然應該分擔。"
+          }
+        },
+        {
+          "ref": "DT-E123",
+          "source": "DT-S03",
+          "locator": "About nine minutes in",
+          "paraphrase": "He argues that the country cannot afford to defend Japan and every other country."
+        }
+      ]
+    },
+    {
+      "id": "DT-M03",
+      "title": {
+        "en": "A tariff is the price of the American market",
+        "zh": "關稅是進入美國市場的價錢"
+      },
+      "text": {
+        "en": "Foreign sellers want American buyers, so charging for entry gives the country something to trade. He proposed it in 1990 and used it in both of his presidencies.",
+        "zh": "外國賣家想要美國買家，收入場費就令美國有籌碼。1990年他已提出這個主意，兩次總統任期都有使用。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E124",
+          "source": "DT-S04",
+          "locator": "Answer on what he would do as president",
+          "paraphrase": "As president he would tax every imported Mercedes and all Japanese products, and he expects that would make allies cooperative."
+        },
+        {
+          "ref": "DT-E125",
+          "source": "DT-S24",
+          "locator": "Aside on tariffs",
+          "paraphrase": "He says the new agreement would not have been reached without tariffs."
+        },
+        {
+          "ref": "DT-E126",
+          "source": "DT-S33",
+          "locator": "Answer on whether tariffs are permanent",
+          "paraphrase": "He will not say the tariffs could end, because companies would then have no reason to build in the United States."
+        }
+      ]
+    },
+    {
+      "id": "DT-M04",
+      "title": {
+        "en": "Markets run in cycles",
+        "zh": "市場有週期"
+      },
+      "text": {
+        "en": "Property and cities rise and fall. A bad year is a time to buy or to ask for favourable terms, and debts must be sorted out before the fall is complete.",
+        "zh": "樓市和城市都有起有落。市道差的時候適合買入，或爭取有利條件，而債務要在跌到底之前處理好。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E127",
+          "source": "DT-S05",
+          "locator": "Answer on interest in property",
+          "paraphrase": "He tells Congress that this is a bad year for property and that everyone may want it again within two years, because it moves in cycles."
+        },
+        {
+          "ref": "DT-E128",
+          "source": "DT-S04",
+          "locator": "Answer on when he will build Trump City",
+          "paraphrase": "He may wait for a downturn in New York before asking for zoning on the West Side site, because a city at a low point would need the project."
+        },
+        {
+          "ref": "DT-E129",
+          "source": "DT-S18",
+          "locator": "Answer on the 1990 bank talks",
+          "paraphrase": "He says it worked out because he went to the banks early, though he could have lasted another year and a half or more."
+        }
+      ]
+    },
+    {
+      "id": "DT-M05",
+      "title": {
+        "en": "The name is an asset",
+        "zh": "名字是資產"
+      },
+      "text": {
+        "en": "The Trump name earns money separately from any building. In his view a different name would lower the price of the same flat.",
+        "zh": "Trump這個名字本身就能賺錢，與任何一幢大廈無關。他認為同一個單位換了名稱，售價就會較低。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E130",
+          "source": "DT-S04",
+          "locator": "Answer on putting his name on buildings",
+          "paraphrase": "He says his name on a building helps sales, and that Trump Palace would fetch hundreds of dollars less per square foot under another name."
+        },
+        {
+          "ref": "DT-E131",
+          "source": "DT-S21",
+          "locator": "Answer on his hotel in Washington",
+          "paraphrase": "He says his brand is hotter than it was before the election."
+        },
+        {
+          "ref": "DT-E132",
+          "source": "DT-S04",
+          "locator": "Answer on the Tour de Trump",
+          "paraphrase": "He credits the name Tour de Trump for 473 reporters turning up to a press conference about a bicycle race."
+        }
+      ]
+    },
+    {
+      "id": "DT-M06",
+      "title": {
+        "en": "Business and politics are a show with ratings",
+        "zh": "生意和政治都是有收視的表演"
+      },
+      "text": {
+        "en": "He once called his properties props in a show named Trump. Audience size tells him quickly whether something is working.",
+        "zh": "他說過自己的物業是一場名為Trump的表演的道具。觀眾多少，很快就告訴他事情成不成功。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E133",
+          "source": "DT-S04",
+          "locator": "Answer on what his yacht and buildings mean to him",
+          "paraphrase": "He describes his possessions as props for a show, and says the show is called Trump."
+        },
+        {
+          "ref": "DT-E134",
+          "source": "DT-S20",
+          "locator": "Same answer, on television",
+          "paraphrase": "He says failure in television is simple to define, because a show either gets ratings or it does not."
+        }
+      ]
+    }
+  ],
+  "blindSpots": [
+    {
+      "id": "DT-B01",
+      "title": {
+        "en": "Easy credit",
+        "zh": "容易借到的錢"
+      },
+      "text": {
+        "en": "When banks offered more than the purchase price, he took it and treated it as low risk. He had also given personal guarantees, and the slump of 1990 put his whole business in danger.",
+        "zh": "銀行肯借出多過買價的錢，他就借，並當成風險很低。但他也作了個人擔保，1990年樓市下跌，整盤生意都有危險。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E135",
+          "source": "DT-S18",
+          "locator": "Answer on bank lending in the 1980s",
+          "paraphrase": "He took loans above the full price of a deal when banks offered them, reasoning that if it failed he had put no money in."
+        },
+        {
+          "ref": "DT-E136",
+          "source": "DT-S20",
+          "locator": "Answer on his lowest point",
+          "paraphrase": "He confirms that he was 900 million dollars below zero when the property market crashed."
+        },
+        {
+          "ref": "DT-E137",
+          "source": "DT-S18",
+          "locator": "Early answer on the Plaza Hotel",
+          "paraphrase": "He confirms that he paid too much for the Plaza Hotel, which he wanted for historic and artistic reasons."
+        },
+        {
+          "ref": "DT-E138",
+          "source": "DT-S44",
+          "locator": "History",
+          "paraphrase": "He agreed to pay 365 million dollars for the Eastern shuttle in 1988 with bank loans. The airline ran out of cash and defaulted in September 1990."
+        }
+      ]
+    },
+    {
+      "id": "DT-B02",
+      "title": {
+        "en": "Putting values on what he owns",
+        "zh": "估算自己資產的價值"
+      },
+      "text": {
+        "en": "He has said that his net worth moves with his feelings. A New York court later found him liable for business fraud over inflated asset values. In August 2025 an appeals court left that finding in place but threw out the money penalty. Further appeals were open.",
+        "zh": "他說過自己的身家會隨心情變動。紐約法院其後裁定他誇大資產價值，須就商業欺詐負上民事責任。2025年8月，上訴庭保留這項裁定，但撤銷罰款，案件仍可再上訴。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E139",
+          "source": "DT-S09",
+          "locator": "Exchange on his public net worth figures",
+          "paraphrase": "He says his net worth goes up and down with markets and with feelings, including his own."
+        },
+        {
+          "ref": "DT-E140",
+          "source": "DT-S53",
+          "locator": "Opening and ruling",
+          "paraphrase": "An appeals court threw out the whole penalty in New York's case over exaggerated asset values, while its judges disagreed on the merits and left the way open to the highest court."
+        },
+        {
+          "ref": "DT-E163",
+          "source": "DT-S56",
+          "locator": "Section on lawsuits over his business",
+          "paraphrase": "He was found liable for inflating his company's value. In August 2025 the appeals court upheld that and the other orders, but voided the money penalty as excessive."
+        }
+      ]
+    },
+    {
+      "id": "DT-B03",
+      "title": {
+        "en": "Looking outside for the cause of a loss",
+        "zh": "失利時先從外面找原因"
+      },
+      "text": {
+        "en": "After a bad result he tends to point first to laws, candidates or the press. He can also name his own part, as he did about losing focus around 1990.",
+        "zh": "結果不好，他往往先指向法例、候選人或傳媒。他也會承認自己的責任，例如談到1990年前後不夠專注。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E141",
+          "source": "DT-S05",
+          "locator": "Answer on the 1986 tax law",
+          "paraphrase": "He blames part of the property slump on the tax law, which he says turned sound deals into bad ones after they were made."
+        },
+        {
+          "ref": "DT-E142",
+          "source": "DT-S40",
+          "locator": "Section on the midterms",
+          "paraphrase": "He also says the result would have been very different had he been on the ballot, and that voters disliked the candidates and the war."
+        },
+        {
+          "ref": "DT-E143",
+          "source": "DT-S40",
+          "locator": "Section on the economy",
+          "paraphrase": "After his party lost the 2026 midterms he puts the result down to bad messaging, maybe his own, though he had talked about the economy all the time."
+        },
+        {
+          "ref": "DT-E144",
+          "source": "DT-S18",
+          "locator": "Answer on his attention around 1990",
+          "paraphrase": "He agrees that he took his eye off his businesses for a time and says the word for it is focus."
+        }
+      ]
+    },
+    {
+      "id": "DT-B04",
+      "title": {
+        "en": "Assuming he has the power to act",
+        "zh": "假定自己有權這樣做"
+      },
+      "text": {
+        "en": "He acts first and leaves the limits of his authority to be tested later. The Supreme Court ruled that his 2025 use of emergency powers for tariffs was not legal.",
+        "zh": "他先行動，權力的界線留待日後受到挑戰才處理。最高法院裁定，他在2025年引用緊急權力徵收關稅並不合法。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E145",
+          "source": "DT-S37",
+          "locator": "Answer on the limits of power",
+          "paraphrase": "Asked about the limits of his power, he says there are none, then adds that he knows there are."
+        },
+        {
+          "ref": "DT-E146",
+          "source": "DT-S51",
+          "locator": "Introduction",
+          "paraphrase": "In February 2026 the Supreme Court held that his use of emergency powers for these tariffs was not legal."
+        },
+        {
+          "ref": "DT-E147",
+          "source": "DT-S39",
+          "locator": "Answers on loyalty and the Supreme Court",
+          "paraphrase": "He says he likes loyalty, but that from justices he wants good decisions, and he calls the tariff ruling disastrous."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "DT-C01",
+      "title": {
+        "en": "From owning buildings to licensing his name",
+        "zh": "由擁有物業到授權用名"
+      },
+      "text": {
+        "en": "By 1990 he had bought a hotel and an airline with borrowed money, and he put his name on his buildings. By 2016 he said licensing deals were the best kind, because he carried no risk.",
+        "zh": "到1990年，他已借錢買下酒店和航空公司，並在自己的大廈掛上名字。到2016年，他說授權交易最好，因為自己不用承擔風險。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E148",
+          "source": "DT-S04",
+          "locator": "Answer on putting his name on buildings",
+          "paraphrase": "He says his name on a building helps sales, and that Trump Palace would fetch hundreds of dollars less per square foot under another name."
+        },
+        {
+          "ref": "DT-E149",
+          "source": "DT-S11",
+          "locator": "Answer on how licensing began",
+          "paraphrase": "He says licensing beyond property took off when The Apprentice became a television success. Callers asked to use his name, and he says the idea was his."
+        },
+        {
+          "ref": "DT-E150",
+          "source": "DT-S20",
+          "locator": "Answer on why he had a good life before running",
+          "paraphrase": "He calls licensing deals the best kind, because he has no money at risk and takes a share of every project that gets built."
+        },
+        {
+          "ref": "DT-E151",
+          "source": "DT-S18",
+          "locator": "Early answer on the Plaza Hotel",
+          "paraphrase": "He confirms that he paid too much for the Plaza Hotel, which he wanted for historic and artistic reasons."
+        },
+        {
+          "ref": "DT-E152",
+          "source": "DT-S44",
+          "locator": "History",
+          "paraphrase": "He agreed to pay 365 million dollars for the Eastern shuttle in 1988 with bank loans. The airline ran out of cash and defaulted in September 1990."
+        }
+      ],
+      "year": 2004
+    },
+    {
+      "id": "DT-C02",
+      "title": {
+        "en": "From no interest in the presidency to running",
+        "zh": "由無意當總統到參選"
+      },
+      "text": {
+        "en": "He said no in 1980, 1987 and 1990. In 1999 he said he would run only if he could win, and he left the Reform Party race after three months. He considered a run again in 2011, and in 2015 he announced.",
+        "zh": "1980、1987和1990年，他都說不想。1999年他說有機會贏才會參選，其後參加改革黨初選三個月便退出。2011年他再次考慮，2015年正式宣布參選。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E153",
+          "source": "DT-S01",
+          "locator": "Answer on becoming president",
+          "paraphrase": "Asked in 1980 if he would like to be president, he says he does not believe he would, but he wants someone capable in the job."
+        },
+        {
+          "ref": "DT-E154",
+          "source": "DT-S03",
+          "locator": "About five minutes in",
+          "paraphrase": "He says he has no intention of running for president and only wants to make a point about the country."
+        },
+        {
+          "ref": "DT-E155",
+          "source": "DT-S04",
+          "locator": "Answer on wanting to be president",
+          "paraphrase": "He is certain he does not want to be president, and would change his mind only if he saw the country keep declining."
+        },
+        {
+          "ref": "DT-E156",
+          "source": "DT-S06",
+          "locator": "About three minutes in",
+          "paraphrase": "He would run for president only if he felt he could win."
+        },
+        {
+          "ref": "DT-E157",
+          "source": "DT-S13",
+          "locator": "The announcement",
+          "paraphrase": "He declares that he is running for president."
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "id": "DT-C03",
+      "title": {
+        "en": "Dropped the currency charge against China",
+        "zh": "放棄指控中國操縱匯率"
+      },
+      "text": {
+        "en": "As a candidate he promised to name China a currency manipulator. In April 2017 he said he would not. He said China had stopped doing it since he took office and, more important, that he wanted its help with North Korea.",
+        "zh": "參選時他承諾把中國列為匯率操縱國。2017年4月他說不會這樣做，理由是中國在他上任後已沒有操縱匯率，更重要的是想中國在北韓問題上幫忙。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E158",
+          "source": "DT-S22",
+          "locator": "Answer on calling China a currency manipulator",
+          "paraphrase": "He dropped the plan to label China a currency manipulator. He said it had stopped since he took office and, more important, that he wanted its president to help with North Korea."
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "id": "DT-C04",
+      "title": {
+        "en": "Moved between political parties",
+        "zh": "在不同政黨之間轉換"
+      },
+      "text": {
+        "en": "He left the Republicans for the Reform Party in 1999, registered as a Democrat in 2001 and returned to the Republicans later.",
+        "zh": "1999年他離開共和黨，加入改革黨，2001年登記為民主黨人，後來重返共和黨。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E159",
+          "source": "DT-S06",
+          "locator": "Opening answers",
+          "paraphrase": "He is leaving the Republicans for the Reform Party, saying one side has moved too far one way and the leading Democrats are too liberal for him."
+        },
+        {
+          "ref": "DT-E160",
+          "source": "DT-S56",
+          "locator": "Early political involvement",
+          "paraphrase": "His party registration changed several times between 1987 and 2012, covering Republican, Independence Party, Democrat and unaffiliated."
+        }
+      ],
+      "year": 1999
+    },
+    {
+      "id": "DT-C05",
+      "title": {
+        "en": "Second thoughts on the force of deportations",
+        "zh": "重新考慮遞解行動的力度"
+      },
+      "text": {
+        "en": "In February 2026 he said a softer touch might help. In November, after the midterms, he said the policy might be too tough and that a deal could be reached.",
+        "zh": "2026年2月，他說或許可以溫和一點。11月中期選舉後，他說政策可能太強硬，並認為可以達成協議。"
+      },
+      "evidence": [
+        {
+          "ref": "DT-E161",
+          "source": "DT-S36",
+          "locator": "Answer on what he learned from Minneapolis",
+          "paraphrase": "Asked what he learned from the immigration operation in Minneapolis, he says a softer touch might help, but that toughness is still needed."
+        },
+        {
+          "ref": "DT-E162",
+          "source": "DT-S40",
+          "locator": "Section on immigration",
+          "paraphrase": "Asked if his deportation policy was too tough, he says it might be. He adds that he thinks a deal with Democrats can be done."
+        }
+      ],
+      "year": 2026
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "What does the other side need, and what happens to them if they say no?",
+      "zh": "對方需要甚麼？如果拒絕，會有甚麼後果？"
+    },
+    {
+      "en": "If this goes as badly as it can, can I live with it?",
+      "zh": "如果出現最壞的情況，我承受得起嗎？"
+    },
+    {
+      "en": "Can I get the same result with someone else's money?",
+      "zh": "可以用別人的錢得到同樣的結果嗎？"
+    },
+    {
+      "en": "Am I early, or should I wait until they are weaker?",
+      "zh": "現在是否太早？應否等到對方較弱才出手？"
+    },
+    {
+      "en": "Who is attacking me, and who is loyal?",
+      "zh": "誰在攻擊我？誰是忠誠的？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The other side will not move on the main point, and signing would give up his strongest card.",
+      "zh": "對方在最重要的一點上不肯讓步，而簽字就等於交出他最有力的籌碼。"
+    },
+    {
+      "en": "He does not think he can win the contest.",
+      "zh": "他認為自己贏不了這場競爭。"
+    },
+    {
+      "en": "Holding the position would block something he wants more.",
+      "zh": "堅持這個立場，會妨礙他更想要的東西。"
+    },
+    {
+      "en": "The target can block a friendly deal and will pay him to leave.",
+      "zh": "對方有能力阻止友好交易，又願意付錢讓他離開。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Find what the other side cannot easily do without.",
+      "zh": "找出對方難以缺少的東西。"
+    },
+    {
+      "en": "Work out the worst result, and who would pay for it.",
+      "zh": "想清楚最壞的結果，以及由誰承擔。"
+    },
+    {
+      "en": "Open with a very large demand, often in public.",
+      "zh": "一開始就提出很高的要求，而且往往是公開提出。"
+    },
+    {
+      "en": "Put a cost on refusal, and do not say how long it will last.",
+      "zh": "令拒絕要付代價，但不說會維持多久。"
+    },
+    {
+      "en": "Meet the person in charge and decide there, with a short briefing.",
+      "zh": "直接見對方的負責人，看過簡短匯報後當場決定。"
+    },
+    {
+      "en": "Take the best offer, pause or leave, and stay on good terms if a later deal is possible.",
+      "zh": "接受最好的條件、暫停或離場。如果日後仍有機會，就保持良好關係。"
+    },
+    {
+      "en": "Announce the result as a win and put his name to it.",
+      "zh": "把結果宣布為勝利，並掛上自己的名字。"
+    }
+  ],
+  "voice": [
+    {
+      "en": "Short, plain words and strong adjectives, such as great, terrible and disaster.",
+      "zh": "用字簡短淺白，形容詞很強烈，例如great、terrible、disaster。"
+    },
+    {
+      "en": "Repeats the key phrase two or three times in a row.",
+      "zh": "把重點句子連續說兩三次。"
+    },
+    {
+      "en": "Moves off the question into a story about a deal or a person, then returns.",
+      "zh": "離開問題，講一段關於某宗交易或某個人的往事，然後才回到正題。"
+    },
+    {
+      "en": "Quotes large round numbers, crowd sizes and ratings.",
+      "zh": "喜歡引用大整數、現場人數和收視數字。"
+    },
+    {
+      "en": "Leaves the outcome open with a phrase like we'll see what happens.",
+      "zh": "用we'll see what happens之類的說法，不把結果說死。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Bargaining face to face, reading what the other side fears losing, drawing attention, selling a name, and recovering from a bad debt position.",
+      "zh": "面對面討價還價、看穿對方害怕失去甚麼、吸引關注、推銷名字，以及從沉重債務中恢復過來。"
+    },
+    "outside": {
+      "en": "Detailed study of long documents, steady rules that others can plan around, putting exact values on his own assets, and the legal limits of a new method.",
+      "zh": "細讀長篇文件、訂立別人可以依據的穩定規則、準確估算自己資產的價值，以及判斷新方法的法律界線。"
+    }
+  },
+  "scores": {
+    "vision": {
+      "score": 6,
+      "why": {
+        "en": "He took on projects that needed many years, such as the West Side site. He sold control of it, and several long plans were cut down or dropped.",
+        "zh": "他接下要花很多年的項目，例如西城地盤，後來賣出控制權。他有幾個長期計劃縮小或放棄了。"
+      },
+      "evidence": [
+        "DT-P01",
+        "DT-D06",
+        "DT-D02"
+      ]
+    },
+    "judgement": {
+      "score": 6,
+      "why": {
+        "en": "He said beforehand he would take responsibility for the 2018 shutdown, and kept a 10 percent tariff in 2025. He gave ground on both within weeks. After a bad result he looks outside first.",
+        "zh": "2018年他事先說會為政府停擺承擔責任，2025年仍保留10%關稅。兩件事他都在幾星期內退讓。結果不好時，他先從外面找原因。"
+      },
+      "evidence": [
+        "DT-D12",
+        "DT-D15",
+        "DT-D09",
+        "DT-B03"
+      ]
+    },
+    "risk": {
+      "score": 4,
+      "why": {
+        "en": "He says he starts with the worst case and later moved to licensing, where others carry the cost. In 1990 borrowing and personal guarantees put his whole business in danger.",
+        "zh": "他說自己先想最壞情況，後來改為授權名字，由別人承擔成本。1990年，借貸和個人擔保令他整盤生意陷入危險。"
+      },
+      "evidence": [
+        "DT-P03",
+        "DT-C01",
+        "DT-D05",
+        "DT-B01"
+      ]
+    },
+    "execution": {
+      "score": 7,
+      "why": {
+        "en": "He finished the Grand Hyatt and the skating rink, and a television show helped his licensing business grow. The football league folded and 40 licensed projects were never completed.",
+        "zh": "他完成了Grand Hyatt和溜冰場，電視節目也帶動了授權生意。美式足球聯盟停辦，另有40個授權項目從未完成。"
+      },
+      "evidence": [
+        "DT-D01",
+        "DT-D03",
+        "DT-D07",
+        "DT-D02"
+      ]
+    },
+    "learning": {
+      "score": 6,
+      "why": {
+        "en": "After the losses of 1990 he moved from owning buildings to licensing his name, and he admits he had lost focus. He usually looks for an outside cause first.",
+        "zh": "1990年虧損後，他由持有物業改為授權名字，也承認當時不夠專注。他通常會先找外在原因。"
+      },
+      "evidence": [
+        "DT-C01",
+        "DT-B03",
+        "DT-C03"
+      ]
+    },
+    "people": {
+      "score": 4,
+      "why": {
+        "en": "He starts from mistrust, tests people and puts great value on loyalty. Partners at the Hyatt and at NBC fell out with him.",
+        "zh": "他先假設別人不可信，會考驗人，並很重視忠誠。Hyatt和NBC兩個合作夥伴，後來都與他關係轉差。"
+      },
+      "evidence": [
+        "DT-P16",
+        "DT-D14",
+        "DT-D01",
+        "DT-D09"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2867 @@
+{
+  "schema": 1,
+  "slug": "ray-dalio",
+  "code": "RD",
+  "name": {
+    "en": "Ray Dalio",
+    "zh": "達里奧"
+  },
+  "build": {
+    "en": "Rule Writer",
+    "zh": "寫規則的投資者"
+  },
+  "summary": {
+    "en": "Dalio founded the hedge fund firm Bridgewater. A failed forecast in 1982 taught him to doubt himself, so he writes decisions down as rules, tests them on history, asks able people to attack them and spreads risk over many unrelated bets.",
+    "zh": "達里奧創辦了對沖基金公司橋水。1982年一次錯誤預測，令他學會懷疑自己。此後他把決定寫成規則，用歷史測試，請能幹的人反駁，再把風險分散到多項互不相關的投資。"
+  },
+  "status": {
+    "living": true,
+    "born": 1949,
+    "died": null,
+    "role": {
+      "en": "Founder of Bridgewater. Runs investments at the Dalio Family Office and writes in public",
+      "zh": "橋水創辦人，現時管理達里奧家族辦公室的投資，並公開撰文"
+    },
+    "era": {
+      "en": "1975 to today",
+      "zh": "1975年至今"
+    },
+    "domain": {
+      "en": "Macro investing, economic history and management",
+      "zh": "宏觀投資、經濟史、管理"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "RD-S26",
+      "RD-S34",
+      "RD-S35",
+      "RD-S36",
+      "RD-S37"
+    ]
+  },
+  "horizon": "2026-11-09",
+  "sources": [
+    {
+      "id": "RD-S01",
+      "title": "Principles (free edition of 2011)",
+      "by": "Ray Dalio",
+      "date": "2011",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2012/http://www.bwater.com/Uploads/FileManager/Principles/Bridgewater-Associates-Ray-Dalio-Principles.pdf",
+      "read": "part",
+      "note": "Read Parts 1 and 2, the full list of principles and the passages cited. The later book of 2017 is a different text."
+    },
+    {
+      "id": "RD-S02",
+      "title": "How to build a company where the best ideas win",
+      "by": "Ray Dalio",
+      "date": "2017",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win/transcript",
+      "read": "full",
+      "note": "Transcript published by TED."
+    },
+    {
+      "id": "RD-S03",
+      "title": "How the Economic Machine Works: Leveragings and Deleveragings",
+      "by": "Ray Dalio",
+      "date": "2015",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2014/http://www.economicprinciples.org/wp-content/uploads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf",
+      "read": "part",
+      "note": "Free PDF. Read the general template and searched the case studies."
+    },
+    {
+      "id": "RD-S04",
+      "title": "Principles for Navigating Big Debt Crises",
+      "by": "Ray Dalio",
+      "date": "2018",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.bridgewater.com/big-debt-crises/principles-for-navigating-big-debt-crises-by-ray-dalio.pdf",
+      "read": "part",
+      "note": "Free PDF from Bridgewater. Read the introduction and Part 1 and searched the case studies."
+    },
+    {
+      "id": "RD-S05",
+      "title": "A Conversation with Ray Dalio",
+      "by": "Ray Dalio, Council on Foreign Relations",
+      "date": "2012-09",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.cfr.org/event/conversation-ray-dalio",
+      "read": "part",
+      "note": "Transcript published by the Council on Foreign Relations."
+    },
+    {
+      "id": "RD-S06",
+      "title": "Interview with the Academy of Achievement",
+      "by": "Ray Dalio",
+      "date": "2012-10-27",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://achievement.org/achiever/ray-dalio/",
+      "read": "part",
+      "note": "Only his own answers count as evidence."
+    },
+    {
+      "id": "RD-S07",
+      "title": "The Tim Ferriss Show, episode 264",
+      "by": "Ray Dalio",
+      "date": "2018-02-01",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://tim.blog/2018/02/01/the-tim-ferriss-show-transcripts-ray-dalio/",
+      "read": "part",
+      "note": "Third-party transcript. Used for paraphrase only, and only his own answers count as evidence."
+    },
+    {
+      "id": "RD-S08",
+      "title": "Extra: Ray Dalio Full Interview, Freakonomics Radio",
+      "by": "Ray Dalio",
+      "date": "2018-04-08",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://freakonomics.com/podcast/extra-ray-dalio-full-interview-ep-330/",
+      "read": "part",
+      "note": "Recorded in October 2017. Third-party transcript. Used for paraphrase only, and only his own answers count as evidence."
+    },
+    {
+      "id": "RD-S09",
+      "title": "Why and How Capitalism Needs to Be Reformed",
+      "by": "Ray Dalio",
+      "date": "2019-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://economicprinciples.org/Why-and-How-Capitalism-Needs-To-Be-Reformed/",
+      "read": "part"
+    },
+    {
+      "id": "RD-S10",
+      "title": "Paradigm Shifts",
+      "by": "Ray Dalio",
+      "date": "2019-07-17",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.linkedin.com/pulse/paradigm-shifts-ray-dalio",
+      "read": "full"
+    },
+    {
+      "id": "RD-S11",
+      "title": "The Implications of Hitting the Hard 0% Interest Rate Floor",
+      "by": "Ray Dalio",
+      "date": "2020-03-16",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.linkedin.com/pulse/implications-hitting-hard-0-interest-rate-floor-ray-dalio",
+      "read": "full"
+    },
+    {
+      "id": "RD-S12",
+      "title": "The Changing World Order, introduction",
+      "by": "Ray Dalio",
+      "date": "2020-03-25",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.linkedin.com/pulse/changing-world-order-ray-dalio-1f",
+      "read": "part",
+      "note": "Published free on LinkedIn before the book."
+    },
+    {
+      "id": "RD-S13",
+      "title": "What I Think of Bitcoin",
+      "by": "Ray Dalio",
+      "date": "2021-01-28",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/pdf/IACFM-presentations-Feb-2021.pdf",
+      "read": "full",
+      "note": "Read in a set of conference papers posted by the New York Fed. Only his own essay is used."
+    },
+    {
+      "id": "RD-S14",
+      "title": "All-In Podcast interview",
+      "by": "Ray Dalio",
+      "date": "2025-01-28",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://singjupost.com/transcript-of-ray-dalios-interview-on-the-all-in-podcast/",
+      "read": "part",
+      "note": "Third-party transcript. Used for paraphrase only, and only his own answers count as evidence."
+    },
+    {
+      "id": "RD-S15",
+      "title": "How Countries Go Broke, with David Rubenstein",
+      "by": "Ray Dalio, 92nd Street Y",
+      "date": "2025-06-26",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://singjupost.com/ray-dalio-with-david-rubenstein-how-countries-go-broke-transcript/",
+      "read": "part",
+      "note": "Third-party transcript. Used for paraphrase only, and only his own answers count as evidence."
+    },
+    {
+      "id": "RD-S16",
+      "title": "What I Have For You",
+      "by": "Ray Dalio",
+      "date": "2026-02-19",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/what-i-have-for-you",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S17",
+      "title": "The Concept and Mechanics of an All Weather Portfolio",
+      "by": "Ray Dalio",
+      "date": "2026-03-23",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/the-concept-and-mechanics-of-an-all",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S18",
+      "title": "Long Island University Commencement Speech",
+      "by": "Ray Dalio",
+      "date": "2026-05-18",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/long-island-university-commencement",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S19",
+      "title": "Why I Recommend Being a Global Macro Long-Short Investor",
+      "by": "Ray Dalio",
+      "date": "2026-06-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/why-i-recommend-being-a-global-macro",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S20",
+      "title": "Principled Thinking and AI Need to Go Together",
+      "by": "Ray Dalio",
+      "date": "2026-06-10",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/principled-thinking-and-ai-need-to",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S21",
+      "title": "Investment Principles: What Should You Do Under Existing Conditions?",
+      "by": "Ray Dalio",
+      "date": "2026-06-15",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/investment-principles-what-should",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S22",
+      "title": "How Countries Go Broke: The Dynamic Behind What is Happening Now",
+      "by": "Ray Dalio",
+      "date": "2026-08-21",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/how-countries-go-broke-the-dynamic",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S23",
+      "title": "The Numbers Behind the Bond Bear Market (with a Look at Equities)",
+      "by": "Ray Dalio",
+      "date": "2026-10-13",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/the-numbers-behind-the-bond-bear",
+      "read": "part",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S24",
+      "title": "What I Think of The Results of the U.S. Midterm Elections",
+      "by": "Ray Dalio",
+      "date": "2026-11-09",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://raydalio.substack.com/p/what-i-think-of-the-results-of-the",
+      "read": "full",
+      "note": "Read without the reader comments."
+    },
+    {
+      "id": "RD-S25",
+      "title": "The All Weather Story",
+      "by": "Bridgewater Associates",
+      "date": "2013",
+      "kind": "biography",
+      "tier": 2,
+      "url": "https://web.archive.org/web/2013/http://www.bwater.com/Uploads/FileManager/research/All-Weather/All-Weather-Story.pdf",
+      "read": "full",
+      "approval": "Written by three Bridgewater employees from interviews with the people who created the strategy. It quotes him."
+    },
+    {
+      "id": "RD-S26",
+      "title": "Our Founder",
+      "by": "Bridgewater Associates",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.bridgewater.com/our-founder",
+      "read": "full",
+      "note": "The firm's own page. He had left the chair by then."
+    },
+    {
+      "id": "RD-S27",
+      "title": "Mastering the Machine",
+      "by": "John Cassidy, The New Yorker",
+      "date": "2011-07-18",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.newyorker.com/magazine/2011/07/25/mastering-the-machine",
+      "read": "part"
+    },
+    {
+      "id": "RD-S28",
+      "title": "The Education of Ray Dalio",
+      "by": "Institutional Investor",
+      "date": "2017-09-18",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.institutionalinvestor.com/article/b15130nxhjtqqq/the-education-of-ray-dalio",
+      "read": "full"
+    },
+    {
+      "id": "RD-S29",
+      "title": "Billionaire Ray Dalio's firing of a future Fortune 500 CEO revealed (excerpt from The Fund)",
+      "by": "Rob Copeland, in Fortune",
+      "date": "2023-11-11",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://fortune.com/2023/11/11/the-fund-book-excerpt-ray-dalio-bridgewater-associates-larry-culp-firing-general-electric-billionaire/",
+      "read": "full",
+      "note": "A free excerpt. Dalio disputes the book, and his reply is in the next source."
+    },
+    {
+      "id": "RD-S30",
+      "title": "Speaking at a Fortune event, Ray Dalio publicly addresses the bombshell book about his hedge fund",
+      "by": "Fortune",
+      "date": "2023-11-30",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://fortune.com/2023/11/30/ray-dalio-book-response-bridgewater/",
+      "read": "full"
+    },
+    {
+      "id": "RD-S31",
+      "title": "The Founder of the World's Biggest Hedge Fund Is Stepping Down as CEO",
+      "by": "Mahita Gajanan, Fortune",
+      "date": "2017-03-01",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://fortune.com/2017/03/01/bridgewater-ray-dalio-step-down-hedge-fund/",
+      "read": "full"
+    },
+    {
+      "id": "RD-S32",
+      "title": "Ray Dalio U-turns on his long-held view that 'cash is trash'",
+      "by": "Fortune",
+      "date": "2022-10-04",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://fortune.com/2022/10/04/bridgewater-associates-ray-dalio-u-turns-on-long-held-view-that-cash-is-trash/",
+      "read": "full"
+    },
+    {
+      "id": "RD-S33",
+      "title": "Ray Dalio Says to Buy 'A Bit' of Bitcoin Amid Potential Debt Crisis",
+      "by": "Turner Wright, Cointelegraph",
+      "date": "2026-08-21",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://cointelegraph.com/news/ray-dalio-buy-bitcoin-debt-crisis",
+      "read": "full"
+    },
+    {
+      "id": "RD-S34",
+      "title": "Ray Dalio Embraces Family Office Life as CIO: 'I'm the Guy' Now",
+      "by": "Bloomberg News, on Bloomberg Law",
+      "date": "2025-09-17",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://news.bloomberglaw.com/new-york-brief/ray-dalio-embraces-family-office-life-as-cio-im-the-guy-now",
+      "read": "part",
+      "note": "Only the free opening was read. Used for his role."
+    },
+    {
+      "id": "RD-S35",
+      "title": "Ray Dalio says heavily indebted countries like the U.S. won't default, they'll devalue their currency",
+      "by": "Fortune",
+      "date": "2026-12-16",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/",
+      "read": "full",
+      "note": "Read to confirm he is active today."
+    },
+    {
+      "id": "RD-S36",
+      "title": "達里奧警告AI市場已顯露泡沫",
+      "by": "Sing Tao Headline",
+      "date": "2026-06-04",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://www.stheadline.com/investment/3579444/",
+      "read": "full",
+      "note": "Read to confirm how Hong Kong newspapers write his name."
+    },
+    {
+      "id": "RD-S37",
+      "title": "Ray Dalio",
+      "by": "Wikipedia",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "read": "part",
+      "note": "Read for dates and roles only."
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Principles: Life and Work",
+      "why": "Commercial book of 2017. Only the free edition of 2011 and his talks about the book were read."
+    },
+    {
+      "title": "Principles for Dealing with the Changing World Order",
+      "why": "Commercial book of 2021. Only the introduction he posted free on LinkedIn in 2020 was used."
+    },
+    {
+      "title": "How Countries Go Broke: The Big Cycle",
+      "why": "Commercial book of 2025. His free essays and an interview about it were read."
+    },
+    {
+      "title": "The Fund, by Rob Copeland",
+      "why": "Commercial book of 2023 that is critical of him. Only the excerpt in Fortune and his public reply were read."
+    },
+    {
+      "title": "Bridgewater Daily Observations",
+      "why": "The firm's client letter. Only pieces released to the public could be used."
+    }
+  ],
+  "principles": [
+    {
+      "id": "RD-P01",
+      "title": {
+        "en": "Write the rule down, then test it",
+        "zh": "先寫規則，再測試"
+      },
+      "statement": {
+        "en": "Write down the criteria behind each decision and turn them into rules. Test the rules on past data from many times and places before you rely on them.",
+        "zh": "寫下每個決定的準則，變成規則。先用不同年代和地方的往績測試，才依靠它。"
+      },
+      "when": {
+        "en": "The same kind of decision keeps coming back, and there is a record of past cases to test it on.",
+        "zh": "同一類決定經常出現，而且有過往個案可供測試。"
+      },
+      "limits": {
+        "en": "A rule needs a cause he can explain, since a fit with the past proves little. Judgement covers what cannot be coded.",
+        "zh": "規則要有說得通的因果，單是符合過去並不足夠。編不成程式的部分，仍要靠判斷。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E001",
+          "source": "RD-S15",
+          "locator": "On how he built Bridgewater",
+          "paraphrase": "About 35 years earlier he began noting his reasons for each decision, turning them into code and testing them on the past."
+        },
+        {
+          "ref": "RD-E002",
+          "source": "RD-S12",
+          "locator": "On decision rules",
+          "paraphrase": "He writes rules in the form: if one thing happens, make this bet.",
+          "quote": {
+            "text": "if X happens, then make Y bet.",
+            "lang": "en",
+            "translation": "如果發生甲，就下乙這一注。"
+          }
+        },
+        {
+          "ref": "RD-E003",
+          "source": "RD-S20",
+          "locator": "On principled thinking",
+          "paraphrase": "He tests his criteria against the past wherever he can, then automates them to work beside normal thinking."
+        },
+        {
+          "ref": "RD-E004",
+          "source": "RD-S20",
+          "locator": "On fitting the past",
+          "paraphrase": "He says criteria should not come from whatever happened to work in the past."
+        }
+      ],
+      "decision": "RD-D04",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P02",
+      "title": {
+        "en": "Let the rules argue with you",
+        "zh": "讓規則與你爭辯"
+      },
+      "statement": {
+        "en": "Let a system built on your own rules decide at the same time as you. Compare the two answers and learn from every gap between them.",
+        "zh": "讓按你的規則建立的系統與你同時作決定，比較兩個答案，從每次差異學習。"
+      },
+      "when": {
+        "en": "You have rules clear enough to run on a computer and you still make the same decisions yourself.",
+        "zh": "規則清楚得可以交給電腦執行，而你自己也在作同樣的決定。"
+      },
+      "limits": {
+        "en": "He says even the best AI should not be followed blindly, and he keeps room for overrides by judgement.",
+        "zh": "他說最先進的人工智能也不可盲從，並保留憑判斷推翻系統的空間。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E005",
+          "source": "RD-S02",
+          "locator": "On working beside computers",
+          "paraphrase": "He set the computer's decisions beside his own and found that the computer's were far better."
+        },
+        {
+          "ref": "RD-E006",
+          "source": "RD-S08",
+          "locator": "On the computer",
+          "paraphrase": "He ran in parallel with the computer and found it more thorough, faster and less emotional."
+        },
+        {
+          "ref": "RD-E007",
+          "source": "RD-S20",
+          "locator": "On the limits of AI",
+          "paraphrase": "He says even the best AI lacks the insight to be followed blindly, above all in investing."
+        },
+        {
+          "ref": "RD-E008",
+          "source": "RD-S20",
+          "locator": "On what cannot be coded",
+          "paraphrase": "Where a criterion cannot be turned into a system, he allows ratings by judgement and manual overrides."
+        }
+      ],
+      "decision": "RD-D04",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P03",
+      "title": {
+        "en": "Ask how you know you are right",
+        "zh": "問自己憑甚麼肯定"
+      },
+      "statement": {
+        "en": "Before a big decision, ask how you know you are right. Show your reasoning to at least three able people and have them attack it.",
+        "zh": "作重大決定之前，問自己憑甚麼肯定。把推理告訴至少三個能幹的人，請他們反駁。"
+      },
+      "when": {
+        "en": "The decision matters and you already feel sure of the answer.",
+        "zh": "事關重大，而你已經很肯定自己的答案。"
+      },
+      "limits": {
+        "en": "He studies how critics reason and still decides for himself. Their conclusion does not bind him.",
+        "zh": "他研究反對者怎樣推理，然後自己決定，不受對方的結論約束。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E009",
+          "source": "RD-S02",
+          "locator": "On the lesson of his failure",
+          "paraphrase": "The failure made him stop assuming he was right and ask how he could know it.",
+          "quote": {
+            "text": "Rather than thinking, \"I'm right,\" I started to ask myself, \"How do I know I'm right?\"",
+            "lang": "en",
+            "translation": "我不再想「我是對的」，開始問自己：「我怎知道自己是對的？」"
+          }
+        },
+        {
+          "ref": "RD-E010",
+          "source": "RD-S01",
+          "locator": "Principle 195b",
+          "paraphrase": "He asks at least three credible people before an important decision, to test his reasoning against theirs.",
+          "quote": {
+            "text": "Never make any important decisions without asking at least three believable people.",
+            "lang": "en",
+            "translation": "作任何重要決定之前，至少請教三個可信的人。"
+          }
+        },
+        {
+          "ref": "RD-E011",
+          "source": "RD-S06",
+          "locator": "On testing his view",
+          "paraphrase": "He forms his own view, then invites others to attack it."
+        },
+        {
+          "ref": "RD-E012",
+          "source": "RD-S06",
+          "locator": "On listening to others",
+          "paraphrase": "He wants to understand other views. He does not hand his decision to them."
+        },
+        {
+          "ref": "RD-E013",
+          "source": "RD-S19",
+          "locator": "On asking others",
+          "paraphrase": "He warned that he might be biased toward his own kind of investing and told readers to ask others too."
+        }
+      ],
+      "decision": "RD-D02",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P04",
+      "title": {
+        "en": "Weigh opinions by track record",
+        "zh": "按往績衡量意見"
+      },
+      "statement": {
+        "en": "Give more weight to people who have done the thing well before and can explain how. Count opinions by merit, since a simple majority can point the wrong way.",
+        "zh": "誰曾經做得好，又能解釋原因，意見就應該更有份量。多數人也可能看錯，所以要按能力計算意見。"
+      },
+      "when": {
+        "en": "Several people disagree and their experience of the matter differs widely.",
+        "zh": "幾個人意見不一，而各人在這方面的經驗相差很遠。"
+      },
+      "limits": {
+        "en": "He says credibility can only be judged roughly, and that people will rate it differently.",
+        "zh": "他承認可信程度只能粗略估計，各人的評價也會不同。"
+      },
+      "from": 2011,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E014",
+          "source": "RD-S01",
+          "locator": "Principle 31",
+          "paraphrase": "He rates how likely a person is to be right by the quality of reasoning and past results."
+        },
+        {
+          "ref": "RD-E015",
+          "source": "RD-S01",
+          "locator": "Principle 30",
+          "paraphrase": "He lists it as a rule that opinions differ in value."
+        },
+        {
+          "ref": "RD-E016",
+          "source": "RD-S02",
+          "locator": "On a weighted vote",
+          "paraphrase": "He showed a vote where weighing people by merit turned the majority result around."
+        }
+      ],
+      "decision": "RD-D12",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P05",
+      "title": {
+        "en": "Debate in the open, let one person decide",
+        "zh": "公開辯論，一人負責"
+      },
+      "statement": {
+        "en": "Let people with knowledge argue openly. Give the decision to one named person, who may go against the group and answers for the result.",
+        "zh": "讓有識之士公開辯論，再把決定交給一個指定的人。他可以不從眾，但要為結果負責。"
+      },
+      "when": {
+        "en": "A group has to settle a question and agreement is slow or impossible.",
+        "zh": "一群人要解決問題，但遲遲未能達成一致。"
+      },
+      "limits": {
+        "en": "The person in charge must weigh the disagreement seriously before going ahead.",
+        "zh": "負責人必須先認真衡量反對意見，才可以繼續。"
+      },
+      "from": 2011,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E017",
+          "source": "RD-S01",
+          "locator": "On open debate",
+          "paraphrase": "He rejects consensus and referendums. Debate is open and responsibility is assigned to named people."
+        },
+        {
+          "ref": "RD-E018",
+          "source": "RD-S01",
+          "locator": "On the responsible person",
+          "paraphrase": "The person in charge may go ahead when informed colleagues disagree, after weighing what they say."
+        },
+        {
+          "ref": "RD-E019",
+          "source": "RD-S02",
+          "locator": "On an idea meritocracy",
+          "paraphrase": "He wanted a firm that he did not rule alone, where some views counted for more than others."
+        }
+      ],
+      "decision": "RD-D10",
+      "contradiction": {
+        "text": {
+          "en": "In 2011 a reporter wrote that the firm made no trade unless Dalio, Greg Jensen and Bob Prince all agreed that it made sense.",
+          "zh": "2011年有記者寫道，要達里奧、Greg Jensen和Bob Prince三人都認為合理，公司才會做一項交易。"
+        },
+        "sources": [
+          "RD-S27"
+        ]
+      }
+    },
+    {
+      "id": "RD-P06",
+      "title": {
+        "en": "Record it and let people see",
+        "zh": "錄下來，讓人看到"
+      },
+      "statement": {
+        "en": "Record meetings and let the people affected see what was said, including criticism of the boss. Then nobody has to depend on a slanted account.",
+        "zh": "為會議錄音，讓有關的人知道說過甚麼，連對上司的批評也包括在內。這樣就沒有人要靠別人加工的版本。"
+      },
+      "when": {
+        "en": "People affected by a decision or a mistake would otherwise hear about it second-hand.",
+        "zh": "受決定或錯誤影響的人，本來只能靠轉述得知。"
+      },
+      "limits": {
+        "en": "Private matters stay private, and he limits openness to important things. He found it wrong for 25 to 30 percent of people.",
+        "zh": "私隱要保密，透明也只限重要的事。他發現有25%至30%的人不適合這種方式。"
+      },
+      "from": 1993,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E020",
+          "source": "RD-S01",
+          "locator": "Principle 6a",
+          "paraphrase": "He tells the firm to record nearly every meeting and share the tape, with room for private matters."
+        },
+        {
+          "ref": "RD-E021",
+          "source": "RD-S02",
+          "locator": "On taping",
+          "paraphrase": "The firm tapes nearly every conversation and lets all staff see everything."
+        },
+        {
+          "ref": "RD-E022",
+          "source": "RD-S08",
+          "locator": "On radical transparency",
+          "paraphrase": "If people see things for themselves, nobody can give them a slanted version."
+        },
+        {
+          "ref": "RD-E023",
+          "source": "RD-S02",
+          "locator": "On what stays unsaid",
+          "paraphrase": "His openness is for important things. He sees no need to comment on a bald spot."
+        },
+        {
+          "ref": "RD-E024",
+          "source": "RD-S02",
+          "locator": "On who it suits",
+          "paraphrase": "The firm found that this way of working is wrong for 25 to 30 percent of people."
+        }
+      ],
+      "decision": "RD-D12",
+      "contradiction": {
+        "text": {
+          "en": "A New Yorker reporter who visited the firm in 2011 saw seniors criticise juniors and never the reverse.",
+          "zh": "《紐約客》記者2011年到訪公司，看到上級批評下屬，沒有看到下屬批評上級。"
+        },
+        "sources": [
+          "RD-S27"
+        ]
+      }
+    },
+    {
+      "id": "RD-P07",
+      "title": {
+        "en": "Turn pain into a rule",
+        "zh": "把痛苦變成原則"
+      },
+      "statement": {
+        "en": "When something hurts, stop and work out what caused it. Write down what you would do next time, and use that as a rule.",
+        "zh": "感到痛苦時，停下來找出原因。寫下下次會怎樣做，當作原則使用。"
+      },
+      "when": {
+        "en": "A mistake, a loss or harsh criticism has just hurt you.",
+        "zh": "剛剛因為犯錯、損失或嚴厲批評而受挫。"
+      },
+      "limits": {
+        "en": "He says ego keeps some people from facing their own weaknesses, and then they cannot learn this way.",
+        "zh": "他說有些人礙於自尊心，不能面對自己的弱點，這個方法就幫不到他們。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E025",
+          "source": "RD-S01",
+          "locator": "Principle 17",
+          "paraphrase": "He lists it as a rule to reflect whenever something hurts."
+        },
+        {
+          "ref": "RD-E026",
+          "source": "RD-S07",
+          "locator": "On mistakes as puzzles",
+          "paraphrase": "Each mistake was a puzzle, and solving it gave him a rule for next time."
+        },
+        {
+          "ref": "RD-E027",
+          "source": "RD-S18",
+          "locator": "On learning from pain",
+          "paraphrase": "He treats pain as a sign of a problem to solve, and the answer becomes a principle.",
+          "quote": {
+            "text": "Pain + Reflection = Progress.",
+            "lang": "en",
+            "translation": "痛苦＋反省＝進步。"
+          }
+        },
+        {
+          "ref": "RD-E028",
+          "source": "RD-S06",
+          "locator": "On ego",
+          "paraphrase": "Some people cannot face their own weaknesses, because ego stands in the way."
+        }
+      ],
+      "decision": "RD-D05",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P08",
+      "title": {
+        "en": "Look at the problem as a machine",
+        "zh": "把問題當機器看"
+      },
+      "statement": {
+        "en": "Step back and see how the parts produce the result. Name the type of problem, trace it to its root cause, and decide how to handle that type.",
+        "zh": "退後一步，看各部分怎樣造成結果。認清是哪一類問題，追查根本原因，再決定怎樣處理這一類。"
+      },
+      "when": {
+        "en": "A problem keeps returning, or may be one case of a common type.",
+        "zh": "問題一再出現，或者可能是某類常見問題的一例。"
+      },
+      "limits": {
+        "en": "He warns against reading too much into one case. Several observations are needed for a fair picture.",
+        "zh": "他提醒不要過分解讀單一事件，要多看幾次才看得準。"
+      },
+      "from": 1983,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E029",
+          "source": "RD-S01",
+          "locator": "Principle 67",
+          "paraphrase": "He tells managers to look down from above on their operation, themselves included."
+        },
+        {
+          "ref": "RD-E030",
+          "source": "RD-S01",
+          "locator": "Principle 68",
+          "paraphrase": "Every problem belongs to a type, and each type should have its own rule."
+        },
+        {
+          "ref": "RD-E031",
+          "source": "RD-S06",
+          "locator": "On root causes",
+          "paraphrase": "The third step is to trace a problem to its real root cause, which is typically what people are like."
+        },
+        {
+          "ref": "RD-E032",
+          "source": "RD-S01",
+          "locator": "Principle 155",
+          "paraphrase": "He warns managers not to read too much into one observation."
+        }
+      ],
+      "decision": "RD-D03",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P09",
+      "title": {
+        "en": "Move the wrong person soon",
+        "zh": "用錯人就盡早調走"
+      },
+      "statement": {
+        "en": "If someone does not suit a job, find them a better fit or let them go soon. Train skills, and do not expect to remake the person.",
+        "zh": "有人不適合崗位，就盡快替他找更合適的工作，或者讓他離開。技能可以培訓，但別指望改造一個人。"
+      },
+      "when": {
+        "en": "Someone has had a fair trial and the work still falls short.",
+        "zh": "已經給過合理機會，工作仍未達標。"
+      },
+      "limits": {
+        "en": "He first checks whether another open job would suit the person better.",
+        "zh": "他會先看有沒有其他空缺更適合對方。"
+      },
+      "from": 2011,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E033",
+          "source": "RD-S01",
+          "locator": "Principle 126",
+          "paraphrase": "He says to train people and not to try to remake them."
+        },
+        {
+          "ref": "RD-E034",
+          "source": "RD-S01",
+          "locator": "Principle 130",
+          "paraphrase": "He thinks leaving someone in the wrong job does more harm than letting them go."
+        },
+        {
+          "ref": "RD-E035",
+          "source": "RD-S01",
+          "locator": "Principle 131",
+          "paraphrase": "Before letting someone go, he checks whether another open job would suit them better."
+        },
+        {
+          "ref": "RD-E036",
+          "source": "RD-S02",
+          "locator": "On knowing people",
+          "paraphrase": "Knowing what people are like lets the firm decide what to give them to do."
+        }
+      ],
+      "decision": "RD-D11",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P10",
+      "title": {
+        "en": "Hold fifteen bets that move apart",
+        "zh": "持有十五項不相關投資"
+      },
+      "statement": {
+        "en": "Look for about 15 good bets that do not rise and fall together, and give them similar risk. That cuts risk far more than adding similar bets.",
+        "zh": "找大約15項不會同升同跌的好投資，分配相近的風險。這比增加同類投資更能減低風險。"
+      },
+      "when": {
+        "en": "You have several good options and can split money or effort between them.",
+        "zh": "手上有幾個好選擇，資金或精力可以分開投放。"
+      },
+      "limits": {
+        "en": "Each bet must be good and independent of the others. A thousand holdings that move together remove little risk.",
+        "zh": "每項投資都要好，彼此也要互不相關。持有一千項同升同跌的資產，也減不了多少風險。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E037",
+          "source": "RD-S01",
+          "locator": "Principle 197d",
+          "paraphrase": "He tells readers to avoid betting much on one thing and to hold at least 15 unrelated bets."
+        },
+        {
+          "ref": "RD-E038",
+          "source": "RD-S07",
+          "locator": "On the holy grail of investing",
+          "paraphrase": "Fifteen unrelated bets cut risk by more than 80 percent. A thousand related holdings cut it by around 15."
+        },
+        {
+          "ref": "RD-E039",
+          "source": "RD-S21",
+          "locator": "On diversifying well",
+          "paraphrase": "He still aims for 15 good bets that do not move together, balanced by risk."
+        }
+      ],
+      "decision": "RD-D16",
+      "contradiction": {
+        "text": {
+          "en": "By his own account he still lost 13 percent in 2020, the year of the pandemic.",
+          "zh": "他自己承認，2020年疫情期間仍然虧損13%。"
+        },
+        "sources": [
+          "RD-S15"
+        ]
+      }
+    },
+    {
+      "id": "RD-P11",
+      "title": {
+        "en": "Leave no chance of ruin",
+        "zh": "不留破產的可能"
+      },
+      "statement": {
+        "en": "Weigh the odds and the payoffs, then size the bet so that the loss you could not survive cannot happen.",
+        "zh": "衡量機會和得失，再決定注碼，確保承受不起的損失不會發生。"
+      },
+      "when": {
+        "en": "A choice looks attractive but one possible result would finish you.",
+        "zh": "選擇看來吸引，但其中一個結果足以令你翻不了身。"
+      },
+      "limits": {
+        "en": "He still takes long shots when there is little to lose and much to gain.",
+        "zh": "如果蝕得少、賺得多，他仍然願意以小博大。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E040",
+          "source": "RD-S01",
+          "locator": "Principle 197",
+          "paraphrase": "He weighs odds and payoffs, and insists that the chance of ruin be nil.",
+          "quote": {
+            "text": "make sure that the probability of the unacceptable (i.e., the risk of ruin) is nil.",
+            "lang": "en",
+            "translation": "確保不能接受的結果（即破產的風險）機會是零。"
+          }
+        },
+        {
+          "ref": "RD-E041",
+          "source": "RD-S10",
+          "locator": "On every approach failing once",
+          "paraphrase": "Any single way of investing will at some time do badly enough to ruin you, cash included."
+        },
+        {
+          "ref": "RD-E042",
+          "source": "RD-S05",
+          "locator": "On ruinous assets",
+          "paraphrase": "Every generation has an asset class that destroys wealth, and nobody knows which it will be."
+        },
+        {
+          "ref": "RD-E043",
+          "source": "RD-S01",
+          "locator": "Principle 197b",
+          "paraphrase": "He still likes unlikely bets when there is little to lose and much to win."
+        }
+      ],
+      "decision": "RD-D14",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P12",
+      "title": {
+        "en": "Balance risk across all weathers",
+        "zh": "按各種環境平衡風險"
+      },
+      "statement": {
+        "en": "Spread risk evenly over four cases, with growth or inflation turning out higher or lower than expected. Hold the mix without guessing which comes next.",
+        "zh": "把風險平均分配到四種情況，即增長或通脹高於或低於預期。持有這個組合，不去猜下一步。"
+      },
+      "when": {
+        "en": "You must stay invested for years and do not know what the economy will do.",
+        "zh": "要長年持有投資，又不知道經濟會怎樣走。"
+      },
+      "limits": {
+        "en": "This is his steady base. He also makes many short-term bets of his own on top of it.",
+        "zh": "這是他的固定基礎，他自己還會另外作很多短線投資。"
+      },
+      "from": 1996,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E044",
+          "source": "RD-S05",
+          "locator": "On four portfolios",
+          "paraphrase": "He tells the average investor to hold four portfolios covering higher and lower growth and inflation."
+        },
+        {
+          "ref": "RD-E045",
+          "source": "RD-S25",
+          "locator": "On the first All Weather account",
+          "paraphrase": "The mix was designed so that surprises in growth or inflation would matter less."
+        },
+        {
+          "ref": "RD-E046",
+          "source": "RD-S17",
+          "locator": "On timing the market",
+          "paraphrase": "He believes almost no investor can time the market well, professionals included."
+        },
+        {
+          "ref": "RD-E047",
+          "source": "RD-S17",
+          "locator": "On his own bets",
+          "paraphrase": "On top of the steady mix he makes many short-term bets himself."
+        }
+      ],
+      "decision": "RD-D06",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P13",
+      "title": {
+        "en": "Study what you have not lived through",
+        "zh": "研究自己未經歷過的事"
+      },
+      "statement": {
+        "en": "Look for earlier cases of the event, across a century or more and many countries. Build a template from them and compare it with what happens now.",
+        "zh": "翻查一百年或更長時間、多個國家的同類事件。從中整理範本，再與眼前情況比較。"
+      },
+      "when": {
+        "en": "Something looks new or impossible to you, or everyone is relying on recent memory.",
+        "zh": "事情看來前所未見或不可能，或者大家只靠近年的經驗判斷。"
+      },
+      "limits": {
+        "en": "When events leave the template, he looks for the reason and changes course.",
+        "zh": "事態偏離範本時，他會找出原因，改變方向。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E048",
+          "source": "RD-S12",
+          "locator": "On his biggest mistakes",
+          "paraphrase": "His worst errors came from missing large moves that were new to him and old in history."
+        },
+        {
+          "ref": "RD-E049",
+          "source": "RD-S04",
+          "locator": "On 1971",
+          "paraphrase": "In 1971 he misjudged the market because he had not studied 1933."
+        },
+        {
+          "ref": "RD-E050",
+          "source": "RD-S05",
+          "locator": "On leaving gold in 1971",
+          "paraphrase": "He expected a crisis when the dollar left gold, and the stock market rose."
+        },
+        {
+          "ref": "RD-E051",
+          "source": "RD-S04",
+          "locator": "On his cases",
+          "paraphrase": "His template for large debt cycles rests on 48 of them."
+        },
+        {
+          "ref": "RD-E052",
+          "source": "RD-S12",
+          "locator": "On following events",
+          "paraphrase": "When events leave his template, he looks for the reason and corrects course."
+        }
+      ],
+      "decision": "RD-D07",
+      "contradiction": {
+        "text": {
+          "en": "In March 2020 he wrote that the pandemic, as the cause of the slump, had surprised him.",
+          "zh": "2020年3月，他寫道沒有料到衰退的起因會是疫情。"
+        },
+        "sources": [
+          "RD-S11"
+        ]
+      }
+    },
+    {
+      "id": "RD-P14",
+      "title": {
+        "en": "Ask who will be forced to act",
+        "zh": "看誰會被迫行動"
+      },
+      "statement": {
+        "en": "Work out who holds what, who owes whom, and what each will be forced to do. Compare debt payments with income to see when spending gets squeezed.",
+        "zh": "弄清楚誰持有甚麼，誰欠誰，各方會被迫做甚麼。比較還債支出與收入，就知道開支何時受壓。"
+      },
+      "when": {
+        "en": "Someone has borrowed heavily, or is about to, and conditions could turn against them.",
+        "zh": "有人借了很多錢，或者正打算借，而形勢可能轉為不利。"
+      },
+      "limits": {
+        "en": "He trusts the mechanism more than the date. He called his own guess for a US crisis probably a bad one.",
+        "zh": "他對機制有信心，對時間則沒有。他說自己對美國危機時間的估計多半不準。"
+      },
+      "from": 2007,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E053",
+          "source": "RD-S03",
+          "locator": "On long-term debt cycles",
+          "paraphrase": "In a long cycle, debt outgrows income until payments become too heavy."
+        },
+        {
+          "ref": "RD-E054",
+          "source": "RD-S11",
+          "locator": "On positions",
+          "paraphrase": "He tries to work out who holds what and what that will force them to do."
+        },
+        {
+          "ref": "RD-E055",
+          "source": "RD-S23",
+          "locator": "On how countries go broke",
+          "paraphrase": "Trouble comes when debt payments grow against income until they crowd out other spending."
+        },
+        {
+          "ref": "RD-E056",
+          "source": "RD-S22",
+          "locator": "On when a crisis comes",
+          "paraphrase": "He put a US debt crisis about three years away, give or take two, if the course does not change, and called his own guess probably bad.",
+          "quote": {
+            "text": "My guess, which I suppose will be a bad one, is that it will come in three years, give or take two",
+            "lang": "en",
+            "translation": "我估計，而這多半是個壞估計，危機三年後來到，前後相差兩年"
+          }
+        }
+      ],
+      "decision": "RD-D07",
+      "contradiction": {
+        "text": {
+          "en": "His gloom after the crisis cost him in 2009, when the recovery was faster than he expected.",
+          "zh": "危機過後他仍然看淡，但2009年復蘇比他預期快，令他付出代價。"
+        },
+        "sources": [
+          "RD-S27"
+        ]
+      }
+    },
+    {
+      "id": "RD-P15",
+      "title": {
+        "en": "Keep some gold and doubt cash",
+        "zh": "持有黃金，慎防現金"
+      },
+      "statement": {
+        "en": "Hold a modest share of gold to offset your other assets. Do not treat cash as safe over many years, because a central bank can print more of it.",
+        "zh": "持有少量黃金，抵銷其他資產的風險。央行可以多印鈔票，不要以為現金長年安全。"
+      },
+      "when": {
+        "en": "Savings must keep their value for years while a government carries heavy debt.",
+        "zh": "儲蓄要保值多年，而政府負債沉重。"
+      },
+      "limits": {
+        "en": "He puts gold at 10 to 15 percent of a portfolio and calls that a way of making the bet smaller.",
+        "zh": "他建議黃金佔組合10%至15%，並說這是減低注碼的做法。"
+      },
+      "from": 2012,
+      "to": null,
+      "revised": {
+        "en": "In October 2022 he wrote that he no longer thought cash was trash, since rates had risen. In 2026 he still expected cash to give the lowest returns over time.",
+        "zh": "2022年10月，利率上升，他寫道不再認為現金是垃圾。2026年，他仍然預期現金長遠回報最低。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E057",
+          "source": "RD-S05",
+          "locator": "On gold",
+          "paraphrase": "He said a portfolio should have a piece of gold in it to spread risk."
+        },
+        {
+          "ref": "RD-E058",
+          "source": "RD-S10",
+          "locator": "On adding gold",
+          "paraphrase": "He expected gold both to lower risk and to raise returns."
+        },
+        {
+          "ref": "RD-E059",
+          "source": "RD-S10",
+          "locator": "On cash",
+          "paraphrase": "He says cash only looks riskless, since a central bank can print it and cut its value."
+        },
+        {
+          "ref": "RD-E060",
+          "source": "RD-S15",
+          "locator": "On how much gold",
+          "paraphrase": "He called 10 to 15 percent in gold prudent, and said it makes the overall bet smaller."
+        },
+        {
+          "ref": "RD-E061",
+          "source": "RD-S17",
+          "locator": "On cash",
+          "paraphrase": "He expects cash to give the lowest returns over time after tax."
+        }
+      ],
+      "decision": "RD-D15",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P16",
+      "title": {
+        "en": "Judge the price apart from the company",
+        "zh": "公司好壞與價格分開看"
+      },
+      "statement": {
+        "en": "Ask what is already in the price. A great company at a high price can be a worse buy than a poor one that is cheap.",
+        "zh": "先看價格已反映了多少。好公司太貴，可以比便宜的壞公司更不值得買。"
+      },
+      "when": {
+        "en": "Everyone agrees that a company or a new technology is wonderful.",
+        "zh": "人人都說某家公司或新科技好得很。"
+      },
+      "limits": {
+        "en": "He finds it hard to tell early which new firms will last, so he spreads the bets.",
+        "zh": "他認為早期很難看出哪些新公司能生存，所以會分散投資。"
+      },
+      "from": 2025,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E062",
+          "source": "RD-S14",
+          "locator": "On price",
+          "paraphrase": "He ranks a cheap bad company above a great one that has become expensive."
+        },
+        {
+          "ref": "RD-E063",
+          "source": "RD-S14",
+          "locator": "On the market of early 2025",
+          "paraphrase": "The market reminded him of 1998 or 1999, with high prices and rising rates."
+        },
+        {
+          "ref": "RD-E064",
+          "source": "RD-S21",
+          "locator": "On past technology booms",
+          "paraphrase": "Even firms that later won, such as Microsoft and Apple, were crushed along the way."
+        },
+        {
+          "ref": "RD-E173",
+          "source": "RD-S21",
+          "locator": "On what these stocks are worth",
+          "paraphrase": "In June 2026 he judged technology shares expensive and expected poor real returns from equities over the next five to ten years, while stressing how uncertain the numbers were."
+        }
+      ],
+      "decision": "RD-D16",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P17",
+      "title": {
+        "en": "Bring both sides in to fix the system",
+        "zh": "改革要兩邊一起做"
+      },
+      "statement": {
+        "en": "When a system fails many people, bring able people from opposing sides together to redesign it. Set clear measures and hold those in charge to them.",
+        "zh": "制度令很多人受害時，召集對立雙方有能力的人一起重新設計。訂立清楚指標，要負責人交代。"
+      },
+      "when": {
+        "en": "A shared system is unfair to many and each side blames the other.",
+        "zh": "共同的制度對很多人不公平，而雙方互相指摘。"
+      },
+      "limits": {
+        "en": "In November 2026 he called cooperation between moderates the only path and thought it very unlikely.",
+        "zh": "2026年11月，他說溫和派合作是唯一出路，但認為極難實現。"
+      },
+      "from": 2019,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E066",
+          "source": "RD-S09",
+          "locator": "On who should fix it",
+          "paraphrase": "He asked leaders to set up a commission of able people from both parties."
+        },
+        {
+          "ref": "RD-E067",
+          "source": "RD-S09",
+          "locator": "On measuring results",
+          "paraphrase": "He wants clear measures, with rewards and penalties tied to them."
+        },
+        {
+          "ref": "RD-E068",
+          "source": "RD-S24",
+          "locator": "On the way out",
+          "paraphrase": "He sees one path that can work: moderates on both sides joining against the extremes."
+        },
+        {
+          "ref": "RD-E069",
+          "source": "RD-S24",
+          "locator": "On the odds",
+          "paraphrase": "He thinks that outcome is very unlikely."
+        }
+      ],
+      "decision": "RD-D13",
+      "contradiction": null
+    },
+    {
+      "id": "RD-P18",
+      "title": {
+        "en": "Pass on what you learned",
+        "zh": "把所學傳下去"
+      },
+      "statement": {
+        "en": "Late in a career, make helping others succeed the main work. Write down your rules, give them away, and ask people to think for themselves.",
+        "zh": "事業後期，以幫助別人成功為主要工作。寫下自己的原則，免費分享，並請人自己思考。"
+      },
+      "when": {
+        "en": "You have already reached your own goals and others could use what you know.",
+        "zh": "自己的目標已經達到，而你懂得的對別人有用。"
+      },
+      "limits": {
+        "en": "He plans to stop. After a few more books and animations he says he will go quiet.",
+        "zh": "他打算收手，再出幾本書和動畫之後就不再發聲。"
+      },
+      "from": 2011,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "RD-E070",
+          "source": "RD-S08",
+          "locator": "On three phases of life",
+          "paraphrase": "He says the great joy of the third phase is helping others succeed."
+        },
+        {
+          "ref": "RD-E071",
+          "source": "RD-S16",
+          "locator": "On his aim now",
+          "paraphrase": "His main goal is to help others by passing on his principles and tools."
+        },
+        {
+          "ref": "RD-E072",
+          "source": "RD-S16",
+          "locator": "On using his ideas",
+          "paraphrase": "He offers his principles for readers to consider and wants them to form their own."
+        },
+        {
+          "ref": "RD-E073",
+          "source": "RD-S16",
+          "locator": "On stopping",
+          "paraphrase": "After a few more books and animations he plans to go quiet.",
+          "quote": {
+            "text": "After that, I will be done and go quiet",
+            "lang": "en",
+            "translation": "之後我就完成任務，不再發聲"
+          }
+        }
+      ],
+      "decision": "RD-D09",
+      "contradiction": {
+        "text": {
+          "en": "In 2025 he took charge of investing again, this time at his family office.",
+          "zh": "2025年，他再次親自管理投資，這次是在家族辦公室。"
+        },
+        "sources": [
+          "RD-S34"
+        ]
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "RD-D01",
+      "year": 1975,
+      "title": {
+        "en": "Started his own firm after being fired",
+        "zh": "被解僱後創業"
+      },
+      "situation": {
+        "en": "He ran the institutional and hedging business at a brokerage. He did not fit in and was fired, mostly for insubordination.",
+        "zh": "他在一間經紀行主管機構和對沖業務，與公司格格不入，主因不服從而被解僱。"
+      },
+      "choice": {
+        "en": "He started Bridgewater from a two-bedroom flat. He says he worked for his own aims and not for what others wanted, and had the smartest people he could find challenge his opinions.",
+        "zh": "他在兩房單位創辦橋水。他說自己為自己的目標工作，不理會別人想他做甚麼，又找最聰明的人質疑他的看法。"
+      },
+      "outcome": {
+        "en": "The firm's own account says he grew it over 47 years into a global institution.",
+        "zh": "公司自己的介紹說，他用47年把它發展成全球機構。"
+      },
+      "principles": [
+        "RD-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E074",
+          "source": "RD-S01",
+          "locator": "On leaving his last job",
+          "paraphrase": "He says he did not fit the brokerage and was dismissed, mostly for insubordination."
+        },
+        {
+          "ref": "RD-E075",
+          "source": "RD-S01",
+          "locator": "On what drove him",
+          "paraphrase": "He worked toward his own aims, whatever other people wanted from him."
+        },
+        {
+          "ref": "RD-E076",
+          "source": "RD-S26",
+          "locator": "On the start",
+          "paraphrase": "He started Bridgewater in 1975 from a two-bedroom flat and grew it for 47 years."
+        }
+      ]
+    },
+    {
+      "id": "RD-D02",
+      "year": 1982,
+      "title": {
+        "en": "Called a depression at the market's low",
+        "zh": "在股市最低點預言蕭條"
+      },
+      "situation": {
+        "en": "He had foreseen that countries would fail to pay American banks. Mexico defaulted in August 1982.",
+        "zh": "他早已料到有國家還不起美國銀行的債。1982年8月，墨西哥違約。"
+      },
+      "choice": {
+        "en": "He declared publicly that the economy would collapse, and invested on that view.",
+        "zh": "他公開說經濟會崩潰，並按這個看法投資。"
+      },
+      "outcome": {
+        "en": "Stocks rose. He lost money, let nearly everyone go and borrowed 4,000 dollars. He then sought critics, spread his risk and studied older history.",
+        "zh": "股市上升，他虧了錢，幾乎遣散全部員工，還借了4,000美元。之後他找人反駁自己，分散風險，並研究更早的歷史。"
+      },
+      "principles": [
+        "RD-P03",
+        "RD-P10",
+        "RD-P07",
+        "RD-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E077",
+          "source": "RD-S02",
+          "locator": "On his mistake of 1982",
+          "paraphrase": "He predicted a slump. Stocks and the economy rose, and he lost clients' money and his own."
+        },
+        {
+          "ref": "RD-E078",
+          "source": "RD-S02",
+          "locator": "On the cost",
+          "paraphrase": "He let nearly all his staff go and had to borrow 4,000 dollars."
+        },
+        {
+          "ref": "RD-E079",
+          "source": "RD-S08",
+          "locator": "On his timing",
+          "paraphrase": "He declared economic collapse at the very bottom of the stock market."
+        },
+        {
+          "ref": "RD-E080",
+          "source": "RD-S28",
+          "locator": "On three lessons of 1982",
+          "paraphrase": "He decided to seek able critics, spread risk better and study what he had never lived through."
+        }
+      ]
+    },
+    {
+      "id": "RD-D03",
+      "year": 1983,
+      "title": {
+        "en": "Broke a chicken price into its parts",
+        "zh": "拆開雞肉價格"
+      },
+      "situation": {
+        "en": "McDonald's planned a chicken product and feared rising prices. No working chicken futures market existed. The year given is that of the launch. The hedge came earlier.",
+        "zh": "麥當勞計劃推出雞肉產品，擔心價格上升，但當時沒有可用的雞肉期貨市場。這裏的年份是產品推出那年，對沖安排在此之前。"
+      },
+      "choice": {
+        "en": "He saw that corn and soybean meal drove the producer's costs, and designed a hedge using their futures.",
+        "zh": "他看出雞肉商的成本隨粟米和豆粕波動，於是用這兩種期貨設計對沖。"
+      },
+      "outcome": {
+        "en": "The producer could offer a fixed price. McDonald's introduced the McNugget in 1983.",
+        "zh": "雞肉商可以報出固定價格，麥當勞在1983年推出麥樂雞。"
+      },
+      "principles": [
+        "RD-P08"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E081",
+          "source": "RD-S25",
+          "locator": "On the problem",
+          "paraphrase": "McDonald's feared rising chicken prices, and no working chicken futures market existed."
+        },
+        {
+          "ref": "RD-E082",
+          "source": "RD-S08",
+          "locator": "On hedging chicken",
+          "paraphrase": "He hedged corn and soybean meal, because those drove the producer's costs."
+        },
+        {
+          "ref": "RD-E083",
+          "source": "RD-S25",
+          "locator": "On chicken prices",
+          "paraphrase": "He built a hedge for the producer, which could then quote McDonald's a fixed price. The product came out in 1983."
+        }
+      ]
+    },
+    {
+      "id": "RD-D04",
+      "year": 1990,
+      "title": {
+        "en": "Turned his criteria into code",
+        "zh": "把準則編成程式"
+      },
+      "situation": {
+        "en": "He wanted to know how good his own way of deciding was. In a 2025 interview he dated this change to about 35 years earlier.",
+        "zh": "他想知道自己作決定的方法有多好。他在2025年受訪時說，這個改變始於大約35年前。"
+      },
+      "choice": {
+        "en": "He wrote down his reasons for each decision, coded them, tested them on the past and ran them beside his own choices.",
+        "zh": "他寫下每個決定的準則，編成程式，用過往數據測試，再與自己的選擇並行。"
+      },
+      "outcome": {
+        "en": "He found the computer's decisions much better than his. By 2011 the firm held hundreds of coded decision rules.",
+        "zh": "他發現電腦的決定比自己的好得多。到2011年，公司已有數百條編成程式的決策規則。"
+      },
+      "principles": [
+        "RD-P01",
+        "RD-P02"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E084",
+          "source": "RD-S15",
+          "locator": "On how he built Bridgewater",
+          "paraphrase": "About 35 years earlier he began noting his reasons for each decision, turning them into code and testing them on the past."
+        },
+        {
+          "ref": "RD-E085",
+          "source": "RD-S02",
+          "locator": "On working beside computers",
+          "paraphrase": "He set the computer's decisions beside his own and found that the computer's were far better."
+        },
+        {
+          "ref": "RD-E086",
+          "source": "RD-S27",
+          "locator": "On decision rules",
+          "paraphrase": "The magazine reported hundreds of decision rules, once kept in a ring binder and later held in computers."
+        }
+      ]
+    },
+    {
+      "id": "RD-D05",
+      "year": 1993,
+      "title": {
+        "en": "Asked how blunt the firm should be",
+        "zh": "檢討應該有多直率"
+      },
+      "situation": {
+        "en": "In about 1993 senior colleagues told him that his bluntness was upsetting and demoralising people.",
+        "zh": "大約1993年，資深同事告訴他，他太直率，令人不安，士氣低落。"
+      },
+      "choice": {
+        "en": "He sat down with each of the people. Together they agreed how to deal with one another, and he says it pushed him further to write the principles down.",
+        "zh": "他逐一與有關的人坐下來談，商定彼此怎樣相處。他說這件事推動他更積極地寫下原則。"
+      },
+      "outcome": {
+        "en": "The firm kept its radical openness and tapes nearly every conversation. He estimated that perhaps a third of newcomers leave in about 18 months.",
+        "zh": "公司保留極度透明的做法，幾乎為所有談話錄音。他估計可能有三分之一新人在大約18個月內離開。"
+      },
+      "principles": [
+        "RD-P07",
+        "RD-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E087",
+          "source": "RD-S08",
+          "locator": "On his review of 1993",
+          "paraphrase": "Senior colleagues told him that his bluntness upset and demoralised people."
+        },
+        {
+          "ref": "RD-E088",
+          "source": "RD-S28",
+          "locator": "On the memo of 1993",
+          "paraphrase": "He says he had not known that he was making people feel bad."
+        },
+        {
+          "ref": "RD-E089",
+          "source": "RD-S08",
+          "locator": "On what he did next",
+          "paraphrase": "He sat down with each person, and they agreed how to treat one another. That pushed him further to write down principles."
+        },
+        {
+          "ref": "RD-E090",
+          "source": "RD-S02",
+          "locator": "On taping",
+          "paraphrase": "The firm tapes nearly every conversation and lets all staff see everything."
+        },
+        {
+          "ref": "RD-E091",
+          "source": "RD-S08",
+          "locator": "On who leaves",
+          "paraphrase": "Perhaps a third of newcomers are gone within about 18 months."
+        }
+      ]
+    },
+    {
+      "id": "RD-D06",
+      "year": 1996,
+      "title": {
+        "en": "Built a mix that needs no forecast",
+        "zh": "設計不靠預測的組合"
+      },
+      "situation": {
+        "en": "He wanted a way to invest that would work without his guidance and in any kind of economy.",
+        "zh": "他想要一個不用他指導、在任何經濟環境都行得通的投資方法。"
+      },
+      "choice": {
+        "en": "He and his colleagues balanced risk across rising and falling growth and inflation. The result was called All Weather.",
+        "zh": "他與同事按增長和通脹的升跌平衡風險，組合命名為「全天候」。"
+      },
+      "outcome": {
+        "en": "It was built to make economic surprises matter less. Thirty years later he still calls such a base mix essential.",
+        "zh": "它的作用是減低經濟意外的影響。三十年後，他仍然認為這種基礎組合不可缺少。"
+      },
+      "principles": [
+        "RD-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E092",
+          "source": "RD-S17",
+          "locator": "On why he built it",
+          "paraphrase": "About 30 years earlier he set out to build a mix that could run without his guidance."
+        },
+        {
+          "ref": "RD-E093",
+          "source": "RD-S25",
+          "locator": "On the first All Weather account",
+          "paraphrase": "The mix was designed so that surprises in growth or inflation would matter less."
+        },
+        {
+          "ref": "RD-E094",
+          "source": "RD-S25",
+          "locator": "On data and common sense",
+          "paraphrase": "The paper tells how he looked past the data and asked that growth be balanced too."
+        },
+        {
+          "ref": "RD-E095",
+          "source": "RD-S17",
+          "locator": "On the base mix",
+          "paraphrase": "He still believes in holding this kind of core mix."
+        }
+      ]
+    },
+    {
+      "id": "RD-D07",
+      "year": 2007,
+      "title": {
+        "en": "Warned Washington about the banks",
+        "zh": "就銀行問題警告華府"
+      },
+      "situation": {
+        "en": "Lending and housing were booming. Eight years before the 2008 crisis his firm had built a gauge based on past depressions.",
+        "zh": "當時借貸和樓市暢旺。早在2008年危機之前八年，公司已根據過往的蕭條設計了一個指標。"
+      },
+      "choice": {
+        "en": "He predicted a bad end to the boom and warned the US government that many large banks were near insolvency.",
+        "zh": "他預測熱潮會慘淡收場，並警告美國政府，許多大銀行瀕臨資不抵債。"
+      },
+      "outcome": {
+        "en": "The crisis came. His main fund gained about nine and a half percent in 2008.",
+        "zh": "危機果然爆發。他的旗艦基金在2008年升約9.5%。"
+      },
+      "principles": [
+        "RD-P13",
+        "RD-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E096",
+          "source": "RD-S04",
+          "locator": "On the depression gauge",
+          "paraphrase": "Eight years before 2008 the firm built a gauge that knew what a depression looked like."
+        },
+        {
+          "ref": "RD-E097",
+          "source": "RD-S27",
+          "locator": "On his warning",
+          "paraphrase": "In 2007 he warned the US government that many large banks were close to insolvent."
+        },
+        {
+          "ref": "RD-E098",
+          "source": "RD-S27",
+          "locator": "On results in 2008",
+          "paraphrase": "His main fund gained about nine and a half percent in 2008."
+        }
+      ]
+    },
+    {
+      "id": "RD-D08",
+      "year": 2009,
+      "title": {
+        "en": "Stayed gloomy as markets recovered",
+        "zh": "市場復蘇仍然看淡"
+      },
+      "situation": {
+        "en": "After the crash the central bank and the government spent heavily to revive the economy.",
+        "zh": "股災之後，央行和政府大舉出手刺激經濟。"
+      },
+      "choice": {
+        "en": "He stayed bearish and predicted that the recovery would be weak.",
+        "zh": "他繼續看淡，預測復蘇乏力。"
+      },
+      "outcome": {
+        "en": "Growth came back faster than he expected. The fund made 4 percent while the Dow rose 19. It gained 45 percent the next year.",
+        "zh": "復蘇比他預期快，基金只升4%，道指升了19%。翌年基金升了45%。"
+      },
+      "principles": [
+        "RD-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E099",
+          "source": "RD-S27",
+          "locator": "On 2009",
+          "paraphrase": "He expected a weak recovery. The fund gained 4 percent while the Dow rose 19."
+        },
+        {
+          "ref": "RD-E100",
+          "source": "RD-S27",
+          "locator": "On the cost of gloom",
+          "paraphrase": "The magazine wrote that his gloomy view cost him in 2009."
+        },
+        {
+          "ref": "RD-E101",
+          "source": "RD-S27",
+          "locator": "On results in 2010",
+          "paraphrase": "The fund rose 45 percent the next year."
+        }
+      ]
+    },
+    {
+      "id": "RD-D09",
+      "year": 2011,
+      "title": {
+        "en": "Gave his principles away online",
+        "zh": "免費公開自己的原則"
+      },
+      "situation": {
+        "en": "Being right about 2008 brought attention to the firm. He had not wanted publicity. He says he could either let the firm be misunderstood or put its principles out.",
+        "zh": "2008年看對了市，令公司受到注目。他本來不想曝光。他說當時只能二選一：任由公司被誤解，或者公開原則。"
+      },
+      "choice": {
+        "en": "He put the firm's principles on a website for anyone to read. He gives no year for this. The copy used here is dated 2011.",
+        "zh": "他把公司的原則放上網站，任何人都可以看。他沒有說明年份，本檔案所用版本的日期是2011年。"
+      },
+      "outcome": {
+        "en": "They were downloaded about three and a half million times.",
+        "zh": "這套原則被下載約350萬次。"
+      },
+      "principles": [
+        "RD-P18"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E102",
+          "source": "RD-S08",
+          "locator": "On publishing his principles",
+          "paraphrase": "He did not want attention. After 2008 he posted the principles online so they would not be misread."
+        },
+        {
+          "ref": "RD-E103",
+          "source": "RD-S08",
+          "locator": "On how many read them",
+          "paraphrase": "The principles were downloaded about three and a half million times."
+        }
+      ]
+    },
+    {
+      "id": "RD-D10",
+      "year": 2016,
+      "title": {
+        "en": "Settled the top jobs by agreed rules",
+        "zh": "按規則處理高層人事"
+      },
+      "situation": {
+        "en": "The two co-chief executives were overstretched, and colleagues disagreed about what to do.",
+        "zh": "兩位聯席行政總裁分身不暇，同事對處理方法有分歧。"
+      },
+      "choice": {
+        "en": "After a hard discussion, Greg Jensen gave up the chief executive role to work on investing full time.",
+        "zh": "經過認真深入的討論，Greg Jensen放下行政總裁職務，全職做投資。"
+      },
+      "outcome": {
+        "en": "Dalio called it a painful change that nobody wanted. He said trust in the rules got them through it.",
+        "zh": "達里奧說這次變動痛苦，沒有人想見到，靠大家信任規則才過得去。"
+      },
+      "principles": [
+        "RD-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E104",
+          "source": "RD-S28",
+          "locator": "On Greg Jensen",
+          "paraphrase": "Two co-chief executives were stretched, and Jensen went back to investing full time."
+        },
+        {
+          "ref": "RD-E105",
+          "source": "RD-S28",
+          "locator": "On changing the top jobs",
+          "paraphrase": "He called the change painful and unwanted, and said shared trust in the rules got them through."
+        }
+      ]
+    },
+    {
+      "id": "RD-D11",
+      "year": 2017,
+      "title": {
+        "en": "Gave up running the firm day to day",
+        "zh": "放下日常管理"
+      },
+      "situation": {
+        "en": "He was co-chief executive. Another co-chief executive, Jon Rubinstein, had been there for under a year.",
+        "zh": "他當時是聯席行政總裁，另一位聯席行政總裁Jon Rubinstein上任不足一年。"
+      },
+      "choice": {
+        "en": "He left the management job and kept his investment role. He and Rubinstein agreed that Rubinstein did not fit the culture.",
+        "zh": "他辭去管理職務，保留投資工作。他與Rubinstein都同意，對方不適應公司文化。"
+      },
+      "outcome": {
+        "en": "Rubinstein also left his post. Dalio stayed as co-chief investment officer and co-chairman at that time.",
+        "zh": "Rubinstein同時離任。達里奧當時留任聯席投資總監和聯席主席。"
+      },
+      "principles": [
+        "RD-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E106",
+          "source": "RD-S31",
+          "locator": "On the job he kept",
+          "paraphrase": "He gave up management and stayed as co-chief investment officer and co-chairman."
+        },
+        {
+          "ref": "RD-E107",
+          "source": "RD-S31",
+          "locator": "On Jon Rubinstein",
+          "paraphrase": "Rubinstein left the co-chief executive post in under a year. Dalio wrote that both agreed he did not fit the culture."
+        }
+      ]
+    },
+    {
+      "id": "RD-D12",
+      "year": 2017,
+      "title": {
+        "en": "Let staff grade him and weighed votes",
+        "zh": "讓員工評分，按能力計票"
+      },
+      "situation": {
+        "en": "In a 2017 talk he described how the firm handles criticism and disagreement.",
+        "zh": "他在2017年的演講中，講述公司怎樣處理批評和分歧。"
+      },
+      "choice": {
+        "en": "A colleague's email gave him a D-minus for a meeting, and everyone could read it. On another question the firm weighed votes by merit.",
+        "zh": "有同事發電郵，給他在會議的表現評D-，全公司都看得到。另一個問題則按各人能力計票。"
+      },
+      "outcome": {
+        "en": "He welcomed the email as feedback he needed. The weighted vote gave a different answer from the majority. He did not say how that choice turned out.",
+        "zh": "他說自己需要這樣的意見。加權後的結果與多數人不同，他沒有交代那個決定的成效。"
+      },
+      "principles": [
+        "RD-P04",
+        "RD-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E108",
+          "source": "RD-S02",
+          "locator": "On an email from a colleague",
+          "paraphrase": "A colleague gave him a D-minus for a badly prepared meeting, and the whole firm could read it."
+        },
+        {
+          "ref": "RD-E109",
+          "source": "RD-S02",
+          "locator": "On a weighted vote",
+          "paraphrase": "He showed a vote where weighing people by merit turned the majority result around."
+        }
+      ]
+    },
+    {
+      "id": "RD-D13",
+      "year": 2019,
+      "title": {
+        "en": "Called for capitalism to be reformed",
+        "zh": "呼籲改革資本主義"
+      },
+      "situation": {
+        "en": "He had made his fortune under capitalism and saw it failing most Americans, with gaps that kept growing.",
+        "zh": "他因資本主義致富，卻看到它對大部分美國人行不通，差距不斷擴大。"
+      },
+      "choice": {
+        "en": "He published an essay asking leaders to form a commission of able people from both parties, with clear measures of success.",
+        "zh": "他發表文章，呼籲領袖成立跨黨派委員會，召集有能力的人，並訂立清楚的成效指標。"
+      },
+      "outcome": {
+        "en": "In November 2026 he was still asking moderates on both sides to work together, and thought it very unlikely.",
+        "zh": "2026年11月，他仍然呼籲兩邊的溫和派合作，但認為極難實現。"
+      },
+      "principles": [
+        "RD-P17"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E110",
+          "source": "RD-S09",
+          "locator": "On what is wrong",
+          "paraphrase": "He wrote that capitalism was failing most Americans and widening the gaps between them."
+        },
+        {
+          "ref": "RD-E111",
+          "source": "RD-S09",
+          "locator": "On who should fix it",
+          "paraphrase": "He asked leaders to set up a commission of able people from both parties."
+        },
+        {
+          "ref": "RD-E112",
+          "source": "RD-S24",
+          "locator": "On the way out",
+          "paraphrase": "He sees one path that can work: moderates on both sides joining against the extremes."
+        },
+        {
+          "ref": "RD-E113",
+          "source": "RD-S24",
+          "locator": "On the odds",
+          "paraphrase": "He thinks that outcome is very unlikely."
+        }
+      ]
+    },
+    {
+      "id": "RD-D14",
+      "year": 2021,
+      "title": {
+        "en": "Wrote down his doubts about Bitcoin",
+        "zh": "寫下對比特幣的疑問"
+      },
+      "situation": {
+        "en": "People kept asking what he thought of Bitcoin. He said he was no expert.",
+        "zh": "不斷有人問他怎樣看比特幣，他說自己不是專家。"
+      },
+      "choice": {
+        "en": "He praised the invention and named its risks, above all a government ban. He would put in only money he could bear to lose 80 percent of.",
+        "zh": "他稱讚這項發明，並列出風險，最大的是政府禁止。他只會投入跌去八成也不介意的金額。"
+      },
+      "outcome": {
+        "en": "By July 2025 he said he held some, though not much. In 2026 he advised a bit of Bitcoin beside a larger weight in gold.",
+        "zh": "2025年7月，他說自己持有一些，但不多。2026年，他建議多持黃金，再加少量比特幣。"
+      },
+      "principles": [
+        "RD-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E114",
+          "source": "RD-S13",
+          "locator": "On his own knowledge",
+          "paraphrase": "He said he was no expert and would not bet on his own view of it."
+        },
+        {
+          "ref": "RD-E115",
+          "source": "RD-S13",
+          "locator": "On Bitcoin as an invention",
+          "paraphrase": "He called Bitcoin a remarkable invention.",
+          "quote": {
+            "text": "I believe Bitcoin is one hell of an invention.",
+            "lang": "en",
+            "translation": "我認為比特幣是一項了不起的發明。"
+          }
+        },
+        {
+          "ref": "RD-E116",
+          "source": "RD-S13",
+          "locator": "On its biggest risk",
+          "paraphrase": "He suspected that success itself would lead governments to try to kill it."
+        },
+        {
+          "ref": "RD-E117",
+          "source": "RD-S13",
+          "locator": "On how much to risk",
+          "paraphrase": "He would put in only money he could bear to see shrink by about 80 percent."
+        },
+        {
+          "ref": "RD-E118",
+          "source": "RD-S33",
+          "locator": "On his own holding",
+          "paraphrase": "In July 2025 he said he owned some Bitcoin, though not a lot."
+        },
+        {
+          "ref": "RD-E119",
+          "source": "RD-S22",
+          "locator": "On a bit of Bitcoin",
+          "paraphrase": "He favoured holding fewer bonds, more gold and a little Bitcoin."
+        }
+      ]
+    },
+    {
+      "id": "RD-D15",
+      "year": 2022,
+      "title": {
+        "en": "Dropped his line that cash is trash",
+        "zh": "收回「現金是垃圾」"
+      },
+      "situation": {
+        "en": "For years he had called cash a poor thing to hold. By October 2022 interest rates had risen and the Fed was shrinking its balance sheet.",
+        "zh": "他多年來認為不值得持有現金。到2022年10月，利率已上升，聯儲局也在縮減資產負債表。"
+      },
+      "choice": {
+        "en": "He wrote in public that the facts had changed and that he had changed his mind. He now rated cash as about neutral.",
+        "zh": "他公開寫道，事實變了，他的看法也變了，現在認為現金大致中性。"
+      },
+      "outcome": {
+        "en": "In 2026 he still wrote that cash would give the lowest returns over time.",
+        "zh": "2026年，他仍然寫道，現金長遠回報最低。"
+      },
+      "principles": [
+        "RD-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E120",
+          "source": "RD-S32",
+          "locator": "On the old view",
+          "paraphrase": "The magazine called him a longtime cash skeptic."
+        },
+        {
+          "ref": "RD-E121",
+          "source": "RD-S32",
+          "locator": "On cash in 2022",
+          "paraphrase": "With rates higher and the Fed shrinking its balance sheet, he now rated cash about neutral."
+        },
+        {
+          "ref": "RD-E122",
+          "source": "RD-S17",
+          "locator": "On cash",
+          "paraphrase": "He expects cash to give the lowest returns over time after tax."
+        }
+      ]
+    },
+    {
+      "id": "RD-D16",
+      "year": 2026,
+      "title": {
+        "en": "Advised spreading bets in the AI boom",
+        "zh": "AI熱潮中主張分散"
+      },
+      "situation": {
+        "en": "Technology shares were driving the market. He saw high risks and past cases where even later winners crashed on the way.",
+        "zh": "科技股帶動大市。他認為風險很高，而過往就連後來的贏家，途中也曾暴跌。"
+      },
+      "choice": {
+        "en": "In June 2026 he advised many balanced bets over a concentrated one, and no bet at all where you do not know enough.",
+        "zh": "2026年6月，他建議多項平衡投資，不要集中一項；認識不足時就不要下注。"
+      },
+      "outcome": {
+        "en": "The result is not known yet. In October 2026 he also warned that the fall in bonds probably had a long way to go.",
+        "zh": "結果仍未知道。2026年10月，他又警告債券的跌勢多半遠未結束。"
+      },
+      "principles": [
+        "RD-P16",
+        "RD-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "RD-E123",
+          "source": "RD-S21",
+          "locator": "On diversifying well",
+          "paraphrase": "He still aims for 15 good bets that do not move together, balanced by risk."
+        },
+        {
+          "ref": "RD-E124",
+          "source": "RD-S21",
+          "locator": "On past technology booms",
+          "paraphrase": "Even firms that later won, such as Microsoft and Apple, were crushed along the way."
+        },
+        {
+          "ref": "RD-E125",
+          "source": "RD-S21",
+          "locator": "On when to stay out",
+          "paraphrase": "He puts knowing when to pass on a bet level with knowing enough to make one."
+        },
+        {
+          "ref": "RD-E126",
+          "source": "RD-S23",
+          "locator": "On bonds in October 2026",
+          "paraphrase": "He expected the fall in bonds to go on for a long time."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "RD-M01",
+      "title": {
+        "en": "An economy is its transactions",
+        "zh": "經濟就是交易"
+      },
+      "text": {
+        "en": "Add up every purchase and you have the economy. A price is the total spent divided by the amount sold, so look at who is buying and with what money.",
+        "zh": "把所有買賣加起來，就是經濟。價格等於總支出除以賣出數量，所以要看誰在買，用甚麼錢買。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E127",
+          "source": "RD-S03",
+          "locator": "On what an economy is",
+          "paraphrase": "He treats an economy as all of its transactions added together.",
+          "quote": {
+            "text": "An economy is simply the sum of the transactions that make it up.",
+            "lang": "en",
+            "translation": "經濟不過是組成它的所有交易的總和。"
+          }
+        },
+        {
+          "ref": "RD-E128",
+          "source": "RD-S03",
+          "locator": "On price",
+          "paraphrase": "Divide total spending by the quantity sold and you get the price."
+        }
+      ]
+    },
+    {
+      "id": "RD-M02",
+      "title": {
+        "en": "Debt works like plaque",
+        "zh": "債務有如血管斑塊"
+      },
+      "text": {
+        "en": "Credit feeds an economy as blood feeds a body. When debt grows faster than income, payments build up and squeeze out other spending.",
+        "zh": "信貸滋養經濟，就像血液滋養身體。債務增長快過收入，還款便會積聚，擠壓其他開支。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E129",
+          "source": "RD-S22",
+          "locator": "On credit as circulation",
+          "paraphrase": "Debt payments build up like plaque and leave less room for other spending."
+        },
+        {
+          "ref": "RD-E130",
+          "source": "RD-S03",
+          "locator": "On long-term debt cycles",
+          "paraphrase": "In a long cycle, debt outgrows income until payments become too heavy."
+        },
+        {
+          "ref": "RD-E131",
+          "source": "RD-S04",
+          "locator": "On a sign of a bubble",
+          "paraphrase": "A classic warning is people borrowing more in order to pay what they already owe."
+        }
+      ]
+    },
+    {
+      "id": "RD-M03",
+      "title": {
+        "en": "The beautiful deleveraging",
+        "zh": "漂亮的去槓桿"
+      },
+      "text": {
+        "en": "A country can cut a debt burden by spending less, writing debt down, moving wealth and printing money. The art is mixing them so that growth and prices stay bearable.",
+        "zh": "國家減債有四種方法：節流、撇帳、轉移財富、印鈔。訣竅在於調配得宜，令增長和物價都可以承受。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E132",
+          "source": "RD-S05",
+          "locator": "On reducing debt",
+          "paraphrase": "He uses this name for a debt reduction in which the painful and easing measures are in balance."
+        },
+        {
+          "ref": "RD-E133",
+          "source": "RD-S04",
+          "locator": "On the four levers",
+          "paraphrase": "The skill lies in balancing the measures that push prices down with those that push them up."
+        },
+        {
+          "ref": "RD-E134",
+          "source": "RD-S03",
+          "locator": "On long-term debt cycles",
+          "paraphrase": "In a long cycle, debt outgrows income until payments become too heavy."
+        }
+      ]
+    },
+    {
+      "id": "RD-M04",
+      "title": {
+        "en": "The holy grail of investing",
+        "zh": "投資的聖杯"
+      },
+      "text": {
+        "en": "Ten or fifteen good bets that do not move together keep the return of each and remove most of the risk.",
+        "zh": "十至十五項互不相關的好投資，可保持原有回報，又減去大部分風險。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E135",
+          "source": "RD-S07",
+          "locator": "On the holy grail of investing",
+          "paraphrase": "Fifteen unrelated bets cut risk by more than 80 percent. A thousand related holdings cut it by around 15."
+        },
+        {
+          "ref": "RD-E136",
+          "source": "RD-S15",
+          "locator": "On what spreading does",
+          "paraphrase": "With similar returns and enough separation, risk falls by about 80 percent."
+        }
+      ]
+    },
+    {
+      "id": "RD-M05",
+      "title": {
+        "en": "The five steps",
+        "zh": "五個步驟"
+      },
+      "text": {
+        "en": "Set goals, meet the problems, diagnose their causes, design a fix and carry it out. When something fails, ask which step broke.",
+        "zh": "訂目標，面對問題，找出原因，設計方案，然後執行。失敗時，查是哪一步出錯。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E137",
+          "source": "RD-S06",
+          "locator": "On the five steps",
+          "paraphrase": "He says everyone who succeeds goes through five steps, starting with goals and problems."
+        },
+        {
+          "ref": "RD-E138",
+          "source": "RD-S06",
+          "locator": "On root causes",
+          "paraphrase": "The third step is to trace a problem to its real root cause, which is typically what people are like."
+        },
+        {
+          "ref": "RD-E139",
+          "source": "RD-S01",
+          "locator": "On the 5-Step Process",
+          "paraphrase": "His process starts with clear goals, refuses to tolerate problems and looks for their causes."
+        },
+        {
+          "ref": "RD-E140",
+          "source": "RD-S01",
+          "locator": "Principle 152",
+          "paraphrase": "When something fails, he asks at which of the five steps it went wrong."
+        }
+      ]
+    },
+    {
+      "id": "RD-M06",
+      "title": {
+        "en": "Two selves in one head",
+        "zh": "一個腦袋，兩個自己"
+      },
+      "text": {
+        "en": "An emotional self takes criticism as an attack, and a thinking self wants to learn from it. A group can help the second one win.",
+        "zh": "感性的自己把批評當成攻擊，理性的自己想從中學習。身邊的人可以幫助後者勝出。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E141",
+          "source": "RD-S02",
+          "locator": "On two sides of the mind",
+          "paraphrase": "He sees an emotional self and a thinking self that often fight each other."
+        },
+        {
+          "ref": "RD-E142",
+          "source": "RD-S02",
+          "locator": "On criticism",
+          "paraphrase": "He says a group can win the fight against the urge to treat criticism as attack."
+        }
+      ]
+    },
+    {
+      "id": "RD-M07",
+      "title": {
+        "en": "Another one of those",
+        "zh": "又是同類事件"
+      },
+      "text": {
+        "en": "Almost everything has happened before to someone else. Study many cases, as a doctor does, and you know what usually comes next.",
+        "zh": "幾乎每件事都曾經發生在別人身上。像醫生一樣研究多個病例，就知道接着通常會怎樣。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E143",
+          "source": "RD-S18",
+          "locator": "On another one of those",
+          "paraphrase": "He came to see almost every event as one more case of something that had happened before."
+        },
+        {
+          "ref": "RD-E144",
+          "source": "RD-S01",
+          "locator": "Principle 68",
+          "paraphrase": "Every problem belongs to a type, and each type should have its own rule."
+        },
+        {
+          "ref": "RD-E145",
+          "source": "RD-S12",
+          "locator": "On studying cases",
+          "paraphrase": "He studies depressions as a doctor studies many cases of one illness."
+        }
+      ]
+    }
+  ],
+  "blindSpots": [
+    {
+      "id": "RD-B01",
+      "title": {
+        "en": "He warns early and often",
+        "zh": "警告得早，又頻密"
+      },
+      "text": {
+        "en": "He expected collapse in 1982 and a weak recovery in 2009, and markets rose. A critical book, which he disputes, says he told clients in 2015 that it resembled 1937, and no crash came. He says early debt warnings bred complacency but were right to give.",
+        "zh": "他在1982年預言崩潰，2009年預期復蘇乏力，股市卻上升。一本他不認同的書說，2015年他向客戶指情況有如1937年，但沒有出現股災。他說過早的債務警告令人鬆懈，但當時擔心是對的。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E146",
+          "source": "RD-S08",
+          "locator": "On his timing",
+          "paraphrase": "He declared economic collapse at the very bottom of the stock market."
+        },
+        {
+          "ref": "RD-E147",
+          "source": "RD-S27",
+          "locator": "On 2009",
+          "paraphrase": "He expected a weak recovery. The fund gained 4 percent while the Dow rose 19."
+        },
+        {
+          "ref": "RD-E148",
+          "source": "RD-S29",
+          "locator": "On the warning of 2015",
+          "paraphrase": "In March 2015 he told clients that conditions resembled 1937, before a crash. None followed."
+        },
+        {
+          "ref": "RD-E149",
+          "source": "RD-S30",
+          "locator": "On his reply to the book",
+          "paraphrase": "Dalio says a fact checker found more than 400 made-up points in the book this account comes from."
+        },
+        {
+          "ref": "RD-E150",
+          "source": "RD-S22",
+          "locator": "On early warnings",
+          "paraphrase": "He says early warnings about debt have made people complacent."
+        }
+      ]
+    },
+    {
+      "id": "RD-B02",
+      "title": {
+        "en": "His bluntness can hurt people",
+        "zh": "太直率會傷人"
+      },
+      "text": {
+        "en": "Colleagues told him in about 1993 that he demoralised people, and he had not known it. A reporter in 2011 saw criticism flow only downward.",
+        "zh": "大約1993年，同事說他令人士氣低落，他自己並不知道。2011年，有記者看到批評只由上而下。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E151",
+          "source": "RD-S08",
+          "locator": "On his review of 1993",
+          "paraphrase": "Senior colleagues told him that his bluntness upset and demoralised people."
+        },
+        {
+          "ref": "RD-E152",
+          "source": "RD-S28",
+          "locator": "On the memo of 1993",
+          "paraphrase": "He says he had not known that he was making people feel bad."
+        },
+        {
+          "ref": "RD-E153",
+          "source": "RD-S27",
+          "locator": "On who criticises whom",
+          "paraphrase": "The reporter saw seniors criticise juniors and never saw the reverse."
+        }
+      ]
+    },
+    {
+      "id": "RD-B03",
+      "title": {
+        "en": "Many people cannot work his way",
+        "zh": "很多人受不了他的方式"
+      },
+      "text": {
+        "en": "He says the method is wrong for 25 to 30 percent of people. A magazine found that about a quarter of new hires left within two years.",
+        "zh": "他說這個方法不適合25%至30%的人。有雜誌報道，約四分之一新員工兩年內離開。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E154",
+          "source": "RD-S02",
+          "locator": "On who it suits",
+          "paraphrase": "The firm found that this way of working is wrong for 25 to 30 percent of people."
+        },
+        {
+          "ref": "RD-E155",
+          "source": "RD-S08",
+          "locator": "On who leaves",
+          "paraphrase": "Perhaps a third of newcomers are gone within about 18 months."
+        },
+        {
+          "ref": "RD-E156",
+          "source": "RD-S27",
+          "locator": "On turnover",
+          "paraphrase": "The magazine reported that about a quarter of new hires were gone within two years."
+        }
+      ]
+    },
+    {
+      "id": "RD-B04",
+      "title": {
+        "en": "He had not studied pandemics",
+        "zh": "他沒有研究過疫情"
+      },
+      "text": {
+        "en": "In March 2020 he wrote that the virus, as the cause of the slump, had surprised him. He lost 13 percent that year. He noted that pandemics had happened many times before his lifetime, and he then added them to his study of history.",
+        "zh": "2020年3月，他寫道沒有料到衰退的起因會是病毒，那年他虧損13%。他指出疫情在他出生前已發生過很多次，其後把它納入歷史研究。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E157",
+          "source": "RD-S11",
+          "locator": "On the cause of the slump",
+          "paraphrase": "He had worried about a downturn, and the pandemic as its cause took him by surprise."
+        },
+        {
+          "ref": "RD-E158",
+          "source": "RD-S11",
+          "locator": "On what he did not know",
+          "paraphrase": "In March 2020 he wrote that he knew far less than he did not know."
+        },
+        {
+          "ref": "RD-E159",
+          "source": "RD-S15",
+          "locator": "On returns since 1982",
+          "paraphrase": "He counts one bad year since then, 2020, when he lost 13 percent."
+        },
+        {
+          "ref": "RD-E172",
+          "source": "RD-S12",
+          "locator": "Introduction, on the pandemic",
+          "paraphrase": "He writes that pandemics had happened many times before his lifetime, and that past pandemics then became part of his study."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "RD-C01",
+      "title": {
+        "en": "From certainty to doubt",
+        "zh": "由肯定變成存疑"
+      },
+      "text": {
+        "en": "After the failed forecast he stopped assuming he was right. He looked for able critics and spread his bets.",
+        "zh": "預測失敗之後，他不再假定自己正確，開始找能幹的人反駁自己，並分散投資。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E160",
+          "source": "RD-S02",
+          "locator": "On the lesson of his failure",
+          "paraphrase": "The failure made him stop assuming he was right and ask how he could know it."
+        },
+        {
+          "ref": "RD-E161",
+          "source": "RD-S28",
+          "locator": "On three lessons of 1982",
+          "paraphrase": "He decided to seek able critics, spread risk better and study what he had never lived through."
+        }
+      ],
+      "year": 1982
+    },
+    {
+      "id": "RD-C02",
+      "title": {
+        "en": "From blunt habit to open rules",
+        "zh": "由直率變成訂明規則"
+      },
+      "text": {
+        "en": "He learned that his frankness was hurting colleagues. He talked with each person and agreed on how to behave, and it pushed him further to write principles down.",
+        "zh": "他得知自己的坦率傷害了同事。他逐一與他們談，商定相處方式，也因此更積極地寫下原則。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E162",
+          "source": "RD-S08",
+          "locator": "On his review of 1993",
+          "paraphrase": "Senior colleagues told him that his bluntness upset and demoralised people."
+        },
+        {
+          "ref": "RD-E163",
+          "source": "RD-S28",
+          "locator": "On the memo of 1993",
+          "paraphrase": "He says he had not known that he was making people feel bad."
+        },
+        {
+          "ref": "RD-E164",
+          "source": "RD-S08",
+          "locator": "On what he did next",
+          "paraphrase": "He sat down with each person, and they agreed how to treat one another. That pushed him to write down principles."
+        }
+      ],
+      "year": 1993
+    },
+    {
+      "id": "RD-C03",
+      "title": {
+        "en": "Cash moved from trash to neutral",
+        "zh": "現金由垃圾變中性"
+      },
+      "text": {
+        "en": "Higher interest rates led him to withdraw a view he had held for years.",
+        "zh": "利率上升，他收回了多年來的看法。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E165",
+          "source": "RD-S32",
+          "locator": "On the old view",
+          "paraphrase": "The magazine called him a longtime cash skeptic."
+        },
+        {
+          "ref": "RD-E166",
+          "source": "RD-S32",
+          "locator": "On cash in 2022",
+          "paraphrase": "With rates higher and the Fed shrinking its balance sheet, he now rated cash about neutral."
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "id": "RD-C04",
+      "title": {
+        "en": "From managing to mentoring and back to investing",
+        "zh": "由管理到指導，再回到投資"
+      },
+      "text": {
+        "en": "He gave up management in 2017 and stayed on as co-chief investment officer until 2020. He left the chair at the end of 2021 and turned to mentoring. In 2025 he took over investing at his family office.",
+        "zh": "他在2017年放下管理工作，留任聯席投資總監至2020年。2021年底卸任主席，轉為指導別人。2025年，他接手管理家族辦公室的投資。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E167",
+          "source": "RD-S31",
+          "locator": "On the job he kept",
+          "paraphrase": "He gave up management and stayed as co-chief investment officer and co-chairman."
+        },
+        {
+          "ref": "RD-E168",
+          "source": "RD-S26",
+          "locator": "On his part today",
+          "paraphrase": "The firm calls him its founder and a mentor to many there."
+        },
+        {
+          "ref": "RD-E169",
+          "source": "RD-S34",
+          "locator": "On his role in 2025",
+          "paraphrase": "He took over as de facto chief investment officer of his family office."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "RD-C05",
+      "title": {
+        "en": "A small place for Bitcoin",
+        "zh": "給比特幣一個小位置"
+      },
+      "text": {
+        "en": "In 2021 he would not bet on his own view of it. In 2022 he called 1 to 2 percent of a portfolio reasonable. In 2026 he suggested a bit of it beside a larger weight in gold.",
+        "zh": "2021年，他不肯按自己對比特幣的看法下注。2022年，他說佔組合1%至2%算合理。2026年，他建議多持黃金，再加少量比特幣。"
+      },
+      "evidence": [
+        {
+          "ref": "RD-E170",
+          "source": "RD-S13",
+          "locator": "On his own knowledge",
+          "paraphrase": "He said he was no expert and would not bet on his own view of it."
+        },
+        {
+          "ref": "RD-E171",
+          "source": "RD-S22",
+          "locator": "On a bit of Bitcoin",
+          "paraphrase": "He favoured holding fewer bonds, more gold and a little Bitcoin."
+        },
+        {
+          "ref": "RD-E174",
+          "source": "RD-S33",
+          "locator": "On his earlier advice",
+          "paraphrase": "In 2022 he called holding 1 to 2 percent in Bitcoin reasonable. In July 2025 he recommended up to 15 percent in Bitcoin and gold together."
+        }
+      ],
+      "year": 2022
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "How do I know I am right, and who is able enough to show me I am wrong?",
+      "zh": "我憑甚麼肯定自己是對的？誰有能力證明我錯？"
+    },
+    {
+      "en": "Has this happened before, in another time or country?",
+      "zh": "這件事在別的年代或國家發生過嗎？"
+    },
+    {
+      "en": "Which kind of problem is this, and what is my rule for that kind?",
+      "zh": "這是哪一類問題？我對這一類有甚麼原則？"
+    },
+    {
+      "en": "Who owes money to whom, and what will they be forced to do?",
+      "zh": "誰欠誰錢？他們會被迫做甚麼？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "One possible result could ruin him.",
+      "zh": "有任何一個結果足以令他破產。"
+    },
+    {
+      "en": "He does not know enough to make the bet.",
+      "zh": "他認識不足，不能下注。"
+    },
+    {
+      "en": "Able people disagree and he has not yet understood their reasoning.",
+      "zh": "能幹的人反對，而他還未明白對方的理由。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "State the goal and the kind of problem.",
+      "zh": "說清楚目標，以及這是哪一類問題。"
+    },
+    {
+      "en": "Gather earlier cases and find what caused the result in each.",
+      "zh": "搜集過往個案，找出每次的成因。"
+    },
+    {
+      "en": "Write the rule and test it on those cases.",
+      "zh": "寫下規則，用這些個案測試。"
+    },
+    {
+      "en": "Ask at least three able people to attack the reasoning.",
+      "zh": "請至少三個能幹的人反駁推理。"
+    },
+    {
+      "en": "Size the choice so that no result can ruin you, and spread the rest.",
+      "zh": "控制注碼，確保沒有結果會令你破產，其餘的分散投放。"
+    },
+    {
+      "en": "Decide, watch what happens, and rewrite the rule after a mistake.",
+      "zh": "作決定，留意結果，犯錯之後修改規則。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Debt and money cycles, currencies, bonds, gold, spreading risk across a portfolio, and running a firm that records and tests its decisions.",
+      "zh": "債務和貨幣周期、匯率、債券、黃金、分散組合風險，以及管理一家記錄並測試決定的公司。"
+    },
+    "outside": {
+      "en": "Dating a crisis, picking which new technology firm will win, and shocks that begin outside money, such as a pandemic. He calls himself no expert on Bitcoin.",
+      "zh": "預測危機何時發生、挑選哪家新科技公司會勝出，以及源自金融以外的衝擊，例如疫情。他說自己不是比特幣專家。"
+    }
+  },
+  "voice": [
+    {
+      "en": "Explains how a thing works before saying what to do.",
+      "zh": "先解釋事情怎樣運作，再說應該怎樣做。"
+    },
+    {
+      "en": "Compares economies with machines, bodies and illnesses.",
+      "zh": "把經濟比作機器、身體和疾病。"
+    },
+    {
+      "en": "Tells you how sure he is, and asks you to think for yourself.",
+      "zh": "說明自己有多大把握，並請你自己思考。"
+    },
+    {
+      "en": "Talks about his own failures readily, with dates and sums.",
+      "zh": "樂於講自己的失敗，連年份和金額都說出來。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 7,
+      "why": {
+        "en": "All Weather was built to last without forecasts, and he studies cycles that run for decades. His forecasts of collapse in 1982 and of a weak recovery in 2009 were wrong.",
+        "zh": "全天候組合不靠預測，為長期持有而設，他也研究長達幾十年的週期。不過，他1982年預言崩潰、2009年預測復蘇乏力，兩次都錯。"
+      },
+      "evidence": [
+        "RD-D06",
+        "RD-P13",
+        "RD-B01"
+      ]
+    },
+    "judgement": {
+      "score": 7,
+      "why": {
+        "en": "He warned Washington about the banks during the boom of 2007, and he shows his reasoning so that others can attack it. His forecasts of 1982 and 2009 were wrong.",
+        "zh": "2007年市場暢旺時，他向華府警告銀行有問題。他也會交代理由，讓人反駁。1982年和2009年的預測，他都錯了。"
+      },
+      "evidence": [
+        "RD-D07",
+        "RD-D02",
+        "RD-D08",
+        "RD-P03"
+      ]
+    },
+    "risk": {
+      "score": 8,
+      "why": {
+        "en": "His rules rest on many independent bets and no chance of ruin, and they held in 2008. He was nearly wiped out in 1982 and lost 13 percent in 2020.",
+        "zh": "他靠多個互不相關的投注，並排除破產的可能，2008年也守得住。1982年他幾乎輸光，2020年虧損13%。"
+      },
+      "evidence": [
+        "RD-P10",
+        "RD-P11",
+        "RD-D07",
+        "RD-D02",
+        "RD-B04"
+      ]
+    },
+    "execution": {
+      "score": 7,
+      "why": {
+        "en": "He rebuilt his firm after losing nearly everyone in 1982 and ran it by coded rules. His record is in one business, and settling who should lead it was painful.",
+        "zh": "1982年他幾乎遣散所有人，其後重建公司，並用寫成程式的規則運作。他的成績集中在一門生意，處理高層人選的過程也很痛苦。"
+      },
+      "evidence": [
+        "RD-D02",
+        "RD-D04",
+        "RD-D06",
+        "RD-D10"
+      ]
+    },
+    "learning": {
+      "score": 9,
+      "why": {
+        "en": "He built his method on his error of 1982, dropped his line on cash in public and wrote his principles for others. In 2009 he again forecast too weak an economy.",
+        "zh": "他由1982年的錯誤建立自己的方法，公開收回「現金是垃圾」的說法，並把原則寫下來給人用。2009年他再次把經濟看得太差。"
+      },
+      "evidence": [
+        "RD-C01",
+        "RD-C03",
+        "RD-P07",
+        "RD-D09",
+        "RD-B01"
+      ]
+    },
+    "people": {
+      "score": 5,
+      "why": {
+        "en": "He weighs opinions by record and lets staff grade him in the open. He estimated that perhaps a third of newcomers soon leave, and in 2016 and 2017 two of his co-chief executives gave up the post.",
+        "zh": "他按往績衡量意見，也讓員工公開評分。他估計約三分之一新人很快離開，2016和2017年先後有兩名與他共事的聯席行政總裁卸任。"
+      },
+      "evidence": [
+        "RD-P04",
+        "RD-D12",
+        "RD-D05",
+        "RD-D11",
+        "RD-B02",
+        "RD-D10"
+      ]
+    }
+  }
+}

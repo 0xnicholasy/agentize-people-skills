@@ -6,7 +6,7 @@
     {
       "name": "agentize-people",
       "source": "./",
-      "description": "Ask how Munger, Buffett, Musk or Li Ka-shing would decide. Unofficial simulations with sources."
+      "description": "Ask how one of twelve people would decide, from Munger and Bezos to Lee Kuan Yew and Socrates. Unofficial simulations with sources."
     }
   ]
 }
