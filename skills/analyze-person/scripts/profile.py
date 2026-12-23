@@ -617,8 +617,19 @@ def passages(path, cache):
             out += [
                 f"## {owner['id']} {owner['title']['en']}",
                 f"CLAIM: {body['en']}",
-                "",
             ]
+            for field in ("situation", "outcome", "when", "limits", "revised"):
+                if owner.get(field):
+                    out.append(f"{field.upper()}: {owner[field]['en']}")
+            for field in ("year", "from", "to"):
+                if owner.get(field):
+                    out.append(f"{field.upper()}: {owner[field]}")
+            if owner.get("contradiction"):
+                c = owner["contradiction"]
+                out.append(
+                    f"CONTRADICTION: {c['text']['en']} (open the text of {', '.join(c['sources'])})"
+                )
+            out.append("")
         sid = e["source"]
         if sid not in texts:
             raw = cached(cache, slug, sid)

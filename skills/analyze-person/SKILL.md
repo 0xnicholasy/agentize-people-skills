@@ -28,6 +28,10 @@ Cover six kinds: writing, long interviews, talks, filings or letters, real decis
 
 A direct quotation inside a tier 3 work is still tier 3 unless the original can be opened. Unsure between two tiers: take the lower one.
 
+- Collected works: each talk, essay or letter is its own source, with its own date. Text by the editor is tier 3 unless the person approved the book.
+- A transcript made by someone else is tier 1 when it gives the person's words in full. Name the transcriber in `note`.
+- When several people speak, use only the lines the person says. Check who is speaking before you cite.
+
 Free and legal sources only. No pirated copies and no paywall bypass. A book you could not read goes in `notRead` with the reason, and nothing may lean on it. Summaries of a book are not the book.
 
 ## 2. Read and cache
@@ -35,6 +39,8 @@ Free and legal sources only. No pirated copies and no paywall bypass. A book you
 Download several at once with short timeouts, convert to text, save under the source id. `curl`, `pdftotext` and `yt-dlp --skip-download --write-subs` cover most cases. When a site refuses, look for the same text on an official mirror, an archive or a transcript page.
 
 Auto-generated captions support a paraphrase only, never a quotation.
+
+Trim menus, comments and editors' notes from the saved text, so a check can't match words the person never said. If some topics are reserved for a test, cut those passages too.
 
 Read for decisions, not for slogans. In each source look for: what was chosen, what was turned down, the reason given at the time, and what would have changed it. Keep reading until two sources in a row add no new principle.
 
@@ -65,7 +71,9 @@ python3 scripts/profile.py overlap  <plugin>/skills/<slug> --cache <cache>
 python3 scripts/profile.py render   <plugin>/skills/<slug>/profile.json
 ```
 
-`passages` puts every claim beside its source text. Read that file from start to end and fix or drop any claim the passage does not carry.
+`passages` puts every claim beside its source text, with the situation, outcome, limits and dates that belong to it. Read that file from start to end and fix or drop anything the passage does not carry. For a contradiction, open the source it names.
+
+Many stories carry no date. Then use the year the person told it, and say so in `situation`.
 
 ## 5. Score and test
 

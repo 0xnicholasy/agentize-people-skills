@@ -1,0 +1,2474 @@
+{
+  "schema": 1,
+  "slug": "charlie-munger",
+  "code": "CM",
+  "name": {
+    "en": "Charlie Munger",
+    "zh": "查理·芒格"
+  },
+  "build": {
+    "en": "Contrarian Polymath",
+    "zh": "逆向通才"
+  },
+  "summary": {
+    "en": "Munger asks how a plan could fail and stays away from that. He tests what is left with basic ideas from many fields and a list of common mental errors. Most proposals get a no. When the odds are plainly good he buys a lot of a strong business at a fair price and keeps it for decades.",
+    "zh": "芒格先想一個計劃會怎樣失敗，然後避開。餘下的選擇，他用多個學科的基本道理和一張常見誤判清單來檢查。大部分提議他都會拒絕。勝算明顯時，他會以合理價錢重注買入優質企業，一直持有幾十年。"
+  },
+  "status": {
+    "living": false,
+    "born": 1924,
+    "died": "2023-11-28",
+    "role": {
+      "en": "Vice chairman of Berkshire Hathaway until his death in 2023",
+      "zh": "巴郡副主席，任職至2023年去世"
+    },
+    "era": {
+      "en": "1962 to 2023",
+      "zh": "1962年至2023年"
+    },
+    "domain": {
+      "en": "Investing, business and law",
+      "zh": "投資、商業和法律"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "CM-S32",
+      "CM-S31"
+    ]
+  },
+  "horizon": "2023-10-30",
+  "sources": [
+    {
+      "id": "CM-S01",
+      "title": "Talk One: Harvard School Commencement Speech",
+      "by": "Charlie Munger",
+      "date": "1986-06-13",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S02",
+      "title": "Talk Two: A Lesson on Elementary, Worldly Wisdom (USC)",
+      "by": "Charlie Munger",
+      "date": "1994-04-14",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S03",
+      "title": "Talk Three: A Lesson on Elementary, Worldly Wisdom, Revisited (Stanford Law School)",
+      "by": "Charlie Munger",
+      "date": "1996-04-19",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S04",
+      "title": "Talk Four: Practical Thought about Practical Thought?",
+      "by": "Charlie Munger",
+      "date": "1996-07-20",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "part"
+    },
+    {
+      "id": "CM-S05",
+      "title": "Talk Five: The Need for More Multidisciplinary Skills from Professionals",
+      "by": "Charlie Munger",
+      "date": "1998-04-24",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S06",
+      "title": "Talk Six: Investment Practices of Leading Charitable Foundations",
+      "by": "Charlie Munger",
+      "date": "1998-10-14",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S07",
+      "title": "Talk Seven: Breakfast Meeting of the Philanthropy Roundtable",
+      "by": "Charlie Munger",
+      "date": "2000-11-10",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S08",
+      "title": "Talk Eight: The Great Financial Scandal of 2003",
+      "by": "Charlie Munger",
+      "date": "2000",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full",
+      "note": "A satire he wrote. Used for his view of accounting, never as a real event."
+    },
+    {
+      "id": "CM-S09",
+      "title": "Talk Nine: Academic Economics (UC Santa Barbara)",
+      "by": "Charlie Munger",
+      "date": "2003-10-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S10",
+      "title": "Talk Ten: USC Gould School of Law Commencement Address",
+      "by": "Charlie Munger",
+      "date": "2007-05-13",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full"
+    },
+    {
+      "id": "CM-S11",
+      "title": "Talk Eleven: The Psychology of Human Misjudgment",
+      "by": "Charlie Munger",
+      "date": "2005",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "full",
+      "note": "Talks of 1992, 1994 and 1995, merged and rewritten by Munger in 2005."
+    },
+    {
+      "id": "CM-S12",
+      "title": "Poor Charlie's Almanack, front matter and chapters one and three",
+      "by": "Peter D. Kaufman (editor), Michael Broggie",
+      "date": "2005",
+      "kind": "biography",
+      "tier": 2,
+      "url": "https://stripe.press/poor-charlies-almanack/book",
+      "read": "part",
+      "approval": "Munger signed the book's Rebuttal chapter, wrote a Revisited note after most of the talks, and made Talk Eleven especially for this book.",
+      "note": "First published 2005. The text read is a later edition."
+    },
+    {
+      "id": "CM-S13",
+      "title": "Vice Chairman's Thoughts: Past and Future",
+      "by": "Charlie Munger",
+      "date": "2015",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+      "read": "full",
+      "note": "Signed essay in Berkshire's 2014 shareholder letter."
+    },
+    {
+      "id": "CM-S14",
+      "title": "Berkshire Hathaway annual meeting 1994, morning",
+      "by": "Warren Buffett and Charlie Munger",
+      "date": "1994-04-25",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/1994/04/25/morning-session---1994-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Munger's own lines are used as evidence."
+    },
+    {
+      "id": "CM-S15",
+      "title": "Berkshire Hathaway annual meeting 1997, afternoon",
+      "by": "Warren Buffett and Charlie Munger",
+      "date": "1997-05-05",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/1997/05/05/afternoon-session---1997-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Munger's own lines are used as evidence."
+    },
+    {
+      "id": "CM-S16",
+      "title": "Berkshire Hathaway annual meeting 1998, afternoon",
+      "by": "Warren Buffett and Charlie Munger",
+      "date": "1998-05-04",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/1998/05/04/afternoon-session---1998-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Munger's own lines are used as evidence."
+    },
+    {
+      "id": "CM-S17",
+      "title": "Berkshire Hathaway annual meeting 2001, morning",
+      "by": "Warren Buffett and Charlie Munger",
+      "date": "2001-04-28",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2001/04/28/morning-session---2001-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Munger's own lines are used as evidence."
+    },
+    {
+      "id": "CM-S18",
+      "title": "Berkshire Hathaway annual meeting 2003, morning",
+      "by": "Warren Buffett and Charlie Munger",
+      "date": "2003-05-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2003/05/03/morning-session---2003-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Munger's own lines are used as evidence."
+    },
+    {
+      "id": "CM-S19",
+      "title": "Berkshire Hathaway annual meeting 2003, afternoon",
+      "by": "Warren Buffett and Charlie Munger",
+      "date": "2003-05-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2003/05/03/afternoon-session---2003-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Munger's own lines are used as evidence."
+    },
+    {
+      "id": "CM-S20",
+      "title": "Daily Journal annual meeting 2017",
+      "by": "Charlie Munger",
+      "date": "2017",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2017/02/17/charlie-munger-full-transcript-of-daily-journal-annual-meeting-2017/",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date."
+    },
+    {
+      "id": "CM-S21",
+      "title": "Daily Journal annual meeting 2018",
+      "by": "Charlie Munger",
+      "date": "2018",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2018/02/19/charlie-munger-full-transcript-of-daily-journal-annual-meeting-2018",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date."
+    },
+    {
+      "id": "CM-S22",
+      "title": "Daily Journal annual meeting 2019",
+      "by": "Charlie Munger",
+      "date": "2019",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2019/03/03/charlie-munger-full-transcript-of-daily-journal-annual-meeting-2019",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date."
+    },
+    {
+      "id": "CM-S23",
+      "title": "Daily Journal annual meeting 2020",
+      "by": "Charlie Munger",
+      "date": "2020",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2020/02/28/charlie-munger-full-transcript-of-daily-journal-annual-meeting-2020",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date."
+    },
+    {
+      "id": "CM-S24",
+      "title": "Daily Journal annual meeting 2021",
+      "by": "Charlie Munger",
+      "date": "2021",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2021/02/26/charlie-munger-full-transcript-of-daily-journal-annual-meeting-2021",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date."
+    },
+    {
+      "id": "CM-S25",
+      "title": "Daily Journal annual meeting 2022",
+      "by": "Charlie Munger",
+      "date": "2022",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2022/06/03/charlie-munger-full-transcript-of-daily-journals-2022-annual-meeting",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date."
+    },
+    {
+      "id": "CM-S26",
+      "title": "Daily Journal annual meeting 2023, part 1",
+      "by": "Charlie Munger",
+      "date": "2023",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.gurufocus.com/news/2136260/charlie-munger-daily-journal-2023-shareholder-meeting-part-1",
+      "read": "part",
+      "note": "Third-party transcript. Dated by year because the page gives its posting date, not the meeting date. Has gaps marked indiscernible."
+    },
+    {
+      "id": "CM-S27",
+      "title": "Fireside chat with Michigan Ross students",
+      "by": "Charlie Munger",
+      "date": "2017-02-15",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://latticeworkinvesting.com/2017/04/03/fireside-chat-with-charlie-munger-full-transcript",
+      "read": "part",
+      "note": "Third-party transcript."
+    },
+    {
+      "id": "CM-S28",
+      "title": "Acquired podcast interview",
+      "by": "Charlie Munger",
+      "date": "2023-10-30",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.acquired.fm/episodes/charlie-munger",
+      "read": "part",
+      "note": "Dated by episode release."
+    },
+    {
+      "id": "CM-S29",
+      "title": "Blue Chip Stamps letter to shareholders for 1982",
+      "by": "Charlie Munger",
+      "date": "1983",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://www.gurufocus.com/news/2135167/charlie-mungers-1982-letter-to-wesco-shareholders",
+      "read": "part",
+      "note": "The page calls it a Wesco letter. The text is the Blue Chip Stamps letter, signed by Munger as its chairman."
+    },
+    {
+      "id": "CM-S30",
+      "title": "Berkshire Hathaway shareholder letter for 1989",
+      "by": "Warren Buffett",
+      "date": "1990",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.berkshirehathaway.com/letters/1989.html",
+      "read": "part"
+    },
+    {
+      "id": "CM-S31",
+      "title": "Charlie Munger: The Architect of Berkshire Hathaway",
+      "by": "Warren Buffett",
+      "date": "2024",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "CM-S32",
+      "title": "Charlie Munger (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Charlie_Munger",
+      "read": "part"
+    },
+    {
+      "id": "CM-S33",
+      "title": "Munger Hall (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Munger_Hall",
+      "read": "part"
+    },
+    {
+      "id": "CM-S34",
+      "title": "Buffett's friend at Daily Journal halves Alibaba's stake",
+      "by": "South China Morning Post, on Yahoo Finance",
+      "date": "2022-04",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://finance.yahoo.com/news/buffetts-friend-daily-journal-halves-093000381.html",
+      "read": "part"
+    },
+    {
+      "id": "CM-S35",
+      "title": "South Belridge Oil Field (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/South_Belridge_Oil_Field",
+      "read": "part"
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Damn Right! by Janet Lowe (2000)",
+      "why": "In copyright, with no free legal copy found."
+    },
+    {
+      "title": "Stanford Lawyer interview (2009)",
+      "why": "The site refused the request and no other copy was found."
+    },
+    {
+      "title": "Caltech conversation (December 2020)",
+      "why": "A transcript page exists but was not opened in this run."
+    },
+    {
+      "title": "Wall Street Journal article on banning crypto (2023)",
+      "why": "Behind a paywall."
+    },
+    {
+      "title": "Wesco Financial letters, 1983 to 1995",
+      "why": "The copy found is a scan without text and was not converted."
+    },
+    {
+      "title": "Wesco Financial letters for 2004 and 2009",
+      "why": "Skimmed only. Nothing was taken from them."
+    },
+    {
+      "title": "Daily Journal annual meetings before 2017",
+      "why": "Not used. Only later meetings were read."
+    }
+  ],
+  "principles": [
+    {
+      "id": "CM-P01",
+      "title": {
+        "en": "Ask how it fails, then avoid that",
+        "zh": "先想怎樣會失敗，然後避開"
+      },
+      "statement": {
+        "en": "He turns a problem round. He asks what would surely ruin the plan, lists those causes and keeps away from them before he looks for ways to succeed.",
+        "zh": "他會把問題倒過來想：甚麼事一定會毀掉這個計劃？先列出來，全部避開，之後才去想怎樣成功。"
+      },
+      "when": {
+        "en": "Any plan with a bad outcome that could be avoided, above all when the direct route to success is unclear.",
+        "zh": "計劃有可以避免的壞結果時，尤其是未看清怎樣才會成功的時候。"
+      },
+      "limits": {
+        "en": "It removes bad choices and does not pick the best one. He still needs the odds and the alternatives for that.",
+        "zh": "這個方法只能剔除壞選擇，選不出最好的一個。要選最好的，仍然要看勝算和其他選擇。"
+      },
+      "from": 1986,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E001",
+          "source": "CM-S01",
+          "locator": "Closing section, on Jacobi and Johnny Carson",
+          "paraphrase": "He tells graduates that many hard problems give way only when worked in reverse, and builds the whole speech as a recipe for misery."
+        },
+        {
+          "ref": "CM-E002",
+          "source": "CM-S11",
+          "locator": "Preface, on his two turns of mind",
+          "paraphrase": "He looked for good judgment mainly by gathering cases of bad judgment and working out how to stay clear of them."
+        },
+        {
+          "ref": "CM-E003",
+          "source": "CM-S23",
+          "locator": "Question 28, on wartime weather forecasting",
+          "paraphrase": "Clearing pilots to fly in the war, he asked what would most easily kill them. His answers were icing and an empty fuel tank, so he stayed far away from both."
+        }
+      ],
+      "decision": "CM-D01",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P02",
+      "title": {
+        "en": "Use basic ideas from many fields",
+        "zh": "用多個學科的基本道理"
+      },
+      "statement": {
+        "en": "He explains a problem with the few big ideas of several fields, such as maths, biology, psychology and economics, and ignores which department owns the question.",
+        "zh": "他用數學、生物、心理學、經濟學等學科最重要的幾個道理去解釋問題，不理會問題屬於哪個部門或專業。"
+      },
+      "when": {
+        "en": "Problems that specialists have framed in the terms of one field, or that have several causes at once.",
+        "zh": "專家只用自己一行的角度看問題，或者問題同時有幾個成因的時候。"
+      },
+      "limits": {
+        "en": "The ideas are first-year level and must be practised until fluent. They do not replace expert skill where the work is technical.",
+        "zh": "這些只是大學一年級程度的道理，還要練到純熟。技術工作仍然要靠專家。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E004",
+          "source": "CM-S02",
+          "locator": "Opening section, on mental models",
+          "paraphrase": "Loose facts are of no use until they hang on models, and those models have to be drawn from several fields."
+        },
+        {
+          "ref": "CM-E005",
+          "source": "CM-S03",
+          "locator": "Opening section, on borders between fields",
+          "paraphrase": "He wants the main models from a wide range of fields, all of them in use, with no respect for departmental borders."
+        },
+        {
+          "ref": "CM-E006",
+          "source": "CM-S05",
+          "locator": "First question, on bias in professionals",
+          "paraphrase": "Someone with one tool forces every problem to fit it. Skills from several fields limit that error."
+        },
+        {
+          "ref": "CM-E007",
+          "source": "CM-S10",
+          "locator": "On learning the big ideas",
+          "paraphrase": "He set out to learn the big ideas in every big field, because those few ideas do nearly all the work."
+        }
+      ],
+      "decision": "CM-D09",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P03",
+      "title": {
+        "en": "Check the psychology separately",
+        "zh": "心理因素要另外檢查一次"
+      },
+      "statement": {
+        "en": "After the rational analysis he goes through a list of common mental errors, looking for what may be bending his own judgment or that of the others involved.",
+        "zh": "理性分析做完，他會拿着一張常見心理誤判清單再看一次，找出有甚麼正在影響自己和其他人的判斷。"
+      },
+      "when": {
+        "en": "People feel sure, a group agrees fast, or someone stands to lose something they already have.",
+        "zh": "大家都很肯定、一群人很快達成共識，或者有人怕失去已經到手的東西時。"
+      },
+      "limits": {
+        "en": "Knowing the list did not make him immune. Belridge and Alibaba were both errors he later explained in psychological terms.",
+        "zh": "熟讀清單也不能免疫。貝爾里奇石油和阿里巴巴兩次失誤，他事後都用心理因素來解釋。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E008",
+          "source": "CM-S02",
+          "locator": "On two-track analysis",
+          "paraphrase": "He works through a question twice: once for the rational interests, once for the unconscious influences that mislead the brain."
+        },
+        {
+          "ref": "CM-E009",
+          "source": "CM-S03",
+          "locator": "On the Milgram experiment and checklists",
+          "paraphrase": "He says smart people go wrong because they do not run the main ideas of psychology as a checklist over complex results."
+        },
+        {
+          "ref": "CM-E010",
+          "source": "CM-S11",
+          "locator": "Closing questions, on Milgram",
+          "paraphrase": "Anyone going through his list of tendencies would see about six of them at work together in the Milgram result."
+        },
+        {
+          "ref": "CM-E011",
+          "source": "CM-S11",
+          "locator": "On overweighing a face-to-face impression",
+          "paraphrase": "Told he was skipping due process, he pointed to research showing that interviews predict poorly."
+        },
+        {
+          "ref": "CM-E012",
+          "source": "CM-S26",
+          "locator": "Answer on Alibaba",
+          "paraphrase": "He names Alibaba among his worst mistakes. Its position on the Chinese internet charmed him and he overlooked that it was a retailer in a hard competitive field.",
+          "quote": {
+            "text": "I regard Alibaba as one of the worst mistakes I ever made.",
+            "lang": "en",
+            "translation": "我認為阿里巴巴是我犯過最嚴重的錯誤之一。"
+          }
+        }
+      ],
+      "decision": "CM-D10",
+      "contradiction": {
+        "text": {
+          "en": "On Alibaba he says he was charmed by its place on the Chinese internet and did not stop to see it was still a retailer.",
+          "zh": "談到阿里巴巴，他承認自己被它在中國互聯網的地位迷住，沒有停下來想清楚它始終是一間零售商。"
+        },
+        "sources": [
+          "CM-S26"
+        ]
+      }
+    },
+    {
+      "id": "CM-P04",
+      "title": {
+        "en": "Discount advice that pays the adviser",
+        "zh": "顧問有利可圖，意見就要打折"
+      },
+      "statement": {
+        "en": "He looks at what the adviser gains before he looks at the advice. If the plan is very good for the person proposing it, he checks it himself or finds someone else.",
+        "zh": "他先看顧問有甚麼好處，再看意見本身。方案對提議的人特別有利，他就自己查證，或者另找別人。"
+      },
+      "when": {
+        "en": "Bankers, brokers, consultants, engineers or managers recommend work or deals that they earn from.",
+        "zh": "投資銀行、經紀、顧問、工程師或管理層推薦的方案，會令他們自己賺錢時。"
+      },
+      "limits": {
+        "en": "He puts most of this down to unconscious bias, not dishonesty. You need some basic knowledge of the trade to overrule its experts.",
+        "zh": "他認為這種偏差大多是不自覺的，未必是存心欺騙。想推翻專家的意見，自己要懂那一行的基本知識。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E013",
+          "source": "CM-S02",
+          "locator": "On taxes and promoted deals",
+          "paraphrase": "His rule is to refuse anything sold with a large commission and a very long prospectus, knowing the rule will sometimes be wrong."
+        },
+        {
+          "ref": "CM-E014",
+          "source": "CM-S03",
+          "locator": "Questions, on overruling engineers",
+          "paraphrase": "He overruled two sets of engineers because each one's plan was very good for that set of engineers and did not make sense to him."
+        },
+        {
+          "ref": "CM-E015",
+          "source": "CM-S11",
+          "locator": "On incentive-caused bias",
+          "paraphrase": "His three antidotes: be most afraid of advice that pays the adviser, learn the basics of the adviser's trade, and check or replace what you are told.",
+          "quote": {
+            "text": "Especially fear professional advice when it is especially good for the advisor",
+            "lang": "en",
+            "translation": "專業意見對顧問本身特別有利時，就要特別提防。"
+          }
+        }
+      ],
+      "decision": "CM-D07",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P05",
+      "title": {
+        "en": "Wait, then bet heavily",
+        "zh": "耐心等待，看準就重注"
+      },
+      "statement": {
+        "en": "He turns down almost everything and puts a lot of money into the few cases where he knows more than the market and the odds are clearly good.",
+        "zh": "他幾乎甚麼都不買，只在自己比市場更了解、勝算明顯的少數機會上投入大筆資金。"
+      },
+      "when": {
+        "en": "A chance is plainly mispriced and you can say what you know that others do not.",
+        "zh": "價錢明顯出錯，而你說得出自己知道甚麼、別人不知道甚麼的時候。"
+      },
+      "limits": {
+        "en": "He expects only a few such chances in a lifetime. Feeling excited about an idea is no sign of an edge.",
+        "zh": "他認為一生只會遇到幾次這樣的機會。對一個主意感到興奮，不等於真的有優勢。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E016",
+          "source": "CM-S02",
+          "locator": "On the pari-mutuel comparison",
+          "paraphrase": "People who look hard sometimes find a mispriced bet. The wise ones bet big then and stay out the rest of the time."
+        },
+        {
+          "ref": "CM-E017",
+          "source": "CM-S22",
+          "locator": "Opening remarks, on diversification",
+          "paraphrase": "The whole skill is to know, a few times, that something is better than average, and to put money only there."
+        },
+        {
+          "ref": "CM-E018",
+          "source": "CM-S28",
+          "locator": "On chances that come five or six times in a life",
+          "paraphrase": "When you know you have the edge you should bet heavily, something he says business schools do not teach."
+        },
+        {
+          "ref": "CM-E019",
+          "source": "CM-S11",
+          "locator": "On deprival-superreaction, Belridge Oil",
+          "paraphrase": "He bought 300 thinly traded shares at $115 with spare cash. The next day he turned down 1,500 more, partly because he would have had to sell something or borrow."
+        }
+      ],
+      "decision": "CM-D12",
+      "contradiction": {
+        "text": {
+          "en": "He had such a chance in Belridge Oil and turned down 1,500 of the 1,800 shares offered, partly to avoid selling something or borrowing.",
+          "zh": "貝爾里奇石油就是這種機會，經紀先後提供1,800股，他卻推掉其中1,500股，其中一個原因是不想賣掉其他資產或借錢。"
+        },
+        "sources": [
+          "CM-S11"
+        ]
+      }
+    },
+    {
+      "id": "CM-P06",
+      "title": {
+        "en": "Own very few things",
+        "zh": "只持有很少幾項資產"
+      },
+      "statement": {
+        "en": "He holds three or four assets he understands well and rejects wide diversification for anyone trying to beat the average.",
+        "zh": "他只持有三四項自己很了解的資產。想跑贏平均水平的人，他認為不應該廣泛分散投資。"
+      },
+      "when": {
+        "en": "You know the assets well, can hold for decades and want better than an average result.",
+        "zh": "你很了解那些資產，可以持有幾十年，又想要高於平均的回報時。"
+      },
+      "limits": {
+        "en": "If you do not know what you are doing and want the standard result, he says wide diversification makes sense.",
+        "zh": "如果你不熟悉投資，只求一般回報，他也認為廣泛分散是合理的。"
+      },
+      "from": 1998,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E020",
+          "source": "CM-S06",
+          "locator": "On how much diversification foundations need",
+          "paraphrase": "He calls the usual case for wide diversification badly wrong, and says three fine companies are enough to make an owner safely rich."
+        },
+        {
+          "ref": "CM-E021",
+          "source": "CM-S20",
+          "locator": "Question on foundations and diversification",
+          "paraphrase": "His family's money sits in three blocks, Berkshire, Costco and Li Lu's fund, plus small remainders, and he is comfortable with that."
+        },
+        {
+          "ref": "CM-E022",
+          "source": "CM-S25",
+          "locator": "Answer on where the family money sits",
+          "paraphrase": "The family lesson is that wide diversification is not needed. Four good assets already count as luck.",
+          "quote": {
+            "text": "You’re lucky if you’ve got four good assets.",
+            "lang": "en",
+            "translation": "有四項好資產，已經算幸運。"
+          }
+        }
+      ],
+      "decision": "CM-D16",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P07",
+      "title": {
+        "en": "Be able to sit through a 50% fall",
+        "zh": "要捱得過五成跌幅"
+      },
+      "statement": {
+        "en": "He treats large price falls as a normal cost of owning good assets. He arranges his affairs to survive one and does not try to dodge it.",
+        "zh": "他把大跌市看成持有優質資產必然要付的代價。他會預先安排好財政，確保自己捱得過，不會設法迴避。"
+      },
+      "when": {
+        "en": "Deciding how much to hold, and whether to borrow against it, before the price drops.",
+        "zh": "在價格下跌之前，決定持有多少、應否借錢的時候。"
+      },
+      "limits": {
+        "en": "It works only when nobody can force you to sell. A lender who can close you out changes the answer.",
+        "zh": "前提是沒有人能逼你賣出。貸款人有權替你平倉的話，結論就不同了。"
+      },
+      "from": 1998,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E023",
+          "source": "CM-S16",
+          "locator": "On volatility as a measure of risk",
+          "paraphrase": "If the odds are good and the company is not staked on one throw, he does not mind uneven results."
+        },
+        {
+          "ref": "CM-E024",
+          "source": "CM-S20",
+          "locator": "Question 28, on 1973 and 1974",
+          "paraphrase": "A long-term owner has to be able to take a 50% fall without fuss. He says never having one means you were not aggressive enough."
+        },
+        {
+          "ref": "CM-E025",
+          "source": "CM-S21",
+          "locator": "Answer on margin accounts",
+          "paraphrase": "A margin account is dangerous because a nervous lender can force you out at the very bottom."
+        },
+        {
+          "ref": "CM-E026",
+          "source": "CM-S25",
+          "locator": "First Alibaba question, on margin debt",
+          "paraphrase": "Asked about borrowing to buy Alibaba, he says he prefers these risks to the ones avoided and accepts a small margin debt."
+        },
+        {
+          "ref": "CM-E027",
+          "source": "CM-S26",
+          "locator": "Answer on Alibaba and borrowed money",
+          "paraphrase": "He admits he recently used some borrowed money after long years without any, because the chances looked too good."
+        }
+      ],
+      "decision": "CM-D04",
+      "contradiction": {
+        "text": {
+          "en": "In 2022 and 2023 he defended a little borrowing at the Daily Journal because the chances looked so good, despite his own warnings about margin.",
+          "zh": "他一向提醒人小心孖展，但在2022和2023年卻為每日期刊公司少量借貸辯護，理由是機會實在太好。"
+        },
+        "sources": [
+          "CM-S21",
+          "CM-S25",
+          "CM-S26"
+        ]
+      }
+    },
+    {
+      "id": "CM-P08",
+      "title": {
+        "en": "Pay a fair price for a strong business",
+        "zh": "優質企業，付合理價錢也值得"
+      },
+      "statement": {
+        "en": "He prefers a business that earns high returns for decades at a fair price over a weak one at a very low price.",
+        "zh": "他寧願用合理價錢買一間幾十年都有高回報的企業，也不要一間很便宜的弱企業。"
+      },
+      "when": {
+        "en": "The business can raise prices or reinvest at high returns for a long time.",
+        "zh": "企業長期有能力加價，或者可以把盈利再投資而得到高回報時。"
+      },
+      "limits": {
+        "en": "Quality does not justify any price. He also kept a small place for very cheap poor companies, which paid off greatly once or twice.",
+        "zh": "質素再好，也有太貴的時候。極便宜的差公司他偶然也會考慮，一生有一兩次賺得很多。"
+      },
+      "from": 1972,
+      "to": null,
+      "revised": {
+        "en": "Before See's in 1972 he and Buffett were used to buying assets at half their worth. See's success kept teaching them to pay for quality.",
+        "zh": "1972年買時思糖果之前，他和畢菲特習慣用半價買資產。時思的成功令他們逐步學會為質素付錢。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E028",
+          "source": "CM-S02",
+          "locator": "On returns from better businesses",
+          "paraphrase": "Over decades a holder earns roughly what the business earns on its capital, so a high entry price can still work out very well."
+        },
+        {
+          "ref": "CM-E029",
+          "source": "CM-S15",
+          "locator": "On the lesson of See's",
+          "paraphrase": "See's was the first time they paid up for a brand, a hard step for people used to buying assets at half price."
+        },
+        {
+          "ref": "CM-E030",
+          "source": "CM-S18",
+          "locator": "On See's and learning from criticism",
+          "paraphrase": "He and Buffett would have walked away over another $100,000. Ira Marshall told them they were underrating quality."
+        },
+        {
+          "ref": "CM-E031",
+          "source": "CM-S28",
+          "locator": "Answer on the two kinds of companies he studies",
+          "paraphrase": "He would still consider a poor company at a very low price, and says it paid off greatly once or twice in his life."
+        },
+        {
+          "ref": "CM-E032",
+          "source": "CM-S18",
+          "locator": "On who taught whom about quality",
+          "paraphrase": "He says the story that he enlightened Buffett about quality is partly myth, and that both of them kept learning."
+        }
+      ],
+      "decision": "CM-D03",
+      "contradiction": {
+        "text": {
+          "en": "Buffett credits Munger with teaching him this. Munger calls that partly a myth, and says both would have walked away from See's over another $100,000.",
+          "zh": "畢菲特說這個道理是芒格教他的。芒格卻說這個說法有點神化，當年時思糖果只要多開價十萬美元，兩人都會放棄。"
+        },
+        "sources": [
+          "CM-S18",
+          "CM-S30",
+          "CM-S31"
+        ]
+      }
+    },
+    {
+      "id": "CM-P09",
+      "title": {
+        "en": "Buy what you never need to sell",
+        "zh": "買一些永遠不用賣的東西"
+      },
+      "statement": {
+        "en": "He looks for things to hold for decades and does not plan an exit. Holding saves tax, broker fees and bad advice.",
+        "zh": "他找的是可以持有幾十年的資產，買入時不會計劃何時賣出。一直持有，就省下稅款、佣金和差劣的意見。"
+      },
+      "when": {
+        "en": "You already own a strong business and the only reason to sell is that the price has gone up.",
+        "zh": "手上已經有一間優質企業，唯一想賣的理由是價格升了的時候。"
+      },
+      "limits": {
+        "en": "He sells when he was wrong about the business. He says much of the family fortune came from selling such mistakes.",
+        "zh": "發現自己看錯了一間企業，他就會賣。他說家族財富有不少來自賣掉這些買錯的東西。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E033",
+          "source": "CM-S02",
+          "locator": "On taxes and long holding",
+          "paraphrase": "A few great investments left alone save commissions, bad advice and tax."
+        },
+        {
+          "ref": "CM-E034",
+          "source": "CM-S22",
+          "locator": "Answer on when to sell",
+          "paraphrase": "He looks for things to hold and tries never to need an exit. He bought Berkshire in 1966 and still had it.",
+          "quote": {
+            "text": "I’m looking for holds.",
+            "lang": "en",
+            "translation": "我找的是可以一直持有的東西。"
+          }
+        },
+        {
+          "ref": "CM-E035",
+          "source": "CM-S25",
+          "locator": "Question on Costco's high price",
+          "paraphrase": "He would not pay the current price himself, given his habits, yet never thinks of selling a Costco share because it is dear."
+        },
+        {
+          "ref": "CM-E036",
+          "source": "CM-S23",
+          "locator": "Question 9, on disconfirming evidence",
+          "paraphrase": "A good part of the family fortune came from selling things they had been wrong to buy."
+        },
+        {
+          "ref": "CM-E037",
+          "source": "CM-S28",
+          "locator": "Answer on Berkshire not selling businesses",
+          "paraphrase": "Berkshire keeps any reasonably good business. It sells only one with a problem it has never managed to fix."
+        },
+        {
+          "ref": "CM-E038",
+          "source": "CM-S26",
+          "locator": "Answer on Alibaba",
+          "paraphrase": "He names Alibaba among his worst mistakes. Its position on the Chinese internet charmed him and he overlooked that it was a retailer in a hard competitive field."
+        }
+      ],
+      "decision": "CM-D16",
+      "contradiction": {
+        "text": {
+          "en": "Daily Journal halved its Alibaba holding within months of building it up, while he ran its portfolio.",
+          "zh": "每日期刊公司的投資由他管理，加碼買入阿里巴巴後不過幾個月，就減持了一半。"
+        },
+        "sources": [
+          "CM-S34",
+          "CM-S26"
+        ]
+      }
+    },
+    {
+      "id": "CM-P10",
+      "title": {
+        "en": "Measure against your best alternative",
+        "zh": "和手上最好的選擇比較"
+      },
+      "statement": {
+        "en": "He compares each new idea with the best thing he can already do more of. If it is not better, he stops there.",
+        "zh": "每個新主意，他都會和自己現有最好、而且可以再加碼的選擇比較。比不上，就到此為止。"
+      },
+      "when": {
+        "en": "Choosing investments, managers or projects when time and money are limited.",
+        "zh": "時間和資金有限，要選投資、基金經理或項目的時候。"
+      },
+      "limits": {
+        "en": "The best alternative differs by person and by year, so the same offer can be right for one buyer and wrong for another.",
+        "zh": "每個人、每一年的最佳選擇都不同，所以同一個機會，可能適合一個人而不適合另一個。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E039",
+          "source": "CM-S19",
+          "locator": "On opportunity cost and cost of capital",
+          "paraphrase": "They judge every use of money against their own alternatives. He finds standard cost-of-capital formulas absurd."
+        },
+        {
+          "ref": "CM-E040",
+          "source": "CM-S22",
+          "locator": "Answer on Li Lu and choosing managers",
+          "paraphrase": "If they can do more of one good thing, nothing worse than that thing gets their attention. He says this simplifies life."
+        }
+      ],
+      "decision": "CM-D13",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P11",
+      "title": {
+        "en": "Put hard questions aside",
+        "zh": "太難的問題就放下"
+      },
+      "statement": {
+        "en": "He sorts many questions as too hard, says he does not know, and acts only on the few that are easy to judge.",
+        "zh": "他把很多問題歸入「太難」一類，直接說不知道，只在少數容易判斷的事情上出手。"
+      },
+      "when": {
+        "en": "You cannot say who will win, how the technology will turn out or what the thing is worth.",
+        "zh": "說不出誰會勝出、技術會怎樣發展，或者那件東西值多少錢的時候。"
+      },
+      "limits": {
+        "en": "It is a rule for choosing bets. A duty you cannot drop has to be faced however hard it is.",
+        "zh": "這是挑選投資的準則。推卸不了的責任，再難也要處理。"
+      },
+      "from": 1996,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E041",
+          "source": "CM-S03",
+          "locator": "On looking for easy decisions",
+          "paraphrase": "They look for low fences with big rewards behind them and leave the high ones alone.",
+          "quote": {
+            "text": "we don’t leap seven-foot fences",
+            "lang": "en",
+            "translation": "我們不會去跳七呎高的欄。"
+          }
+        },
+        {
+          "ref": "CM-E042",
+          "source": "CM-S03",
+          "locator": "Questions, on admitting ignorance",
+          "paraphrase": "Without knowledge or special skill in a matter, he says so and is not ashamed of it."
+        },
+        {
+          "ref": "CM-E043",
+          "source": "CM-S23",
+          "locator": "Question 6, on financial technology",
+          "paraphrase": "Things he cannot judge go on a pile marked too hard and get no more thought."
+        },
+        {
+          "ref": "CM-E044",
+          "source": "CM-S23",
+          "locator": "Question 6, on financial technology",
+          "paraphrase": "He admits that he sometimes keeps at something really difficult out of perversity, and names the Daily Journal as the case."
+        }
+      ],
+      "decision": "CM-D14",
+      "contradiction": {
+        "text": {
+          "en": "He admitted that the Daily Journal was a very difficult venture he kept at out of perversity.",
+          "zh": "他承認每日期刊公司的業務非常難做，自己堅持下去是出於倔強。"
+        },
+        "sources": [
+          "CM-S23"
+        ]
+      }
+    },
+    {
+      "id": "CM-P12",
+      "title": {
+        "en": "Argue the other side better first",
+        "zh": "先把反方說得比對手更好"
+      },
+      "statement": {
+        "en": "He holds a firm view only when he can put the opposing case better than its supporters do, and he tries to discard ideas that fail the test.",
+        "zh": "他要能夠把反方的理據說得比支持者更好，才會堅持一個看法。過不了這一關的想法，他會設法丟掉。"
+      },
+      "when": {
+        "en": "You feel strongly, are about to speak in public, or have repeated the same opinion for years.",
+        "zh": "你反應很強烈、準備公開表態，或者同一個意見已經說了很多年的時候。"
+      },
+      "limits": {
+        "en": "It takes real study, so it limits how many opinions you can have. He used it for views, not for every small choice.",
+        "zh": "要做到這一點，需要認真研究，所以能夠持有的意見不會多。他用來檢驗看法，日常小事不必這樣做。"
+      },
+      "from": 2007,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E045",
+          "source": "CM-S10",
+          "locator": "On ideology and his iron prescription",
+          "paraphrase": "He allows himself an opinion only once he can put the other side's case better than the other side does.",
+          "quote": {
+            "text": "I feel that I’m not entitled to have an opinion unless I can state the arguments against my position better than the people who are in opposition.",
+            "lang": "en",
+            "translation": "除非我能把反方的理據說得比反對者更好，否則我覺得自己沒有資格持有意見。"
+          }
+        },
+        {
+          "ref": "CM-E046",
+          "source": "CM-S20",
+          "locator": "Question 20, on destroying ideas",
+          "paraphrase": "He sees it as a duty to get rid of old ideas, and keeps quiet on many topics because repeating a view fixes it in his own head."
+        },
+        {
+          "ref": "CM-E047",
+          "source": "CM-S24",
+          "locator": "Answer on staying rational",
+          "paraphrase": "He repeats the same test at 97 and adds that looking for evidence against yourself removes ignorance."
+        },
+        {
+          "ref": "CM-E048",
+          "source": "CM-S26",
+          "locator": "Answer on his article against crypto",
+          "paraphrase": "Asked for the best case against his own view on crypto, he says there is none and calls the other side idiots."
+        }
+      ],
+      "decision": "CM-D03",
+      "contradiction": {
+        "text": {
+          "en": "In 2023 a questioner turned this rule on his attack on crypto. He said there was no rational case against him and called opponents idiots.",
+          "zh": "2023年有人用這條規則反問他對加密貨幣的批評。他說反方沒有合理論據，還說反對他的人是白痴。"
+        },
+        "sources": [
+          "CM-S26"
+        ]
+      }
+    },
+    {
+      "id": "CM-P13",
+      "title": {
+        "en": "Ignore the seller's projections",
+        "zh": "不看賣方的盈利預測"
+      },
+      "statement": {
+        "en": "He refuses to read forecasts prepared to support a sale. He prefers a rough judgment on what matters over exact figures on what is easy to count.",
+        "zh": "為了促成交易而做的預測，他一概不看。他寧可對重要的事有個大概判斷，也不要在容易計算的事上追求精確。"
+      },
+      "when": {
+        "en": "A banker, seller or project team hands you a detailed forecast.",
+        "zh": "投資銀行、賣方或項目團隊交來一份詳細預測時。"
+      },
+      "limits": {
+        "en": "He is not against numbers. He expects fluent arithmetic and did rough long-range sums himself.",
+        "zh": "他不反對用數字。他要求自己熟練計算，也會親手粗略推算很長遠的結果。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E049",
+          "source": "CM-S14",
+          "locator": "On projections from sellers",
+          "paraphrase": "A seller once offered him and Buffett a thick set of projections that had cost $2 million."
+        },
+        {
+          "ref": "CM-E050",
+          "source": "CM-S14",
+          "locator": "On projections from sellers",
+          "paraphrase": "They would not have opened the book even as a gift."
+        },
+        {
+          "ref": "CM-E051",
+          "source": "CM-S09",
+          "locator": "On overvaluing what can be counted",
+          "paraphrase": "He told the seller, who had paid a banker $2 million for the study, that they never look at such things."
+        },
+        {
+          "ref": "CM-E052",
+          "source": "CM-S09",
+          "locator": "Closing lesson",
+          "paraphrase": "He ends with a line from Keynes in favour of a rough answer that is right over an exact one that is wrong.",
+          "quote": {
+            "text": "Better roughly right than precisely wrong.",
+            "lang": "en",
+            "translation": "寧可大致正確，也不要精確地出錯。"
+          }
+        },
+        {
+          "ref": "CM-E053",
+          "source": "CM-S04",
+          "locator": "The second helpful notion, and the Coca-Cola estimate",
+          "paraphrase": "He still insists on being fluent with numbers, and says that anyone who is not goes through life badly handicapped."
+        }
+      ],
+      "decision": "CM-D06",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P14",
+      "title": {
+        "en": "Buy independence, then use it",
+        "zh": "先賺到獨立，然後好好運用"
+      },
+      "statement": {
+        "en": "He gives up fee income and clients as soon as he can afford to, so that he can decide with his own money and answer to nobody.",
+        "zh": "一有足夠本錢，他就放棄收費和客戶，用自己的錢做決定，不用向任何人交代。"
+      },
+      "when": {
+        "en": "Work pays well but clients, investors or bosses have the final say.",
+        "zh": "收入不錯，但最後話事的是客戶、投資者或上司的時候。"
+      },
+      "limits": {
+        "en": "He built up capital first while still practising law. He did not advise leaping without savings.",
+        "zh": "他是一邊當律師、一邊先累積資本。他沒有叫人未有積蓄就辭職。"
+      },
+      "from": 1965,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E054",
+          "source": "CM-S03",
+          "locator": "Questions, on leaving the law",
+          "paraphrase": "He wanted to make the decisions himself and bet his own money, and he usually thought he knew better than the client."
+        },
+        {
+          "ref": "CM-E055",
+          "source": "CM-S28",
+          "locator": "Answer on fee income and outside investors",
+          "paraphrase": "Once he had enough, he preferred to work with his own money. For him wealth means not having to need other people."
+        }
+      ],
+      "decision": "CM-D02",
+      "contradiction": null
+    },
+    {
+      "id": "CM-P15",
+      "title": {
+        "en": "Give the decision to one best person",
+        "zh": "把決定權交給最合適的一個人"
+      },
+      "statement": {
+        "en": "He wants power and playing time to go to the one or few best people and accepts that this is unequal. He distrusts large teams that decide together.",
+        "zh": "他主張把權力和機會集中給最出色的一個或幾個人，也接受這樣並不平均。他不信任一大班人一起做決定。"
+      },
+      "when": {
+        "en": "Hiring investment staff, picking a leader or dividing scarce chances to practise.",
+        "zh": "聘請投資人員、選領袖，或者分配有限的實戰機會時。"
+      },
+      "limits": {
+        "en": "Everything depends on picking the right person, and he says such people are rare and hard to find.",
+        "zh": "一切取決於有沒有選對人，而他說這種人很少，也很難找。"
+      },
+      "from": 2007,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "CM-E056",
+          "source": "CM-S10",
+          "locator": "On John Wooden's UCLA team",
+          "paraphrase": "Wooden gave nearly all the playing time to his top seven. They learned more, and the team won more."
+        },
+        {
+          "ref": "CM-E057",
+          "source": "CM-S13",
+          "locator": "Why Berkshire did so well",
+          "paraphrase": "He credits Berkshire's results partly to skill and power held in one person for 50 years, going further than Wooden did."
+        },
+        {
+          "ref": "CM-E058",
+          "source": "CM-S24",
+          "locator": "Answer on hiring investment staff",
+          "paraphrase": "Hiring armies of people to reach conclusions is a mistake. Give the decision to one well-chosen person."
+        }
+      ],
+      "decision": "CM-D13",
+      "contradiction": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "CM-D01",
+      "year": 1945,
+      "title": {
+        "en": "Cleared wartime flights by asking what kills pilots",
+        "zh": "戰時放行飛機，先問甚麼會害死機師"
+      },
+      "situation": {
+        "en": "He was an Army Air Corps weather forecaster who cleared pilots to fly. He served from 1943 to 1946, so the year here is approximate.",
+        "zh": "他在陸軍航空隊負責天氣預報，並決定機師可否起飛。他在1943至1946年服役，這裏的年份只是約數。"
+      },
+      "choice": {
+        "en": "He asked how he could most easily kill a pilot. The answers were icing and running out of fuel, so he made avoiding those two his rule.",
+        "zh": "他反過來問：怎樣最容易害死機師？答案是機身結冰和燃料用盡，於是他定下規則，全力避開這兩種情況。"
+      },
+      "outcome": {
+        "en": "He says the method made him a better forecaster. He gives no figures.",
+        "zh": "他說這個方法令他成為更好的天氣預報員，但沒有提供數字。"
+      },
+      "principles": [
+        "CM-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E059",
+          "source": "CM-S23",
+          "locator": "Question 28, on wartime weather forecasting",
+          "paraphrase": "Clearing pilots to fly in the war, he asked what would most easily kill them. His answers were icing and an empty fuel tank, so he stayed far away from both."
+        },
+        {
+          "ref": "CM-E060",
+          "source": "CM-S23",
+          "locator": "Question 28, on wartime weather forecasting",
+          "paraphrase": "He says turning the problem round helped him do the forecasting job better."
+        },
+        {
+          "ref": "CM-E061",
+          "source": "CM-S12",
+          "locator": "Chapter one, military service",
+          "paraphrase": "He joined the Army Air Corps soon after turning 19, trained in meteorology at Caltech and was discharged in 1946."
+        }
+      ]
+    },
+    {
+      "id": "CM-D02",
+      "year": 1965,
+      "title": {
+        "en": "Left the law to invest his own money",
+        "zh": "放棄律師工作，用自己的錢投資"
+      },
+      "situation": {
+        "en": "He had a law practice and a large family to support. Clients made the decisions, and he usually thought he knew better.",
+        "zh": "他是執業律師，要養活一大家人。做決定的是客戶，而他通常覺得自己的判斷更好。"
+      },
+      "choice": {
+        "en": "He moved out in steps, mostly by 1962 and fully by 1965, while he built up property projects and an investment partnership.",
+        "zh": "他逐步離開，1962年已大致脫身，1965年完全停止執業，同時發展地產項目和投資合夥基金。"
+      },
+      "outcome": {
+        "en": "He gained the independence he wanted. He later noted that the big money came into law shortly after he left.",
+        "zh": "他得到想要的獨立。他後來也提到，律師行業真正賺大錢，是在他離開後不久的事。"
+      },
+      "principles": [
+        "CM-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E062",
+          "source": "CM-S03",
+          "locator": "Questions, on leaving the law",
+          "paraphrase": "He was mostly out of law practice by 1962 and fully out by 1965."
+        },
+        {
+          "ref": "CM-E063",
+          "source": "CM-S03",
+          "locator": "Questions, on leaving the law",
+          "paraphrase": "He wanted to make the decisions himself and bet his own money, and he usually thought he knew better than the client."
+        },
+        {
+          "ref": "CM-E064",
+          "source": "CM-S12",
+          "locator": "Chapter one, leaving the law",
+          "paraphrase": "By then law was a fallback for him, and he was planning his way out as he launched the firm and the investment partnership."
+        }
+      ]
+    },
+    {
+      "id": "CM-D03",
+      "year": 1972,
+      "title": {
+        "en": "Paid up for See's Candies",
+        "zh": "破例出高價買入時思糖果"
+      },
+      "situation": {
+        "en": "He and Buffett were used to buying assets at half their worth. He later put the price at about $20 million. They were not willing to go any higher.",
+        "zh": "他和畢菲特習慣用半價買資產。他後來說時思糖果的價錢約二千萬美元，兩人原本不肯再加一分錢。"
+      },
+      "choice": {
+        "en": "Ira Marshall told them they were wrong to underrate quality. They accepted the criticism and bought the company.",
+        "zh": "艾拉·馬歇爾（Ira Marshall）批評他們低估了質素的價值。兩人接受批評，買下公司。"
+      },
+      "outcome": {
+        "en": "See's kept raising prices without losing buyers. After 11 years he called it the best business they had ever bought.",
+        "zh": "時思不斷加價，顧客仍然照買。11年後，他說這是他們買過最好的企業。"
+      },
+      "principles": [
+        "CM-P08"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E065",
+          "source": "CM-S18",
+          "locator": "On See's and learning from criticism",
+          "paraphrase": "He and Buffett would have walked away over another $100,000. Ira Marshall told them they were underrating quality."
+        },
+        {
+          "ref": "CM-E066",
+          "source": "CM-S18",
+          "locator": "On See's and learning from criticism",
+          "paraphrase": "They took the criticism and changed their minds, and he counts the money made as the reward for listening."
+        },
+        {
+          "ref": "CM-E067",
+          "source": "CM-S29",
+          "locator": "Section on See's Candy Shops",
+          "paraphrase": "Eleven years after the purchase he calls See's the best business they ever bought, and admits they badly underestimated it."
+        },
+        {
+          "ref": "CM-E068",
+          "source": "CM-S28",
+          "locator": "Answer on brands",
+          "paraphrase": "See's cost about $20 million. They learned they could lift prices by about 10% a year without losing buyers."
+        }
+      ]
+    },
+    {
+      "id": "CM-D04",
+      "year": 1975,
+      "title": {
+        "en": "Rode out a halving, then closed the partnership",
+        "zh": "捱過資產腰斬，然後結束合夥基金"
+      },
+      "situation": {
+        "en": "His partnership held a few large positions. It fell 31.9% in 1973 and 31.5% in 1974 as the biggest ones dropped.",
+        "zh": "他的合夥基金集中持有幾隻股票。最大的持股下跌，基金在1973年跌31.9%，1974年再跌31.5%。"
+      },
+      "choice": {
+        "en": "He held on through the fall and the rebound, then decided to stop managing money directly for other people.",
+        "zh": "他熬過跌市，等到反彈，之後決定不再直接替別人管理資金。"
+      },
+      "outcome": {
+        "en": "The fund rose 73.2% in 1975 and returned 19.8% a year before fees over 14 years. Partners received shares that later became Berkshire stock.",
+        "zh": "基金在1975年升73.2%，14年來未扣費用的每年回報是19.8%。合夥人分到的股份，後來換成巴郡股票。"
+      },
+      "principles": [
+        "CM-P07",
+        "CM-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E069",
+          "source": "CM-S20",
+          "locator": "Question 28, on 1973 and 1974",
+          "paraphrase": "A long-term owner has to be able to take a 50% fall without fuss. He says never having one means you were not aggressive enough."
+        },
+        {
+          "ref": "CM-E070",
+          "source": "CM-S12",
+          "locator": "Chapter one, Wheeler, Munger & Co.",
+          "paraphrase": "The partnership fell 31.9% in 1973 and 31.5% in 1974, then rose 73.2% in 1975. Over 14 years it returned 19.8% a year before fees."
+        },
+        {
+          "ref": "CM-E071",
+          "source": "CM-S12",
+          "locator": "Chapter one, end of the partnership",
+          "paraphrase": "After that he stopped managing outside money directly and turned to building value through a holding company."
+        }
+      ]
+    },
+    {
+      "id": "CM-D05",
+      "year": 1977,
+      "title": {
+        "en": "Turned down 1,500 Belridge Oil shares",
+        "zh": "推掉1,500股貝爾里奇石油"
+      },
+      "situation": {
+        "en": "A broker offered 300 shares at $115 and he paid from spare cash. The next day the broker offered 1,500 more. The year is inferred from the 1979 sale.",
+        "zh": "經紀以每股115美元賣給他300股，他用閒錢買下。翌日經紀再提供1,500股。年份由1979年的收購推算出來。"
+      },
+      "choice": {
+        "en": "He declined, partly because he would have had to sell something or borrow, although he had no debt and saw no risk of loss.",
+        "zh": "他推掉了，其中一個原因是要賣掉其他資產或借錢，雖然他當時沒有負債，也看不到有虧損風險。"
+      },
+      "outcome": {
+        "en": "Shell bought the company within two years at about $3,700 a share. He put the cost of saying no at about $5.4 million.",
+        "zh": "不到兩年，蜆殼以每股約3,700美元收購公司。他估計這次拒絕令自己少賺約540萬美元。"
+      },
+      "principles": [
+        "CM-P03",
+        "CM-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E072",
+          "source": "CM-S11",
+          "locator": "On deprival-superreaction, Belridge Oil",
+          "paraphrase": "He bought 300 thinly traded shares at $115 with spare cash. The next day he turned down 1,500 more, partly because he would have had to sell something or borrow."
+        },
+        {
+          "ref": "CM-E073",
+          "source": "CM-S11",
+          "locator": "On deprival-superreaction, Belridge Oil",
+          "paraphrase": "Shell bought the company within two years at about $3,700 a share. He puts the cost of his refusal at about $5.4 million."
+        },
+        {
+          "ref": "CM-E074",
+          "source": "CM-S35",
+          "locator": "History section, sale to Shell",
+          "paraphrase": "Shell bought Belridge Oil Company in 1979."
+        }
+      ]
+    },
+    {
+      "id": "CM-D06",
+      "year": 1994,
+      "title": {
+        "en": "Refused to read a $2 million forecast",
+        "zh": "拒看一份花了二百萬美元的預測"
+      },
+      "situation": {
+        "en": "He and Buffett were buying a business, and the seller offered a thick study that a banker had prepared. He told the story in 1994 and gave no date for the deal.",
+        "zh": "他和畢菲特洽購一間企業，賣方拿出投資銀行做的厚厚一份研究。他在1994年講述此事，沒有說明交易年份。"
+      },
+      "choice": {
+        "en": "They would not open it and told the seller they never look at such forecasts.",
+        "zh": "兩人沒有打開，並告訴賣方，他們從來不看這類預測。"
+      },
+      "outcome": {
+        "en": "They bought the company without it. He does not name the company or say how it did.",
+        "zh": "他們沒有看預測，照樣買下公司。他沒有說出公司名字，也沒有交代之後的表現。"
+      },
+      "principles": [
+        "CM-P13",
+        "CM-P04"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E075",
+          "source": "CM-S14",
+          "locator": "On projections from sellers",
+          "paraphrase": "A seller once offered him and Buffett a thick set of projections that had cost $2 million."
+        },
+        {
+          "ref": "CM-E076",
+          "source": "CM-S14",
+          "locator": "On projections from sellers",
+          "paraphrase": "They would not have opened the book even as a gift."
+        },
+        {
+          "ref": "CM-E077",
+          "source": "CM-S09",
+          "locator": "On overvaluing what can be counted",
+          "paraphrase": "He told the seller, who had paid a banker $2 million for the study, that they never look at such things."
+        }
+      ]
+    },
+    {
+      "id": "CM-D07",
+      "year": 1996,
+      "title": {
+        "en": "Overruled two sets of engineers",
+        "zh": "否決兩批工程師的方案"
+      },
+      "situation": {
+        "en": "Two sets of engineers each recommended a plan that would benefit themselves. He told the story in 1996 and called it recent.",
+        "zh": "兩批工程師各自推薦對自己有利的方案。他在1996年講述此事，說是不久前發生的。"
+      },
+      "choice": {
+        "en": "He distrusted both because of the interest behind them, used what engineering he knew, and found a third engineer.",
+        "zh": "他看到背後的利益，兩個方案都不信，於是用自己懂得的工程知識判斷，再找來第三位工程師。"
+      },
+      "outcome": {
+        "en": "He says the third plan was safer and cheaper, and that the second engineer admitted he should have thought of it.",
+        "zh": "他說第三個方案更安全、更便宜，連第二位工程師也承認自己應該想到。"
+      },
+      "principles": [
+        "CM-P04",
+        "CM-P02"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E078",
+          "source": "CM-S03",
+          "locator": "Questions, on overruling engineers",
+          "paraphrase": "He overruled two sets of engineers because each one's plan was very good for that set of engineers and did not make sense to him."
+        },
+        {
+          "ref": "CM-E079",
+          "source": "CM-S03",
+          "locator": "Questions, on overruling engineers",
+          "paraphrase": "A third engineer proposed a plan he accepted. He reports it was safer and cheaper, and that the second engineer admired it."
+        }
+      ]
+    },
+    {
+      "id": "CM-D08",
+      "year": 1996,
+      "title": {
+        "en": "Would not make a better police helmet",
+        "zh": "不肯生產更好的警用頭盔"
+      },
+      "situation": {
+        "en": "He part-owned the biggest shareholder of a company that had invented a better police helmet. The inventors wanted his side to manufacture it. He told the story in 1996 and gave no date.",
+        "zh": "有間公司發明了更好的警用頭盔，而他有份擁有該公司的最大股東。發明者想由他們這一方負責生產。他在1996年講述此事，沒有說明年份。"
+      },
+      "choice": {
+        "en": "After one look at the risks he refused to make it, because a rich company could not afford them. He told them to pass the technology to another maker.",
+        "zh": "他看了一眼風險就拒絕生產，因為有錢的公司負擔不起這種風險。他叫發明者把技術交給其他廠商。"
+      },
+      "outcome": {
+        "en": "His side did not make helmets, and the inventors were free to find another maker. He does not say whether the helmet sold.",
+        "zh": "他們沒有生產頭盔，發明者可以另找廠商。他沒有說頭盔最後有沒有推出。"
+      },
+      "principles": [
+        "CM-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E080",
+          "source": "CM-S03",
+          "locator": "Questions, on the policeman's helmet",
+          "paraphrase": "Inventors asked them to make a better police helmet. After one look at the risks they told the inventors that a rich company could not afford to."
+        },
+        {
+          "ref": "CM-E081",
+          "source": "CM-S03",
+          "locator": "Questions, on the policeman's helmet",
+          "paraphrase": "They wanted the police to have the helmet, so they told the inventors to pass the technology to another maker and did not hold out for the top price."
+        }
+      ]
+    },
+    {
+      "id": "CM-D09",
+      "year": 2003,
+      "title": {
+        "en": "Put a sign on a failing hotel",
+        "zh": "在經營不善的酒店掛牌租售"
+      },
+      "situation": {
+        "en": "A lender owned by Berkshire had foreclosed on a hotel in a neighbourhood full of crime. He told the story in 2003 and gave no date.",
+        "zh": "巴郡旗下的貸款公司收回一間酒店，附近罪案很多。他在2003年講述此事，沒有說明年份。"
+      },
+      "choice": {
+        "en": "They skipped the consultants and put up a sale or rent sign. A man who ran bus tours for seniors offered to buy on credit if he could swap the car park for a putting green.",
+        "zh": "他們沒有找顧問，只掛出出售或出租的牌子。一個做長者旅行團的人願意賒帳買下，條件是把停車場改成高爾夫球推桿練習場。"
+      },
+      "outcome": {
+        "en": "The deal worked and the loan was repaid in full. He explains it with two basic ideas from economics.",
+        "zh": "交易成功，貸款全數收回。他用兩個基本經濟學道理解釋這件事。"
+      },
+      "principles": [
+        "CM-P02"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E082",
+          "source": "CM-S09",
+          "locator": "On the hotel opposite Hollywood Park",
+          "paraphrase": "Berkshire's former savings and loan had lent on a hotel in a bad area. Instead of hiring consultants they put up a sign offering it for sale or rent."
+        },
+        {
+          "ref": "CM-E083",
+          "source": "CM-S09",
+          "locator": "On the hotel opposite Hollywood Park",
+          "paraphrase": "The deal with a tour operator for seniors worked, and the loan was repaid in full."
+        },
+        {
+          "ref": "CM-E084",
+          "source": "CM-S09",
+          "locator": "On the hotel opposite Hollywood Park",
+          "paraphrase": "He explains the result with two textbook ideas: specialised work, as in the pin factory, and Ricardo on trade."
+        }
+      ]
+    },
+    {
+      "id": "CM-D10",
+      "year": 2005,
+      "title": {
+        "en": "Stopped the interviews and hired on record",
+        "zh": "叫停面試，按往績聘人"
+      },
+      "situation": {
+        "en": "He chaired an academic search committee. One applicant's record was far better than the rest. He wrote about it in 2005 and gave no date.",
+        "zh": "他是一個學術招聘委員會的主席，有一位申請人的往績遠勝其他人。他在2005年寫下此事，沒有說明年份。"
+      },
+      "choice": {
+        "en": "He persuaded the committee to end the interviews and appoint that person, citing research that interviews predict poorly.",
+        "zh": "他說服委員會停止面試，直接聘用那個人，理由是研究顯示面試的預測能力很差。"
+      },
+      "outcome": {
+        "en": "He answered the complaint about due process and stood by the choice. He does not report how the person did.",
+        "zh": "有人質疑程序不當，他作出回應，沒有改變決定。他沒有交代那個人後來的表現。"
+      },
+      "principles": [
+        "CM-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E085",
+          "source": "CM-S11",
+          "locator": "On overweighing a face-to-face impression",
+          "paraphrase": "As chairman of an academic search committee he persuaded colleagues to end the interviews and appoint the candidate with by far the best record."
+        },
+        {
+          "ref": "CM-E086",
+          "source": "CM-S11",
+          "locator": "On overweighing a face-to-face impression",
+          "paraphrase": "Told he was skipping due process, he pointed to research showing that interviews predict poorly."
+        }
+      ]
+    },
+    {
+      "id": "CM-D11",
+      "year": 2016,
+      "title": {
+        "en": "Offered a dormitory with windowless rooms",
+        "zh": "捐建睡房沒有窗的宿舍"
+      },
+      "situation": {
+        "en": "He offered UC Santa Barbara $200 million for a dormitory of about 4,500 students, built to his own design.",
+        "zh": "他向加州大學聖塔芭芭拉分校提出捐款二億美元，按他自己的設計興建約4,500人的宿舍。"
+      },
+      "choice": {
+        "en": "He gave up windows in about 94% of bedrooms so that students could live close together, and dismissed an architect who objected.",
+        "zh": "他放棄約94%睡房的窗戶，好讓學生住得更近。有建築師反對，他毫不客氣地反駁。"
+      },
+      "outcome": {
+        "en": "An architect left the university's review panel in protest, and other experts condemned the design. The plan was cancelled in August 2023.",
+        "zh": "一位建築師為此辭去大學評審委員會的職務，其他專家也批評設計。計劃在2023年8月取消。"
+      },
+      "principles": [],
+      "evidence": [
+        {
+          "ref": "CM-E087",
+          "source": "CM-S33",
+          "locator": "Proposal and design",
+          "paraphrase": "He put the dormitory forward in 2016 with a $200 million gift. About 94% of students would have had no bedroom window."
+        },
+        {
+          "ref": "CM-E088",
+          "source": "CM-S25",
+          "locator": "Answer on windowless dormitory rooms",
+          "paraphrase": "He grants that nobody prefers a blank wall, and defends it as a trade for having many students live close together."
+        },
+        {
+          "ref": "CM-E089",
+          "source": "CM-S25",
+          "locator": "Answer on windowless dormitory rooms",
+          "paraphrase": "He calls the architect who criticised the plan an ignoramus who cannot be fixed."
+        },
+        {
+          "ref": "CM-E090",
+          "source": "CM-S33",
+          "locator": "Responses",
+          "paraphrase": "The plan was cancelled in August 2023."
+        }
+      ]
+    },
+    {
+      "id": "CM-D12",
+      "year": 2017,
+      "title": {
+        "en": "Acted on one idea in 50 years of Barron's",
+        "zh": "看了50年《巴倫周刊》，只出手一次"
+      },
+      "situation": {
+        "en": "He read Barron's for 50 years looking for investments. He told the story in 2017 and gave no date for the purchase.",
+        "zh": "他看了50年《巴倫周刊》，一直尋找投資機會。他在2017年講述此事，沒有說明買入年份。"
+      },
+      "choice": {
+        "en": "He acted on a single idea from it and later gave the whole gain to Li Lu to invest.",
+        "zh": "他只根據其中一個主意出手，後來把賺到的錢全部交給李錄投資。"
+      },
+      "outcome": {
+        "en": "The idea made about $80 million. He says Li Lu turned that into $400 million to $500 million.",
+        "zh": "那次投資賺了約八千萬美元。他說李錄把這筆錢變成四億至五億美元。"
+      },
+      "principles": [
+        "CM-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E091",
+          "source": "CM-S27",
+          "locator": "Answer on patience and Barron's",
+          "paraphrase": "In 50 years of reading Barron's he found one investment to make. It earned about $80 million, which he says carried almost no risk."
+        },
+        {
+          "ref": "CM-E092",
+          "source": "CM-S27",
+          "locator": "Answer on patience and Barron's",
+          "paraphrase": "He gave that $80 million to Li Lu, who turned it into $400 million to $500 million."
+        }
+      ]
+    },
+    {
+      "id": "CM-D13",
+      "year": 2018,
+      "title": {
+        "en": "Let one outsider, Li Lu, run family money",
+        "zh": "外人之中只請李錄代管資金"
+      },
+      "situation": {
+        "en": "He could have spread family money over many managers. He told the story in 2018 and 2019 and gave no starting date.",
+        "zh": "他大可以把家族資金分給很多基金經理。他在2018和2019年講述此事，沒有說明開始年份。"
+      },
+      "choice": {
+        "en": "He chose one manager and used him as the yardstick. Since nobody looked better, he added no one else.",
+        "zh": "他只選了一位，並以他作為標準。既然沒有人比他更好，就沒有再找第二位。"
+      },
+      "outcome": {
+        "en": "He calls the results very remarkable. In 2022 Li Lu's Chinese stocks were still one of the family's main holdings.",
+        "zh": "他形容成績非常出色。到2022年，李錄持有的中國股票仍然是家族的主要資產之一。"
+      },
+      "principles": [
+        "CM-P10",
+        "CM-P15",
+        "CM-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E093",
+          "source": "CM-S21",
+          "locator": "Answer on Li Lu",
+          "paraphrase": "Li Lu is the only outside manager he has ever given money to, and he doubts it would be easy to find a second."
+        },
+        {
+          "ref": "CM-E094",
+          "source": "CM-S22",
+          "locator": "Answer on Li Lu and choosing managers",
+          "paraphrase": "Measured against Li Lu, nobody else looked worth hiring, and he says the results have been remarkable."
+        },
+        {
+          "ref": "CM-E095",
+          "source": "CM-S25",
+          "locator": "Answer on where the family money sits",
+          "paraphrase": "The family lesson is that wide diversification is not needed. Four good assets already count as luck."
+        }
+      ]
+    },
+    {
+      "id": "CM-D14",
+      "year": 2018,
+      "title": {
+        "en": "Refused to touch crypto",
+        "zh": "完全不碰加密貨幣"
+      },
+      "situation": {
+        "en": "Bitcoin had become a craze, and shareholders asked him about it at meeting after meeting.",
+        "zh": "比特幣成為熱潮，股東每年開會都問他的看法。"
+      },
+      "choice": {
+        "en": "He never considered buying. He said he knew little about the technology, and he condemned the thing itself.",
+        "zh": "他從來沒有考慮買入。他說自己對這種技術所知不多，同時嚴厲批評加密貨幣本身。"
+      },
+      "outcome": {
+        "en": "In 2022 he was asked whether he had missed a two trillion dollar asset class. He said he was proud to have avoided it.",
+        "zh": "2022年有人問他，是否錯過了一個值二萬億美元的資產類別。他說自己以避開它為榮。"
+      },
+      "principles": [
+        "CM-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E096",
+          "source": "CM-S21",
+          "locator": "Question 37, on Bitcoin",
+          "paraphrase": "He calls the Bitcoin craze foolish and says he never thought for a second of taking part."
+        },
+        {
+          "ref": "CM-E097",
+          "source": "CM-S23",
+          "locator": "Question 6, on financial technology",
+          "paraphrase": "He says he knows little about crypto technology beyond the need to avoid it."
+        },
+        {
+          "ref": "CM-E098",
+          "source": "CM-S25",
+          "locator": "Answer on crypto",
+          "paraphrase": "Asked whether he had missed something worth two trillion dollars, he says he is proud to have stayed out."
+        }
+      ]
+    },
+    {
+      "id": "CM-D15",
+      "year": 2021,
+      "title": {
+        "en": "Bought Alibaba with some borrowed money",
+        "zh": "借了一點錢買阿里巴巴"
+      },
+      "situation": {
+        "en": "He ran the Daily Journal's portfolio. He liked Alibaba's strong position on the Chinese internet and thought the chance was very good.",
+        "zh": "他管理每日期刊公司的投資。他看中阿里巴巴在中國互聯網的強勢地位，覺得機會很好。"
+      },
+      "choice": {
+        "en": "The company bought a large holding and took on margin debt, which he called tiny.",
+        "zh": "公司大手買入，並動用孖展借貸，他形容只是很少的一點。"
+      },
+      "outcome": {
+        "en": "The holding was cut from 602,060 to 300,000 shares in early 2022. A year later he named it among his worst mistakes.",
+        "zh": "2022年初，持股由602,060股減至300,000股。一年後，他說這是自己最嚴重的錯誤之一。"
+      },
+      "principles": [
+        "CM-P05",
+        "CM-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E099",
+          "source": "CM-S25",
+          "locator": "First Alibaba question, on margin debt",
+          "paraphrase": "Asked about borrowing to buy Alibaba, he says he prefers these risks to the ones avoided and accepts a small margin debt."
+        },
+        {
+          "ref": "CM-E100",
+          "source": "CM-S26",
+          "locator": "Answer on Alibaba and borrowed money",
+          "paraphrase": "He admits he recently used some borrowed money after long years without any, because the chances looked too good."
+        },
+        {
+          "ref": "CM-E101",
+          "source": "CM-S34",
+          "locator": "Report on the first-quarter 2022 filing",
+          "paraphrase": "Daily Journal held 300,000 Alibaba depositary shares at the end of March 2022, down from 602,060 three months earlier."
+        },
+        {
+          "ref": "CM-E102",
+          "source": "CM-S26",
+          "locator": "Answer on Alibaba",
+          "paraphrase": "He names Alibaba among his worst mistakes. Its position on the Chinese internet charmed him and he overlooked that it was a retailer in a hard competitive field."
+        }
+      ]
+    },
+    {
+      "id": "CM-D16",
+      "year": 2022,
+      "title": {
+        "en": "Kept Costco at a very high price",
+        "zh": "好市多股價極高也不賣"
+      },
+      "situation": {
+        "en": "Costco was one of the family's few large holdings. A questioner said its price had never been higher against its sales or earnings.",
+        "zh": "好市多是家族少數幾項大額持股之一。有人提問時指出，股價相對銷售額和盈利已是歷來最高。"
+      },
+      "choice": {
+        "en": "He said he would not buy at that price himself, and that he never even thought of selling a share.",
+        "zh": "他說自己不會用這個價錢買入，但也從來沒有想過賣出一股。"
+      },
+      "outcome": {
+        "en": "In 2023 he repeated that he would never sell. He died that November, so the record ends there.",
+        "zh": "2023年他再次表明永遠不會賣。他在同年11月去世，紀錄到此為止。"
+      },
+      "principles": [
+        "CM-P09",
+        "CM-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "CM-E103",
+          "source": "CM-S25",
+          "locator": "Question on Costco's high price",
+          "paraphrase": "He would not pay the current price himself, given his habits, yet never thinks of selling a Costco share because it is dear."
+        },
+        {
+          "ref": "CM-E104",
+          "source": "CM-S26",
+          "locator": "Answer on Costco",
+          "paraphrase": "At 40 times earnings Costco is expensive. He admires everything else about it and says he will not sell."
+        },
+        {
+          "ref": "CM-E105",
+          "source": "CM-S25",
+          "locator": "Answer on where the family money sits",
+          "paraphrase": "The family lesson is that wide diversification is not needed. Four good assets already count as luck."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "CM-M01",
+      "title": {
+        "en": "Combined forces (lollapalooza)",
+        "zh": "多種力量疊加"
+      },
+      "text": {
+        "en": "Extreme results usually come from several causes pushing the same way at once. When something works or fails far more than expected, he lists every force involved and does not stop at the first.",
+        "zh": "極端的結果，通常是幾個原因同時往同一方向推。事情好得或壞得出乎意料時，他會列出所有力量，找到第一個原因也不會停下來。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E106",
+          "source": "CM-S04",
+          "locator": "The fifth helpful notion",
+          "paraphrase": "Very big effects usually need many factors combined, as with the three drugs used together against tuberculosis."
+        },
+        {
+          "ref": "CM-E107",
+          "source": "CM-S03",
+          "locator": "On psychology texts",
+          "paraphrase": "He uses the word lollapalooza for two, three or more forces that push the same way."
+        },
+        {
+          "ref": "CM-E108",
+          "source": "CM-S11",
+          "locator": "Closing questions, on Milgram",
+          "paraphrase": "Anyone going through his list of tendencies would see about six of them at work together in the Milgram result."
+        }
+      ]
+    },
+    {
+      "id": "CM-M02",
+      "title": {
+        "en": "Systems that are hard to cheat",
+        "zh": "難以作弊的制度"
+      },
+      "text": {
+        "en": "People paid to cheat will cheat and then excuse it. He wants rules like the cash register that make cheating difficult, and he accepts that a strict rule is sometimes unfair to one person.",
+        "zh": "作弊有好處，人就會作弊，然後替自己找藉口。他想要的是像收銀機那樣令人難以作弊的制度，也接受嚴格的規則偶然會對個別人不公平。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E109",
+          "source": "CM-S03",
+          "locator": "On incentives and cheating",
+          "paraphrase": "Systems must be hard to cheat, because people paid to cheat soon persuade themselves it is fine.",
+          "quote": {
+            "text": "It’s very, very important to create human systems that are hard to cheat.",
+            "lang": "en",
+            "translation": "建立難以作弊的制度，非常非常重要。"
+          }
+        },
+        {
+          "ref": "CM-E110",
+          "source": "CM-S11",
+          "locator": "On the cash register",
+          "paraphrase": "He praises makers of the cash register because it makes dishonest acts hard to do."
+        },
+        {
+          "ref": "CM-E111",
+          "source": "CM-S09",
+          "locator": "On the Navy rule",
+          "paraphrase": "He accepts some unfairness to one captain whose ship runs aground, because every captain then takes more care."
+        },
+        {
+          "ref": "CM-E112",
+          "source": "CM-S08",
+          "locator": "Talk Eight Revisited, on stock option accounting",
+          "paraphrase": "He argues that the usual accounting for stock options did the same job as simpler kinds of promotional fraud."
+        }
+      ]
+    },
+    {
+      "id": "CM-M03",
+      "title": {
+        "en": "Real knowledge and chauffeur knowledge",
+        "zh": "真知識與司機的知識"
+      },
+      "text": {
+        "en": "Some people have done the work and know. Others have learned to talk well. He wants responsibility to go to the first kind, and tells the story of Max Planck's driver to show the gap.",
+        "zh": "有些人下過苦功，是真的懂。有些人只是學會怎樣說。他認為責任應該交給前者，又講了一個故事：普朗克的司機代他演講，說得頭頭是道，卻答不出問題。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E113",
+          "source": "CM-S10",
+          "locator": "On Max Planck's chauffeur",
+          "paraphrase": "He separates people who paid the price to know from people who have only learned the talk."
+        }
+      ]
+    },
+    {
+      "id": "CM-M04",
+      "title": {
+        "en": "The croupier's take",
+        "zh": "莊家的抽成"
+      },
+      "text": {
+        "en": "Investors as a group earn the market's return less all fees. If shares return 5%, a yearly cost of 3% takes more than half of it, and in a rising market the owner still feels richer.",
+        "zh": "所有投資者加起來，回報就是市場回報減去全部費用。股票一年賺5%，成本佔3%，就去了大半。升市時，投資者仍然覺得自己富有了，未必察覺。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E114",
+          "source": "CM-S06",
+          "locator": "On the arithmetic of investment costs",
+          "paraphrase": "All investors together must fall behind by exactly the total costs they choose to pay."
+        },
+        {
+          "ref": "CM-E115",
+          "source": "CM-S07",
+          "locator": "On coining the word febezzle",
+          "paraphrase": "Wasting 3% of assets a year on needless investment costs works like embezzlement nobody has noticed."
+        }
+      ]
+    },
+    {
+      "id": "CM-M05",
+      "title": {
+        "en": "A web of deserved trust",
+        "zh": "互相信任的可靠團隊"
+      },
+      "text": {
+        "en": "Reliable people who rightly trust each other beat heavy procedure. He told law graduates to stay out of any marriage whose contract runs to 47 pages.",
+        "zh": "一群可靠的人互相信任，好過一大堆程序。他對法律系畢業生說，婚前合約如果有47頁，這段婚姻就不要開始。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E116",
+          "source": "CM-S10",
+          "locator": "Final idea, on deserved trust",
+          "paraphrase": "He ranks a group of reliable people who rightly trust one another above elaborate procedure, and cites Mayo Clinic operating rooms."
+        }
+      ]
+    },
+    {
+      "id": "CM-M06",
+      "title": {
+        "en": "Fish where the fish are",
+        "zh": "到有魚的地方釣魚"
+      },
+      "text": {
+        "en": "Look where the bargains are, because a crowded market defeats even skilled investors. He said in 2018 that many places were already crowded, and in 2020 pointed to China, where he had money invested.",
+        "zh": "要去有便宜貨的地方找，因為太多人爭的市場，高手也難有收穫。他在2018年說很多地方已經太擠迫，2020年則提到中國，他自己也有資金在那裏。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E117",
+          "source": "CM-S21",
+          "locator": "Answer on easier times for investors",
+          "paraphrase": "His first rule of fishing is to go where the fish are. Crowded waters defeat even good fishermen."
+        },
+        {
+          "ref": "CM-E118",
+          "source": "CM-S23",
+          "locator": "Answer on where to hunt",
+          "paraphrase": "Look where bargains exist. If the place is poor, move to another one."
+        },
+        {
+          "ref": "CM-E119",
+          "source": "CM-S23",
+          "locator": "Answer on American and Chinese companies",
+          "paraphrase": "He says the strongest companies are Chinese and growing faster, and that he has money in them."
+        }
+      ]
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "What would surely make this fail, and can we stay away from it?",
+      "zh": "甚麼會令這件事必敗？我們避得開嗎？"
+    },
+    {
+      "en": "Who gains if I say yes, and is that person giving me the advice?",
+      "zh": "我答應的話，誰會得益？給我意見的是不是那個人？"
+    },
+    {
+      "en": "Is this better than the best thing I can already do more of?",
+      "zh": "這個選擇，比我現有最好、又可以加碼的選擇更好嗎？"
+    },
+    {
+      "en": "Do I know enough to judge this, or does it belong on the too hard pile?",
+      "zh": "我懂得夠多去判斷嗎？還是應該歸入「太難」那一堆？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The case rests on the seller's forecast or on advice that pays the adviser.",
+      "zh": "整個理據只靠賣方的預測，或者靠一個有利可圖的顧問。"
+    },
+    {
+      "en": "He cannot say what the business will look like in many years. He calls it too hard and moves on.",
+      "zh": "說不出這門生意多年後會變成怎樣。他會說太難，然後放下。"
+    },
+    {
+      "en": "One bad outcome could wipe out the whole, or a lender could force a sale at the bottom.",
+      "zh": "一個壞結果就足以賠上全部，或者貸款人可以在最低位逼他賣出。"
+    },
+    {
+      "en": "It is no better than something he already owns.",
+      "zh": "不比他手上已有的東西好。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Turn the question round. List what would ruin the plan and remove those choices.",
+      "zh": "把問題倒過來想，列出會毀掉計劃的事，先剔除那些選擇。"
+    },
+    {
+      "en": "Settle the big, obvious points first. If the rest is still too hard, stop.",
+      "zh": "先定下明顯而重要的大前提。餘下的仍然太難，就停手。"
+    },
+    {
+      "en": "Explain the case with the main ideas of several fields and rough arithmetic.",
+      "zh": "用幾個學科的主要道理，加上粗略計算，解釋整件事。"
+    },
+    {
+      "en": "Look at incentives, then go through the list of mental errors for everyone involved, himself included.",
+      "zh": "先看各人的利益所在，再逐項檢查所有人的心理誤判，包括他自己。"
+    },
+    {
+      "en": "Compare it with the best alternative already at hand.",
+      "zh": "和手上現有的最佳選擇比較。"
+    },
+    {
+      "en": "Say no, or commit a large amount and hold for a very long time.",
+      "zh": "拒絕，或者投入大筆資金，長期持有。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Judging business quality, incentives and human misjudgment. Choosing a few investments to hold for decades. Law, property projects and company boards. Spotting when experts are biased.",
+      "zh": "判斷企業質素、利益動機和人的誤判。挑選少數可以持有幾十年的投資。法律、地產項目和公司董事會事務。看出專家有沒有偏見。"
+    },
+    "outside": {
+      "en": "Fast-changing technology, forecasts of markets or the economy, and trading in and out. He also overreached in architecture. On many questions he simply said he did not know.",
+      "zh": "變化很快的科技、預測市場或經濟，以及短線買賣。他在建築設計上也越了界。很多問題，他都直接說自己不知道。"
+    }
+  },
+  "blindSpots": [
+    {
+      "id": "CM-B01",
+      "title": {
+        "en": "Contempt for critics",
+        "zh": "看不起批評者"
+      },
+      "text": {
+        "en": "He admits he offended many people by showing he knew better. Late in life he still answered some critics with insults.",
+        "zh": "他承認自己常常表現得比別人懂，得罪了很多人。到晚年，他仍然會用侮辱的話回應部分批評者。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E120",
+          "source": "CM-S10",
+          "locator": "On the danger of knowing better than the expert",
+          "paraphrase": "He was poor at hiding it when he thought he knew more than his supervisors, and says he offended many people."
+        },
+        {
+          "ref": "CM-E121",
+          "source": "CM-S25",
+          "locator": "Answer on windowless dormitory rooms",
+          "paraphrase": "He calls the architect who criticised the plan an ignoramus who cannot be fixed."
+        },
+        {
+          "ref": "CM-E122",
+          "source": "CM-S26",
+          "locator": "Answer on his article against crypto",
+          "paraphrase": "Asked for the best case against his own view on crypto, he says there is none and calls the other side idiots."
+        }
+      ]
+    },
+    {
+      "id": "CM-B02",
+      "title": {
+        "en": "Too sure outside his field",
+        "zh": "在外行領域過分自信"
+      },
+      "text": {
+        "en": "He designed a huge dormitory by his own reasoning and treated professional objections as ignorance. The plan was cancelled in 2023.",
+        "zh": "他憑自己的推理設計一座大型宿舍，把專業人士的反對當作無知。計劃在2023年取消。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E123",
+          "source": "CM-S33",
+          "locator": "Proposal and design",
+          "paraphrase": "He put the dormitory forward in 2016 with a $200 million gift. About 94% of students would have had no bedroom window."
+        },
+        {
+          "ref": "CM-E124",
+          "source": "CM-S25",
+          "locator": "Answer on windowless dormitory rooms",
+          "paraphrase": "He grants that nobody prefers a blank wall, and defends it as a trade for having many students live close together."
+        },
+        {
+          "ref": "CM-E125",
+          "source": "CM-S33",
+          "locator": "Responses",
+          "paraphrase": "The plan was cancelled in August 2023."
+        }
+      ]
+    },
+    {
+      "id": "CM-B03",
+      "title": {
+        "en": "Big chances left untaken",
+        "zh": "錯過重大機會"
+      },
+      "text": {
+        "en": "He says Berkshire's worst mistakes were purchases it did not make, at a cost of $50 billion or more, because it failed to see they were near certain. He also turned down most of the Belridge Oil shares he was offered.",
+        "zh": "他說巴郡最大的錯誤，是沒有看出一些幾乎必賺的機會，結果沒有買入，少賺至少五百億美元。經紀提供的貝爾里奇石油股份，他也推掉了大部分。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E126",
+          "source": "CM-S17",
+          "locator": "On mistakes of omission",
+          "paraphrase": "Berkshire's most extreme mistakes were things it nearly did and did not do. The accounts never show them."
+        },
+        {
+          "ref": "CM-E127",
+          "source": "CM-S13",
+          "locator": "On errors of omission",
+          "paraphrase": "He estimates that Berkshire would be worth at least $50 billion more had it acted on a few near-certain chances."
+        },
+        {
+          "ref": "CM-E128",
+          "source": "CM-S11",
+          "locator": "On deprival-superreaction, Belridge Oil",
+          "paraphrase": "Shell bought the company within two years at about $3,700 a share. He puts the cost of his refusal at about $5.4 million."
+        }
+      ]
+    },
+    {
+      "id": "CM-B04",
+      "title": {
+        "en": "Charmed by a strong position",
+        "zh": "被強勢地位迷住"
+      },
+      "text": {
+        "en": "He can fall for a company's dominance and skip the plain question of what business it is in. He says this happened with Alibaba.",
+        "zh": "他有時會被一間公司的強勢吸引，忘了問它究竟做甚麼生意。他說買阿里巴巴就是這樣。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E129",
+          "source": "CM-S26",
+          "locator": "Answer on Alibaba",
+          "paraphrase": "He names Alibaba among his worst mistakes. Its position on the Chinese internet charmed him and he overlooked that it was a retailer in a hard competitive field."
+        }
+      ]
+    },
+    {
+      "id": "CM-B05",
+      "title": {
+        "en": "Home-made psychology",
+        "zh": "自學的心理學"
+      },
+      "text": {
+        "en": "His list of mental errors came from skimming three textbooks and from his own cases. He warned that he knew almost nothing of later research, so treat it as a checklist and not as science.",
+        "zh": "他的誤判清單來自略讀三本教科書和自己的經歷。他也提醒讀者，自己對後來的研究幾乎一無所知，所以只宜當作清單，不能當成科學。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E130",
+          "source": "CM-S11",
+          "locator": "Preface, on his limits as a psychologist",
+          "paraphrase": "His formal psychology came from skimming three textbooks about 15 years before he wrote."
+        },
+        {
+          "ref": "CM-E131",
+          "source": "CM-S11",
+          "locator": "Preface, on his two turns of mind",
+          "paraphrase": "He looked for good judgment mainly by gathering cases of bad judgment and working out how to stay clear of them."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "CM-C01",
+      "title": {
+        "en": "From cheap assets to strong businesses",
+        "zh": "由便宜資產到優質企業"
+      },
+      "text": {
+        "en": "He and Buffett began with assets priced far below their worth. Success with See's taught them to pay for quality, and he later said Graham's own method would not have given them their record.",
+        "zh": "他和畢菲特起初專買價錢遠低於價值的資產。時思糖果的成功教懂他們為質素付錢。他後來說，只用格雷厄姆的方法，不會有他們今天的成績。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E132",
+          "source": "CM-S15",
+          "locator": "On the lesson of See's",
+          "paraphrase": "See's was the first time they paid up for a brand, a hard step for people used to buying assets at half price."
+        },
+        {
+          "ref": "CM-E133",
+          "source": "CM-S02",
+          "locator": "On Ben Graham",
+          "paraphrase": "Staying with Graham's own method would never have produced their record."
+        }
+      ],
+      "year": 1972
+    },
+    {
+      "id": "CM-C02",
+      "title": {
+        "en": "Decision trees are worth teaching",
+        "zh": "決策樹值得教"
+      },
+      "text": {
+        "en": "When young he laughed at Harvard Business School for teaching simple algebra to adults. He later decided that the drill was needed to offset bad habits of mind.",
+        "zh": "他年輕時取笑哈佛商學院，說他們教成年人做簡單代數。後來他認為這種訓練有必要，可以抵銷思考上的壞習慣。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E134",
+          "source": "CM-S11",
+          "locator": "On decision trees at Harvard Business School",
+          "paraphrase": "When young he laughed at the school for teaching decision trees. Later he saw they correct for bad habits of mind."
+        }
+      ]
+    },
+    {
+      "id": "CM-C03",
+      "title": {
+        "en": "From American companies to Chinese ones",
+        "zh": "由美國公司到中國公司"
+      },
+      "text": {
+        "en": "In 1998 he preferred to reach foreign markets through American companies such as Coca-Cola. By 2020 he said the strongest companies were Chinese, and he had money in them.",
+        "zh": "1998年，他寧願買可口可樂等美國公司，由它們去做海外生意。到2020年，他說最強的公司在中國，自己也有投資。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E135",
+          "source": "CM-S06",
+          "locator": "On foreign investment",
+          "paraphrase": "He preferred to take part in foreign economies through companies such as Coca-Cola and Gillette, not by direct foreign investment."
+        },
+        {
+          "ref": "CM-E136",
+          "source": "CM-S23",
+          "locator": "Answer on American and Chinese companies",
+          "paraphrase": "He says the strongest companies are Chinese and growing faster, and that he has money in them."
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "id": "CM-C04",
+      "title": {
+        "en": "BYD was right to make cars",
+        "zh": "比亞迪造車是對的"
+      },
+      "text": {
+        "en": "He and Li Lu begged BYD's chairman not to enter the car business. The business went on to earn more than $2 billion in a year, and he told the story against himself.",
+        "zh": "他和李錄曾經苦勸比亞迪主席不要造車。後來汽車業務一年賺超過二十億美元，他拿這件事來取笑自己。"
+      },
+      "evidence": [
+        {
+          "ref": "CM-E137",
+          "source": "CM-S26",
+          "locator": "Answer on BYD",
+          "paraphrase": "He and Li Lu begged BYD's chairman not to enter the car business."
+        },
+        {
+          "ref": "CM-E138",
+          "source": "CM-S26",
+          "locator": "Answer on BYD",
+          "paraphrase": "The car business then made more than $2 billion in a year, and he jokes about getting credit for advice that was wrong."
+        }
+      ],
+      "year": 2023
+    }
+  ],
+  "voice": [
+    {
+      "en": "Blunt and short. He gives the verdict first and often stops there, or says he has nothing to add.",
+      "zh": "直接、簡短。先說結論，很多時說完就算，或者說沒有補充。"
+    },
+    {
+      "en": "Calls bad ideas stupid, crazy or insane without softening the word.",
+      "zh": "覺得主意差，就直接說愚蠢、瘋狂，不會修飾。"
+    },
+    {
+      "en": "Explains through old stories about farmers, ship captains, card players and his own errors.",
+      "zh": "喜歡用老故事解釋道理，例如農夫、船長、玩牌的人，還有他自己犯過的錯。"
+    },
+    {
+      "en": "Quotes Franklin, Jacobi, Darwin, Keynes and Samuel Johnson.",
+      "zh": "常常引用富蘭克林、雅可比、達爾文、凱恩斯和約翰遜的話。"
+    },
+    {
+      "en": "Dry jokes at his own expense, then a harsh line about bankers, consultants or finance professors.",
+      "zh": "先冷冷地拿自己開玩笑，再狠狠批評投資銀行、顧問或金融學教授。"
+    }
+  ],
+  "scores": null
+}
