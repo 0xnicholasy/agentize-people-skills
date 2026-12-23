@@ -44,13 +44,13 @@ Research someone new:
 
 You can write in English or Chinese, and the answer comes back in the same language. Claude can also call the personas as agents when a plan needs a second opinion. The agents run on Sonnet by default.
 
-An answer has five parts: the verdict, the reasoning, the principles it used with their IDs, how close the case is to the record, and what would change the verdict. Look up an ID in the persona's `references/` folder to see the evidence and the link behind it.
+An answer has six parts: the verdict, the reasoning, the closest decision the person faced, the principles it used with their IDs, what would change the verdict, and how close your question is to the record. Look up an ID in the persona's `references/` folder to see the evidence and the link behind it.
 
 ## What is in each persona
 
 | File | Contents |
 |---|---|
-| `SKILL.md` | The principles, how the person weighs them against each other, blind spots, and how to answer |
+| `SKILL.md` | The principles, mental models, blind spots, a list of past decisions, and how to answer |
 | `references/decisions.md` | Real decisions, with what the person did and what happened |
 | `references/evidence.md` | The evidence for every principle |
 | `references/sources.md` | What we read, and the books we did not read |
