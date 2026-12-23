@@ -1,0 +1,11 @@
+{
+  "name": "agentize-people",
+  "displayName": "Agentize People",
+  "version": "0.1.0",
+  "description": "Ask how Charlie Munger, Warren Buffett, Elon Musk or Li Ka-shing would decide. Unofficial simulations built from principles they wrote, said or approved, each with a source. Includes the skill that researches a new person.",
+  "author": { "name": "0xnicholasy", "url": "https://github.com/0xnicholasy" },
+  "homepage": "https://github.com/0xnicholasy/agentize-people-skills",
+  "repository": "https://github.com/0xnicholasy/agentize-people-skills",
+  "license": "MIT",
+  "keywords": ["persona", "mental-models", "decision-making", "munger", "buffett", "musk", "li-ka-shing"]
+}

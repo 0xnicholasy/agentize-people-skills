@@ -1,0 +1,12 @@
+{
+  "name": "agentize-people",
+  "description": "Decision personas of famous people, with sources",
+  "owner": { "name": "0xnicholasy" },
+  "plugins": [
+    {
+      "name": "agentize-people",
+      "source": "./",
+      "description": "Ask how Munger, Buffett, Musk or Li Ka-shing would decide. Unofficial simulations with sources."
+    }
+  ]
+}
