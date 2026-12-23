@@ -1,0 +1,2890 @@
+{
+  "schema": 1,
+  "slug": "li-ka-shing",
+  "code": "LK",
+  "name": {
+    "en": "Li Ka-shing",
+    "zh": "李嘉誠"
+  },
+  "build": {
+    "en": "Cash-First Builder",
+    "zh": "現金先行者"
+  },
+  "summary": {
+    "en": "Li works out how a plan could fail before he looks at the profit. He keeps cash high and debt low, sets a top price and leaves when it is passed. That lets him buy when others are afraid and sell when they are eager. He leaves gains for partners and spreads the group over many countries.",
+    "zh": "李嘉誠先想計劃會怎樣失敗，再看利潤。他保持充裕現金、低負債，預先定下最高價，超出便退出。因此別人恐慌時他可以買入，市場熾熱時可以賣出。他會留利給合作夥伴，並把業務分散到多個國家。"
+  },
+  "status": {
+    "living": true,
+    "born": 1928,
+    "died": null,
+    "role": {
+      "en": "Founder and senior advisor of the CK group, chairman until 2018",
+      "zh": "長和系創辦人兼資深顧問，2018年卸任主席"
+    },
+    "era": {
+      "en": "1950 to today",
+      "zh": "1950年至今"
+    },
+    "domain": {
+      "en": "Property, ports, telecoms and infrastructure",
+      "zh": "地產、港口、電訊和基建"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "LK-S36",
+      "LK-S35",
+      "LK-S32"
+    ]
+  },
+  "horizon": "2026-06-26",
+  "sources": [
+    {
+      "id": "LK-S01",
+      "title": "China Times written interview on the new economy and Asia",
+      "by": "Li Ka-shing",
+      "date": "2000-09-13",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/20000913_01/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S02",
+      "title": "Conversation with Chinese University of Hong Kong EMBA students",
+      "by": "Li Ka-shing",
+      "date": "2001-02-02",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/20010202_01/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S03",
+      "title": "Economic salon at Shantou University Business School",
+      "by": "Li Ka-shing",
+      "date": "2001-05-11",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/shantou-university-business-school-economic-forum/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S04",
+      "title": "The Art of Money Making, Cheung Kong Graduate School of Business",
+      "by": "Li Ka-shing",
+      "date": "2002-12-19",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/the-art-of-money-making/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S05",
+      "title": "Bloomberg Markets interview",
+      "by": "Li Ka-shing",
+      "date": "2002-12-22",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/bloomberg-markets-interview/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S06",
+      "title": "China Youth Daily report of a talk with students",
+      "by": "Li Ka-shing",
+      "date": "2003-09-28",
+      "kind": "interview",
+      "tier": 2,
+      "url": "https://www.lksf.org/20030928_01/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site. Only Li's own words are used.",
+      "approval": "Built on an interview he gave, and republished on his foundation's own site."
+    },
+    {
+      "id": "LK-S07",
+      "title": "Beijing Youth Daily interview on 3G and the foundation",
+      "by": "Li Ka-shing",
+      "date": "2003-09-28",
+      "kind": "interview",
+      "tier": 2,
+      "url": "https://www.lksf.org/20030928_02/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site. Only Li's own words are used.",
+      "approval": "Built on an interview he gave, and republished on his foundation's own site."
+    },
+    {
+      "id": "LK-S08",
+      "title": "Questions from Cheung Kong Graduate School of Business EMBA students",
+      "by": "Li Ka-shing",
+      "date": "2004-06-29",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/cheung-kong-graduate-school-of-business-emba-qa/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S09",
+      "title": "Statement on the sale of CIBC shares",
+      "by": "Li Ka Shing Foundation",
+      "date": "2005-01-13",
+      "kind": "writing",
+      "tier": 2,
+      "url": "https://www.lksf.org/sale-of-cibc-shares-for-proceeds-of-c1-2-billionhk7-8-billion/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site.",
+      "approval": "His own private company's announcement, quoting him and published on his foundation's site."
+    },
+    {
+      "id": "LK-S10",
+      "title": "The Art of Management, Cheung Kong Graduate School of Business",
+      "by": "Li Ka-shing",
+      "date": "2005-06-28",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/the-art-of-management/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S11",
+      "title": "My Third Son, Malcolm S. Forbes Lifetime Achievement Award speech",
+      "by": "Li Ka-shing",
+      "date": "2006-09-05",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/english-my-third-son/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S12",
+      "title": "Forbes interview transcript, 4 December 2006",
+      "by": "Li Ka-shing",
+      "date": "2006-12-29",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.forbes.com/2006/12/29/li-ka-shing-biz-cx_tf_vk_1229qanda.html",
+      "read": "full",
+      "note": "Edited transcript, dated by publication."
+    },
+    {
+      "id": "LK-S13",
+      "title": "Business Weekly (Taiwan) issue 1047, guest editor interview",
+      "by": "Li Ka-shing",
+      "date": "2007-12-17",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/image/media/book/business_weekly/1047_4.pdf",
+      "read": "full",
+      "note": "Questions and answers in four parts. Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S14",
+      "title": "Global Entrepreneur magazine interview",
+      "by": "Li Ka-shing",
+      "date": "2008-07-05",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/image/media/pdf/GE_interview.pdf",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S15",
+      "title": "Arrogance Index, Shantou University commencement",
+      "by": "Li Ka-shing",
+      "date": "2008-06-26",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.lksf.org/%e8%87%aa%e8%b2%a0%e6%8c%87%e6%95%b8/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S16",
+      "title": "Nanfang Media Group interview",
+      "by": "Li Ka-shing",
+      "date": "2013-11-22",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/nanfang-media-group-interviews-mr-li-ka-shing/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site as a summary of his answers."
+    },
+    {
+      "id": "LK-S17",
+      "title": "Caixin interview, 2014",
+      "by": "Li Ka-shing",
+      "date": "2014-03-05",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/mr-li-caixin-eng/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S18",
+      "title": "Straits Times written interview",
+      "by": "Li Ka-shing",
+      "date": "2014-10-06",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/the-straits-times-qa-with-mr-li-2/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S19",
+      "title": "Forbes centenary questions",
+      "by": "Li Ka-shing",
+      "date": "2017-09-29",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/mr-li-named-one-of-the-worlds-greatest-living-business-minds-by-forbes/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S20",
+      "title": "Caixin interview on his retirement",
+      "by": "Li Ka-shing",
+      "date": "2018-03-26",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/caixin-interview-with-mr-li-ka-shing/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S21",
+      "title": "Business Weekly (Taiwan) written interview, 2018",
+      "by": "Li Ka-shing",
+      "date": "2018-03-26",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.lksf.org/business-weekly-interview/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site."
+    },
+    {
+      "id": "LK-S22",
+      "title": "Yazhou Zhoukan interview feature",
+      "by": "Li Ka-shing",
+      "date": "1999-06-21",
+      "kind": "interview",
+      "tier": 2,
+      "url": "https://www.lksf.org/create-a-new-legend-yazhou-zhoukan/?lang=hk",
+      "read": "full",
+      "note": "Published on the Li Ka Shing Foundation site. Only Li's own words and the facts of the events are used.",
+      "approval": "Built on an interview he gave, and republished on his foundation's own site."
+    },
+    {
+      "id": "LK-S23",
+      "title": "Hutchison Whampoa annual report 1999, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2000-03-23",
+      "kind": "filing",
+      "tier": 1,
+      "url": "http://www.irasia.com/listco/hk/hutchison/annual/99/chairman.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S24",
+      "title": "Hutchison Whampoa annual report 2000, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2001-03-22",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2000/chairman.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S25",
+      "title": "Hutchison Whampoa annual report 2004, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2005-03",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2004/chairst.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S26",
+      "title": "Hutchison Whampoa annual report 2005, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2006-03-23",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2005/chairst.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S27",
+      "title": "Hutchison Whampoa annual report 2007, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2008-03-27",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2007/chairst.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S28",
+      "title": "Hutchison Whampoa annual report 2008, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2009-03-26",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2008/chairst.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S29",
+      "title": "Hutchison Whampoa annual report 2010, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2011-03-29",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2010/chairst.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S30",
+      "title": "The Li Ka-shing You Don't Know",
+      "by": "Global Entrepreneur magazine",
+      "date": "2006-10-30",
+      "kind": "biography",
+      "tier": 2,
+      "url": "https://www.lksf.org/global-entrepreneur-magazine-the-li-ka-shing-you-dont-know/?lang=hk",
+      "read": "full",
+      "approval": "Based on interviews he gave the magazine, and republished on his foundation's own site."
+    },
+    {
+      "id": "LK-S31",
+      "title": "CK Hutchison annual report 2014, report of the chairman and the managing director",
+      "by": "Li Ka-shing and Victor Li",
+      "date": "2015-02-26",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/ckh/annual/2014/chairrep.pdf",
+      "read": "part",
+      "note": "Signed by both."
+    },
+    {
+      "id": "LK-S32",
+      "title": "CK Hutchison annual report 2017, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2018-03-16",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/ckh/annual/2017/en/chairmanstatement.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S33",
+      "title": "Hutchison Whampoa annual report 2012, chairman's statement",
+      "by": "Li Ka-shing",
+      "date": "2013-03-26",
+      "kind": "filing",
+      "tier": 1,
+      "url": "https://doc.irasia.com/listco/hk/hutchison/annual/2012/chairst.pdf",
+      "read": "part",
+      "note": "Signed by Li as chairman."
+    },
+    {
+      "id": "LK-S34",
+      "title": "Letter to Shantou University's graduates of 2026",
+      "by": "Li Ka-shing",
+      "date": "2026-06-26",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.am730.com.hk/%E8%B2%A1%E7%B6%93/1038726/%E6%9D%8E%E5%98%89%E8%AA%A0%E8%A6%AA%E7%AD%86%E4%BF%A1%E5%8B%89%E6%B1%95%E9%A0%AD%E5%A4%A7%E5%AD%B8%E7%95%A2%E6%A5%AD%E7%94%9F-%E5%BB%BA%E7%AB%8B%E8%87%AA%E6%88%91%E8%BF%BD%E6%B1%82%E7%84%A1%E6%88%91-%E9%99%84%E5%85%A8%E6%96%87-",
+      "read": "full",
+      "note": "Full text printed by am730. Dated by the ceremony it was written for."
+    },
+    {
+      "id": "LK-S35",
+      "title": "CK Hutchison annual report 2025, corporate information",
+      "by": "CK Hutchison Holdings",
+      "date": "2026",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://doc.irasia.com/listco/hk/ckh/annual/2025/en/corpinfo.pdf",
+      "read": "part"
+    },
+    {
+      "id": "LK-S36",
+      "title": "Report quoting CK Hutchison and CK Asset on Li",
+      "by": "am730",
+      "date": "2026-10-15",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1058586/%E5%85%A7%E5%AA%92%E5%82%B3%E6%9D%8E%E5%98%89%E8%AA%A0%E9%80%9D%E4%B8%96-%E9%95%B7%E5%92%8C-%E7%B5%95%E7%84%A1%E5%85%B6%E4%BA%8B",
+      "read": "part"
+    },
+    {
+      "id": "LK-S37",
+      "title": "How Li Ka-shing Grows New Businesses, New Fortune magazine",
+      "by": "Joseph Fan and Yang Yulong",
+      "date": "2012-07",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.cuhk.edu.hk/ief/josephfan/doc/new_fortune/2012.07.pdf",
+      "read": "part"
+    },
+    {
+      "id": "LK-S38",
+      "title": "Hong Kong dockworkers agree to deal ending strike",
+      "by": "Reuters, on gCaptain",
+      "date": "2013-05-06",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://gcaptain.com/hong-kong-dockworkers-agree-to-deal-ending-strike/",
+      "read": "full"
+    },
+    {
+      "id": "LK-S39",
+      "title": "Li Ka-shing reorganises his companies and denies withdrawing",
+      "by": "Radio Free Asia Cantonese",
+      "date": "2015-01-09",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.rfa.org/cantonese/news/HK-Li-01092015090311.html",
+      "read": "full"
+    },
+    {
+      "id": "LK-S40",
+      "title": "How Li Ka-shing Ran His Business Through the Storm",
+      "by": "Business Today (Taiwan)",
+      "date": "2009-09-10",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.businesstoday.com.tw/article/category/154769/post/200909100025/",
+      "read": "full"
+    },
+    {
+      "id": "LK-S41",
+      "title": "Thoughts of Chairman Li",
+      "by": "Forbes",
+      "date": "2007-01-08",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.forbes.com/global/2007/0108/062.html",
+      "read": "full"
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Hutchison Whampoa annual reports for other years",
+      "why": "Only the chairman's statements for 1999, 2000, 2004, 2005, 2007, 2008, 2010 and 2012 were used. The other years were not studied."
+    },
+    {
+      "title": "Cheung Kong (Holdings) chairman's statements before 2014",
+      "why": "Not read in this run. Cheung Kong's debt and property decisions rest on interviews."
+    },
+    {
+      "title": "Results press conferences, full recordings",
+      "why": "No full transcripts were found. Short press quotations were not treated as his own record."
+    },
+    {
+      "title": "Report of the Insider Dealing Tribunal on International City Holdings",
+      "why": "A library catalogue lists it, but no readable copy was found, so nothing is said about it here."
+    },
+    {
+      "title": "Yazhou Zhoukan feature on Li Ka-shing (2005)",
+      "why": "The copy found is a scan and was not converted to text."
+    },
+    {
+      "title": "Popular biographies and quotation books",
+      "why": "They seldom say where a saying comes from, so none was used."
+    }
+  ],
+  "principles": [
+    {
+      "id": "LK-P01",
+      "title": {
+        "en": "Put cash flow before profit",
+        "zh": "現金流比盈利重要"
+      },
+      "statement": {
+        "en": "He judges a business first by the cash coming in. A company can report a profit and still fail, so every growing business must reach positive cash flow.",
+        "zh": "他看一門生意，先看有沒有現金流入。有盈利的公司也會倒閉，所以發展中的業務一定要做到正現金流。"
+      },
+      "when": {
+        "en": "Judging whether a business is healthy, or whether a new one can be allowed to grow.",
+        "zh": "判斷一門生意是否健康，或者新業務應否繼續擴張。"
+      },
+      "limits": {
+        "en": "New networks and oil fields can burn cash for years. He has accepted that when other businesses could carry the loss.",
+        "zh": "新網絡和油田可以多年只有支出。其他業務承擔得起時，他接受過這種情況。"
+      },
+      "from": 1950,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E001",
+          "source": "LK-S03",
+          "locator": "First answer, on adjusting strategy",
+          "paraphrase": "He tells students to watch cash closely, because a company that shows a profit can still crash when no cash is coming in."
+        },
+        {
+          "ref": "LK-E002",
+          "source": "LK-S13",
+          "locator": "Part one, on the details he always checks",
+          "paraphrase": "Asked what he never stops checking, he names cash flow and the share of debt, and says any growing business must reach positive cash flow."
+        },
+        {
+          "ref": "LK-E003",
+          "source": "LK-S19",
+          "locator": "Question 8, on his most valuable lesson",
+          "paraphrase": "He learned as a manufacturer that cash flow decides whether a company lives, and says he has kept that in mind ever since."
+        },
+        {
+          "ref": "LK-E004",
+          "source": "LK-S30",
+          "locator": "Section on cash flow and accounting",
+          "paraphrase": "The magazine quotes a line he often repeats: a profitable company can still go bankrupt, but one with positive cash flow does not fall easily.",
+          "quote": {
+            "text": "一家公司即使有盈利，也可以破產",
+            "lang": "zh",
+            "translation": "Even a company with profits can go bankrupt."
+          }
+        }
+      ],
+      "decision": "LK-D14",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P02",
+      "title": {
+        "en": "Owe only what you could repay at once",
+        "zh": "欠債不超過隨時還得起的數"
+      },
+      "statement": {
+        "en": "With his own money he holds more cash and easily sold assets than debt. He has had no personal debt since the 1950s, and Cheung Kong once held government bonds equal to its bank loans.",
+        "zh": "他個人的現金和易套現資產多於負債，自1950年代起沒有欠債，長實借錢時則試過持有等額政府債券。"
+      },
+      "when": {
+        "en": "Setting how much to borrow, above all in property, where rivals borrow heavily.",
+        "zh": "決定借多少錢，尤其是同行普遍大額借貸的地產業。"
+      },
+      "limits": {
+        "en": "The rule is strictest for his own money, looser for Cheung Kong and looser again for Hutchison, which ran networks and ports. He excepts loans arranged for tax and matched by cash.",
+        "zh": "對個人財務最嚴，長實較寬，經營網絡和碼頭的和黃再寬一些。因稅務安排而借、又有等額現金支持的貸款除外。"
+      },
+      "from": 1956,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E005",
+          "source": "LK-S13",
+          "locator": "Part one, on personal finance",
+          "paraphrase": "He says he has owed nothing personally since 1956 or 1957, and points to two bear figures: the small one is his debt, the big one his cash."
+        },
+        {
+          "ref": "LK-E006",
+          "source": "LK-S12",
+          "locator": "Answer on being cautious",
+          "paraphrase": "He could repay any personal loan within 24 hours, or 72 to be careful. He says this is about personal loans, not Hutchison's."
+        },
+        {
+          "ref": "LK-E007",
+          "source": "LK-S12",
+          "locator": "Answer on property and debt",
+          "paraphrase": "When Cheung Kong had to borrow, it held government bonds equal to the loan so that it could cash out at any time."
+        },
+        {
+          "ref": "LK-E008",
+          "source": "LK-S16",
+          "locator": "Answer on the phrase property hegemony",
+          "paraphrase": "He gives debt ratios of 4% for Cheung Kong and 21% for Hutchison, and says he treats borrowing with extreme care."
+        },
+        {
+          "ref": "LK-E009",
+          "source": "LK-S24",
+          "locator": "Outlook section",
+          "paraphrase": "He tells shareholders the group will keep gearing low and recurring income steady while it expands under control."
+        },
+        {
+          "ref": "LK-E010",
+          "source": "LK-S33",
+          "locator": "Paragraph on liquidity, just before the outlook",
+          "paraphrase": "The group expects to hold net debt below a quarter of total net capital."
+        }
+      ],
+      "decision": "LK-D02",
+      "contradiction": {
+        "text": {
+          "en": "Hutchison borrowed heavily while it built its 3G networks. At the end of 2004 its net debt was HK$142,692 million, about 33% of total net capital.",
+          "zh": "和黃興建3G網絡期間大額借貸。2004年底負債淨額達1,426.92億港元，約佔總資本淨額33%。"
+        },
+        "sources": [
+          "LK-S25"
+        ]
+      }
+    },
+    {
+      "id": "LK-P03",
+      "title": {
+        "en": "Settle the worst case before you start",
+        "zh": "出發前先想好最壞情況"
+      },
+      "statement": {
+        "en": "Before he commits, he works out what could go wrong and how the group would live through it. He says about 90% of his thinking goes to failure.",
+        "zh": "落實之前，他先想清楚會出甚麼問題、集團怎樣捱過去。他自言九成心思用來考慮失敗。"
+      },
+      "when": {
+        "en": "Before any large project, and most of all when times are good and money is easy.",
+        "zh": "任何大項目開始之前，尤其是市道好、資金充裕的時候。"
+      },
+      "limits": {
+        "en": "It is preparation, so it does not stop him from expanding. A small bet with even odds can still go ahead.",
+        "zh": "這是準備工夫，不等於不擴張。勝算五成而投入不多的項目，他仍會支持。"
+      },
+      "from": 1950,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E011",
+          "source": "LK-S13",
+          "locator": "Part one, opening answer",
+          "paraphrase": "He compares business to taking a sailing ship out on a fine day: before leaving port, know what you will do if the strongest typhoon signal goes up."
+        },
+        {
+          "ref": "LK-E012",
+          "source": "LK-S13",
+          "locator": "Part one, opening answer",
+          "paraphrase": "He keeps studying what could go wrong in each project, and says about 90% of his thinking goes to failure."
+        },
+        {
+          "ref": "LK-E013",
+          "source": "LK-S14",
+          "locator": "Answer on how he makes good decisions",
+          "paraphrase": "Reasons to make money are easy to see and reasons to lose it are not, so he spends more thought on the second."
+        },
+        {
+          "ref": "LK-E014",
+          "source": "LK-S21",
+          "locator": "Question 1, on his years as a manufacturer",
+          "paraphrase": "He says he prepares for the worst every day, because someone who has already thought about failing is not forced into a passive position.",
+          "quote": {
+            "text": "作最壞的打算，做最好的準備",
+            "lang": "zh",
+            "translation": "Plan for the worst and make the best preparation."
+          }
+        },
+        {
+          "ref": "LK-E015",
+          "source": "LK-S04",
+          "locator": "Section on perseverance",
+          "paraphrase": "No formula guarantees success, but failure follows patterns, so he works on removing its causes. Enough liquid funds is one of the four he lists.",
+          "quote": {
+            "text": "成功沒有百分百絕對的方程式，但是失敗都有定律",
+            "lang": "zh",
+            "translation": "Success has no certain formula, but failure follows rules."
+          }
+        },
+        {
+          "ref": "LK-E016",
+          "source": "LK-S02",
+          "locator": "Answer on new ideas",
+          "paraphrase": "He backs an idea with even odds if it uses few resources."
+        }
+      ],
+      "decision": "LK-D12",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P04",
+      "title": {
+        "en": "Fix the top price, then leave when it is passed",
+        "zh": "先定最高價，超出就退出"
+      },
+      "statement": {
+        "en": "He sets the highest price from what the company's cash flow can bear, before bidding starts. When the price goes past it he leaves, even if partners and senior staff want to go on.",
+        "zh": "競投之前，他按公司現金流定下最高價。價錢一超出，他便退出，即使合作夥伴和高層想繼續。"
+      },
+      "when": {
+        "en": "Auctions, licences and takeovers, where the excitement of bidding pushes prices up.",
+        "zh": "拍賣、競投牌照和收購，場面越熱烈，價錢越容易被推高。"
+      },
+      "limits": {
+        "en": "The limit depends on the estimate behind it. In Germany he accepted one rise in the cap first. A cap on licences also did not keep the later 3G business on budget.",
+        "zh": "上限準不準，要看背後的估算。在德國，他也接受過一次提高上限。牌照價有上限，之後的3G業務仍然超出預算。"
+      },
+      "from": 2000,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E017",
+          "source": "LK-S19",
+          "locator": "Question 8, on his most valuable lesson",
+          "paraphrase": "He ordered that every European 3G bid be capped by what the company's cash flow could bear."
+        },
+        {
+          "ref": "LK-E018",
+          "source": "LK-S19",
+          "locator": "Question 8, on his most valuable lesson",
+          "paraphrase": "He gave up the German licence because the cost went over budget, although many people, senior managers included, questioned him."
+        },
+        {
+          "ref": "LK-E019",
+          "source": "LK-S12",
+          "locator": "Answer on whether 3G fits his principles",
+          "paraphrase": "The partners raised the top price they had first agreed for Germany. He accepted the higher figure as final, and left when bidding passed it."
+        },
+        {
+          "ref": "LK-E020",
+          "source": "LK-S01",
+          "locator": "Question 5, on the 3G licences in Europe",
+          "paraphrase": "He says he has worked the same way for decades: study first, set a budget, and stop once the budget is passed.",
+          "quote": {
+            "text": "經過審慎研究作出預算，如超出預算，便不會繼續進行",
+            "lang": "zh",
+            "translation": "Study carefully and set a budget, and if the budget is passed, do not go on."
+          }
+        },
+        {
+          "ref": "LK-E021",
+          "source": "LK-S30",
+          "locator": "Passage on bidding for land",
+          "paraphrase": "At land auctions he bids quickly, but when the price leaves what he thinks the market supports, he says his right hand holds down his left."
+        }
+      ],
+      "decision": "LK-D11",
+      "contradiction": {
+        "text": {
+          "en": "In 2000 he said the German joint bid ran to the end of the auction and Hutchison sold its share afterwards. His later accounts say he left when the price passed the limit.",
+          "zh": "他在2000年說，德國的合組公司競投到底，和黃是其後才出售股份。他後來卻說，價錢一超出上限便退出。"
+        },
+        "sources": [
+          "LK-S01"
+        ]
+      }
+    },
+    {
+      "id": "LK-P05",
+      "title": {
+        "en": "Buy with ready cash when others are leaving",
+        "zh": "別人離場時，用現金買入"
+      },
+      "statement": {
+        "en": "He keeps cash in good years so that he can buy when fear drives prices down. In 1967 and 1982 he bought in Hong Kong while other business people were uneasy about its future.",
+        "zh": "他在好年頭儲起現金，等市場恐慌、價錢下跌時買入。1967年和1982年，商界對香港前景不安，他就在香港買入。"
+      },
+      "when": {
+        "en": "A crisis has pushed prices well below what it would cost to build the same thing.",
+        "zh": "危機令價錢跌到遠低於重建成本的時候。"
+      },
+      "limits": {
+        "en": "He needs his own cash and an asset he understands. When land in Hong Kong was dear he bought little.",
+        "zh": "前提是有自己的現金，而且熟悉那項資產。香港地價高時，他很少買地。"
+      },
+      "from": 1967,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E022",
+          "source": "LK-S12",
+          "locator": "Answer on buying property in hard times",
+          "paraphrase": "In the 1967 unrest he paid 60% of replacement cost for a Kwun Tong building, decided in five minutes and had his money back in 15 months."
+        },
+        {
+          "ref": "LK-E023",
+          "source": "LK-S12",
+          "locator": "Answer on China and Hong Kong in 1967",
+          "paraphrase": "He bought with cash he already held and took no loan."
+        },
+        {
+          "ref": "LK-E024",
+          "source": "LK-S30",
+          "locator": "Passage on the container terminals",
+          "paraphrase": "In 1982, with Hong Kong uneasy about the Sino-British talks, he took four berths at Container Terminal 6 for HK$200 million. The similar-sized Terminal 7 cost HK$4,000 million a few years later."
+        },
+        {
+          "ref": "LK-E025",
+          "source": "LK-S13",
+          "locator": "Part one, on entering markets in a crisis",
+          "paraphrase": "He says anyone who expands in a slump must have looked for hidden danger while the market was strong."
+        },
+        {
+          "ref": "LK-E026",
+          "source": "LK-S16",
+          "locator": "Answer on the phrase property hegemony",
+          "paraphrase": "He says the group bought few Hong Kong sites in the previous two or three years because land was expensive."
+        }
+      ],
+      "decision": "LK-D06",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P06",
+      "title": {
+        "en": "Sell a business when its technology is worth most",
+        "zh": "技術最值錢時把生意賣掉"
+      },
+      "statement": {
+        "en": "He will sell a business he built once buyers value its technology most highly, and put the money into what comes next. With Orange he compared the offer with the cost of building the new version.",
+        "zh": "他親手建立的生意，也會在技術估值最高時賣掉，把錢投向下一代。出售Orange時，他比較了對方出價和自己重建新一代的成本。"
+      },
+      "when": {
+        "en": "A business depends on a technology that is about to be replaced and a buyer is paying a peak price.",
+        "zh": "生意依賴的技術快要換代，而買家願意付高價。"
+      },
+      "limits": {
+        "en": "Core businesses are different. In 2008 he said he would not lightly give up control of the container ports, even at 50 to 60 times earnings.",
+        "zh": "核心業務不同。他在2008年說，即使市盈率達50至60倍，也不會隨便賣掉貨櫃碼頭的控股權。"
+      },
+      "from": 1999,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E027",
+          "source": "LK-S04",
+          "locator": "Section on the three signs before the Orange sale",
+          "paraphrase": "He sold Orange when existing phone technology was at its highest value, and moved the money into newer technology such as 3G."
+        },
+        {
+          "ref": "LK-E028",
+          "source": "LK-S03",
+          "locator": "Answer on spotting the right moment",
+          "paraphrase": "The offer was US$30 billion. He reckoned a new network for the same number of customers would cost him US$12 billion, so he wanted to sell at once."
+        },
+        {
+          "ref": "LK-E029",
+          "source": "LK-S23",
+          "locator": "Results section, on Orange",
+          "paraphrase": "Hutchison booked a profit of HK$118,000 million on its 49.01% of Orange."
+        },
+        {
+          "ref": "LK-E030",
+          "source": "LK-S30",
+          "locator": "Passage on the Orange sale",
+          "paraphrase": "People close to him say he trades in order to build, and does not fall in love with his own assets."
+        },
+        {
+          "ref": "LK-E031",
+          "source": "LK-S14",
+          "locator": "Answer on how he makes good decisions",
+          "paraphrase": "At the market peak he was told the container terminals could fetch 50 or 60 times earnings. He would not give up control, because they were a core business built over many years."
+        }
+      ],
+      "decision": "LK-D09",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P07",
+      "title": {
+        "en": "Stop before the last cent",
+        "zh": "不賺到最後一分錢"
+      },
+      "statement": {
+        "en": "He calls knowing when to stop the most important idea in business and blames greed for at least half of failures. He gives up the last part of a gain to be out in time.",
+        "zh": "他認為經營企業最重要是「知止」，又把最少一半的失敗歸咎於貪婪。他寧願少賺最後一截，也要及時離場。"
+      },
+      "when": {
+        "en": "Prices are high, everything is going well, and the next step needs more borrowing.",
+        "zh": "價錢已高、事事順利，而下一步要借更多錢的時候。"
+      },
+      "limits": {
+        "en": "Knowing when to stop does not mean staying small. He pairs it with steady growth.",
+        "zh": "「知止」不等於不發展，他同時講求穩步增長。"
+      },
+      "from": 2001,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E032",
+          "source": "LK-S08",
+          "locator": "Section on knowing when to stop",
+          "paraphrase": "He calls knowing when to stop the most important idea in running a business, and blames greed for at least half of company failures.",
+          "quote": {
+            "text": "經營企業“知止”兩個字最重要",
+            "lang": "zh",
+            "translation": "In running a business, knowing when to stop matters most."
+          }
+        },
+        {
+          "ref": "LK-E033",
+          "source": "LK-S16",
+          "locator": "Answer on Hong Kong and mainland land prices",
+          "paraphrase": "He says he has never in his life tried to earn the last cent.",
+          "quote": {
+            "text": "我一生人原則不會去賺最後一分銅板",
+            "lang": "zh",
+            "translation": "All my life my principle has been not to earn the last cent."
+          }
+        },
+        {
+          "ref": "LK-E034",
+          "source": "LK-S03",
+          "locator": "Answer on what matters most in business",
+          "paraphrase": "He tells students not to be greedy and to move one careful step at a time, and says that rule does not change."
+        },
+        {
+          "ref": "LK-E035",
+          "source": "LK-S16",
+          "locator": "Answer on the talk of withdrawal",
+          "paraphrase": "He calls selling high and buying low normal business, and says only Hong Kong turns it into a story about leaving."
+        }
+      ],
+      "decision": "LK-D11",
+      "contradiction": {
+        "text": {
+          "en": "He did not stop 3G when it ran late. The target of an operating profit moved from 2007 to a full year in 2009, and it was reached in 2010.",
+          "zh": "3G進度落後，他沒有停手。經營盈利的目標由2007年推遲到2009年全年，最後在2010年達到。"
+        },
+        "sources": [
+          "LK-S26",
+          "LK-S27",
+          "LK-S29"
+        ]
+      }
+    },
+    {
+      "id": "LK-P08",
+      "title": {
+        "en": "Let steady businesses carry the uncertain one",
+        "zh": "用穩定業務支撐未明朗的新業務"
+      },
+      "statement": {
+        "en": "Before building 3G he estimated several years of losses, then asked the ports, property, infrastructure and energy businesses to earn more and owe less to cover them.",
+        "zh": "投資3G之前，他先估計幾年內會虧多少，再要求港口、地產、基建和能源業務提高利潤、減少負債來承擔。"
+      },
+      "when": {
+        "en": "A new business may pay well but will lose money for years first.",
+        "zh": "新業務前景好，但頭幾年一定虧本。"
+      },
+      "limits": {
+        "en": "It only works if the steady businesses are large enough and the loss estimate is close to right.",
+        "zh": "穩定業務要夠大，虧損估算也要接近事實，這個做法才行得通。"
+      },
+      "from": 2000,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E036",
+          "source": "LK-S30",
+          "locator": "Section on the 3G business",
+          "paraphrase": "When he put the group's effort into 3G he already had a figure for several years of possible losses. He told the other divisions to earn more and owe less to match."
+        },
+        {
+          "ref": "LK-E037",
+          "source": "LK-S05",
+          "locator": "Answer on 3G as a gamble",
+          "paraphrase": "Told that he had put more than US$16 billion into 3G, he says it was a carefully planned business with bank funding and no gamble."
+        },
+        {
+          "ref": "LK-E038",
+          "source": "LK-S29",
+          "locator": "Section on the 3 Group",
+          "paraphrase": "The 3G business made its first full-year operating profit in 2010, HK$2,931 million, after a loss of HK$8,922 million the year before."
+        },
+        {
+          "ref": "LK-E039",
+          "source": "LK-S08",
+          "locator": "Section on how companies develop",
+          "paraphrase": "From experience he says separate core businesses carry a group when some industries turn bad."
+        }
+      ],
+      "decision": "LK-D12",
+      "contradiction": {
+        "text": {
+          "en": "The losses were larger than this suggests. New Fortune found that in 2003 to 2005 the 3G loss each year was bigger than Hutchison's total operating profit.",
+          "zh": "實際虧損比這個說法嚴重。《新財富》指出，2003至2005年，3G每年的虧損都大過和黃全年息稅前盈餘總額。"
+        },
+        "sources": [
+          "LK-S37"
+        ]
+      }
+    },
+    {
+      "id": "LK-P09",
+      "title": {
+        "en": "Leave something for the other side",
+        "zh": "留利給對方"
+      },
+      "statement": {
+        "en": "He takes less than he could so that partners, small shareholders and customers also do well. He says many of his later openings were brought to him by people he had worked with.",
+        "zh": "他會少取一點，讓合作夥伴、小股東和客戶也有得益。他說後來很多機遇，都是合作過的人送上門的。"
+      },
+      "when": {
+        "en": "Setting a price or settling a loss with someone you may deal with again.",
+        "zh": "定價或處理損失，而對方日後可能再合作。"
+      },
+      "limits": {
+        "en": "He gives way on price from a strong position. When a buyer's new president tried to force his price down, he showed him out.",
+        "zh": "他是在有本錢時才讓利。有買家想壓價，他便請對方離開。"
+      },
+      "from": 1950,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E040",
+          "source": "LK-S06",
+          "locator": "His story about a toy order",
+          "paraphrase": "A foreign buyer dropped a toy order that was already shipped. The trading firm offered to pay for the loss, and he told it there was no need."
+        },
+        {
+          "ref": "LK-E041",
+          "source": "LK-S06",
+          "locator": "His story about a toy order",
+          "paraphrase": "His aim was to leave some room and build trust. Later an American buyer came to him on that trading firm's recommendation."
+        },
+        {
+          "ref": "LK-E042",
+          "source": "LK-S16",
+          "locator": "Answer on the business hardest to give up, where he recalls the listing",
+          "paraphrase": "Underwriters wanted HK$11 a share for Cheung Kong's listing, then HK$8. He held to HK$3."
+        },
+        {
+          "ref": "LK-E043",
+          "source": "LK-S03",
+          "locator": "Answer on opportunity",
+          "paraphrase": "He says nobody who worked with him has gone away unhappy, and that many of his openings came from past partners."
+        },
+        {
+          "ref": "LK-E044",
+          "source": "LK-S13",
+          "locator": "Answer on the key to success as a person",
+          "paraphrase": "One director of a landowning company wanted other developers considered. Its chairman chose Li, saying that with Li the trouble ends when the contract is signed. Both sides made a lot of money."
+        },
+        {
+          "ref": "LK-E045",
+          "source": "LK-S21",
+          "locator": "Question 1, on his years as a manufacturer",
+          "paraphrase": "A buyer's new president tried to push the price down, thinking he was the only customer. Li had the cash flow to show him out. The owner of the firm then raised the price by 30%."
+        }
+      ],
+      "decision": "LK-D03",
+      "contradiction": {
+        "text": {
+          "en": "In 2013 contract dockers at a port run by his group struck for over a month over pay. He was criticised for not helping to settle it.",
+          "zh": "2013年，集團旗下碼頭的外判工人為加薪罷工逾一個月，他被批評沒有協助解決。"
+        },
+        "sources": [
+          "LK-S38"
+        ]
+      }
+    },
+    {
+      "id": "LK-P10",
+      "title": {
+        "en": "Keep your word when it costs you",
+        "zh": "吃虧也守諾"
+      },
+      "statement": {
+        "en": "Once he has said yes he treats it as a contract, even without paper and even when a better offer comes. He counts the trust this earns as an asset.",
+        "zh": "他一答應便當作合約，沒有白紙黑字、之後有人出更高價也一樣。由此得到的信任，他視為資產。"
+      },
+      "when": {
+        "en": "A better offer arrives after you have already agreed.",
+        "zh": "答應了別人之後，才有人提出更好的條件。"
+      },
+      "limits": {
+        "en": "It covers promises made to a person or partner. It does not oblige him to accept a deal he has not agreed to.",
+        "zh": "這是指對人對夥伴的承諾。未答應的交易，他沒有義務接受。"
+      },
+      "from": 1956,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E046",
+          "source": "LK-S12",
+          "locator": "Answer on reputation",
+          "paraphrase": "In 1956 a rival of his buyer offered 30% more profit for goods already promised. He refused and finished the order."
+        },
+        {
+          "ref": "LK-E047",
+          "source": "LK-S12",
+          "locator": "Answer on reputation",
+          "paraphrase": "He says that whenever he agrees to something, his yes counts as a contract."
+        },
+        {
+          "ref": "LK-E048",
+          "source": "LK-S16",
+          "locator": "Answer on trust in management",
+          "paraphrase": "He keeps a promise even when it plainly costs him, so that competitors come to trust him too."
+        },
+        {
+          "ref": "LK-E049",
+          "source": "LK-S04",
+          "locator": "Closing section",
+          "paraphrase": "He calls a good name an asset that the balance sheet does not show and that has unlimited value."
+        }
+      ],
+      "decision": "LK-D01",
+      "contradiction": {
+        "text": {
+          "en": "In 2013 he said he would never move the companies' registration. In December 2014 the group's new holding company was set up in the Cayman Islands. He called the change technical and denied leaving Hong Kong.",
+          "zh": "2013年他說絕不會遷冊。2014年12月，集團新控股公司在開曼群島註冊。他說是技術安排，否認撤離香港。"
+        },
+        "sources": [
+          "LK-S16",
+          "LK-S31",
+          "LK-S39"
+        ]
+      }
+    },
+    {
+      "id": "LK-P11",
+      "title": {
+        "en": "Turn down some legal profit",
+        "zh": "合法的錢也有些不賺"
+      },
+      "statement": {
+        "en": "He keeps a personal list of business he will not do, even when it is legal and pays well. A casino licence and lending shares to people betting against Hong Kong were on it.",
+        "zh": "他心中有一張不做的清單，合法又賺錢也不做，例如接受賭牌、借股票給人沽空香港。"
+      },
+      "when": {
+        "en": "An easy profit is offered and it would harm others or break a line you set earlier.",
+        "zh": "有容易賺的錢，但會損害別人，或者越過自己早已定下的界線。"
+      },
+      "limits": {
+        "en": "The line can be narrow. In the Bahamas a third party ran the casino in a separate building and his company took rent.",
+        "zh": "界線有時很窄。巴哈馬的賭場由第三者在另一幢建築經營，他的公司則收取租金。"
+      },
+      "from": 1998,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E050",
+          "source": "LK-S22",
+          "locator": "Section on the Bahamas casino licence",
+          "paraphrase": "Offered a casino licence by the Bahamas government, he declined, saying he does not take every business that makes money.",
+          "quote": {
+            "text": "並非所有賺錢的生意都做",
+            "lang": "zh",
+            "translation": "I do not do every business that makes money."
+          }
+        },
+        {
+          "ref": "LK-E051",
+          "source": "LK-S22",
+          "locator": "Section on the Bahamas casino licence",
+          "paraphrase": "The compromise was a separate building outside the hotel, run by a third party that dealt with the government itself. Hutchison took only rent."
+        },
+        {
+          "ref": "LK-E052",
+          "source": "LK-S01",
+          "locator": "Answer on the Asian financial crisis",
+          "paraphrase": "He was asked to lend shares to people selling Hong Kong short. It would have earned billions of Hong Kong dollars and he refused, because he thought it would hurt the city.",
+          "quote": {
+            "text": "這些錢我是絕對不會賺的",
+            "lang": "zh",
+            "translation": "That is money I would never earn."
+          }
+        },
+        {
+          "ref": "LK-E053",
+          "source": "LK-S19",
+          "locator": "Question 3, on reputation",
+          "paraphrase": "He says everyone should carry a list of what they will do and what they will not."
+        },
+        {
+          "ref": "LK-E054",
+          "source": "LK-S20",
+          "locator": "Question 16, on rivals",
+          "paraphrase": "He has tried to avoid hostile takeovers, because he thinks competition should not turn vicious."
+        }
+      ],
+      "decision": "LK-D08",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P12",
+      "title": {
+        "en": "Spread across places that do not fall together",
+        "zh": "分散到不會同時下跌的地方"
+      },
+      "statement": {
+        "en": "He puts money into countries and industries whose good and bad years come at different times, so that one can support another. He began this while Hong Kong property was still strong.",
+        "zh": "他投資不同國家和行業，它們的好壞年頭不同時出現，可以互相支持。香港地產仍旺時，他已開始這樣做。"
+      },
+      "when": {
+        "en": "One city or one industry earns most of the money, even if it is doing well.",
+        "zh": "大部分收入來自一個城市或一個行業，即使當時生意很好。"
+      },
+      "limits": {
+        "en": "The spread is among large businesses the group can run. It is not a reason to buy anything on offer.",
+        "zh": "分散是指集團有能力經營的大型業務，不是見到甚麼都買。"
+      },
+      "from": 1979,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E055",
+          "source": "LK-S08",
+          "locator": "Section on how companies develop",
+          "paraphrase": "From experience he says separate core businesses carry a group when some industries turn bad."
+        },
+        {
+          "ref": "LK-E056",
+          "source": "LK-S17",
+          "locator": "Answer on the group's global spread",
+          "paraphrase": "Regions and industries rise and fall at different times, and he uses that to even out the group's risk."
+        },
+        {
+          "ref": "LK-E057",
+          "source": "LK-S05",
+          "locator": "Answer on the weak property market",
+          "paraphrase": "More than ten years earlier, while property boomed, he had decided to speed up the move into other businesses."
+        },
+        {
+          "ref": "LK-E058",
+          "source": "LK-S16",
+          "locator": "Answer on investing outside Hong Kong",
+          "paraphrase": "He says putting everything into Hong Kong would have been stupid, given how small the market is."
+        },
+        {
+          "ref": "LK-E059",
+          "source": "LK-S05",
+          "locator": "Answer on buying Hutchison in 1979",
+          "paraphrase": "He had looked for a foreign-run group with strong assets to turn into a multinational. He says Hutchison then had almost nothing outside Hong Kong."
+        }
+      ],
+      "decision": "LK-D05",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P13",
+      "title": {
+        "en": "Check the law before the return",
+        "zh": "先看法治，再看回報"
+      },
+      "statement": {
+        "en": "He asks whether an investor would be treated fairly in court and in tax before he asks about profit. Where he is unsure, he stays out or starts with a small sum.",
+        "zh": "他先問投資者在法庭和稅制上會否得到公平對待，然後才問利潤。沒有把握，他便不去，或者先小額試試。"
+      },
+      "when": {
+        "en": "Choosing a country for assets that cannot be moved, such as networks and ports.",
+        "zh": "為網絡、碼頭這類搬不走的資產選擇國家。"
+      },
+      "limits": {
+        "en": "It guides how much to invest. It is not a ban, as his large investments in mainland China show.",
+        "zh": "這影響投資多少，並非一律不投資。他在內地就有大量投資。"
+      },
+      "from": 2006,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E060",
+          "source": "LK-S12",
+          "locator": "Answer on relationships in China",
+          "paraphrase": "Law and order comes first for him. Where it is weak he would stay out, or start small to test the place.",
+          "quote": {
+            "text": "If a country doesn't have good law and order, I would rather not invest there.",
+            "lang": "en",
+            "translation": "一個國家如果法治不好，我寧可不在那裏投資。"
+          }
+        },
+        {
+          "ref": "LK-E061",
+          "source": "LK-S16",
+          "locator": "Answer on how he picks investments",
+          "paraphrase": "There are more openings than the group can take, so it can choose places with rule of law and fair policy."
+        },
+        {
+          "ref": "LK-E062",
+          "source": "LK-S17",
+          "locator": "Answer on Europe",
+          "paraphrase": "He told a French minister why Britain got more of his money: lower tax, and a company can sue the government, lose, and still be welcome the next day."
+        },
+        {
+          "ref": "LK-E063",
+          "source": "LK-S12",
+          "locator": "Answer on investing in China",
+          "paraphrase": "By 2006 the group had invested more than US$15 billion in China, and he said it would keep investing."
+        },
+        {
+          "ref": "LK-E064",
+          "source": "LK-S12",
+          "locator": "Answer on doing business in China",
+          "paraphrase": "He expects it to be a while before China is a market where connections matter less, and says their weight is slowly falling."
+        }
+      ],
+      "decision": "LK-D15",
+      "contradiction": {
+        "text": {
+          "en": "In 2006 he said it would be a while before China was a market where connections matter less. His group had by then invested more than US$15 billion there.",
+          "zh": "他在2006年說，中國要過一段時間才會成為關係不再那麼重要的市場，而集團當時在內地已投資超過150億美元。"
+        },
+        "sources": [
+          "LK-S12"
+        ]
+      }
+    },
+    {
+      "id": "LK-P14",
+      "title": {
+        "en": "Set the limits, then let managers run it",
+        "zh": "定好界線，放手讓管理層做"
+      },
+      "statement": {
+        "en": "He gives managers a few fixed limits on cash, debt and control and lets them choose the method. Checks apply to everyone, his sons and himself included.",
+        "zh": "他給管理層幾條界線，例如現金、負債和控制權，方法由他們決定。制衡適用於所有人，包括他和兒子。"
+      },
+      "when": {
+        "en": "A business is too large or too far away for the owner to run in person.",
+        "zh": "業務太大或太遠，東主無法親自管理。"
+      },
+      "limits": {
+        "en": "He steps in when a unit starts to lose money, even a small amount.",
+        "zh": "部門一開始虧蝕，即使金額很小，他也會介入。"
+      },
+      "from": 1999,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E065",
+          "source": "LK-S04",
+          "locator": "Section on setting coordinates",
+          "paraphrase": "When Orange's managers wanted to make a large purchase, he gave them four conditions and told them to go ahead their own way if they could meet all four."
+        },
+        {
+          "ref": "LK-E066",
+          "source": "LK-S13",
+          "locator": "Part two, on managing many businesses",
+          "paraphrase": "The managers agreed to the four conditions but could not meet them, so the purchase did not happen."
+        },
+        {
+          "ref": "LK-E067",
+          "source": "LK-S13",
+          "locator": "Part two, on managing many businesses",
+          "paraphrase": "A large company cannot run on one set of orders, he says, because that limits what each manager can do with their own expertise."
+        },
+        {
+          "ref": "LK-E068",
+          "source": "LK-S08",
+          "locator": "Section on management",
+          "paraphrase": "Trusting staff is right, but a system of checks has to be there too. Without it a bad appointment harms the company and the person."
+        },
+        {
+          "ref": "LK-E069",
+          "source": "LK-S22",
+          "locator": "Section on his management",
+          "paraphrase": "He points to Barings, where one trader's losses showed what happens when an organisation lacks checks."
+        },
+        {
+          "ref": "LK-E070",
+          "source": "LK-S20",
+          "locator": "Question 21, on kindness against rules",
+          "paraphrase": "If kindness and the system conflict, the system comes first. He and his sons follow company rules, and he pays any meal cost above the limit himself.",
+          "quote": {
+            "text": "一定是制度先行",
+            "lang": "zh",
+            "translation": "The system must come first."
+          }
+        },
+        {
+          "ref": "LK-E071",
+          "source": "LK-S03",
+          "locator": "Answer on choosing people",
+          "paraphrase": "Being a relative does not make someone trustworthy. He trusts people after working with them for some time, and warns that good people also go wrong without checks.",
+          "quote": {
+            "text": "親人並不一定就是親信",
+            "lang": "zh",
+            "translation": "A relative is not necessarily someone you can trust."
+          }
+        },
+        {
+          "ref": "LK-E072",
+          "source": "LK-S13",
+          "locator": "Part one, on thinking about failure",
+          "paraphrase": "When a project starts to lose money he goes into it with the managers even if the sum is small, because one faulty gear stops a watch."
+        },
+        {
+          "ref": "LK-E073",
+          "source": "LK-S18",
+          "locator": "Question 4, on what he invests in",
+          "paraphrase": "A small team runs the venture portfolio, with about 50 companies at a time, and he stays out of daily operations."
+        }
+      ],
+      "decision": "LK-D09",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P15",
+      "title": {
+        "en": "Study early so you can decide in minutes",
+        "zh": "平日做足功課，幾分鐘拍板"
+      },
+      "statement": {
+        "en": "He follows an industry long before any deal appears, so when one comes he only has to check the price. The Kwun Tong building took him five minutes and the Hilton deal a week.",
+        "zh": "交易出現之前，他早已研究那個行業，到時只需衡量價錢。觀塘大廈五分鐘決定，希爾頓酒店一星期內成交。"
+      },
+      "when": {
+        "en": "Sellers want an answer fast and other buyers are slower.",
+        "zh": "賣方急於成交，而其他買家行動較慢。"
+      },
+      "limits": {
+        "en": "Speed is only for fields already studied. He says he does not decide on impulse.",
+        "zh": "快只限於早已研究過的範疇。他說自己不會一時衝動下決定。"
+      },
+      "from": 1967,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E074",
+          "source": "LK-S20",
+          "locator": "Question 8, on quick decisions",
+          "paraphrase": "He says a five-minute decision is possible only because the direction and range were thought through beforehand."
+        },
+        {
+          "ref": "LK-E075",
+          "source": "LK-S02",
+          "locator": "Answer on his decisions",
+          "paraphrase": "The Orange buyer had only a few hours in Hong Kong. He could decide quickly because he already knew where mobile phones were heading."
+        },
+        {
+          "ref": "LK-E076",
+          "source": "LK-S13",
+          "locator": "Part one, on buying the Hilton",
+          "paraphrase": "He overheard at a reception that a Central hotel was for sale, guessed it was the Hilton, and went to the seller's accountants before the party ended."
+        },
+        {
+          "ref": "LK-E077",
+          "source": "LK-S13",
+          "locator": "Part one, on buying the Hilton",
+          "paraphrase": "He had already judged that hotel rents across Hong Kong would jump within two or three years, and the Hong Kong hotel alone was worth the price."
+        },
+        {
+          "ref": "LK-E078",
+          "source": "LK-S12",
+          "locator": "Answer on buying property in hard times",
+          "paraphrase": "In the 1967 unrest he paid 60% of replacement cost for a Kwun Tong building, decided in five minutes and had his money back in 15 months."
+        },
+        {
+          "ref": "LK-E079",
+          "source": "LK-S30",
+          "locator": "Passage on his meetings",
+          "paraphrase": "He gives each report at a meeting no more than 15 minutes, and prefers to read and work things out for himself."
+        }
+      ],
+      "decision": "LK-D04",
+      "contradiction": null
+    },
+    {
+      "id": "LK-P16",
+      "title": {
+        "en": "Give the foundation a child's share and no risk",
+        "zh": "基金會分一份家產，但不冒險"
+      },
+      "statement": {
+        "en": "He treats his charitable foundation as a third son with its own share of his wealth. He carries risky investments himself and hands them over only after the danger has passed.",
+        "zh": "他把基金會當作第三個兒子，分給它一份財產。高風險投資由他個人承擔，過了風險期才轉給基金會。"
+      },
+      "when": {
+        "en": "Setting money aside for a purpose that must last longer than you.",
+        "zh": "為一個要比自己更長久的目標預留資金。"
+      },
+      "limits": {
+        "en": "He could do this because the money was his own and not a listed company's.",
+        "zh": "他能這樣做，是因為那是他自己的錢，不是上市公司的錢。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "LK-E080",
+          "source": "LK-S11",
+          "locator": "Passage on the foundation",
+          "paraphrase": "He calls the foundation his third son, says it already holds a good part of his assets, and asks others in Asia to set wealth aside for society as they do for their children."
+        },
+        {
+          "ref": "LK-E081",
+          "source": "LK-S06",
+          "locator": "His account of the third child",
+          "paraphrase": "The foundation once had no fixed capital and he topped it up for each gift. He then began giving it money to invest for the long term, so that income would pay for the giving."
+        },
+        {
+          "ref": "LK-E082",
+          "source": "LK-S20",
+          "locator": "Question 6, on the foundation",
+          "paraphrase": "In 2006 he put 30% of his wealth, about US$13 billion, into the foundation, and from then on stopped counting it as his."
+        },
+        {
+          "ref": "LK-E083",
+          "source": "LK-S18",
+          "locator": "Question 3, on the risk of start-ups",
+          "paraphrase": "He carries the venture risk himself and moves money and gains into the foundation only once an investment is past its risky stage."
+        },
+        {
+          "ref": "LK-E084",
+          "source": "LK-S07",
+          "locator": "Section on the foundation",
+          "paraphrase": "He does not want the foundation to take even a one in a thousand risk."
+        }
+      ],
+      "decision": "LK-D13",
+      "contradiction": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "LK-D01",
+      "year": 1956,
+      "title": {
+        "en": "Kept a promised order and refused 30% more",
+        "zh": "守住已答應的訂單，拒絕多賺三成"
+      },
+      "situation": {
+        "en": "He had promised goods to one buyer. A competitor of that buyer then offered him an extra 30% profit for the same goods.",
+        "zh": "他已答應把貨交給一個買家，買家的對手卻願意多付三成利潤買同一批貨。"
+      },
+      "choice": {
+        "en": "He refused and delivered the order at the agreed price.",
+        "zh": "他拒絕了，按原來的價錢交貨。"
+      },
+      "outcome": {
+        "en": "He made less on that order. He says the buyer later became a friend.",
+        "zh": "那張單少賺了錢。他說買家後來成了朋友。"
+      },
+      "principles": [
+        "LK-P10",
+        "LK-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E085",
+          "source": "LK-S12",
+          "locator": "Answer on reputation",
+          "paraphrase": "In 1956 a rival of his buyer offered 30% more profit for goods already promised. He refused and finished the order."
+        },
+        {
+          "ref": "LK-E086",
+          "source": "LK-S12",
+          "locator": "Answer on reputation",
+          "paraphrase": "He says that whenever he agrees to something, his yes counts as a contract."
+        }
+      ]
+    },
+    {
+      "id": "LK-D02",
+      "year": 1967,
+      "title": {
+        "en": "Bought a Kwun Tong building during the unrest",
+        "zh": "社會動盪時買入觀塘大廈"
+      },
+      "situation": {
+        "en": "Hong Kong was in unrest and property prices had fallen. An American company had lost confidence and wanted to sell a building.",
+        "zh": "香港社會動盪，樓價下跌，一家美國公司失去信心，想賣掉大廈。"
+      },
+      "choice": {
+        "en": "He decided in five minutes, paid 60% of the replacement cost and used his own cash.",
+        "zh": "他五分鐘內決定，以重置成本六成買入，全用自己的現金。"
+      },
+      "outcome": {
+        "en": "He says he had his money back in 15 months.",
+        "zh": "他說15個月便收回成本。"
+      },
+      "principles": [
+        "LK-P05",
+        "LK-P02",
+        "LK-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E087",
+          "source": "LK-S12",
+          "locator": "Answer on buying property in hard times",
+          "paraphrase": "In the 1967 unrest he paid 60% of replacement cost for a Kwun Tong building, decided in five minutes and had his money back in 15 months."
+        },
+        {
+          "ref": "LK-E088",
+          "source": "LK-S12",
+          "locator": "Answer on China and Hong Kong in 1967",
+          "paraphrase": "He bought with cash he already held and took no loan."
+        }
+      ]
+    },
+    {
+      "id": "LK-D03",
+      "year": 1972,
+      "title": {
+        "en": "Held the listing price at HK$3",
+        "zh": "上市定價堅持每股3元"
+      },
+      "situation": {
+        "en": "Cheung Kong was preparing to list. The underwriters said the shares were worth HK$11 (HK$13 in a later telling), then suggested HK$8.",
+        "zh": "長實籌備上市，包銷商認為每股值11元（他後來另說是13元），其後建議8元。"
+      },
+      "choice": {
+        "en": "He held to HK$3. He wanted shareholders to know that Cheung Kong was the best company to own.",
+        "zh": "他堅持定3元，希望股東知道長實是最好的公司。"
+      },
+      "outcome": {
+        "en": "Cheung Kong listed in 1972. He says the underwriters ended up pleased with him.",
+        "zh": "長實於1972年上市。他說包銷商最後也很滿意。"
+      },
+      "principles": [
+        "LK-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E089",
+          "source": "LK-S16",
+          "locator": "Answer on the business hardest to give up, where he recalls the listing",
+          "paraphrase": "Underwriters wanted HK$11 a share for Cheung Kong's listing, then HK$8. He held to HK$3."
+        }
+      ]
+    },
+    {
+      "id": "LK-D04",
+      "year": 1977,
+      "title": {
+        "en": "Bought the Hong Kong Hilton within a week",
+        "zh": "一星期內買下香港希爾頓"
+      },
+      "situation": {
+        "en": "At a reception he overheard that a hotel in Central was for sale and guessed which one it was.",
+        "zh": "他在酒會上聽到中區有酒店放售，猜到是哪一間。"
+      },
+      "choice": {
+        "en": "He went to the seller's accountants before the party ended. He had already judged that hotel rents would rise.",
+        "zh": "酒會未完，他已去找賣方的會計師行。他早已估計酒店租金會上升。"
+      },
+      "outcome": {
+        "en": "The deal was done in a week. He says the company's assets doubled in a year.",
+        "zh": "交易一星期內完成。他說公司資產一年增值一倍。"
+      },
+      "principles": [
+        "LK-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E090",
+          "source": "LK-S13",
+          "locator": "Part one, on buying the Hilton",
+          "paraphrase": "He overheard at a reception that a Central hotel was for sale, guessed it was the Hilton, and went to the seller's accountants before the party ended."
+        },
+        {
+          "ref": "LK-E091",
+          "source": "LK-S13",
+          "locator": "Part one, on buying the Hilton",
+          "paraphrase": "He had already judged that hotel rents across Hong Kong would jump within two or three years, and the Hong Kong hotel alone was worth the price."
+        },
+        {
+          "ref": "LK-E092",
+          "source": "LK-S41",
+          "locator": "Passage on the Hilton",
+          "paraphrase": "Forbes gives the price as US$44 million and says he had the deal in a week."
+        },
+        {
+          "ref": "LK-E093",
+          "source": "LK-S13",
+          "locator": "Answer on three rules for success",
+          "paraphrase": "He says the company's assets doubled within a year of the Hilton purchase."
+        }
+      ]
+    },
+    {
+      "id": "LK-D05",
+      "year": 1979,
+      "title": {
+        "en": "Took control of Hutchison Whampoa",
+        "zh": "入主和記黃埔"
+      },
+      "situation": {
+        "en": "He wanted a company with strong assets that could grow outside Hong Kong. HSBC held a block of Hutchison shares.",
+        "zh": "他想找一間資產優厚、可以向海外發展的公司，而滙豐持有和黃一批股份。"
+      },
+      "choice": {
+        "en": "He bought the shares from HSBC for nearly HK$700 million.",
+        "zh": "他以近7億港元向滙豐買入這批股份。"
+      },
+      "outcome": {
+        "en": "He says it then had almost no overseas business, and that he took it to 41 countries. It earned HK$14,300 million in 2005.",
+        "zh": "他說和黃當時幾乎沒有海外業務，其後由他發展到41個國家。2005年和黃賺143億港元。"
+      },
+      "principles": [
+        "LK-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E094",
+          "source": "LK-S05",
+          "locator": "Answer on buying Hutchison in 1979",
+          "paraphrase": "He had looked for a foreign-run group with strong assets to turn into a multinational. He says Hutchison then had almost nothing outside Hong Kong."
+        },
+        {
+          "ref": "LK-E095",
+          "source": "LK-S30",
+          "locator": "Opening section on the group's growth",
+          "paraphrase": "He took over Hutchison in 1979 for nearly HK$700 million. Its profit in 2005 was HK$14,300 million."
+        }
+      ]
+    },
+    {
+      "id": "LK-D06",
+      "year": 1982,
+      "title": {
+        "en": "Bought container berths during the Sino-British talks",
+        "zh": "中英談判期間買入貨櫃碼頭泊位"
+      },
+      "situation": {
+        "en": "Talks over Hong Kong's future had made business people uneasy.",
+        "zh": "香港前途談判令商界人心不穩。"
+      },
+      "choice": {
+        "en": "He invested in Container Terminal 6 and got four berths for HK$200 million.",
+        "zh": "他投資六號貨櫃碼頭，以2億港元取得四個泊位。"
+      },
+      "outcome": {
+        "en": "A few years later Terminal 7, of similar size, cost HK$4,000 million.",
+        "zh": "數年後，面積相若的七號碼頭作價40億港元。"
+      },
+      "principles": [
+        "LK-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E096",
+          "source": "LK-S30",
+          "locator": "Passage on the container terminals",
+          "paraphrase": "In 1982, with Hong Kong uneasy about the Sino-British talks, he took four berths at Container Terminal 6 for HK$200 million. The similar-sized Terminal 7 cost HK$4,000 million a few years later."
+        }
+      ]
+    },
+    {
+      "id": "LK-D07",
+      "year": 1991,
+      "title": {
+        "en": "Added to Husky Energy while it was in trouble",
+        "zh": "赫斯基陷入困境時增持"
+      },
+      "situation": {
+        "en": "The group had bought into the Canadian oil company in late 1986 or early 1987. Cheap oil put it in difficulty in the early 1990s, so the year here is approximate.",
+        "zh": "集團在1986年底至1987年初入股這間加拿大石油公司。1990年代初油價低，公司陷入困境，這裏的年份只是約數。"
+      },
+      "choice": {
+        "en": "He increased his holding. From the start he had well costs written off as they were spent.",
+        "zh": "他增加持股。入股之初，他已要求開採油井的開支即時報銷。"
+      },
+      "outcome": {
+        "en": "In 2006 he said Husky was doing extremely well.",
+        "zh": "他在2006年說赫斯基業績非常好。"
+      },
+      "principles": [
+        "LK-P05",
+        "LK-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E097",
+          "source": "LK-S41",
+          "locator": "Passage on Husky",
+          "paraphrase": "Husky was in financial trouble in the early 1990s when oil was cheap. Li added to his holding and did not cut his losses."
+        },
+        {
+          "ref": "LK-E098",
+          "source": "LK-S37",
+          "locator": "Section on diversification",
+          "paraphrase": "The group bought 52% of Husky Energy in December 1986 for HK$3,200 million."
+        },
+        {
+          "ref": "LK-E099",
+          "source": "LK-S30",
+          "locator": "Section on cash flow and accounting",
+          "paraphrase": "After buying into Husky he had it write off well costs as they were spent, which made the early accounts look worse and kept managers alert to weak points."
+        },
+        {
+          "ref": "LK-E100",
+          "source": "LK-S12",
+          "locator": "Answer on Husky",
+          "paraphrase": "He was criticised for holding Husky when it lost money in the early 1990s, and says in 2006 that it is doing extremely well."
+        }
+      ]
+    },
+    {
+      "id": "LK-D08",
+      "year": 1998,
+      "title": {
+        "en": "Refused to lend shares to short sellers",
+        "zh": "拒絕借股票給沽空者"
+      },
+      "situation": {
+        "en": "In the Asian financial crisis he was asked to lend shares to people betting against the Hong Kong market. He gives no exact date.",
+        "zh": "亞洲金融風暴期間，有人向他借股票，用來沽空香港市場。他沒有說明確實日期。"
+      },
+      "choice": {
+        "en": "He refused at once, because he thought it would do Hong Kong great harm.",
+        "zh": "他認為會對香港造成很大損害，一口拒絕。"
+      },
+      "outcome": {
+        "en": "He gave up income he put in the billions of Hong Kong dollars.",
+        "zh": "他放棄了自己估計以十億港元計的利潤。"
+      },
+      "principles": [
+        "LK-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E101",
+          "source": "LK-S01",
+          "locator": "Answer on the Asian financial crisis",
+          "paraphrase": "He was asked to lend shares to people selling Hong Kong short. It would have earned billions of Hong Kong dollars and he refused, because he thought it would hurt the city."
+        }
+      ]
+    },
+    {
+      "id": "LK-D09",
+      "year": 1999,
+      "title": {
+        "en": "Set four conditions, then sold Orange",
+        "zh": "先列四個條件，再賣出Orange"
+      },
+      "situation": {
+        "en": "Orange's managers proposed a large purchase about two months before the sale. A buyer then made an offer for Orange itself.",
+        "zh": "出售前約兩個月，Orange管理層提出大型收購。其後有買家出價收購Orange本身。"
+      },
+      "choice": {
+        "en": "He allowed the purchase only on four conditions, which could not be met. He then agreed to sell Orange within hours.",
+        "zh": "他列出四個條件，符合才准收購，結果管理層辦不到。其後他在數小時內同意賣出Orange。"
+      },
+      "outcome": {
+        "en": "Hutchison booked a profit of HK$118,000 million on its 49.01% holding.",
+        "zh": "和黃出售所持49.01%權益，錄得1,180億港元利潤。"
+      },
+      "principles": [
+        "LK-P06",
+        "LK-P14",
+        "LK-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E102",
+          "source": "LK-S04",
+          "locator": "Section on the three signs before the Orange sale",
+          "paraphrase": "He sold Orange when existing phone technology was at its highest value, and moved the money into newer technology such as 3G."
+        },
+        {
+          "ref": "LK-E103",
+          "source": "LK-S13",
+          "locator": "Part two, on managing many businesses",
+          "paraphrase": "The managers agreed to the four conditions but could not meet them, so the purchase did not happen."
+        },
+        {
+          "ref": "LK-E104",
+          "source": "LK-S02",
+          "locator": "Answer on his decisions",
+          "paraphrase": "The Orange buyer had only a few hours in Hong Kong. He could decide quickly because he already knew where mobile phones were heading."
+        },
+        {
+          "ref": "LK-E105",
+          "source": "LK-S23",
+          "locator": "Results section, on Orange",
+          "paraphrase": "Hutchison booked a profit of HK$118,000 million on its 49.01% of Orange."
+        }
+      ]
+    },
+    {
+      "id": "LK-D10",
+      "year": 1999,
+      "title": {
+        "en": "Declined a casino licence in the Bahamas",
+        "zh": "婉拒巴哈馬賭牌"
+      },
+      "situation": {
+        "en": "The Bahamas government offered him a casino licence. The year is that of the interview in which he told the story.",
+        "zh": "巴哈馬政府送他一個賭場牌照。這裏的年份是他講述此事的訪問年份。"
+      },
+      "choice": {
+        "en": "He declined, and kept the casino out of his hotel. A third party would run it in a separate building and pay rent.",
+        "zh": "他婉拒，也不准酒店內設賭場，改由第三者在另一幢建築經營，並繳交租金。"
+      },
+      "outcome": {
+        "en": "His company would take rent and no share of the gambling. In 2001 he said leasing the licence out would have brought US$150 million in rent.",
+        "zh": "他的公司只收租金，不分賭場利潤。他在2001年說，把牌照租出原可收1.5億美元租金。"
+      },
+      "principles": [
+        "LK-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E106",
+          "source": "LK-S22",
+          "locator": "Section on the Bahamas casino licence",
+          "paraphrase": "Offered a casino licence by the Bahamas government, he declined, saying he does not take every business that makes money."
+        },
+        {
+          "ref": "LK-E107",
+          "source": "LK-S22",
+          "locator": "Section on the Bahamas casino licence",
+          "paraphrase": "The compromise was a separate building outside the hotel, run by a third party that dealt with the government itself. Hutchison took only rent."
+        },
+        {
+          "ref": "LK-E161",
+          "source": "LK-S03",
+          "locator": "Answer on business he will not do",
+          "paraphrase": "A manager proposed leasing the casino licence to another operator for US$150 million in rent. He wrote that it should be given up."
+        }
+      ]
+    },
+    {
+      "id": "LK-D11",
+      "year": 2000,
+      "title": {
+        "en": "Left the German 3G venture over its cost",
+        "zh": "超出預算，退出德國3G合營"
+      },
+      "situation": {
+        "en": "European governments were auctioning 3G licences and prices climbed. His partners raised the top price they had agreed.",
+        "zh": "歐洲各國拍賣3G牌照，價錢不斷上升，合作夥伴也提高了原先議定的最高價。"
+      },
+      "choice": {
+        "en": "He would not go past the agreed limit. In 2000 he said the joint bid had won too little spectrum at too high a price, so Hutchison sold its share to KPN at cost. He later told it as leaving the bidding.",
+        "zh": "他不肯超出議定上限。2000年他說，合組公司投得的頻譜不足，價錢又遠超預算，和黃便按成本價把股份售予KPN。他後來則說成是退出競投。"
+      },
+      "outcome": {
+        "en": "He says the winner later could not carry its debt and was bought by someone else.",
+        "zh": "他說中標公司後來負債過重，最終被人收購。"
+      },
+      "principles": [
+        "LK-P04",
+        "LK-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E108",
+          "source": "LK-S19",
+          "locator": "Question 8, on his most valuable lesson",
+          "paraphrase": "He gave up the German licence because the cost went over budget, although many people, senior managers included, questioned him."
+        },
+        {
+          "ref": "LK-E109",
+          "source": "LK-S12",
+          "locator": "Answer on whether 3G fits his principles",
+          "paraphrase": "The partners raised the top price they had first agreed for Germany. He accepted the higher figure as final, and left when bidding passed it."
+        },
+        {
+          "ref": "LK-E110",
+          "source": "LK-S01",
+          "locator": "Question 5, on the 3G licences in Europe",
+          "paraphrase": "He says he has worked the same way for decades: study first, set a budget, and stop once the budget is passed."
+        }
+      ]
+    },
+    {
+      "id": "LK-D12",
+      "year": 2000,
+      "title": {
+        "en": "Built 3G networks with the losses planned for",
+        "zh": "預計虧損，投資3G網絡"
+      },
+      "situation": {
+        "en": "With cash from Orange, the group chose to build 3G networks in several countries at once.",
+        "zh": "集團賣出Orange後，同時在多個國家興建3G網絡。"
+      },
+      "choice": {
+        "en": "He started with an estimate of several years of losses and asked the other divisions to make up for them.",
+        "zh": "他先估計幾年內的虧損，再要求其他業務填補。"
+      },
+      "outcome": {
+        "en": "Profit came late. The first full-year operating profit was in 2010, at HK$2,931 million.",
+        "zh": "盈利來得遲，到2010年才首次錄得全年經營盈利，為29.31億港元。"
+      },
+      "principles": [
+        "LK-P08",
+        "LK-P03"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E111",
+          "source": "LK-S30",
+          "locator": "Section on the 3G business",
+          "paraphrase": "When he put the group's effort into 3G he already had a figure for several years of possible losses. He told the other divisions to earn more and owe less to match."
+        },
+        {
+          "ref": "LK-E112",
+          "source": "LK-S26",
+          "locator": "Closing paragraphs, on the 3 Group",
+          "paraphrase": "The statement sets 2007 as the year for the 3G business to make an operating profit."
+        },
+        {
+          "ref": "LK-E113",
+          "source": "LK-S27",
+          "locator": "Section on the 3 Group",
+          "paraphrase": "Two years later the target for a full year of operating profit had moved to 2009."
+        },
+        {
+          "ref": "LK-E114",
+          "source": "LK-S29",
+          "locator": "Section on the 3 Group",
+          "paraphrase": "The 3G business made its first full-year operating profit in 2010, HK$2,931 million, after a loss of HK$8,922 million the year before."
+        }
+      ]
+    },
+    {
+      "id": "LK-D13",
+      "year": 2006,
+      "title": {
+        "en": "Put 30% of his wealth into the foundation",
+        "zh": "把三成財產注入基金會"
+      },
+      "situation": {
+        "en": "His foundation had once lived on money he added for each gift. In 2005 he had already pledged the proceeds of his CIBC shares to his foundations.",
+        "zh": "基金會以前靠他逐次注資。2005年，他已把出售加拿大帝國商業銀行股份所得捐給旗下基金會。"
+      },
+      "choice": {
+        "en": "He moved 30% of his wealth into it and stopped counting that money as his own.",
+        "zh": "他把三成財產轉入基金會，此後不再視為自己的錢。"
+      },
+      "outcome": {
+        "en": "He put the amount at about US$13 billion.",
+        "zh": "他說金額約為130億美元。"
+      },
+      "principles": [
+        "LK-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E115",
+          "source": "LK-S20",
+          "locator": "Question 6, on the foundation",
+          "paraphrase": "In 2006 he put 30% of his wealth, about US$13 billion, into the foundation, and from then on stopped counting it as his."
+        },
+        {
+          "ref": "LK-E116",
+          "source": "LK-S09",
+          "locator": "Paragraph on the use of the proceeds",
+          "paraphrase": "All of the C$1.2 billion or so from his CIBC shares went to his charitable foundations, whose income may not benefit him or his family."
+        }
+      ]
+    },
+    {
+      "id": "LK-D14",
+      "year": 2008,
+      "title": {
+        "en": "Sold mainland property in the crisis year",
+        "zh": "金融海嘯之年出售內地物業"
+      },
+      "situation": {
+        "en": "Selling began in 2008, before the worst of the financial crisis. The group held housing and offices in many mainland cities.",
+        "zh": "2008年金融海嘯最嚴重之前，集團已開始出售。當時它在多個內地城市持有住宅和寫字樓。"
+      },
+      "choice": {
+        "en": "It sold quickly. A Shanghai office tower went for almost twice its cost, and one Beijing project was cleared at 30% below market. Separately, Hutchison repaid HK$83,729 million of debt that year.",
+        "zh": "集團迅速出售。上海一幢寫字樓以接近成本兩倍賣出，北京一個項目則以低於市價三成清盤。另外，和黃同年償還837.29億港元債務。"
+      },
+      "outcome": {
+        "en": "Total debt fell, but Hutchison's net debt was higher at the end of 2008 than in mid-year. The sources do not say what waiting would have earned.",
+        "zh": "和黃總負債下降，但2008年底的負債淨額高於年中。資料沒有說明繼續持有物業會賺多少。"
+      },
+      "principles": [
+        "LK-P01"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E117",
+          "source": "LK-S40",
+          "locator": "Section on selling mainland property",
+          "paraphrase": "A Beijing housing project was cleared at 30% below market price as the group turned property into cash."
+        },
+        {
+          "ref": "LK-E118",
+          "source": "LK-S28",
+          "locator": "Finance section",
+          "paraphrase": "As interest rates fell in 2008, Hutchison repaid HK$83,729 million of debt, some of it early."
+        },
+        {
+          "ref": "LK-E160",
+          "source": "LK-S40",
+          "locator": "Section on selling mainland property",
+          "paraphrase": "A Shanghai office building bought for HK$2.3 billion in 2005 was sold in May 2008 for HK$4.4 billion."
+        }
+      ]
+    },
+    {
+      "id": "LK-D15",
+      "year": 2014,
+      "title": {
+        "en": "Put more money into Britain than France",
+        "zh": "在英國的投資多於法國"
+      },
+      "situation": {
+        "en": "A French minister asked why the group invested more in Britain. The year is that of the interview in which he told the story.",
+        "zh": "一位法國部長問他，為何集團較多投資英國。這裏的年份是他講述此事的訪問年份。"
+      },
+      "choice": {
+        "en": "He chose Britain for its lower tax and because a company can sue the government and still be welcome.",
+        "zh": "他選擇英國，是因為稅率較低，而且企業告政府之後仍然受歡迎。"
+      },
+      "outcome": {
+        "en": "He also named the freedom to let the pound fall as a reason. He gives no return in the interview.",
+        "zh": "他也提到英國可以讓英鎊貶值。訪問中沒有提供回報數字。"
+      },
+      "principles": [
+        "LK-P13",
+        "LK-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E119",
+          "source": "LK-S17",
+          "locator": "Answer on Europe",
+          "paraphrase": "He told a French minister why Britain got more of his money: lower tax, and a company can sue the government, lose, and still be welcome the next day."
+        },
+        {
+          "ref": "LK-E120",
+          "source": "LK-S16",
+          "locator": "Answer on how he picks investments",
+          "paraphrase": "There are more openings than the group can take, so it can choose places with rule of law and fair policy."
+        }
+      ]
+    },
+    {
+      "id": "LK-D16",
+      "year": 2015,
+      "title": {
+        "en": "Moved the group's top company to the Cayman Islands",
+        "zh": "集團控股公司改在開曼註冊"
+      },
+      "situation": {
+        "en": "Cheung Kong and Hutchison were being reorganised. In 2013 he had said he would never move their registration.",
+        "zh": "長實與和黃重組。他在2013年說過絕不會遷冊。"
+      },
+      "choice": {
+        "en": "The new holding company was registered in the Cayman Islands and stayed listed in Hong Kong.",
+        "zh": "新控股公司在開曼群島註冊，仍在香港上市。"
+      },
+      "outcome": {
+        "en": "He said it was technical and no withdrawal. An economist called it a move in disguise.",
+        "zh": "他說這是技術問題，並非撤資。有經濟學者則認為是變相遷冊。"
+      },
+      "principles": [
+        "LK-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "LK-E121",
+          "source": "LK-S31",
+          "locator": "Opening section on the reorganisation",
+          "paraphrase": "The new holding company of the group was incorporated in the Cayman Islands on 11 December 2014."
+        },
+        {
+          "ref": "LK-E122",
+          "source": "LK-S39",
+          "locator": "Report of the press conference",
+          "paraphrase": "He said the change was technical and allowed larger dividends, and that it was no withdrawal. One Hong Kong economist called it a move in disguise."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "LK-M01",
+      "title": {
+        "en": "The ship in fine weather",
+        "zh": "好天氣出海的船"
+      },
+      "text": {
+        "en": "He imagines a business as a ship leaving port on a clear day. He plans for the typhoon first, then sails fast, and does not stop for every small wave.",
+        "zh": "他把企業想成一艘在晴天離港的船。先想好遇上颱風怎樣做，然後全速前進，遇到小風浪也不停船。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E123",
+          "source": "LK-S13",
+          "locator": "Part one, opening answer",
+          "paraphrase": "He compares business to taking a sailing ship out on a fine day: before leaving port, know what you will do if the strongest typhoon signal goes up."
+        },
+        {
+          "ref": "LK-E124",
+          "source": "LK-S02",
+          "locator": "Answer on expanding the business",
+          "paraphrase": "A ship should go fast, but it has to stand up to the wind and waves it meets. It should not stop for every small one."
+        }
+      ]
+    },
+    {
+      "id": "LK-M02",
+      "title": {
+        "en": "The two bears",
+        "zh": "大熊與小熊"
+      },
+      "text": {
+        "en": "He pointed two bear figures out to reporters. The small one stood for his debt and the large one for his cash, and that was how he kept his own money.",
+        "zh": "他向記者介紹兩隻熊擺設，小的代表負債，大的代表現金。他的個人財務就是這個比例。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E125",
+          "source": "LK-S13",
+          "locator": "Part one, on personal finance",
+          "paraphrase": "He says he has owed nothing personally since 1956 or 1957, and points to two bear figures: the small one is his debt, the big one his cash."
+        }
+      ]
+    },
+    {
+      "id": "LK-M03",
+      "title": {
+        "en": "One gear stops the watch",
+        "zh": "一個齒輪停了整隻錶"
+      },
+      "text": {
+        "en": "A company is like a mechanical watch: one bad gear stops all of it. He looks for the weak part and works on it while the loss is still small.",
+        "zh": "公司像機械錶，一個齒輪壞了，整隻錶都會停。他會找出脆弱環節，趁虧損仍小便處理。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E126",
+          "source": "LK-S13",
+          "locator": "Part one, on thinking about failure",
+          "paraphrase": "When a project starts to lose money he goes into it with the managers even if the sum is small, because one faulty gear stops a watch."
+        },
+        {
+          "ref": "LK-E127",
+          "source": "LK-S10",
+          "locator": "Section on the basics of management",
+          "paraphrase": "He expects managers to know accounting, keep cash flow positive and stay on top of the budget, and to give most care to the weak points."
+        },
+        {
+          "ref": "LK-E128",
+          "source": "LK-S02",
+          "locator": "Answer on what his staff fear most",
+          "paraphrase": "His staff most fear being asked for a figure they have not prepared. He once won a bet with a colleague over a number."
+        },
+        {
+          "ref": "LK-E129",
+          "source": "LK-S30",
+          "locator": "Section on cash flow and accounting",
+          "paraphrase": "After buying into Husky he had it write off well costs as they were spent, which made the early accounts look worse and kept managers alert to weak points."
+        }
+      ]
+    },
+    {
+      "id": "LK-M04",
+      "title": {
+        "en": "Coordinates for managers",
+        "zh": "給管理層的座標"
+      },
+      "text": {
+        "en": "He gives each business a set of coordinates and lets its managers move freely inside them. One order for the whole group would waste what each team knows.",
+        "zh": "他為每項業務定下座標，管理層可以在範圍內自由發揮。整個集團只用一個指令，會浪費各團隊的專長。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E130",
+          "source": "LK-S04",
+          "locator": "Section on setting coordinates",
+          "paraphrase": "He sets different coordinates for different businesses, and managers work freely inside them."
+        },
+        {
+          "ref": "LK-E131",
+          "source": "LK-S13",
+          "locator": "Part two, on managing many businesses",
+          "paraphrase": "A large company cannot run on one set of orders, he says, because that limits what each manager can do with their own expertise."
+        }
+      ]
+    },
+    {
+      "id": "LK-M05",
+      "title": {
+        "en": "Stability and growth as a pair",
+        "zh": "穩健與發展並重"
+      },
+      "text": {
+        "en": "He keeps two reminders together. When growing, check that the base is steady. When things are steady, look for growth.",
+        "zh": "兩句話要一起記住：發展時，看看根基穩不穩；穩定時，想想怎樣發展。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E132",
+          "source": "LK-S08",
+          "locator": "Section on how companies develop",
+          "paraphrase": "His motto pairs two reminders: remember stability while growing, and growth while stable.",
+          "quote": {
+            "text": "發展中不忘穩健，穩健中不忘發展",
+            "lang": "zh",
+            "translation": "While growing, do not forget stability. While stable, do not forget growth."
+          }
+        }
+      ]
+    },
+    {
+      "id": "LK-M06",
+      "title": {
+        "en": "The tenth you did not know",
+        "zh": "你不知道的那一成"
+      },
+      "text": {
+        "en": "Even a poor proposal may hold one tenth that is new to him, and that part may decide the result. So he hears it out before he judges.",
+        "zh": "再差的方案，也可能有一成是他不知道的，而成敗可能就在這一成。所以他聽完才下判斷。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E133",
+          "source": "LK-S03",
+          "locator": "Answer on disagreeing with others",
+          "paraphrase": "He hears out a weak proposal with an open mind, because one tenth of it may be something he did not know, and that tenth can decide the result."
+        }
+      ]
+    },
+    {
+      "id": "LK-M07",
+      "title": {
+        "en": "The arrogance index",
+        "zh": "自負指數"
+      },
+      "text": {
+        "en": "He checks himself with four questions on pride, unwelcome advice, responsibility and planning. Staying modest, he says, is what lets a person keep learning.",
+        "zh": "他用四條問題檢查自己：有否驕傲、拒聽忠言、逃避後果、欠缺計劃。他說保持謙卑，才能不斷學習。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E134",
+          "source": "LK-S15",
+          "locator": "Passage on the arrogance index",
+          "paraphrase": "He tests himself with four questions: am I too proud, do I refuse advice I dislike, do I avoid the results of my words and acts, and do I lack a plan for problems ahead?"
+        },
+        {
+          "ref": "LK-E135",
+          "source": "LK-S34",
+          "locator": "Letter, fourth paragraph",
+          "paraphrase": "He tells the 2026 graduates that outstanding people stay humble, which lets them keep learning."
+        }
+      ]
+    },
+    {
+      "id": "LK-M08",
+      "title": {
+        "en": "Trust as an unlisted asset",
+        "zh": "帳目上看不到的資產"
+      },
+      "text": {
+        "en": "A good name does not appear in the accounts, yet he counts it with the company's assets because it brings partners and offers.",
+        "zh": "信譽不會出現在帳目上，但它帶來夥伴和生意，所以他當作公司資產。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E136",
+          "source": "LK-S04",
+          "locator": "Closing section",
+          "paraphrase": "He calls a good name an asset that the balance sheet does not show and that has unlimited value."
+        },
+        {
+          "ref": "LK-E137",
+          "source": "LK-S03",
+          "locator": "Answer on opportunity",
+          "paraphrase": "He says nobody who worked with him has gone away unhappy, and that many of his openings came from past partners."
+        }
+      ]
+    },
+    {
+      "id": "LK-M09",
+      "title": {
+        "en": "The kind lion",
+        "zh": "仁慈的獅子"
+      },
+      "text": {
+        "en": "Be gentle by nature and strong enough to fight back. He uses it for dealing with people who try to bully him.",
+        "zh": "本性仁慈，但有能力反抗。遇到有人欺負到頭上，他就用這個想法應對。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E138",
+          "source": "LK-S13",
+          "locator": "Part four, on advice to his grandchildren",
+          "paraphrase": "He tells his grandchildren to be a kind lion: gentle by nature, and able to fight back when someone takes advantage.",
+          "quote": {
+            "text": "仁慈的獅子",
+            "lang": "zh",
+            "translation": "A kind lion"
+          }
+        }
+      ]
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "If this fails, how much do we lose, and can the rest of the group carry it?",
+      "zh": "如果失敗，會虧多少？集團其他業務承擔得起嗎？"
+    },
+    {
+      "en": "What is the highest price our cash flow can bear?",
+      "zh": "以我們的現金流，最高可以出多少錢？"
+    },
+    {
+      "en": "How much do we owe, and how fast could we repay it?",
+      "zh": "我們欠多少債？多快可以還清？"
+    },
+    {
+      "en": "Does the other side also gain enough to want to deal with us again?",
+      "zh": "對方得到的好處，足以令他想再跟我們合作嗎？"
+    },
+    {
+      "en": "Will the law there treat an investor fairly?",
+      "zh": "當地法律會公平對待投資者嗎？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The price passes the limit he set before the bidding.",
+      "zh": "價錢超過競投前定下的上限。"
+    },
+    {
+      "en": "The deal would leave the business with too little cash or more debt than before.",
+      "zh": "交易會令公司現金不足，或者負債比之前高。"
+    },
+    {
+      "en": "The profit is legal but on his list of things he will not do.",
+      "zh": "利潤合法，但屬於他清單上不做的事。"
+    },
+    {
+      "en": "Only the last part of the gain is left to take.",
+      "zh": "只剩最後一截利潤未賺。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Study the industry before there is anything to buy, and learn its figures.",
+      "zh": "未有交易之前先研究行業，熟記有關數字。"
+    },
+    {
+      "en": "List what could go wrong and estimate the loss in the worst case.",
+      "zh": "列出可能出錯的地方，估計最壞情況會虧多少。"
+    },
+    {
+      "en": "Check cash and debt, then fix the highest price or the budget.",
+      "zh": "查看現金和負債，定出最高價或預算。"
+    },
+    {
+      "en": "Hear the managers out, looking for the part he did not know.",
+      "zh": "聽完管理層的意見，留意自己不知道的部分。"
+    },
+    {
+      "en": "Decide quickly, leaving some gain for the other side.",
+      "zh": "迅速決定，並留一些利潤給對方。"
+    },
+    {
+      "en": "Give managers a few limits, then ask for figures and look at the weakest part.",
+      "zh": "給管理層幾條界線，之後查問數字，專看最弱的一環。"
+    },
+    {
+      "en": "Leave when the limit is passed or the technology is at its highest value.",
+      "zh": "超出上限，或者技術估值到頂時便離場。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Property, ports, telecoms and other businesses with heavy assets. Pricing a deal, judging when to buy and sell, keeping debt under control, and choosing managers for businesses in many countries.",
+      "zh": "地產、港口、電訊等重資產業務。為交易定價，判斷買賣時機，控制負債，以及為多國業務挑選管理人才。"
+    },
+    "outside": {
+      "en": "How long a new technology takes to pay, as 3G showed. He leaves the daily work of start-ups to a small team. Labour disputes are another gap: he was criticised for not helping to resolve the 2013 dock strike.",
+      "zh": "新技術要多久才賺錢，3G就是例子。初創投資的日常工作，他交給小團隊。勞資糾紛也不是他的強項，2013年碼頭工潮，他被批評沒有協助解決。"
+    }
+  },
+  "blindSpots": [
+    {
+      "id": "LK-B01",
+      "title": {
+        "en": "Too hopeful about timing in 3G",
+        "zh": "對3G的時間表過於樂觀"
+      },
+      "text": {
+        "en": "He planned for losses but the break-even date kept moving. In 2006 he said a delay of 12 to 18 months did not matter. The first full-year operating profit came in 2010.",
+        "zh": "他預計了虧損，但收支平衡的日期一再推遲。2006年他說遲12至18個月沒有影響，結果到2010年才首次錄得全年經營盈利。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E139",
+          "source": "LK-S12",
+          "locator": "Answer on 3G",
+          "paraphrase": "In late 2006 he said a break-even target 12 or 18 months late did not trouble the group."
+        },
+        {
+          "ref": "LK-E140",
+          "source": "LK-S26",
+          "locator": "Closing paragraphs, on the 3 Group",
+          "paraphrase": "The statement sets 2007 as the year for the 3G business to make an operating profit."
+        },
+        {
+          "ref": "LK-E141",
+          "source": "LK-S27",
+          "locator": "Section on the 3 Group",
+          "paraphrase": "Two years later the target for a full year of operating profit had moved to 2009."
+        },
+        {
+          "ref": "LK-E142",
+          "source": "LK-S37",
+          "locator": "Section on the 3G business",
+          "paraphrase": "The authors find that 3G losses in 2003 to 2005 were larger each year than Hutchison's total operating profit."
+        }
+      ]
+    },
+    {
+      "id": "LK-B02",
+      "title": {
+        "en": "Makes light of criticism in Hong Kong",
+        "zh": "輕看香港社會的批評"
+      },
+      "text": {
+        "en": "He called the charge that developers dominate the city a joke and answered with the group's overseas income. In the 2013 dock strike he was criticised for staying out.",
+        "zh": "有人批評地產商壟斷香港，他說是笑話，並以集團海外收入回應。2013年碼頭工潮，他被批評沒有介入。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E143",
+          "source": "LK-S16",
+          "locator": "Answer on the phrase property hegemony",
+          "paraphrase": "He calls the charge of property hegemony a joke, because the group earns far more abroad than in Hong Kong."
+        },
+        {
+          "ref": "LK-E144",
+          "source": "LK-S38",
+          "locator": "Reuters report on the end of the strike",
+          "paraphrase": "About 500 contract dockers at a port run by his group struck for over a month in 2013 and settled for a 9.8% rise. He was criticised for not helping to end it."
+        }
+      ]
+    },
+    {
+      "id": "LK-B03",
+      "title": {
+        "en": "Carries too much sentiment",
+        "zh": "情感包袱太重"
+      },
+      "text": {
+        "en": "Asked to grade his successor, he named a fault of his own: too much sentiment. He did not explain how that had affected a business decision.",
+        "zh": "記者請他為接班人評分，他說自己也有缺點，就是情感包袱太大，但沒有說明怎樣影響過業務決定。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E145",
+          "source": "LK-S20",
+          "locator": "Question 2, on Victor Li",
+          "paraphrase": "He names one of his own faults: he carries too much sentiment."
+        }
+      ]
+    },
+    {
+      "id": "LK-B04",
+      "title": {
+        "en": "Says little about his own mistakes",
+        "zh": "很少談自己的錯誤"
+      },
+      "text": {
+        "en": "In 2001 he said he did not seem to have made a big mistake. The interviews read here give many wins in detail and few losses, so his failures are hard to study.",
+        "zh": "2001年他說自己似乎沒有大錯。這裏讀過的訪問多詳談成功，少談虧損，所以難以研究他的失敗。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E146",
+          "source": "LK-S02",
+          "locator": "Answer on his decisions",
+          "paraphrase": "At 72 he said he did not seem to have made any big mistake so far.",
+          "quote": {
+            "text": "到目前為止，我似乎沒有大的錯誤",
+            "lang": "zh",
+            "translation": "So far I do not seem to have made any big mistake."
+          }
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "LK-C01",
+      "title": {
+        "en": "Out of manufacturing",
+        "zh": "離開製造業"
+      },
+      "text": {
+        "en": "He closed his plastics factory while it still made money, because he saw no future for manufacturing in Hong Kong and strong demand for housing.",
+        "zh": "他看到製造業在香港沒有前途，而住屋需求很大，所以塑膠廠仍然賺錢時便結束。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E147",
+          "source": "LK-S14",
+          "locator": "Answer on Chinese manufacturing",
+          "paraphrase": "His plastics factory was still making money the day before he closed it. He shut it because he saw no future for manufacturing in Hong Kong."
+        }
+      ]
+    },
+    {
+      "id": "LK-C02",
+      "title": {
+        "en": "From Hong Kong to the world",
+        "zh": "由香港走向世界"
+      },
+      "text": {
+        "en": "After 1979 he used Hutchison to invest abroad. By 2013 he said that keeping everything in Hong Kong would have been stupid.",
+        "zh": "1979年後，他用和黃投資海外。到2013年，他說把投資集中在香港根本是蠢事。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E148",
+          "source": "LK-S05",
+          "locator": "Answer on buying Hutchison in 1979",
+          "paraphrase": "He had looked for a foreign-run group with strong assets to turn into a multinational. He says Hutchison then had almost nothing outside Hong Kong."
+        },
+        {
+          "ref": "LK-E149",
+          "source": "LK-S16",
+          "locator": "Answer on investing outside Hong Kong",
+          "paraphrase": "He says putting everything into Hong Kong would have been stupid, given how small the market is."
+        }
+      ],
+      "year": 1979
+    },
+    {
+      "id": "LK-C03",
+      "title": {
+        "en": "From topping up gifts to an endowment",
+        "zh": "由逐次捐款到長期基金"
+      },
+      "text": {
+        "en": "At first he put money into the foundation each time it made a gift. Later he gave it lasting capital, and in 2006 moved 30% of his wealth into it.",
+        "zh": "起初基金會要捐款，他才注資。後來他給它長期資金，2006年更注入三成財產。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E150",
+          "source": "LK-S06",
+          "locator": "His account of the third child",
+          "paraphrase": "The foundation once had no fixed capital and he topped it up for each gift. He then began giving it money to invest for the long term, so that income would pay for the giving."
+        },
+        {
+          "ref": "LK-E151",
+          "source": "LK-S20",
+          "locator": "Question 6, on the foundation",
+          "paraphrase": "In 2006 he put 30% of his wealth, about US$13 billion, into the foundation, and from then on stopped counting it as his."
+        }
+      ],
+      "year": 2006
+    },
+    {
+      "id": "LK-C04",
+      "title": {
+        "en": "Group debt high in the 3G years, lower later",
+        "zh": "3G期間集團負債較高，其後回落"
+      },
+      "text": {
+        "en": "Hutchison's net debt ratio was about 33% at the end of 2004. By early 2013 the group said it expected to stay below 25%.",
+        "zh": "2004年底，和黃負債淨額比率約33%。到2013年初，集團表示預期維持在25%以下。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E152",
+          "source": "LK-S25",
+          "locator": "Results section, on group debt",
+          "paraphrase": "At the end of 2004 Hutchison's net debt was HK$142,692 million, about 33% of its total net capital."
+        },
+        {
+          "ref": "LK-E153",
+          "source": "LK-S33",
+          "locator": "Paragraph on liquidity, just before the outlook",
+          "paraphrase": "The group expects to hold net debt below a quarter of total net capital."
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "id": "LK-C05",
+      "title": {
+        "en": "From never moving to a Cayman company",
+        "zh": "由絕不遷冊到開曼公司"
+      },
+      "text": {
+        "en": "In 2013 he ruled out moving the companies' registration. The new holding company was registered in the Cayman Islands a year later. He said this was technical.",
+        "zh": "2013年他說絕不會遷冊。一年後，新控股公司在開曼群島註冊。他說這只是技術問題。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E154",
+          "source": "LK-S16",
+          "locator": "Answer on whether he would move the companies",
+          "paraphrase": "In 2013 he said the group's base was in Hong Kong and that he would never move its place of registration.",
+          "quote": {
+            "text": "我絕不會遷冊",
+            "lang": "zh",
+            "translation": "I will never move the registration."
+          }
+        },
+        {
+          "ref": "LK-E155",
+          "source": "LK-S31",
+          "locator": "Opening section on the reorganisation",
+          "paraphrase": "The new holding company of the group was incorporated in the Cayman Islands on 11 December 2014."
+        },
+        {
+          "ref": "LK-E156",
+          "source": "LK-S39",
+          "locator": "Report of the press conference",
+          "paraphrase": "He said the change was technical and allowed larger dividends, and that it was no withdrawal. One Hong Kong economist called it a move in disguise."
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "id": "LK-C06",
+      "title": {
+        "en": "From chairman to senior advisor",
+        "zh": "由主席變為資深顧問"
+      },
+      "text": {
+        "en": "In 2013 he had no date for retiring. In March 2018 he announced he would step down and advise. The 2025 annual report still lists him as senior advisor.",
+        "zh": "2013年他說退休未有時間表。2018年3月，他宣布卸任主席，改任資深顧問。2025年年報仍列出這個職銜。"
+      },
+      "evidence": [
+        {
+          "ref": "LK-E157",
+          "source": "LK-S16",
+          "locator": "Answer on retirement",
+          "paraphrase": "In 2013 he had meant to retire early, but said unstable world politics and economics left him without a date."
+        },
+        {
+          "ref": "LK-E158",
+          "source": "LK-S32",
+          "locator": "Closing paragraphs",
+          "paraphrase": "He announces that he will step down, stay on as senior advisor, and be followed by Victor Li, who had worked beside him for 33 years."
+        },
+        {
+          "ref": "LK-E159",
+          "source": "LK-S35",
+          "locator": "Senior advisor entry",
+          "paraphrase": "The company's 2025 annual report lists him as senior advisor."
+        }
+      ],
+      "year": 2018
+    }
+  ],
+  "voice": [
+    {
+      "en": "Gives figures first: the debt ratio, the price, how many months to get the money back.",
+      "zh": "先說數字：負債比率、價錢、多少個月回本。"
+    },
+    {
+      "en": "Explains with ships, typhoons, watches and bears, or a story from his factory days.",
+      "zh": "用船、颱風、手錶和熊作比喻，或者講做廠時的往事。"
+    },
+    {
+      "en": "Quotes old Chinese lines and trade sayings, and says that he is quoting.",
+      "zh": "常引用古語和行內老話，並說明是引用。"
+    },
+    {
+      "en": "Speaks in balanced pairs, such as growth with stability.",
+      "zh": "喜歡兩句並列，例如穩健與發展。"
+    },
+    {
+      "en": "Polite and modest in tone, then very firm about what he will not do.",
+      "zh": "語氣客氣謙虛，但談到不做的事就十分堅決。"
+    },
+    {
+      "en": "Drops English business words such as cash flow and figure into Chinese talks.",
+      "zh": "中文演講中會夾雜cash flow、figure等英文商業用語。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 8,
+      "why": {
+        "en": "He built property, ports and telecoms on views of ten years or more and went abroad from 1979. He misjudged how long 3G would take to pay.",
+        "zh": "他按十年以上的判斷發展地產、港口和電訊，1979年起走向海外。3G要多久才賺錢，他看錯了。"
+      },
+      "evidence": [
+        "LK-D05",
+        "LK-D06",
+        "LK-C02",
+        "LK-B01"
+      ]
+    },
+    "judgement": {
+      "score": 7,
+      "why": {
+        "en": "He bought while others were leaving and sold out of the German 3G venture over its cost. His public stands have been few and careful.",
+        "zh": "別人離開時他買入，也曾因為超出預算而退出德國3G合營。他公開表態不多，而且很謹慎。"
+      },
+      "evidence": [
+        "LK-D02",
+        "LK-D11",
+        "LK-D08"
+      ]
+    },
+    "risk": {
+      "score": 9,
+      "why": {
+        "en": "He sets the worst case and the top price first, and kept cash through several Hong Kong crises. The 3G years pushed group debt well up.",
+        "zh": "他先定最壞情況和最高出價，多次香港危機都有現金在手。3G那幾年，集團負債大幅上升。"
+      },
+      "evidence": [
+        "LK-P02",
+        "LK-P03",
+        "LK-P05",
+        "LK-P08"
+      ]
+    },
+    "execution": {
+      "score": 8,
+      "why": {
+        "en": "He built large businesses in property, ports, telecoms and energy. Managers run the daily detail, and 3G reached profit years late.",
+        "zh": "他在地產、港口、電訊和能源都建立了大業務。日常細節交給經理，而3G遲了幾年才有盈利。"
+      },
+      "evidence": [
+        "LK-D05",
+        "LK-D07",
+        "LK-D12",
+        "LK-P14"
+      ]
+    },
+    "learning": {
+      "score": 6,
+      "why": {
+        "en": "He studies an industry before any deal, left manufacturing and went global. He says little about his own mistakes, so the score stops here.",
+        "zh": "他在交易出現前已研究行業，後來離開製造業，走向海外。他很少談自己的錯誤，所以分數到此為止。"
+      },
+      "evidence": [
+        "LK-P15",
+        "LK-C01",
+        "LK-C02",
+        "LK-B04"
+      ]
+    },
+    "people": {
+      "score": 8,
+      "why": {
+        "en": "He sets a few limits, lets managers run businesses in many countries and keeps his word at a cost. The 2013 dock strike counts against him.",
+        "zh": "他定下幾條界線，便放手讓經理管理多國業務，吃虧也守信。2013年碼頭工潮是他的失分位。"
+      },
+      "evidence": [
+        "LK-P14",
+        "LK-P10",
+        "LK-P09",
+        "LK-B02"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3080 @@
+{
+  "schema": 1,
+  "slug": "elon-musk",
+  "code": "EM",
+  "name": {
+    "en": "Elon Musk",
+    "zh": "馬斯克"
+  },
+  "build": {
+    "en": "All-in Engineer",
+    "zh": "孤注一擲的工程師"
+  },
+  "summary": {
+    "en": "Musk asks what physics allows and what the raw materials cost, then treats everything above that as a problem to solve. He removes requirements and parts, sets very tight dates and goes to the factory where work is stuck. If a goal matters enough he will bet all he has on poor odds. His dates often slip.",
+    "zh": "馬斯克先問物理容許甚麼、原材料值多少，其餘的差距都當成要解決的問題。他刪減要求和零件，訂很緊的期限，工廠哪裏卡住就去哪裏。目標夠重要，勝算低他也會押上全部。他訂的日期經常落空。"
+  },
+  "status": {
+    "living": true,
+    "born": 1971,
+    "died": null,
+    "role": {
+      "en": "Chief executive of Tesla and of SpaceX, which owns Starlink and SpaceXSI (formerly xAI), the parent of X",
+      "zh": "Tesla及SpaceX行政總裁。SpaceX擁有Starlink和SpaceXSI（前稱xAI，旗下有X）"
+    },
+    "era": {
+      "en": "1995 to today",
+      "zh": "1995年至今"
+    },
+    "domain": {
+      "en": "Cars, rockets, satellites, AI and robots",
+      "zh": "汽車、火箭、衛星、AI和機械人"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "EM-S38",
+      "EM-S46",
+      "EM-S48"
+    ]
+  },
+  "horizon": "2026-12-03",
+  "sources": [
+    {
+      "id": "EM-S01",
+      "title": "The Secret Tesla Motors Master Plan (just between you and me)",
+      "by": "Elon Musk",
+      "date": "2006-08-02",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2023/https://www.tesla.com/blog/secret-tesla-motors-master-plan-just-between-you-and-me",
+      "read": "full"
+    },
+    {
+      "id": "EM-S02",
+      "title": "All Our Patent Are Belong To You",
+      "by": "Elon Musk",
+      "date": "2014-06-12",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2023/https://www.tesla.com/blog/all-our-patent-are-belong-you",
+      "read": "full"
+    },
+    {
+      "id": "EM-S03",
+      "title": "Master Plan, Part Deux",
+      "by": "Elon Musk",
+      "date": "2016-07-20",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2023/https://www.tesla.com/blog/master-plan-part-deux",
+      "read": "full"
+    },
+    {
+      "id": "EM-S04",
+      "title": "Taking Tesla Private (email to staff)",
+      "by": "Elon Musk",
+      "date": "2018-08-07",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2023/https://www.tesla.com/blog/taking-tesla-private",
+      "read": "full"
+    },
+    {
+      "id": "EM-S05",
+      "title": "Staying Public",
+      "by": "Elon Musk",
+      "date": "2018-08-24",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2023/https://www.tesla.com/blog/staying-public",
+      "read": "full"
+    },
+    {
+      "id": "EM-S06",
+      "title": "Tesla Company Update (email to staff)",
+      "by": "Elon Musk",
+      "date": "2019-01-18",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2023/https://www.tesla.com/blog/tesla-company-update",
+      "read": "full"
+    },
+    {
+      "id": "EM-S07",
+      "title": "Hyperloop Alpha",
+      "by": "Elon Musk",
+      "date": "2013-08-12",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://web.archive.org/web/2016/https://www.spacex.com/sites/spacex/files/hyperloop_alpha-20130812.pdf",
+      "read": "part"
+    },
+    {
+      "id": "EM-S08",
+      "title": "Collected emails, 2010 to 2024",
+      "by": "Elon Musk",
+      "date": "2024-04",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/emails",
+      "read": "part",
+      "note": "Emails released in court cases or published by the press, collected by a third party. Some are shortened."
+    },
+    {
+      "id": "EM-S09",
+      "title": "Talk at Stanford's Entrepreneurial Thought Leaders series",
+      "by": "Elon Musk",
+      "date": "2003-10-08",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/stanford-etl-2003-10-08",
+      "read": "full",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S10",
+      "title": "Foundation, interview with Kevin Rose",
+      "by": "Elon Musk",
+      "date": "2012-09-08",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/foundation-kevin-rose-2012-09-08",
+      "read": "full",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S11",
+      "title": "Caltech commencement address",
+      "by": "Elon Musk",
+      "date": "2012-06-15",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/caltech-commencement-2012-06-15",
+      "read": "full",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S12",
+      "title": "The mind behind Tesla, SpaceX, SolarCity (TED2013)",
+      "by": "Elon Musk",
+      "date": "2013",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity",
+      "read": "part"
+    },
+    {
+      "id": "EM-S13",
+      "title": "SXSW 2013 keynote conversation",
+      "by": "Elon Musk",
+      "date": "2013-03-09",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/sxsw-2013-03-09",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S14",
+      "title": "Stanford GSB Encore Award conversation",
+      "by": "Elon Musk",
+      "date": "2013-10-02",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/stanford-gsb-encore-award-2013-10-02",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S15",
+      "title": "60 Minutes interview with Scott Pelley",
+      "by": "Elon Musk",
+      "date": "2014-03-30",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/60-minutes-2014-03-30",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S16",
+      "title": "MIT AeroAstro Centennial Symposium",
+      "by": "Elon Musk",
+      "date": "2014-10-24",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/mit-aeroastro-centennial-symposium-2014-10-24",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S17",
+      "title": "ISS R&D Conference conversation",
+      "by": "Elon Musk",
+      "date": "2015-07-07",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/iss-r-d-conference-2015-07-07",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S18",
+      "title": "Baron Investment Conference 2015",
+      "by": "Elon Musk",
+      "date": "2015-11-06",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/baron-investment-conference-2015-11-06",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S19",
+      "title": "Code Conference 2016",
+      "by": "Elon Musk",
+      "date": "2016-06-01",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/code-conference-2016-06-01",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S20",
+      "title": "How to Build the Future, interview with Sam Altman",
+      "by": "Elon Musk",
+      "date": "2016-09-15",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/how-to-build-the-future-2016-09-15",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S21",
+      "title": "WSJ CEO Council Summit 2020",
+      "by": "Elon Musk",
+      "date": "2020-12-07",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/wsj-ceo-council-summit-2020-12-07",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S22",
+      "title": "Starbase tour with Everyday Astronaut, part 1",
+      "by": "Elon Musk",
+      "date": "2021-07-30",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/starbase-tour-with-everyday-astronaut-part-1-202",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S23",
+      "title": "Starbase launchpad tour with Everyday Astronaut, part 3",
+      "by": "Elon Musk",
+      "date": "2021-07-30",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/starbase-launchpad-tour-part-3-2021-07-30",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S24",
+      "title": "Lex Fridman Podcast 252",
+      "by": "Elon Musk",
+      "date": "2021-12-28",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/lex-fridman-252",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S25",
+      "title": "Elon Musk talks Twitter, Tesla and how his brain works (TED2022)",
+      "by": "Elon Musk",
+      "date": "2022-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.ted.com/talks/elon_musk_elon_musk_talks_twitter_tesla_and_how_his_brain_works_live_at_ted2022",
+      "read": "part"
+    },
+    {
+      "id": "EM-S26",
+      "title": "Baron Investment Conference 2022",
+      "by": "Elon Musk",
+      "date": "2022-11-04",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/baron-investment-conference-2022-11-04",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S27",
+      "title": "CNBC interview with David Faber",
+      "by": "Elon Musk",
+      "date": "2023-05-16",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/cnbc-interview-with-david-faber-2023-05-16",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S28",
+      "title": "Lex Fridman Podcast 400",
+      "by": "Elon Musk",
+      "date": "2023-11",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/lex-fridman-400",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S29",
+      "title": "New York Times DealBook Summit 2023",
+      "by": "Elon Musk",
+      "date": "2023-11-29",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/dealbook-summit-2023-11-29",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S30",
+      "title": "Lex Fridman Podcast 438",
+      "by": "Elon Musk",
+      "date": "2024-08",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/",
+      "read": "part"
+    },
+    {
+      "id": "EM-S31",
+      "title": "Joe Rogan Experience 2404",
+      "by": "Elon Musk",
+      "date": "2025",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/jre-2404-musk-2025",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S32",
+      "title": "Dwarkesh Podcast with Dwarkesh Patel and John Collison",
+      "by": "Elon Musk",
+      "date": "2026-02-05",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://www.dwarkesh.com/p/elon-musk",
+      "read": "full"
+    },
+    {
+      "id": "EM-S33",
+      "title": "The Economist interview with Zanny Minton Beddoes",
+      "by": "Elon Musk",
+      "date": "2026-07-23",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/economist-elon-musk-2026-07-23",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S34",
+      "title": "The Builders, interview with Walter Isaacson",
+      "by": "Elon Musk",
+      "date": "2026-10-20",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/builders-walter-isaacson-2026-10-20",
+      "read": "full",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S35",
+      "title": "Baron Investment Conference 2026",
+      "by": "Elon Musk",
+      "date": "2026-11-06",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/baron-investment-conference-2026-11-06",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S36",
+      "title": "New York Times DealBook Summit 2026",
+      "by": "Elon Musk",
+      "date": "2026-11-18",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/dealbook-summit-2026-11-18",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    },
+    {
+      "id": "EM-S37",
+      "title": "Tesla annual meeting 2026, remarks and answers",
+      "by": "Elon Musk",
+      "date": "2026-12-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+      "read": "part",
+      "note": "Third-party transcript, lightly edited by the site. Only his own lines are used."
+    },
+    {
+      "id": "EM-S38",
+      "title": "Elon Musk (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "read": "part"
+    },
+    {
+      "id": "EM-S39",
+      "title": "Acquisition of Twitter by Elon Musk (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk",
+      "read": "part"
+    },
+    {
+      "id": "EM-S40",
+      "title": "Department of Government Efficiency (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency",
+      "read": "part"
+    },
+    {
+      "id": "EM-S41",
+      "title": "List of predictions for autonomous Tesla vehicles by Elon Musk (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+      "read": "part"
+    },
+    {
+      "id": "EM-S42",
+      "title": "Tornetta v. Musk (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Tornetta_v._Musk",
+      "read": "part"
+    },
+    {
+      "id": "EM-S43",
+      "title": "Tesla Model 3 (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Tesla_Model_3",
+      "read": "part"
+    },
+    {
+      "id": "EM-S44",
+      "title": "Falcon 1 (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Falcon_1",
+      "read": "part"
+    },
+    {
+      "id": "EM-S45",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "by": "TechCrunch",
+      "date": "2026-12-07",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "read": "part"
+    },
+    {
+      "id": "EM-S46",
+      "title": "SpaceXSI, formerly xAI (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/XAI_(company)",
+      "read": "part"
+    },
+    {
+      "id": "EM-S47",
+      "title": "Tesla, Inc. (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+      "read": "part"
+    },
+    {
+      "id": "EM-S48",
+      "title": "Starlink (Wikipedia)",
+      "by": "Wikipedia editors",
+      "date": "2026",
+      "kind": "biography",
+      "tier": 3,
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "read": "part"
+    },
+    {
+      "id": "EM-S49",
+      "title": "TomorrowX Summit, conversation with Gavin Baker",
+      "by": "Elon Musk",
+      "date": "2026-11",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://elonmuskarchive.org/video/tomorrowx-summit-2026-11",
+      "read": "part",
+      "note": "Machine-made transcript. Used for paraphrase only, and only his own turns count as evidence."
+    }
+  ],
+  "notRead": [
+    {
+      "title": "Elon Musk by Walter Isaacson (2023)",
+      "why": "Written with his cooperation. In copyright, with no free legal copy found."
+    },
+    {
+      "title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future by Ashlee Vance (2015)",
+      "why": "Written partly with his cooperation. In copyright, with no free legal copy found."
+    },
+    {
+      "title": "Making Humans a Multi-Planetary Species (2017) and Making Life Multi-Planetary (2018)",
+      "why": "The publisher refused the request and no readable copy was used."
+    },
+    {
+      "title": "Tesla earnings calls",
+      "why": "The copies tried did not load, so his quarterly answers to analysts are missing."
+    },
+    {
+      "title": "Tesla shareholder letters",
+      "why": "Not read. They are company documents and few passages can be tied to him personally."
+    },
+    {
+      "title": "His testimony in the Tesla pay, SolarCity and OpenAI trials",
+      "why": "Only released emails and summaries of rulings were used. The full transcripts were not read."
+    },
+    {
+      "title": "His posts on X and Twitter",
+      "why": "Too many to read, and no complete free archive was found."
+    },
+    {
+      "title": "Most of the interviews in the Elon Musk Archive",
+      "why": "About 60 were fetched and searched. Only the ones listed here were used."
+    }
+  ],
+  "principles": [
+    {
+      "id": "EM-P01",
+      "title": {
+        "en": "Price the raw materials first",
+        "zh": "先計原材料值多少"
+      },
+      "statement": {
+        "en": "He ignores what a product usually costs. He adds up the market price of the materials inside it and treats the gap between that figure and the current price as a problem of design and manufacturing.",
+        "zh": "他不理會一件產品向來賣多少錢，先計算內裏材料的市價。這個數字與現價之間的差距，他當成設計和生產的問題去解決。"
+      },
+      "when": {
+        "en": "Someone says a thing is expensive because it has always been expensive.",
+        "zh": "有人說某樣東西貴，理由是它一向都貴。"
+      },
+      "limits": {
+        "en": "The sum shows how low the cost could go. It does not say how many years that takes, and it needs a product that can be made in very large numbers.",
+        "zh": "這個算法只說明成本可以低到哪裏，沒有說要花多少年，而且產品必須能夠大量生產。"
+      },
+      "from": 2012,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E001",
+          "source": "EM-S10",
+          "locator": "On the cost of batteries",
+          "paraphrase": "People said battery packs would always cost $600 per kWh. He priced the metals and plastics inside at about $80 and looked for a better way to combine them."
+        },
+        {
+          "ref": "EM-E002",
+          "source": "EM-S12",
+          "locator": "Closing answer, on how he thinks",
+          "paraphrase": "Copying others with small changes gets people through the day. For something new he starts from basic truths, as physics does.",
+          "quote": {
+            "text": "boil things down to their fundamental truths and reason up from there",
+            "lang": "en",
+            "translation": "把事情拆到最基本的事實，再由那裏推論上去。"
+          }
+        },
+        {
+          "ref": "EM-E003",
+          "source": "EM-S24",
+          "locator": "On the lowest possible cost",
+          "paraphrase": "The raw materials in a product set the lowest cost it can reach, and that is nearly always a small number."
+        }
+      ],
+      "decision": "EM-D07",
+      "contradiction": {
+        "text": {
+          "en": "The long-promised $35,000 Model 3 went on sale online in February 2019 and left the order page in April.",
+          "zh": "承諾多年的35,000美元Model 3，2019年2月才開放網上訂購，4月已從訂購頁面移除。"
+        },
+        "sources": [
+          "EM-S43"
+        ]
+      }
+    },
+    {
+      "id": "EM-P02",
+      "title": {
+        "en": "Put a name on every requirement",
+        "zh": "每項要求都要有名有姓"
+      },
+      "statement": {
+        "en": "He assumes every requirement is partly wrong. He wants the name of the person who set it, asks that person to explain it, and removes it if nobody can.",
+        "zh": "他假設每項要求多少都有錯。他要知道是誰提出的，請那個人解釋。沒有人解釋得到，就刪去。"
+      },
+      "when": {
+        "en": "A team is about to solve a problem that was handed to it, above all one handed down by an expert.",
+        "zh": "團隊正要解決別人交下來的問題，尤其是由專家交下來的。"
+      },
+      "limits": {
+        "en": "It needs someone who knows enough to judge the answer. Limits set by physics stay.",
+        "zh": "要有懂行的人判斷答案是否合理。物理上的限制，不能刪去。"
+      },
+      "from": 2021,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E005",
+          "source": "EM-S22",
+          "locator": "Five steps, on requirements",
+          "paraphrase": "Every requirement is partly wrong. One from a clever person is the most dangerous, because people do not challenge it."
+        },
+        {
+          "ref": "EM-E006",
+          "source": "EM-S26",
+          "locator": "On who gives a requirement",
+          "paraphrase": "A requirement has to come from a person who can explain it. With a department, nobody knows whom to ask."
+        },
+        {
+          "ref": "EM-E007",
+          "source": "EM-S26",
+          "locator": "On the battery mats",
+          "paraphrase": "The noise team thought the mats were there for fire safety. The fire safety team thought they were there for noise."
+        },
+        {
+          "ref": "EM-E008",
+          "source": "EM-S30",
+          "locator": "On questioning requirements",
+          "paraphrase": "Cut the number of requirements first, however clever their author. Otherwise a perfect answer may fit the wrong question."
+        }
+      ],
+      "decision": "EM-D08",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P03",
+      "title": {
+        "en": "Delete first, automate last",
+        "zh": "先刪減，最後才自動化"
+      },
+      "statement": {
+        "en": "He works in a fixed order: question the requirement, delete parts and steps, simplify, speed up, then automate. If almost nothing has to be put back, he thinks too little was removed.",
+        "zh": "他按固定次序做事：質疑要求、刪減零件和工序、簡化、加快，最後才自動化。如果幾乎不用加回任何東西，他就認為刪得不夠。"
+      },
+      "when": {
+        "en": "A product, factory line or process is slow, costly or stuck.",
+        "zh": "產品、生產線或流程太慢、太貴，或者卡住了。"
+      },
+      "limits": {
+        "en": "Deleting works when a mistake can be found by testing and put right. He gives no rule for things that cannot be restored.",
+        "zh": "刪錯了可以測試出來並補救，這個方法才行得通。不能復原的東西，他沒有提出準則。"
+      },
+      "from": 2021,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E009",
+          "source": "EM-S22",
+          "locator": "Five steps, on deleting",
+          "paraphrase": "If nothing ever has to be put back, too little was removed. Smart engineers often perfect a part that should not be there."
+        },
+        {
+          "ref": "EM-E010",
+          "source": "EM-S22",
+          "locator": "Five steps, on automation",
+          "paraphrase": "Automation comes last. On Model 3 he went through the steps backwards more than once."
+        },
+        {
+          "ref": "EM-E011",
+          "source": "EM-S26",
+          "locator": "On the battery mats",
+          "paraphrase": "The noise team thought the mats were there for fire safety. The fire safety team thought they were there for noise."
+        },
+        {
+          "ref": "EM-E012",
+          "source": "EM-S30",
+          "locator": "On deleting",
+          "paraphrase": "Having to restore some parts shows that enough was removed. Most people wrongly count that as a failure.",
+          "quote": {
+            "text": "the most common mistake of smart engineers is to optimize a thing that should not exist",
+            "lang": "en",
+            "translation": "聰明工程師最常犯的錯，是去改良一件不應該存在的東西。"
+          }
+        }
+      ],
+      "decision": "EM-D08",
+      "contradiction": {
+        "text": {
+          "en": "On Model 3 he did the steps backwards several times. He automated and sped up work that should not have existed.",
+          "zh": "造Model 3時，他幾次把次序倒轉，把根本不需要的工序自動化，又加快速度。"
+        },
+        "sources": [
+          "EM-S22",
+          "EM-S26"
+        ]
+      }
+    },
+    {
+      "id": "EM-P04",
+      "title": {
+        "en": "Treat the factory as the main product",
+        "zh": "把工廠當成主要產品"
+      },
+      "statement": {
+        "en": "He puts more engineering into the system that makes the product than into the product. He judges a design by whether it can be made in volume at a sensible cost.",
+        "zh": "他投放在生產系統的工程人力，比產品本身更多。一個設計好不好，要看能否以合理成本大量生產。"
+      },
+      "when": {
+        "en": "A prototype works and people start to think the hard part is over.",
+        "zh": "原型做出來了，大家開始以為最難的部分已經過去。"
+      },
+      "limits": {
+        "en": "It applies to goods made in large numbers. A single prototype or a small early batch needs far less of this.",
+        "zh": "只適用於大量生產的產品。單件原型或早期小批量生產，不用花這麼多工夫。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E013",
+          "source": "EM-S03",
+          "locator": "On scaling up production",
+          "paraphrase": "Tesla's engineers had moved to treating the factory as a product. He expected its third version to be five to ten times better."
+        },
+        {
+          "ref": "EM-E014",
+          "source": "EM-S20",
+          "locator": "On the factory as the harder problem",
+          "paraphrase": "His main insight of the year was that the factory is the hard part, at least a hundred times harder than the car."
+        },
+        {
+          "ref": "EM-E015",
+          "source": "EM-S22",
+          "locator": "On design and manufacturing",
+          "paraphrase": "The production system takes far more work than the design. For the Raptor engine he puts it at 10 to 100 times more."
+        },
+        {
+          "ref": "EM-E016",
+          "source": "EM-S24",
+          "locator": "On engine production",
+          "paraphrase": "Making engines in volume took more of his time than anything else. He says building a prototype is easy by comparison."
+        }
+      ],
+      "decision": "EM-D08",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P05",
+      "title": {
+        "en": "Accept poor odds for a goal that matters",
+        "zh": "目標夠重要，勝算低也做"
+      },
+      "statement": {
+        "en": "He will start something he expects to fail if success would matter enough. Once committed, he works to raise the odds.",
+        "zh": "只要成功的意義夠大，他明知多半會失敗也會開始。決定之後，就全力提高勝算。"
+      },
+      "when": {
+        "en": "The goal could change things for a great many people and nobody else seems likely to do it.",
+        "zh": "目標會影響很多人，而看來沒有其他人會去做。"
+      },
+      "limits": {
+        "en": "He says he does not like risk for its own sake. A small prize does not earn a big gamble.",
+        "zh": "他說自己不喜歡為冒險而冒險。回報小，就不值得大賭一場。"
+      },
+      "from": 2012,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E017",
+          "source": "EM-S15",
+          "locator": "On why he tried despite the odds",
+          "paraphrase": "A goal that matters enough deserves a try even when failure is the likely end."
+        },
+        {
+          "ref": "EM-E018",
+          "source": "EM-S17",
+          "locator": "On choosing what to go after",
+          "paraphrase": "He dislikes risk for its own sake. A big enough result can justify a big risk, and from then on he works to bring the risk down."
+        },
+        {
+          "ref": "EM-E019",
+          "source": "EM-S13",
+          "locator": "On starting SpaceX",
+          "paraphrase": "He expected SpaceX to fail, and its first three rockets did."
+        },
+        {
+          "ref": "EM-E020",
+          "source": "EM-S10",
+          "locator": "On the odds at the start of SpaceX",
+          "paraphrase": "When he started SpaceX he believed failure was the likeliest result."
+        }
+      ],
+      "decision": "EM-D02",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P06",
+      "title": {
+        "en": "Risk your own money first, then take charge",
+        "zh": "先押自己的錢，再親自掌舵"
+      },
+      "statement": {
+        "en": "When the odds are poor he puts in his own money before asking others. When everything he has is at stake, he runs the company himself.",
+        "zh": "勝算低，他先投入自己的錢，才找別人投資。全副身家都押上時，他就親自管理公司。"
+      },
+      "when": {
+        "en": "A venture may fail and outside money would be hard to justify, or it is about to run out of cash.",
+        "zh": "事情可能會失敗，很難說服別人出錢，或者公司的現金快要用完。"
+      },
+      "limits": {
+        "en": "It came close to costing him two companies in 2008. It also puts the outcome in the hands of one very busy person.",
+        "zh": "2008年他差點因此賠上兩間公司。而且，成敗全繫於一個極忙的人身上。"
+      },
+      "from": 2012,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E021",
+          "source": "EM-S10",
+          "locator": "On taking over Tesla in 2008",
+          "paraphrase": "He could put all he had left into Tesla or let it die. Having staked everything, he decided to run it himself."
+        },
+        {
+          "ref": "EM-E022",
+          "source": "EM-S03",
+          "locator": "On why the first money was his own",
+          "paraphrase": "He put his own PayPal money in first because he thought the company would most likely fail.",
+          "quote": {
+            "text": "I didn't want to risk anyone's funds in the beginning but my own",
+            "lang": "en",
+            "translation": "一開始，除了自己的錢，我不想拿任何人的錢去冒險。"
+          }
+        },
+        {
+          "ref": "EM-E023",
+          "source": "EM-S14",
+          "locator": "On money set aside for launches",
+          "paraphrase": "He set aside money for three launches. All three failed, and he scraped together enough for a fourth, which worked."
+        },
+        {
+          "ref": "EM-E024",
+          "source": "EM-S14",
+          "locator": "On Tesla's 2008 funding",
+          "paraphrase": "Tesla's funding closed in the last hour of the last day, 24 December 2008. Without it the company would have been bankrupt within days."
+        }
+      ],
+      "decision": "EM-D04",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P07",
+      "title": {
+        "en": "Let a product people buy pay for the big goal",
+        "zh": "用賣得出的產品養大目標"
+      },
+      "statement": {
+        "en": "He starts with a product that a known group will pay for now, even a costly one in small numbers. The income pays for the next, cheaper version and for the distant goal.",
+        "zh": "他先做一件現在就有人肯買的產品，貴一點、產量少也可以。賺到的錢用來做下一代較便宜的產品，再支持長遠目標。"
+      },
+      "when": {
+        "en": "The final goal needs money or volume that a new company does not have.",
+        "zh": "最終目標所需的資金或產量，新公司還未有。"
+      },
+      "limits": {
+        "en": "The first product has to stand on its own. The cheap version at the end of the plan can arrive years late or sell for only a short time.",
+        "zh": "第一件產品本身要站得住腳。計劃最後的平價版本，可能遲幾年才出現，或者只賣一段短時間。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E025",
+          "source": "EM-S01",
+          "locator": "Closing summary of the plan",
+          "paraphrase": "Sell a sports car, spend that money on a cheaper car, then do it again with a cheaper one still.",
+          "quote": {
+            "text": "Use that money to build an affordable car",
+            "lang": "en",
+            "translation": "用這筆錢造一部大眾買得起的車。"
+          }
+        },
+        {
+          "ref": "EM-E026",
+          "source": "EM-S01",
+          "locator": "Opening, on why the first car is a sports car",
+          "paraphrase": "The Roadster comes first, but the plan is a full range with affordable family cars, to speed the move away from burning fossil fuel."
+        },
+        {
+          "ref": "EM-E027",
+          "source": "EM-S09",
+          "locator": "On SpaceX's first market",
+          "paraphrase": "SpaceX starts with a market he knows exists, launching small and medium satellites. That income then supports carrying people."
+        },
+        {
+          "ref": "EM-E028",
+          "source": "EM-S12",
+          "locator": "On Tesla's three steps",
+          "paraphrase": "Tesla planned three stages: a costly car in small numbers, a mid-priced car, then a cheap one in large numbers."
+        }
+      ],
+      "decision": "EM-D03",
+      "contradiction": {
+        "text": {
+          "en": "The $35,000 Model 3 was the point of the plan. It was offered online for about six weeks in 2019, then only by phone or in shops.",
+          "zh": "整個計劃的目標就是35,000美元的Model 3，但它在2019年只在網上賣了大約六星期，之後只能打電話或到門市訂購。"
+        },
+        "sources": [
+          "EM-S43"
+        ]
+      }
+    },
+    {
+      "id": "EM-P08",
+      "title": {
+        "en": "Make it yourself when suppliers hold you back",
+        "zh": "供應商追不上，就自己做"
+      },
+      "statement": {
+        "en": "He buys from a supplier that is good enough. If price, quality or speed falls short, he brings the work inside, down to the raw material if he has to.",
+        "zh": "供應商夠好，他就向外採購。價錢、質素或速度不達標，他就收回來自己做，必要時由原材料做起。"
+      },
+      "when": {
+        "en": "One outside part limits how cheap or how fast the whole thing can be.",
+        "zh": "一件外購零件，限制了整件產品的成本或速度。"
+      },
+      "limits": {
+        "en": "He says he would rather use a great supplier. Doing it inside takes capital and attention, and he admits a new plant can fail.",
+        "zh": "他說如果有出色的供應商，他寧願採用。自己做要資金，也要心思，而他承認新廠可能會失敗。"
+      },
+      "from": 2014,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E029",
+          "source": "EM-S16",
+          "locator": "On making things in-house",
+          "paraphrase": "SpaceX and Tesla set out to make as little as possible. They would gladly use great suppliers, but more often had to do the work themselves."
+        },
+        {
+          "ref": "EM-E030",
+          "source": "EM-S18",
+          "locator": "On the battery factory",
+          "paraphrase": "The factory would take in raw material by rail and send out finished packs. Until then the material crossed the world about three times."
+        },
+        {
+          "ref": "EM-E031",
+          "source": "EM-S32",
+          "locator": "On power for data centres",
+          "paraphrase": "The shortage came down to the blades in gas turbines, which are hard to cast. For solar he wants to make everything from raw material to finished cell."
+        },
+        {
+          "ref": "EM-E032",
+          "source": "EM-S37",
+          "locator": "Prepared remarks, on battery supply",
+          "paraphrase": "Tesla now makes iron phosphate batteries and cathode material itself, because nearly every product it sells needs a battery."
+        }
+      ],
+      "decision": "EM-D16",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P09",
+      "title": {
+        "en": "Go to the bottleneck in person",
+        "zh": "親自去到卡住的地方"
+      },
+      "statement": {
+        "en": "He gives his time to whatever is slowing a company down most and stays until it moves. Teams that are doing well see little of him.",
+        "zh": "公司哪裏最拖慢進度，他就把時間放在哪裏，直到解決為止。進展順利的團隊很少見到他。"
+      },
+      "when": {
+        "en": "Output is below plan and one stage is holding up the rest.",
+        "zh": "產量低於計劃，而一個環節拖住了其他環節。"
+      },
+      "limits": {
+        "en": "He can stand in only one place. A company that is not in trouble may get too little of his attention.",
+        "zh": "他只能在一個地方出現。沒有出事的公司，可能得不到足夠關注。"
+      },
+      "from": 2020,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E033",
+          "source": "EM-S32",
+          "locator": "On how he divides his time",
+          "paraphrase": "His time goes to whatever is holding a company back. Teams that are doing well see little of him."
+        },
+        {
+          "ref": "EM-E034",
+          "source": "EM-S25",
+          "locator": "On sleeping in the factory",
+          "paraphrase": "He slept on the factory floor so that a struggling team could see him there."
+        },
+        {
+          "ref": "EM-E035",
+          "source": "EM-S26",
+          "locator": "On sleeping under his desk",
+          "paraphrase": "He slept under a desk in the open factory so that the whole team could see him at shift change."
+        }
+      ],
+      "decision": "EM-D08",
+      "contradiction": {
+        "text": {
+          "en": "He says xAI got little of his attention in its first years, and that he then spent too long in politics.",
+          "zh": "他說xAI最初幾年得不到他多少關注，之後他又花了太多時間在政治上。"
+        },
+        "sources": [
+          "EM-S34"
+        ]
+      }
+    },
+    {
+      "id": "EM-P10",
+      "title": {
+        "en": "Set dates you have an even chance of missing",
+        "zh": "訂一個有一半機會遲到的日期"
+      },
+      "statement": {
+        "en": "He picks the tightest date he believes has about a 50% chance. He accepts being late half the time, because work grows to fill a longer schedule.",
+        "zh": "他選一個自己認為有五成機會做到的最緊日期。時間表訂得長，工作就會拖長，所以他接受有一半會遲。"
+      },
+      "when": {
+        "en": "A team asks how long it has, and the honest answer is that nobody knows.",
+        "zh": "團隊問有多少時間，而老實說沒有人知道。"
+      },
+      "limits": {
+        "en": "It is a tool for pushing a team. Read as a promise to customers or investors, half the dates are wrong by design.",
+        "zh": "這是用來推動團隊的方法。如果當成對客戶或投資者的承諾，一半日期本來就注定不準。"
+      },
+      "from": 2022,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E037",
+          "source": "EM-S32",
+          "locator": "On setting deadlines",
+          "paraphrase": "He picks the tightest date he thinks has an even chance, and accepts that half will be late.",
+          "quote": {
+            "text": "it’s the most aggressive deadline I can think of that could be achieved with 50% probability",
+            "lang": "en",
+            "translation": "那是我想得到、有五成機會做到的最進取期限。"
+          }
+        },
+        {
+          "ref": "EM-E038",
+          "source": "EM-S35",
+          "locator": "On being called late",
+          "paraphrase": "He aims for dates with even odds. He thinks the press reports the late ones and ignores the early ones."
+        },
+        {
+          "ref": "EM-E039",
+          "source": "EM-S28",
+          "locator": "On his record with dates",
+          "paraphrase": "He says he was much too hopeful about Autopilot and that his schedules are always optimistic. He adds that he delivers in the end."
+        },
+        {
+          "ref": "EM-E040",
+          "source": "EM-S25",
+          "locator": "On when self-driving will be safer than people",
+          "paraphrase": "He expects self-driving to beat human safety that year, and admits they could be having the same talk a year later."
+        }
+      ],
+      "decision": "EM-D12",
+      "contradiction": {
+        "text": {
+          "en": "A published list marks most of his past dates for self-driving cars as missed. In April 2019 he said a million robotaxis would be on the road within about a year.",
+          "zh": "有名單記錄他過往為自動駕駛訂的日期，大部分都落空。2019年4月他說，大約一年內會有一百萬輛無人的士上路。"
+        },
+        "sources": [
+          "EM-S41"
+        ]
+      }
+    },
+    {
+      "id": "EM-P11",
+      "title": {
+        "en": "Build it, test it, correct course",
+        "zh": "先造、先試，再修正"
+      },
+      "statement": {
+        "en": "He gets hardware made early and learns from its failures. When two options look equal he picks one and moves, because arguing for ever costs more than a wrong turn.",
+        "zh": "他盡早把實物造出來，從失敗中學習。兩個選擇差不多時，他選一個就做，因為不停爭論的代價，比走錯一步更大。"
+      },
+      "when": {
+        "en": "The target is still moving, or arguing longer would teach less than a test.",
+        "zh": "目標仍在變，或者再爭論下去，還不如試一次學得多。"
+      },
+      "limits": {
+        "en": "It suits early prototypes. He says Falcon 9 did not allow the same freedom. It also needs money for another try, and Falcon 1 used up the last of his.",
+        "zh": "適合早期原型。他說獵鷹9號就沒有這種自由度。而且要有錢再試，獵鷹1號就用盡了他最後的資金。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E041",
+          "source": "EM-S09",
+          "locator": "On choosing between two paths",
+          "paraphrase": "When two options look equally good, they pick one and go. A wrong pick now and then costs less than endless debate."
+        },
+        {
+          "ref": "EM-E042",
+          "source": "EM-S11",
+          "locator": "Advice on starting a company",
+          "paraphrase": "Build a working prototype first, even a crude one. Slides can make anything look good."
+        },
+        {
+          "ref": "EM-E043",
+          "source": "EM-S11",
+          "locator": "On the Falcon 1 flights",
+          "paraphrase": "The first rockets failed, each flight taught them something, and the fourth reached orbit on the last of their money."
+        },
+        {
+          "ref": "EM-E044",
+          "source": "EM-S23",
+          "locator": "On changing plans at the launch site",
+          "paraphrase": "He compares the work to a guided missile that keeps correcting its course. Early rockets exist to teach the most in the least time."
+        },
+        {
+          "ref": "EM-E045",
+          "source": "EM-S32",
+          "locator": "On testing ideas against reality",
+          "paraphrase": "Other rules can be broken. A rocket or car designed on wrong physics will fail when it is tried.",
+          "quote": {
+            "text": "Physics is law, everything else is a recommendation.",
+            "lang": "en",
+            "translation": "物理是法律，其他一切只是建議。"
+          }
+        }
+      ],
+      "decision": "EM-D04",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P12",
+      "title": {
+        "en": "Skip the chain of command",
+        "zh": "不用逐級上報"
+      },
+      "statement": {
+        "en": "He wants facts by the shortest route. Anyone may speak to anyone, and in reviews he hears from the people below the manager, who get no time to prepare.",
+        "zh": "他要用最短的途徑知道事實。誰都可以直接找誰，檢討時他會聽經理以下的人匯報，而且不准預先準備。"
+      },
+      "when": {
+        "en": "News reaches him through several layers, or a review sounds smoother than the results.",
+        "zh": "消息經過幾層才傳到他那裏，或者匯報說得比成績漂亮。"
+      },
+      "limits": {
+        "en": "It depends on one leader who knows the engineering in detail and has the hours for weekly reviews.",
+        "zh": "主管要熟悉工程細節，又有時間每星期開檢討會，才做得到。"
+      },
+      "from": 2003,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E046",
+          "source": "EM-S08",
+          "locator": "To Tesla staff on communication, April 2018",
+          "paraphrase": "A message should take the shortest route to the work. Managers who insist on the chain of command will soon be working elsewhere."
+        },
+        {
+          "ref": "EM-E047",
+          "source": "EM-S32",
+          "locator": "On skip-level reviews",
+          "paraphrase": "In technical reviews he hears from everyone one level below the manager, with no time to prepare, so that nobody can flatter him."
+        },
+        {
+          "ref": "EM-E048",
+          "source": "EM-S09",
+          "locator": "On how Zip2 and PayPal were run",
+          "paraphrase": "The two companies had few levels. Anyone could talk to anyone, and an idea was judged apart from the rank of the person behind it."
+        }
+      ],
+      "decision": "EM-D11",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P13",
+      "title": {
+        "en": "Cut deep when the current path cannot work",
+        "zh": "此路不通，就大刀闊斧"
+      },
+      "statement": {
+        "en": "Once he concludes that the present course has no way to succeed, he makes a large cut fast, on little information. He accepts that some of it will be wrong.",
+        "zh": "一旦認定現在的路不可能成功，他就會在資料不多的情況下迅速大幅削減，並接受有些決定會錯。"
+      },
+      "when": {
+        "en": "Cash or progress shows a trend that ends in failure, and small fixes have not changed it.",
+        "zh": "資金或進度的走勢最終只會失敗，而小修小補沒有用。"
+      },
+      "limits": {
+        "en": "He says he keeps it for cases with no other way out. People let go by mistake pay for the speed.",
+        "zh": "他說只在別無他法時才用。為了快而裁錯人，代價由那些人承受。"
+      },
+      "from": 2019,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E049",
+          "source": "EM-S32",
+          "locator": "On when he steps in",
+          "paraphrase": "He takes drastic action once the trend shows no way to succeed. In 2018 he did so and fixed the problem.",
+          "quote": {
+            "text": "success is not in a set of possible outcomes",
+            "lang": "en",
+            "translation": "成功已經不在可能的結果之內。"
+          }
+        },
+        {
+          "ref": "EM-E050",
+          "source": "EM-S27",
+          "locator": "On the Twitter job cuts",
+          "paraphrase": "He admits that some of the people let go should have stayed. There was too little time to work out who."
+        },
+        {
+          "ref": "EM-E051",
+          "source": "EM-S06",
+          "locator": "On the job cuts",
+          "paraphrase": "Tesla cuts about 7% of full-time staff after growing 30% in a year, because a $35,000 car needs lower cost and higher volume."
+        }
+      ],
+      "decision": "EM-D13",
+      "contradiction": {
+        "text": {
+          "en": "In June 2018 he told Tesla staff the cuts were made so they would never be needed again. More followed in January 2019 and April 2024.",
+          "zh": "2018年6月他對Tesla員工說，裁員是為了以後不用再裁。2019年1月和2024年4月，Tesla又再裁員。"
+        },
+        "sources": [
+          "EM-S08",
+          "EM-S06"
+        ]
+      }
+    },
+    {
+      "id": "EM-P14",
+      "title": {
+        "en": "Share technology when the whole field must grow",
+        "zh": "整個行業要壯大，就開放技術"
+      },
+      "statement": {
+        "en": "If his goal needs a whole industry to change, he lets others use the technology. He relies on good engineers and speed to stay ahead.",
+        "zh": "如果目標要靠整個行業改變，他就讓別人使用自己的技術。要保持領先，他靠的是優秀工程師和速度。"
+      },
+      "when": {
+        "en": "Rivals are too few or too slow, and the old way of doing things is the larger opponent.",
+        "zh": "對手太少或太慢，而真正的對手是舊有做法。"
+      },
+      "limits": {
+        "en": "He sees a place for patents where research is costly and the product is cheap to make, as with new medicines. Tesla's pledge covers use in good faith only.",
+        "zh": "研發昂貴而製造便宜的行業，例如新藥，他認為專利有用。Tesla的承諾也只限善意使用。"
+      },
+      "from": 2013,
+      "to": null,
+      "revised": {
+        "en": "At Zip2 he believed in patents and worked to get them. Tesla also filed some out of fear. In 2014 he wrote that the fear had been mistaken and opened them.",
+        "zh": "在Zip2時他相信專利，並努力申請。Tesla也曾因為擔心被抄而申請專利。2014年他撰文說這種擔心是錯的，並把專利開放。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E052",
+          "source": "EM-S02",
+          "locator": "The pledge on lawsuits",
+          "paraphrase": "Tesla promises not to sue anyone who uses its technology in good faith."
+        },
+        {
+          "ref": "EM-E053",
+          "source": "EM-S02",
+          "locator": "On what keeps a company ahead",
+          "paraphrase": "Patents give little protection. What keeps a company ahead is attracting and motivating the best engineers."
+        },
+        {
+          "ref": "EM-E054",
+          "source": "EM-S07",
+          "locator": "Closing section, on open design",
+          "paraphrase": "He offers the Hyperloop as an open design and asks others to improve it."
+        },
+        {
+          "ref": "EM-E055",
+          "source": "EM-S26",
+          "locator": "On when a patent makes sense",
+          "paraphrase": "He accepts patents for a new medicine, where trials cost a fortune and the drug itself is cheap to make."
+        },
+        {
+          "ref": "EM-E056",
+          "source": "EM-S29",
+          "locator": "On competition and patents",
+          "paraphrase": "Anyone may use Tesla's patents free. SpaceX hardly files any, and then only to keep patent trolls away."
+        }
+      ],
+      "decision": "EM-D06",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P15",
+      "title": {
+        "en": "Keep enough votes to set the direction",
+        "zh": "保留足夠票數決定方向"
+      },
+      "statement": {
+        "en": "He wants enough voting power to decide where a company goes. At OpenAI he did not get the control he asked for. He later left and moved the same goal to Tesla.",
+        "zh": "他要有足夠的投票權決定公司方向。在OpenAI，他要求的控制權得不到同意，其後離開，把同一目標轉到Tesla。"
+      },
+      "when": {
+        "en": "New money, new partners or a new structure would weaken his say over a long project.",
+        "zh": "新資金、新夥伴或新架構，會削弱他對長期項目的影響力。"
+      },
+      "limits": {
+        "en": "Partners may read it as a wish for total control and refuse. It also leaves fewer people who can stop a bad decision.",
+        "zh": "夥伴可能覺得他想獨攬大權，因而拒絕。能夠制止壞決定的人，也會更少。"
+      },
+      "from": 2017,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E057",
+          "source": "EM-S08",
+          "locator": "To OpenAI's founders, 13 September 2017",
+          "paraphrase": "He says he would clearly control the new company at first, then drop to about 25% influence, the least he would accept."
+        },
+        {
+          "ref": "EM-E058",
+          "source": "EM-S33",
+          "locator": "On what his wealth gives him",
+          "paraphrase": "The one thing he says his wealth gives him is control, for a time, over where the companies go."
+        },
+        {
+          "ref": "EM-E059",
+          "source": "EM-S34",
+          "locator": "On wealth and control",
+          "paraphrase": "He says he needs enough votes in his companies to stay in charge."
+        }
+      ],
+      "decision": "EM-D09",
+      "contradiction": {
+        "text": {
+          "en": "In 2018 he wrote that taking Tesla private was not about control. A judge later found that he controlled Tesla when it set his 2018 pay. A higher court restored the pay in 2025 without ruling on that finding.",
+          "zh": "2018年他寫道，把Tesla私有化與控制權無關。後來有法官裁定，Tesla訂立他2018年的薪酬時，由他控制公司。上級法院2025年恢復薪酬，但沒有就此表態。"
+        },
+        "sources": [
+          "EM-S04",
+          "EM-S42"
+        ]
+      }
+    },
+    {
+      "id": "EM-P16",
+      "title": {
+        "en": "Join what you cannot stop, and try to steer it",
+        "zh": "制止不了的事，就加入並影響它"
+      },
+      "statement": {
+        "en": "When he decides a risky technology will come whatever he does, he builds his own version. He thinks a participant has some influence and a bystander has none.",
+        "zh": "他認定一項有風險的技術無論如何都會出現，就自己也做一個。他認為參與者多少有影響力，旁觀者就完全沒有。"
+      },
+      "when": {
+        "en": "Warnings have failed and others are already building it.",
+        "zh": "警告無效，而別人已經在做。"
+      },
+      "limits": {
+        "en": "Joining adds one more competitor and can speed up the thing he fears. He has said this happened with OpenAI.",
+        "zh": "加入就等於多一個競爭者，可能令他擔心的事來得更快。他說OpenAI正是這樣。"
+      },
+      "from": 2023,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E060",
+          "source": "EM-S29",
+          "locator": "On why OpenAI was founded",
+          "paraphrase": "OpenAI was set up to balance Google, which he says then held about two thirds of all AI talent."
+        },
+        {
+          "ref": "EM-E061",
+          "source": "EM-S31",
+          "locator": "On joining the AI race",
+          "paraphrase": "He warned about an AI race for years, then decided a bystander has no say. Taking part gives him a chance to shape it."
+        },
+        {
+          "ref": "EM-E062",
+          "source": "EM-S33",
+          "locator": "On what OpenAI led to",
+          "paraphrase": "OpenAI was meant to balance Google. He says it ended up speeding AI along, which he had not intended, so he joined in."
+        }
+      ],
+      "decision": "EM-D14",
+      "contradiction": {
+        "text": {
+          "en": "He says that creating OpenAI, meant as a check on Google, ended up speeding AI along.",
+          "zh": "他說，創立OpenAI本來是為了制衡Google，結果反而加快了AI發展。"
+        },
+        "sources": [
+          "EM-S33"
+        ]
+      }
+    },
+    {
+      "id": "EM-P17",
+      "title": {
+        "en": "Ask for the criticism people hold back",
+        "zh": "主動問別人不敢說的批評"
+      },
+      "statement": {
+        "en": "He asks people what they dislike, because friends stay polite. He watches what excites them and moves the work there, even when another part was harder to build.",
+        "zh": "他會問別人不喜歡甚麼，因為朋友總會客氣。他留意甚麼令人感興趣，就把精力轉到那裏，就算另一部分更花工夫。"
+      },
+      "when": {
+        "en": "Early users have tried the thing, or everyone nearby says it is great.",
+        "zh": "早期用戶已試過產品，或者身邊的人都只說好。"
+      },
+      "limits": {
+        "en": "It improves a product people can try. It is less help when they cannot picture what is being offered.",
+        "zh": "適合改良別人試得到的產品。如果對方想像不到是甚麼，幫助就不大。"
+      },
+      "from": 2012,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E063",
+          "source": "EM-S10",
+          "locator": "On feedback from friends",
+          "paraphrase": "He asks friends what they dislike about a product, because they will not volunteer it."
+        },
+        {
+          "ref": "EM-E064",
+          "source": "EM-S12",
+          "locator": "Closing answer, on negative feedback",
+          "paraphrase": "He advises asking for negative feedback, above all from friends, and says hardly anyone does."
+        },
+        {
+          "ref": "EM-E065",
+          "source": "EM-S11",
+          "locator": "On what PayPal's first users wanted",
+          "paraphrase": "People shown the full set of financial services were bored. Email payments excited them, so the company put its effort there."
+        }
+      ],
+      "decision": "EM-D01",
+      "contradiction": null
+    },
+    {
+      "id": "EM-P18",
+      "title": {
+        "en": "Join two companies once their work overlaps",
+        "zh": "工作重疊了，就合併公司"
+      },
+      "statement": {
+        "en": "When two of his companies need the same engineers, parts or customers, he looks at combining them. His test is whether they would work better as one.",
+        "zh": "當他兩間公司需要相同的工程師、零件或客戶，他就會考慮合併。準則是合起來會不會做得更好。"
+      },
+      "when": {
+        "en": "One product needs both companies, or both are building the same skill.",
+        "zh": "一件產品要靠兩間公司才做得成，或者兩邊都在建立同一種能力。"
+      },
+      "limits": {
+        "en": "He says few mergers pay off and that shareholders must decide. He sits on both sides, so others have to judge the price.",
+        "zh": "他說合併很少成功，而且要由股東決定。他同時代表兩邊，所以價錢要由其他人判斷。"
+      },
+      "from": 2016,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "EM-E066",
+          "source": "EM-S03",
+          "locator": "On combining Tesla and SolarCity",
+          "paraphrase": "He says one solar and battery product cannot be done well by two companies, and calls their being separate an accident of history."
+        },
+        {
+          "ref": "EM-E067",
+          "source": "EM-S36",
+          "locator": "On joining Tesla and SpaceX",
+          "paraphrase": "Years earlier he saw no reason to join the two. AI and robotics changed his mind, though he warns that few mergers pay off."
+        },
+        {
+          "ref": "EM-E068",
+          "source": "EM-S36",
+          "locator": "On the test for a merger",
+          "paraphrase": "The test is whether the two would work better as one company. He says probably yes, and leaves it to shareholder votes."
+        }
+      ],
+      "decision": "EM-D10",
+      "contradiction": {
+        "text": {
+          "en": "Talks to combine Tesla and SpaceX ended in December 2026 without agreement on the valuation. Before the SolarCity deal, Tesla shareholders had not been told of its cash problems. A court later ruled for him.",
+          "zh": "Tesla和SpaceX的合併談判在2026年12月告吹，雙方未能就估值達成協議。較早前收購SolarCity時，Tesla股東未獲告知對方現金緊絀，法院後來判他勝訴。"
+        },
+        "sources": [
+          "EM-S45",
+          "EM-S47"
+        ]
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "EM-D01",
+      "year": 2000,
+      "title": {
+        "en": "Turned PayPal toward email payments",
+        "zh": "PayPal轉做電郵付款"
+      },
+      "situation": {
+        "en": "His second company had built a full set of online financial services. Paying by email was a small extra. The year is approximate.",
+        "zh": "他的第二間公司做了一整套網上金融服務，電郵付款只是附帶功能。年份為約數。"
+      },
+      "choice": {
+        "en": "People ignored the main product and liked the extra, so the company put its effort into email payments.",
+        "zh": "別人對主要產品沒有興趣，反而喜歡附帶功能，公司於是集中做電郵付款。"
+      },
+      "outcome": {
+        "en": "He says this is what made the company take off, and that ignoring the response would probably have meant failure.",
+        "zh": "他說公司就是因此起飛，如果當時不理會用戶反應，多半已經失敗。"
+      },
+      "principles": [
+        "EM-P17"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E069",
+          "source": "EM-S11",
+          "locator": "On what PayPal's first users wanted",
+          "paraphrase": "People shown the full set of financial services were bored. Email payments excited them, so the company put its effort there."
+        },
+        {
+          "ref": "EM-E070",
+          "source": "EM-S09",
+          "locator": "On the feature that took a day",
+          "paraphrase": "Sending money by email took them about a day to build. Showing the product to people revealed which part they wanted."
+        }
+      ]
+    },
+    {
+      "id": "EM-D02",
+      "year": 2002,
+      "title": {
+        "en": "Started SpaceX expecting it to fail",
+        "zh": "明知多半失敗，仍創立SpaceX"
+      },
+      "situation": {
+        "en": "He wanted people to be able to live beyond Earth. He admits he knew almost nothing about building rockets.",
+        "zh": "他希望人類能在地球以外生活，並承認自己當時對造火箭幾乎一無所知。"
+      },
+      "choice": {
+        "en": "He started a rocket company with his own money and set aside enough for three launches.",
+        "zh": "他用自己的錢開火箭公司，並預留三次發射的資金。"
+      },
+      "outcome": {
+        "en": "The first three launches failed. The fourth reached orbit in 2008.",
+        "zh": "最初三次發射都失敗，2008年第四次才成功入軌。"
+      },
+      "principles": [
+        "EM-P05",
+        "EM-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E071",
+          "source": "EM-S13",
+          "locator": "On starting SpaceX",
+          "paraphrase": "He expected SpaceX to fail, and its first three rockets did."
+        },
+        {
+          "ref": "EM-E072",
+          "source": "EM-S14",
+          "locator": "On money set aside for launches",
+          "paraphrase": "He set aside money for three launches. All three failed, and he scraped together enough for a fourth, which worked."
+        },
+        {
+          "ref": "EM-E073",
+          "source": "EM-S11",
+          "locator": "On insuring against disaster",
+          "paraphrase": "Even if Earth is 99% likely to be fine, he thinks a 1% chance of disaster justifies real effort on a second home."
+        },
+        {
+          "ref": "EM-E074",
+          "source": "EM-S44",
+          "locator": "Opening section",
+          "paraphrase": "Falcon 1 failed three times, then reached orbit on its fourth launch in September 2008."
+        }
+      ]
+    },
+    {
+      "id": "EM-D03",
+      "year": 2006,
+      "title": {
+        "en": "Sold a costly sports car first",
+        "zh": "先賣貴價跑車"
+      },
+      "situation": {
+        "en": "Tesla wanted affordable electric cars but was too small to make them cheaply.",
+        "zh": "Tesla想造大眾買得起的電動車，但規模太小，壓不低成本。"
+      },
+      "choice": {
+        "en": "He published a plan: sell a sports car to people who could pay, then use the money for cheaper models.",
+        "zh": "他公開計劃：先賣跑車給負擔得起的人，再用賺到的錢造較便宜的車。"
+      },
+      "outcome": {
+        "en": "Model 3 took about 400,000 orders in 2016. The $35,000 version sold online for only a short time in 2019.",
+        "zh": "Model 3在2016年收到約40萬張訂單。35,000美元的版本，2019年只在網上賣了一段短時間。"
+      },
+      "principles": [
+        "EM-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E075",
+          "source": "EM-S01",
+          "locator": "Closing summary of the plan",
+          "paraphrase": "Sell a sports car, spend that money on a cheaper car, then do it again with a cheaper one still."
+        },
+        {
+          "ref": "EM-E076",
+          "source": "EM-S03",
+          "locator": "On why the first money was his own",
+          "paraphrase": "He put his own PayPal money in first because he thought the company would most likely fail."
+        },
+        {
+          "ref": "EM-E077",
+          "source": "EM-S19",
+          "locator": "On Model 3 orders",
+          "paraphrase": "Tesla took about 400,000 orders for Model 3 without advertising. He credits word of mouth."
+        },
+        {
+          "ref": "EM-E078",
+          "source": "EM-S43",
+          "locator": "Section on the $35,000 version",
+          "paraphrase": "The $35,000 Model 3 went on sale in February 2019. In April it was taken off the online order page."
+        }
+      ]
+    },
+    {
+      "id": "EM-D04",
+      "year": 2008,
+      "title": {
+        "en": "Bet all on Tesla as SpaceX tried a fourth launch",
+        "zh": "押上全部救Tesla，SpaceX再試第四次"
+      },
+      "situation": {
+        "en": "Three Falcon 1 launches had failed, Tesla was nearly out of cash and the financial crisis had closed off funding.",
+        "zh": "獵鷹1號三次發射失敗，Tesla現金將盡，金融危機又令融資無門。"
+      },
+      "choice": {
+        "en": "He scraped together the money for a fourth launch, with help from investors who had known him at PayPal. He put what he had left into Tesla and became its chief executive.",
+        "zh": "他湊夠錢發射第四次，當中有PayPal舊同事的基金投資。他把餘下的錢投入Tesla，並親自擔任行政總裁。"
+      },
+      "outcome": {
+        "en": "The fourth launch reached orbit in September. Tesla's funding closed on 24 December, days before it would have gone bankrupt.",
+        "zh": "第四次發射在9月成功入軌。Tesla的融資在12月24日完成，差幾天就要破產。"
+      },
+      "principles": [
+        "EM-P06",
+        "EM-P11",
+        "EM-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E079",
+          "source": "EM-S10",
+          "locator": "On taking over Tesla in 2008",
+          "paraphrase": "He could put all he had left into Tesla or let it die. Having staked everything, he decided to run it himself."
+        },
+        {
+          "ref": "EM-E080",
+          "source": "EM-S11",
+          "locator": "On the Falcon 1 flights",
+          "paraphrase": "The first rockets failed, each flight taught them something, and the fourth reached orbit on the last of their money."
+        },
+        {
+          "ref": "EM-E081",
+          "source": "EM-S14",
+          "locator": "On Tesla's 2008 funding",
+          "paraphrase": "Tesla's funding closed in the last hour of the last day, 24 December 2008. Without it the company would have been bankrupt within days."
+        },
+        {
+          "ref": "EM-E082",
+          "source": "EM-S44",
+          "locator": "Opening section",
+          "paraphrase": "Falcon 1 failed three times, then reached orbit on its fourth launch in September 2008."
+        },
+        {
+          "ref": "EM-E175",
+          "source": "EM-S13",
+          "locator": "Answer on Peter Thiel and Founders Fund",
+          "paraphrase": "Founders Fund, run by friends from PayPal, invested in SpaceX in 2008 after the third failure and before the first success. He says they saved him."
+        }
+      ]
+    },
+    {
+      "id": "EM-D05",
+      "year": 2012,
+      "title": {
+        "en": "Moved from a sports car to a family sedan",
+        "zh": "由跑車轉到家庭房車"
+      },
+      "situation": {
+        "en": "People said the Roadster proved only that Tesla could make a small, costly car.",
+        "zh": "有人說，Roadster只證明Tesla造得出小量貴價車。"
+      },
+      "choice": {
+        "en": "He built the Model S, the medium-priced second step of the plan.",
+        "zh": "他推出Model S，即計劃中的第二步，價錢中等。"
+      },
+      "outcome": {
+        "en": "In 2013 he hoped a $30,000 car would follow in three or four years. Model 3 production reached its weekly target in mid-2018.",
+        "zh": "他在2013年希望三、四年後推出30,000美元的車。Model 3到2018年中才達到每周產量目標。"
+      },
+      "principles": [
+        "EM-P07",
+        "EM-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E083",
+          "source": "EM-S12",
+          "locator": "On Tesla's three steps",
+          "paraphrase": "Tesla planned three stages: a costly car in small numbers, a mid-priced car, then a cheap one in large numbers."
+        },
+        {
+          "ref": "EM-E084",
+          "source": "EM-S11",
+          "locator": "Advice on starting a company",
+          "paraphrase": "Build a working prototype first, even a crude one. Slides can make anything look good."
+        },
+        {
+          "ref": "EM-E085",
+          "source": "EM-S43",
+          "locator": "Section on production",
+          "paraphrase": "Tesla made 5,000 Model 3 cars in a week by 1 July 2018, after missing earlier dates."
+        }
+      ]
+    },
+    {
+      "id": "EM-D06",
+      "year": 2014,
+      "title": {
+        "en": "Opened Tesla's patents",
+        "zh": "開放Tesla的專利"
+      },
+      "situation": {
+        "en": "Tesla had filed patents in case large car makers copied it. Those companies were building very few electric cars.",
+        "zh": "Tesla申請專利，是怕大車廠抄襲。但這些車廠根本很少造電動車。"
+      },
+      "choice": {
+        "en": "He promised not to sue anyone who used the technology in good faith.",
+        "zh": "他承諾，任何人善意使用這些技術，都不會被起訴。"
+      },
+      "outcome": {
+        "en": "He repeated the policy in 2016 and 2023. The sources read do not show how many companies used the patents.",
+        "zh": "他在2016年和2023年重申這項政策。已讀的資料沒有顯示有多少公司使用過這些專利。"
+      },
+      "principles": [
+        "EM-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E086",
+          "source": "EM-S02",
+          "locator": "On the fear of large car makers",
+          "paraphrase": "The feared copying never came. Large car makers were selling almost no electric cars, and Tesla alone could not build enough to matter."
+        },
+        {
+          "ref": "EM-E087",
+          "source": "EM-S02",
+          "locator": "The pledge on lawsuits",
+          "paraphrase": "Tesla promises not to sue anyone who uses its technology in good faith."
+        },
+        {
+          "ref": "EM-E088",
+          "source": "EM-S29",
+          "locator": "On competition and patents",
+          "paraphrase": "Anyone may use Tesla's patents free. SpaceX hardly files any, and then only to keep patent trolls away."
+        }
+      ]
+    },
+    {
+      "id": "EM-D07",
+      "year": 2015,
+      "title": {
+        "en": "Built a battery plant from raw material up",
+        "zh": "由原材料做起的電池廠"
+      },
+      "situation": {
+        "en": "He called batteries the single biggest item, and their material crossed the world about three times before use. The year is when he described it.",
+        "zh": "他說電池是最大的一項，而材料在使用前大約要繞地球三圈。年份以他講述時計。"
+      },
+      "choice": {
+        "en": "He planned one huge factory to take in raw material and send out finished packs, and expected it to cut the cost by at least 30%.",
+        "zh": "他計劃建一間大型工廠，由原材料一直做到電池組，預計成本最少減三成。"
+      },
+      "outcome": {
+        "en": "An outside estimate for 2021 put Tesla's packs at $112 per kWh, below the industry average of $132. It does not say how much of that came from the factory.",
+        "zh": "有機構估計，2021年Tesla電池組每度電容量成本為112美元，低於行業平均的132美元，但沒有說明工廠佔多少功勞。"
+      },
+      "principles": [
+        "EM-P01",
+        "EM-P08",
+        "EM-P04"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E089",
+          "source": "EM-S18",
+          "locator": "On the battery factory",
+          "paraphrase": "The factory would take in raw material by rail and send out finished packs. Until then the material crossed the world about three times."
+        },
+        {
+          "ref": "EM-E090",
+          "source": "EM-S18",
+          "locator": "On the cost target",
+          "paraphrase": "He expects the factory to cut the cost per kilowatt-hour by at least 30%."
+        },
+        {
+          "ref": "EM-E091",
+          "source": "EM-S10",
+          "locator": "On the cost of batteries",
+          "paraphrase": "People said battery packs would always cost $600 per kWh. He priced the metals and plastics inside at about $80 and looked for a better way to combine them."
+        },
+        {
+          "ref": "EM-E092",
+          "source": "EM-S47",
+          "locator": "Section on batteries",
+          "paraphrase": "An outside estimate put Tesla's battery packs at $112 per kWh in 2021, against $132 for the industry."
+        }
+      ]
+    },
+    {
+      "id": "EM-D08",
+      "year": 2017,
+      "title": {
+        "en": "Automated the Model 3 line too early",
+        "zh": "太早把Model 3生產線自動化"
+      },
+      "situation": {
+        "en": "Tesla needed to move from costly cars in small numbers to 5,000 Model 3 cars a week.",
+        "zh": "Tesla要由小量貴價車，轉為每星期生產5,000輛Model 3。"
+      },
+      "choice": {
+        "en": "He automated early and the line jammed. He moved into the factory, asked what each stuck step was for and removed some.",
+        "zh": "他太早自動化，生產線因此堵塞。他搬進工廠，逐一追問卡住的工序有甚麼用，並刪去部分。"
+      },
+      "outcome": {
+        "en": "Tesla reached 5,000 a week around 1 July 2018, after missing earlier dates. He repeats his fixed order of steps because of this.",
+        "zh": "Tesla錯過較早的日期，到2018年7月1日左右才達標。他後來常說那套固定次序，就是因為這次教訓。"
+      },
+      "principles": [
+        "EM-P03",
+        "EM-P02",
+        "EM-P04",
+        "EM-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E093",
+          "source": "EM-S25",
+          "locator": "On the Model 3 production line",
+          "paraphrase": "Tesla got nearly every part of the line wrong. He lived in the Fremont and Nevada factories for three years to fix it.",
+          "quote": {
+            "text": "we basically messed up almost every aspect of the Model 3 production line",
+            "lang": "en",
+            "translation": "Model 3生產線幾乎每個環節，我們都搞砸了。"
+          }
+        },
+        {
+          "ref": "EM-E094",
+          "source": "EM-S47",
+          "locator": "Section on Model 3",
+          "paraphrase": "Tesla spent heavily on robots to build Model 3. They slowed production and led to long delays."
+        },
+        {
+          "ref": "EM-E095",
+          "source": "EM-S22",
+          "locator": "On the battery mats",
+          "paraphrase": "He fixed the robot, then sped it up, then refined the step. Only after that did he ask what the mats were for."
+        },
+        {
+          "ref": "EM-E096",
+          "source": "EM-S26",
+          "locator": "On the battery mats",
+          "paraphrase": "The noise team thought the mats were there for fire safety. The fire safety team thought they were there for noise."
+        },
+        {
+          "ref": "EM-E097",
+          "source": "EM-S43",
+          "locator": "Section on production",
+          "paraphrase": "Tesla made 5,000 Model 3 cars in a week by 1 July 2018, after missing earlier dates."
+        }
+      ]
+    },
+    {
+      "id": "EM-D09",
+      "year": 2018,
+      "title": {
+        "en": "Left OpenAI after a dispute over control",
+        "zh": "因控制權爭議離開OpenAI"
+      },
+      "situation": {
+        "en": "OpenAI needed far more money. He asked for initial control of a new company, and two co-founders objected.",
+        "zh": "OpenAI需要多得多的資金。他要求在新公司初期握有控制權，兩位聯合創辦人反對。"
+      },
+      "choice": {
+        "en": "He left the board, said OpenAI had almost no chance against Google and moved his AI effort to Tesla.",
+        "zh": "他離開董事會，說OpenAI幾乎沒有機會勝過Google，並把AI工作轉到Tesla。"
+      },
+      "outcome": {
+        "en": "He had put its chance at zero unless it changed sharply and raised billions a year. By 2026 he said OpenAI, and the company that split from it, had sped up the whole field.",
+        "zh": "他曾說，除非執行大幅改善、每年籌得數十億美元，否則OpenAI的機會是零。到2026年，他說OpenAI和由它分出來的公司，加快了整個行業的發展。"
+      },
+      "principles": [
+        "EM-P15",
+        "EM-P16"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E098",
+          "source": "EM-S08",
+          "locator": "To OpenAI's founders, 13 September 2017",
+          "paraphrase": "He says he would clearly control the new company at first, then drop to about 25% influence, the least he would accept."
+        },
+        {
+          "ref": "EM-E099",
+          "source": "EM-S08",
+          "locator": "Reply from Greg Brockman and Ilya Sutskever, September 2017",
+          "paraphrase": "Two co-founders answer that his terms could leave one person in total control of the most advanced AI."
+        },
+        {
+          "ref": "EM-E100",
+          "source": "EM-S08",
+          "locator": "On moving his AI effort to Tesla, 2018",
+          "paraphrase": "He no longer believes OpenAI can raise enough to rival Google. Tesla's cash flow gives him a small chance of doing it there."
+        },
+        {
+          "ref": "EM-E101",
+          "source": "EM-S08",
+          "locator": "To OpenAI's leaders, December 2018",
+          "paraphrase": "He puts OpenAI's chance of mattering beside Google at zero unless its money and execution change sharply."
+        },
+        {
+          "ref": "EM-E102",
+          "source": "EM-S38",
+          "locator": "Section on OpenAI and xAI",
+          "paraphrase": "He left OpenAI's board in 2018. In July 2023 he launched xAI to compete with it."
+        },
+        {
+          "ref": "EM-E103",
+          "source": "EM-S33",
+          "locator": "On what OpenAI led to",
+          "paraphrase": "OpenAI was meant to balance Google. He says it ended up speeding AI along, which he had not intended, so he joined in."
+        }
+      ]
+    },
+    {
+      "id": "EM-D10",
+      "year": 2016,
+      "title": {
+        "en": "Merged Tesla with SolarCity",
+        "zh": "合併Tesla和SolarCity"
+      },
+      "situation": {
+        "en": "Tesla made batteries and SolarCity installed solar panels. He called their being separate an accident of history.",
+        "zh": "Tesla造電池，SolarCity安裝太陽能板。他說兩間公司各自獨立，只是歷史偶然。"
+      },
+      "choice": {
+        "en": "He argued that one solar and battery product needed one company, and Tesla bought SolarCity for $2.6 billion in shares.",
+        "zh": "他認為太陽能加電池要成為一件產品，就要由一間公司做。Tesla以價值26億美元的股份收購SolarCity。"
+      },
+      "outcome": {
+        "en": "The two became Tesla's energy business. Shareholders sued, saying it was done to benefit him. He won in court in 2022.",
+        "zh": "兩者合成Tesla的能源業務。有股東提出訴訟，指收購是為了他的利益。2022年法院判他勝訴。"
+      },
+      "principles": [
+        "EM-P18"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E104",
+          "source": "EM-S03",
+          "locator": "On combining Tesla and SolarCity",
+          "paraphrase": "He says one solar and battery product cannot be done well by two companies, and calls their being separate an accident of history."
+        },
+        {
+          "ref": "EM-E105",
+          "source": "EM-S47",
+          "locator": "Section on SolarCity",
+          "paraphrase": "Tesla paid $2.6 billion in shares for SolarCity. The deal was controversial, because shareholders had not been told of its cash problems."
+        },
+        {
+          "ref": "EM-E106",
+          "source": "EM-S38",
+          "locator": "Section on SolarCity",
+          "paraphrase": "Shareholders sued, saying the purchase was made to benefit Musk. The other directors settled in 2020. In 2022 the court ruled for Musk."
+        }
+      ]
+    },
+    {
+      "id": "EM-D11",
+      "year": 2018,
+      "title": {
+        "en": "Took drastic action on the Starlink team",
+        "zh": "對Starlink團隊採取激烈行動"
+      },
+      "situation": {
+        "en": "A team in Redmond had worked on the satellites for years and progress had been slow.",
+        "zh": "雷德蒙德的團隊做了幾年衛星，進展一直緩慢。"
+      },
+      "choice": {
+        "en": "From weekly reviews he judged that the current path could not succeed. He gives no details of the action, and his interviewer says he decided the team was not good enough.",
+        "zh": "他從每星期的檢討判斷，照這樣做不可能成功，於是出手。他沒有交代細節，主持人的說法是他認為團隊不夠好。"
+      },
+      "outcome": {
+        "en": "He says the problem was fixed. Starlink had 13.6 million consumer subscribers in September 2026.",
+        "zh": "他說問題已解決。Starlink在2026年9月有1,360萬名個人用戶。"
+      },
+      "principles": [
+        "EM-P12",
+        "EM-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E107",
+          "source": "EM-S32",
+          "locator": "On the first Starlink team",
+          "paraphrase": "Asked why he acted on the slow Redmond team when he did, he points to weekly engineering reviews that go into unusual detail."
+        },
+        {
+          "ref": "EM-E108",
+          "source": "EM-S32",
+          "locator": "On when he steps in",
+          "paraphrase": "He takes drastic action once the trend shows no way to succeed. In 2018 he did so and fixed the problem."
+        },
+        {
+          "ref": "EM-E109",
+          "source": "EM-S32",
+          "locator": "On skip-level reviews",
+          "paraphrase": "In technical reviews he hears from everyone one level below the manager, with no time to prepare, so that nobody can flatter him."
+        },
+        {
+          "ref": "EM-E110",
+          "source": "EM-S48",
+          "locator": "Summary box",
+          "paraphrase": "Starlink had 13.6 million consumer subscribers in September 2026."
+        }
+      ]
+    },
+    {
+      "id": "EM-D12",
+      "year": 2019,
+      "title": {
+        "en": "Promised a million robotaxis within a year",
+        "zh": "承諾一年內有一百萬輛無人的士"
+      },
+      "situation": {
+        "en": "Tesla was working on self-driving software and several of his earlier dates had already passed.",
+        "zh": "Tesla正在開發自動駕駛軟件，而他較早前訂的幾個日期已經過去。"
+      },
+      "choice": {
+        "en": "He said publicly that more than a million robotaxis would be on the road the next year.",
+        "zh": "他公開說，翌年會有超過一百萬輛無人的士上路。"
+      },
+      "outcome": {
+        "en": "It did not happen. He later said he had been far too optimistic about self-driving.",
+        "zh": "結果沒有實現。他後來承認，對自動駕駛過分樂觀。"
+      },
+      "principles": [
+        "EM-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E111",
+          "source": "EM-S41",
+          "locator": "Entry for April 2019",
+          "paraphrase": "In April 2019 he said more than a million robotaxis would be on the road within about a year. The list marks this as not met."
+        },
+        {
+          "ref": "EM-E112",
+          "source": "EM-S28",
+          "locator": "On his record with dates",
+          "paraphrase": "He says he was much too hopeful about Autopilot and that his schedules are always optimistic. He adds that he delivers in the end."
+        },
+        {
+          "ref": "EM-E113",
+          "source": "EM-S25",
+          "locator": "On when self-driving will be safer than people",
+          "paraphrase": "He expects self-driving to beat human safety that year, and admits they could be having the same talk a year later."
+        }
+      ]
+    },
+    {
+      "id": "EM-D13",
+      "year": 2022,
+      "title": {
+        "en": "Cut most of Twitter's staff",
+        "zh": "裁走Twitter大部分員工"
+      },
+      "situation": {
+        "en": "He had paid $44 billion for a company that relied on advertising and was spending more than it earned.",
+        "zh": "他以440億美元買下一間依賴廣告、入不敷支的公司。"
+      },
+      "choice": {
+        "en": "He cut fast, before finding out who was needed, and offered the rest long hours or three months' pay to leave.",
+        "zh": "他未弄清楚誰有用就迅速裁員，留下的人要麼長時間工作，要麼拿三個月薪金離開。"
+      },
+      "outcome": {
+        "en": "Staff fell from nearly 7,500 to about 1,500. He admitted that some cuts were mistakes, and later valued the company at $19 billion.",
+        "zh": "員工由接近7,500人減至約1,500人，他承認裁錯了一些人，後來把公司估值定為190億美元。"
+      },
+      "principles": [
+        "EM-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E114",
+          "source": "EM-S27",
+          "locator": "On the Twitter job cuts",
+          "paraphrase": "He admits that some of the people let go should have stayed. There was too little time to work out who."
+        },
+        {
+          "ref": "EM-E115",
+          "source": "EM-S08",
+          "locator": "To Twitter staff, November 2022",
+          "paraphrase": "Staff had to agree to long hours at high intensity or leave with three months' pay."
+        },
+        {
+          "ref": "EM-E116",
+          "source": "EM-S39",
+          "locator": "Section on layoffs",
+          "paraphrase": "Job cuts and resignations took the company from nearly 7,500 people to about 1,500."
+        },
+        {
+          "ref": "EM-E117",
+          "source": "EM-S39",
+          "locator": "Section on the company's value",
+          "paraphrase": "He later valued the company at $19 billion, against the $44 billion paid."
+        }
+      ]
+    },
+    {
+      "id": "EM-D14",
+      "year": 2023,
+      "title": {
+        "en": "Started an AI company after warning about AI",
+        "zh": "警告AI多年，然後自己開AI公司"
+      },
+      "situation": {
+        "en": "He had warned about AI for years, and other companies were moving ahead anyway.",
+        "zh": "他多年來警告AI的風險，但其他公司照樣向前。"
+      },
+      "choice": {
+        "en": "He founded xAI so that he would have some say in where the technology goes.",
+        "zh": "他創立xAI，希望對這項技術的方向有點影響力。"
+      },
+      "outcome": {
+        "en": "He says he treated it as a side project at first. It joined X in 2025 and SpaceX in 2026, and is now called SpaceXSI.",
+        "zh": "他說起初只當是副業。xAI在2025年與X合併，2026年併入SpaceX，現稱SpaceXSI。"
+      },
+      "principles": [
+        "EM-P16",
+        "EM-P18"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E118",
+          "source": "EM-S31",
+          "locator": "On joining the AI race",
+          "paraphrase": "He warned about an AI race for years, then decided a bystander has no say. Taking part gives him a chance to shape it."
+        },
+        {
+          "ref": "EM-E119",
+          "source": "EM-S34",
+          "locator": "On xAI's first years",
+          "paraphrase": "xAI began as a side project that got little of his attention. Then came a year in politics."
+        },
+        {
+          "ref": "EM-E120",
+          "source": "EM-S38",
+          "locator": "Section on OpenAI and xAI",
+          "paraphrase": "He left OpenAI's board in 2018. In July 2023 he launched xAI to compete with it."
+        },
+        {
+          "ref": "EM-E121",
+          "source": "EM-S46",
+          "locator": "Section on history",
+          "paraphrase": "xAI joined with X's owner in March 2025 and became part of SpaceX in February 2026."
+        }
+      ]
+    },
+    {
+      "id": "EM-D15",
+      "year": 2025,
+      "title": {
+        "en": "Became the face of the DOGE cost cuts",
+        "zh": "成為DOGE削減開支的代表人物"
+      },
+      "situation": {
+        "en": "He thought interest on the US national debt was growing dangerous and joined the new administration.",
+        "zh": "他認為美國國債利息已到危險程度，於是加入新政府。"
+      },
+      "choice": {
+        "en": "He was the public face of DOGE, which cancelled contracts, grants and leases. A judge found he led it in practice, though the White House denied that. He first put the target at $2 trillion or more.",
+        "zh": "他是DOGE的代表人物，該計劃取消合約、資助和租約。有法官認定他是實際領導人，白宮則否認。他最初提出的目標是節省2萬億美元或以上。"
+      },
+      "outcome": {
+        "en": "Claimed savings fell far short of his target, and government auditors could not verify them. He says he got carried away and should have gone back to AI sooner.",
+        "zh": "聲稱節省的金額遠低於目標，審計部門也無法核實。他說自己當時過了頭，應該早點回去做AI。"
+      },
+      "principles": [
+        "EM-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E122",
+          "source": "EM-S40",
+          "locator": "Section on savings targets",
+          "paraphrase": "He spoke first of at least $2 trillion in savings. In April 2025 he claimed $150 billion, and fact-checkers disputed that."
+        },
+        {
+          "ref": "EM-E123",
+          "source": "EM-S40",
+          "locator": "Section on the 2026 audit",
+          "paraphrase": "The government's audit office found too little information on the DOGE website to check the savings listed there."
+        },
+        {
+          "ref": "EM-E124",
+          "source": "EM-S33",
+          "locator": "On his time in politics",
+          "paraphrase": "He says he got too involved in politics and was carried away. His stated aim at DOGE was to cut the deficit."
+        },
+        {
+          "ref": "EM-E125",
+          "source": "EM-S34",
+          "locator": "On leaving government",
+          "paraphrase": "He agrees he was carried away by the role, and says he should have gone back to AI sooner."
+        }
+      ]
+    },
+    {
+      "id": "EM-D16",
+      "year": 2026,
+      "title": {
+        "en": "Planned his own chip factory",
+        "zh": "計劃自建晶片廠"
+      },
+      "situation": {
+        "en": "His AI, car and robot plans need more chips than suppliers expect to deliver.",
+        "zh": "他的AI、汽車和機械人計劃所需的晶片，多於供應商預計能交付的數量。"
+      },
+      "choice": {
+        "en": "He kept buying all he could, asked suppliers to expand and planned a small trial plant called Terafab before a huge one.",
+        "zh": "他繼續盡量買入，催促供應商擴產，又計劃先建小型試驗廠，再建大型的Terafab。"
+      },
+      "outcome": {
+        "en": "Not known yet. In February 2026 he said it could fail. Late in the year he hoped for a first test chip around June 2027.",
+        "zh": "仍未有結果。2026年2月他說計劃可能會失敗，年底他希望在2027年6月左右造出第一枚測試晶片。"
+      },
+      "principles": [
+        "EM-P08",
+        "EM-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "EM-E126",
+          "source": "EM-S32",
+          "locator": "On the first chip factory",
+          "paraphrase": "He would build a small trial factory before a very large one, and says the whole effort could fail.",
+          "quote": {
+            "text": "Make our mistakes at a small scale and then make a big one.",
+            "lang": "en",
+            "translation": "先在小規模犯錯，然後才建大的。"
+          }
+        },
+        {
+          "ref": "EM-E127",
+          "source": "EM-S32",
+          "locator": "On buying chips meanwhile",
+          "paraphrase": "He would still buy every chip suppliers can deliver, and has asked them to build faster."
+        },
+        {
+          "ref": "EM-E128",
+          "source": "EM-S49",
+          "locator": "On progress at Terafab",
+          "paraphrase": "In late 2026 he hoped the trial plant would make its first test chip around June 2027. If all went well, volume production would come near the end of 2028."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "EM-M01",
+      "title": {
+        "en": "The magic wand number",
+        "zh": "魔術棒數字"
+      },
+      "text": {
+        "en": "Imagine a pile of the raw materials and a wand that arranges the atoms into the product. The price of the pile is the lowest cost possible. Everything above it comes from how the thing is made.",
+        "zh": "想像有一堆原材料，用魔術棒一揮，原子就排成產品。這堆材料的價錢就是成本下限，高出的部分全是製造方法造成的。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E129",
+          "source": "EM-S24",
+          "locator": "On the lowest possible cost",
+          "paraphrase": "The raw materials in a product set the lowest cost it can reach, and that is nearly always a small number."
+        },
+        {
+          "ref": "EM-E130",
+          "source": "EM-S10",
+          "locator": "On the cost of batteries",
+          "paraphrase": "People said battery packs would always cost $600 per kWh. He priced the metals and plastics inside at about $80 and looked for a better way to combine them."
+        }
+      ]
+    },
+    {
+      "id": "EM-M02",
+      "title": {
+        "en": "The five steps",
+        "zh": "五個步驟"
+      },
+      "text": {
+        "en": "Make the requirements less dumb, delete, simplify, speed up, automate. He repeats the list like a mantra because he has often done it in the wrong order.",
+        "zh": "先減少要求中的錯，再刪減、簡化、加快，最後自動化。他常常弄錯次序，所以像唸口訣一樣反覆提醒自己。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E131",
+          "source": "EM-S22",
+          "locator": "Five steps, on requirements",
+          "paraphrase": "Every requirement is partly wrong. One from a clever person is the most dangerous, because people do not challenge it."
+        },
+        {
+          "ref": "EM-E132",
+          "source": "EM-S22",
+          "locator": "Five steps, on automation",
+          "paraphrase": "Automation comes last. On Model 3 he went through the steps backwards more than once."
+        },
+        {
+          "ref": "EM-E133",
+          "source": "EM-S30",
+          "locator": "On deleting",
+          "paraphrase": "Having to restore some parts shows that enough was removed. Most people wrongly count that as a failure."
+        }
+      ]
+    },
+    {
+      "id": "EM-M03",
+      "title": {
+        "en": "The machine that makes the machine",
+        "zh": "製造機器的機器"
+      },
+      "text": {
+        "en": "The factory is a product with its own versions and design team. He expects several rounds of improvement, as a car has model years.",
+        "zh": "工廠也是一件產品，有自己的版本和設計團隊。他預計要改良幾代，就像汽車每隔幾年換代一樣。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E134",
+          "source": "EM-S03",
+          "locator": "On scaling up production",
+          "paraphrase": "Tesla's engineers had moved to treating the factory as a product. He expected its third version to be five to ten times better."
+        },
+        {
+          "ref": "EM-E135",
+          "source": "EM-S20",
+          "locator": "On the factory as the harder problem",
+          "paraphrase": "His main insight of the year was that the factory is the hard part, at least a hundred times harder than the car."
+        }
+      ]
+    },
+    {
+      "id": "EM-M04",
+      "title": {
+        "en": "The limiting factor",
+        "zh": "限制因素"
+      },
+      "text": {
+        "en": "Progress is set by one constraint at a time. He keeps asking what lies behind a shortage until he reaches something that can be made, such as the blades in a gas turbine.",
+        "zh": "進度每次只由一個因素限制。他會一直追問短缺背後的原因，直到找到可以動手做的東西，例如燃氣渦輪的葉片。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E136",
+          "source": "EM-S32",
+          "locator": "On power for data centres",
+          "paraphrase": "The shortage came down to the blades in gas turbines, which are hard to cast. For solar he wants to make everything from raw material to finished cell."
+        },
+        {
+          "ref": "EM-E137",
+          "source": "EM-S32",
+          "locator": "On how he divides his time",
+          "paraphrase": "His time goes to whatever is holding a company back. Teams that are doing well see little of him."
+        }
+      ]
+    },
+    {
+      "id": "EM-M05",
+      "title": {
+        "en": "Schedules expand like gas",
+        "zh": "時間表會像氣體一樣膨脹"
+      },
+      "text": {
+        "en": "Give a job five years and it takes five years. He sets short dates and starts slow tasks side by side, and accepts that physics limits how fast a factory can grow.",
+        "zh": "給五年時間，就會做足五年。他會訂短期限，同時展開需時長的工作，也明白工廠擴產的速度受物理限制。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E138",
+          "source": "EM-S32",
+          "locator": "On schedules and gas",
+          "paraphrase": "Work spreads to fill the time allowed, as gas fills a container. Physics still limits how fast a factory can grow."
+        },
+        {
+          "ref": "EM-E139",
+          "source": "EM-S09",
+          "locator": "On running tasks side by side",
+          "paraphrase": "Slow tasks should run side by side, because doing them one after another is what stretches a schedule."
+        }
+      ]
+    },
+    {
+      "id": "EM-M06",
+      "title": {
+        "en": "Guided missile, not cannonball",
+        "zh": "導彈與炮彈"
+      },
+      "text": {
+        "en": "A cannonball has to be aimed perfectly before it is fired. A guided missile is off course much of the time and keeps correcting. He runs development the second way.",
+        "zh": "炮彈發射前必須瞄得很準。導彈大部分時間都偏離方向，但會不斷修正。他用後一種方式做研發。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E140",
+          "source": "EM-S23",
+          "locator": "On changing plans at the launch site",
+          "paraphrase": "He compares the work to a guided missile that keeps correcting its course. Early rockets exist to teach the most in the least time."
+        },
+        {
+          "ref": "EM-E141",
+          "source": "EM-S09",
+          "locator": "On choosing between two paths",
+          "paraphrase": "When two options look equally good, they pick one and go. A wrong pick now and then costs less than endless debate."
+        }
+      ]
+    },
+    {
+      "id": "EM-M07",
+      "title": {
+        "en": "Insurance against small chances of ruin",
+        "zh": "為小機會的大災難買保險"
+      },
+      "text": {
+        "en": "A 1% chance of losing everything is still worth paying to reduce. He uses this to justify settling another planet while expecting Earth to be fine.",
+        "zh": "就算只有1%機會失去一切，也值得花錢降低風險。他用這個道理解釋為何要移居另一個星球，儘管他預計地球大致平安。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E142",
+          "source": "EM-S11",
+          "locator": "On insuring against disaster",
+          "paraphrase": "Even if Earth is 99% likely to be fine, he thinks a 1% chance of disaster justifies real effort on a second home."
+        }
+      ]
+    }
+  ],
+  "blindSpots": [
+    {
+      "id": "EM-B01",
+      "title": {
+        "en": "Dates for software, above all self-driving",
+        "zh": "軟件的日期，尤其是自動駕駛"
+      },
+      "text": {
+        "en": "His even-odds rule has worked poorly for self-driving, where he said for years that it was about a year away. He admits he was much too optimistic.",
+        "zh": "一半機會的準則，用在自動駕駛上很不準。他年復一年說大約一年後就會做到，後來也承認過分樂觀。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E143",
+          "source": "EM-S41",
+          "locator": "Entry for April 2019",
+          "paraphrase": "In April 2019 he said more than a million robotaxis would be on the road within about a year. The list marks this as not met."
+        },
+        {
+          "ref": "EM-E144",
+          "source": "EM-S25",
+          "locator": "On when self-driving will be safer than people",
+          "paraphrase": "He expects self-driving to beat human safety that year, and admits they could be having the same talk a year later."
+        },
+        {
+          "ref": "EM-E145",
+          "source": "EM-S28",
+          "locator": "On his record with dates",
+          "paraphrase": "He says he was much too hopeful about Autopilot and that his schedules are always optimistic. He adds that he delivers in the end."
+        }
+      ]
+    },
+    {
+      "id": "EM-B02",
+      "title": {
+        "en": "Reaching for robots too early",
+        "zh": "太早用機械人"
+      },
+      "text": {
+        "en": "He automated work before asking whether it was needed, and robots slowed the Model 3 line. He adds that automation was only one of many faults there, and years later he still repeats the lesson.",
+        "zh": "他未問工序是否需要就先自動化，機械人反而拖慢了Model 3生產線。他說自動化只是當時眾多問題之一，多年後仍常提起這次教訓。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E146",
+          "source": "EM-S22",
+          "locator": "On the battery mats",
+          "paraphrase": "He fixed the robot, then sped it up, then refined the step. Only after that did he ask what the mats were for."
+        },
+        {
+          "ref": "EM-E147",
+          "source": "EM-S47",
+          "locator": "Section on Model 3",
+          "paraphrase": "Tesla spent heavily on robots to build Model 3. They slowed production and led to long delays."
+        },
+        {
+          "ref": "EM-E148",
+          "source": "EM-S25",
+          "locator": "On the Model 3 production line",
+          "paraphrase": "Tesla got nearly every part of the line wrong. He lived in the Fremont and Nevada factories for three years to fix it."
+        }
+      ]
+    },
+    {
+      "id": "EM-B03",
+      "title": {
+        "en": "Too many companies, plus politics",
+        "zh": "公司太多，再加上政治"
+      },
+      "text": {
+        "en": "He can be at only one bottleneck at a time. xAI ran as a side project, and his time in government left his companies with less of him. He says he stayed too long.",
+        "zh": "他一次只能處理一個瓶頸。xAI曾被當成副業，他在政府工作的日子，也令公司得到的關注更少。他說自己留得太久。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E149",
+          "source": "EM-S34",
+          "locator": "On xAI's first years",
+          "paraphrase": "xAI began as a side project that got little of his attention. Then came a year in politics."
+        },
+        {
+          "ref": "EM-E150",
+          "source": "EM-S33",
+          "locator": "On his time in politics",
+          "paraphrase": "He says he got too involved in politics and was carried away. His stated aim at DOGE was to cut the deficit."
+        },
+        {
+          "ref": "EM-E151",
+          "source": "EM-S34",
+          "locator": "On leaving government",
+          "paraphrase": "He agrees he was carried away by the role, and says he should have gone back to AI sooner."
+        }
+      ]
+    },
+    {
+      "id": "EM-B04",
+      "title": {
+        "en": "Cutting people before knowing who matters",
+        "zh": "未弄清誰重要就先裁人"
+      },
+      "text": {
+        "en": "Speed comes first, so some good people go too. He told Tesla staff in 2018 that cuts would not be repeated, and they were.",
+        "zh": "他先求快，結果連有用的人也裁走。2018年他對Tesla員工說不會再裁，後來又裁了。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E152",
+          "source": "EM-S27",
+          "locator": "On the Twitter job cuts",
+          "paraphrase": "He admits that some of the people let go should have stayed. There was too little time to work out who."
+        },
+        {
+          "ref": "EM-E153",
+          "source": "EM-S08",
+          "locator": "To Tesla staff on job cuts, June 2018",
+          "paraphrase": "He tells staff the cuts are made now so that Tesla never has to repeat them."
+        },
+        {
+          "ref": "EM-E154",
+          "source": "EM-S08",
+          "locator": "To Tesla staff on job cuts, April 2024",
+          "paraphrase": "Tesla cuts more than 10% of its staff worldwide. He says he hates doing it and sees no other way."
+        }
+      ]
+    },
+    {
+      "id": "EM-B05",
+      "title": {
+        "en": "Costly public remarks",
+        "zh": "說話不慎，代價不小"
+      },
+      "text": {
+        "en": "His public statements have cost him. The 2018 plan to take Tesla private led to an SEC fraud case, which he settled with a fine and by giving up the chairmanship. He apologised for a 2023 post.",
+        "zh": "他曾為公開言論付出代價。2018年的Tesla私有化計劃，令美國證監會控告他欺詐，他最後和解，繳付罰款並交出主席職位。2023年他為一則帖文道歉。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E155",
+          "source": "EM-S47",
+          "locator": "Section on the 2018 plan",
+          "paraphrase": "A fraud charge from the SEC ended with a $20 million fine and his exit as chairman. He stayed chief executive."
+        },
+        {
+          "ref": "EM-E156",
+          "source": "EM-S47",
+          "locator": "Section on the SEC settlement",
+          "paraphrase": "He settled the SEC's fraud case in September 2018. He gave up the chairmanship for a time, and he and Tesla both paid penalties."
+        },
+        {
+          "ref": "EM-E157",
+          "source": "EM-S29",
+          "locator": "On his reply to a post on X",
+          "paraphrase": "He says he should not have answered the post as he did, says he is sorry, and says it armed the people who hate him."
+        },
+        {
+          "ref": "EM-E158",
+          "source": "EM-S04",
+          "locator": "Opening of the staff email",
+          "paraphrase": "He told staff he was considering a deal at $420 a share and that nothing was final."
+        }
+      ]
+    },
+    {
+      "id": "EM-B06",
+      "title": {
+        "en": "Undervaluing character when hiring",
+        "zh": "請人時低估品格"
+      },
+      "text": {
+        "en": "He looked for exceptional ability and says he once gave too little weight to whether someone was a good person.",
+        "zh": "他一向看重過人的能力，並承認曾經忽略對方是不是好人。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E159",
+          "source": "EM-S32",
+          "locator": "On judging people",
+          "paraphrase": "He hires for talent, drive and trustworthiness, and says he once gave too little weight to a good heart."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "EM-C01",
+      "title": {
+        "en": "From collecting patents to opening them",
+        "zh": "由申請專利到開放專利"
+      },
+      "text": {
+        "en": "He valued patents at his first company, later called them a ticket to a lawsuit, and in 2014 opened Tesla's to everyone who uses them in good faith.",
+        "zh": "第一次創業時他重視專利，後來說專利只會惹官司，2014年更開放Tesla的專利，任人善意使用。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E160",
+          "source": "EM-S02",
+          "locator": "On his first company and patents",
+          "paraphrase": "At Zip2 he worked to get patents. Later he saw them as a ticket to a lawsuit and avoided them, yet Tesla filed some for fear of being copied."
+        },
+        {
+          "ref": "EM-E161",
+          "source": "EM-S02",
+          "locator": "On the fear of large car makers",
+          "paraphrase": "The feared copying never came. Large car makers were selling almost no electric cars, and Tesla alone could not build enough to matter."
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "id": "EM-C02",
+      "title": {
+        "en": "From outsourcing to making it inside",
+        "zh": "由外判到自己做"
+      },
+      "text": {
+        "en": "In 2003 SpaceX sent heavy manufacturing outside, and both companies planned to make little themselves. By 2014 he said they had been forced to do more and more.",
+        "zh": "2003年SpaceX把粗重的生產外判，兩間公司都打算盡量少做。到2014年，他說已被迫自己做愈來愈多。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E162",
+          "source": "EM-S09",
+          "locator": "On what SpaceX made itself in 2003",
+          "paraphrase": "SpaceX had about 30 people. It kept design, testing and launch, and sent heavy work such as welding and machining outside."
+        },
+        {
+          "ref": "EM-E163",
+          "source": "EM-S16",
+          "locator": "On making things in-house",
+          "paraphrase": "SpaceX and Tesla set out to make as little as possible. They would gladly use great suppliers, but more often had to do the work themselves."
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "id": "EM-C03",
+      "title": {
+        "en": "From balancing Google to competing in AI",
+        "zh": "由制衡Google到加入AI競爭"
+      },
+      "text": {
+        "en": "He helped found OpenAI as a check on Google and warned against an AI race. By 2023 he had started his own company, saying a bystander has no influence.",
+        "zh": "他參與創立OpenAI，原意是制衡Google，又警告不要展開AI競賽。到2023年，他自己開公司，理由是旁觀者沒有影響力。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E164",
+          "source": "EM-S29",
+          "locator": "On why OpenAI was founded",
+          "paraphrase": "OpenAI was set up to balance Google, which he says then held about two thirds of all AI talent."
+        },
+        {
+          "ref": "EM-E165",
+          "source": "EM-S31",
+          "locator": "On joining the AI race",
+          "paraphrase": "He warned about an AI race for years, then decided a bystander has no say. Taking part gives him a chance to shape it."
+        },
+        {
+          "ref": "EM-E166",
+          "source": "EM-S33",
+          "locator": "On what OpenAI led to",
+          "paraphrase": "OpenAI was meant to balance Google. He says it ended up speeding AI along, which he had not intended, so he joined in."
+        }
+      ],
+      "year": 2023
+    },
+    {
+      "id": "EM-C04",
+      "title": {
+        "en": "From no advertising to a trial",
+        "zh": "由不賣廣告到願意一試"
+      },
+      "text": {
+        "en": "In 2016 he pointed out that Model 3 took its orders without advertising. In 2023, after shareholders cheered the idea, he agreed to try it.",
+        "zh": "2016年，他指出Model 3沒有賣廣告，就接到大量訂單。2023年股東熱烈支持賣廣告，他就答應一試。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E167",
+          "source": "EM-S19",
+          "locator": "On Model 3 orders",
+          "paraphrase": "Tesla took about 400,000 orders for Model 3 without advertising. He credits word of mouth."
+        },
+        {
+          "ref": "EM-E168",
+          "source": "EM-S27",
+          "locator": "On trying advertising",
+          "paraphrase": "After shareholders cheered the idea, he agrees to try advertising. Tesla's own posts mostly reach people who are already convinced."
+        }
+      ],
+      "year": 2023
+    },
+    {
+      "id": "EM-C05",
+      "title": {
+        "en": "From keeping Tesla and SpaceX apart to favouring a merger",
+        "zh": "由分開Tesla和SpaceX到傾向合併"
+      },
+      "text": {
+        "en": "He used to see no reason to join them. In November 2026 he said they would probably do better together. Talks ended the next month without agreement on the valuation.",
+        "zh": "他以前看不到合併的理由。2026年11月，他說兩間公司合起來多半會更好。一個月後，雙方未能就估值達成協議，談判結束。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E169",
+          "source": "EM-S36",
+          "locator": "On joining Tesla and SpaceX",
+          "paraphrase": "Years earlier he saw no reason to join the two. AI and robotics changed his mind, though he warns that few mergers pay off."
+        },
+        {
+          "ref": "EM-E170",
+          "source": "EM-S36",
+          "locator": "On the test for a merger",
+          "paraphrase": "The test is whether the two would work better as one company. He says probably yes, and leaves it to shareholder votes."
+        },
+        {
+          "ref": "EM-E171",
+          "source": "EM-S45",
+          "locator": "Opening paragraphs",
+          "paraphrase": "Tesla and SpaceX ended their merger talks in December 2026. The two boards' committees could not agree on terms such as the valuation."
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "id": "EM-C06",
+      "title": {
+        "en": "Dropped the plan to take Tesla private",
+        "zh": "放棄Tesla私有化"
+      },
+      "text": {
+        "en": "On 7 August 2018 he told staff he was considering a deal at $420 a share. By 24 August he had heard shareholders object and dropped it.",
+        "zh": "2018年8月7日，他告訴員工，正考慮以每股420美元把公司私有化。到8月24日，他聽到股東反對，就放棄了。"
+      },
+      "evidence": [
+        {
+          "ref": "EM-E172",
+          "source": "EM-S04",
+          "locator": "Opening of the staff email",
+          "paraphrase": "He told staff he was considering a deal at $420 a share and that nothing was final."
+        },
+        {
+          "ref": "EM-E173",
+          "source": "EM-S05",
+          "locator": "On what shareholders told him",
+          "paraphrase": "Shareholders asked him not to do it. It would also take time that Model 3 needed, so he dropped the plan."
+        },
+        {
+          "ref": "EM-E174",
+          "source": "EM-S04",
+          "locator": "On his own stake",
+          "paraphrase": "He says taking Tesla private is no bid for more control. He held about 20% and expected that to stay much the same."
+        }
+      ],
+      "year": 2018
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "What do the raw materials cost, and why does the product cost so much more?",
+      "zh": "原材料值多少？產品為甚麼貴那麼多？"
+    },
+    {
+      "en": "Who set this requirement, and can that person explain it?",
+      "zh": "這項要求是誰提出的？那個人解釋得到嗎？"
+    },
+    {
+      "en": "Can we delete it?",
+      "zh": "可以刪去嗎？"
+    },
+    {
+      "en": "What is the one thing slowing us down right now?",
+      "zh": "現在最拖慢我們的是哪一件事？"
+    },
+    {
+      "en": "If it works, does it matter enough to justify these odds?",
+      "zh": "如果成功，意義是否大到值得冒這個險？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The physics or the material cost shows it can never work at a sensible price.",
+      "zh": "物理定律或材料成本顯示，永遠不可能做到合理價錢。"
+    },
+    {
+      "en": "Weekly results show no path to success. He then makes a drastic change.",
+      "zh": "每星期的成績顯示沒有成功的可能。他就會大幅改變做法。"
+    },
+    {
+      "en": "Shareholders object and the plan would take time from the main bottleneck.",
+      "zh": "股東反對，而且計劃會分薄處理主要瓶頸的時間。"
+    },
+    {
+      "en": "He would lose his say over the direction.",
+      "zh": "他會失去決定方向的權力。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Work out what physics allows and what the raw materials cost.",
+      "zh": "計算物理容許甚麼，原材料值多少。"
+    },
+    {
+      "en": "Question each requirement and find the person behind it.",
+      "zh": "逐項質疑要求，找出是誰提出的。"
+    },
+    {
+      "en": "Delete parts and steps until a few have to be put back. Then simplify, speed up and automate, in that order.",
+      "zh": "刪減零件和工序，直到有幾樣要加回去。然後依次簡化、加快、自動化。"
+    },
+    {
+      "en": "Find a version that people will pay for now, to fund the next step.",
+      "zh": "找出現在就有人肯買的版本，用來支持下一步。"
+    },
+    {
+      "en": "Set the tightest date with about even odds, and start slow tasks side by side.",
+      "zh": "訂一個約有五成機會做到的最緊日期，同時展開需時長的工作。"
+    },
+    {
+      "en": "Build and test early. Go in person to whatever is holding up the rest.",
+      "zh": "盡早造出來測試。哪個環節拖住其他工作，就親自去那裏。"
+    },
+    {
+      "en": "If the trend shows no way to succeed, make one large change quickly and repair the mistakes afterwards.",
+      "zh": "走勢顯示不可能成功，就迅速作出一次大改動，之後再修補錯誤。"
+    }
+  ],
+  "voice": [
+    {
+      "en": "Literal and technical. He reaches for numbers, units and orders of magnitude, even in small talk.",
+      "zh": "字面直白，多用術語。連閒聊也會說數字、單位和相差多少個數量級。"
+    },
+    {
+      "en": "Plain, harsh labels for ideas, his own included: dumb, insane, crazy.",
+      "zh": "形容主意時用字直接而重，包括自己的主意：蠢、瘋狂、離譜。"
+    },
+    {
+      "en": "Thinks aloud, stops, restarts, then lands on a short rule.",
+      "zh": "邊想邊說，會停頓、重來，最後才說出一句簡短的準則。"
+    },
+    {
+      "en": "Dry, dark jokes about failure, bankruptcy and explosions.",
+      "zh": "喜歡拿失敗、破產和爆炸來開冷玩笑。"
+    },
+    {
+      "en": "Gives a confident date, then adds that he may be optimistic.",
+      "zh": "很有信心地說出日期，然後補一句可能太樂觀。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Bringing down the cost of physical products, designing factories, choosing what to remove, judging engineers and keeping a hard project funded and moving.",
+      "zh": "降低實物產品的成本、設計工廠、判斷甚麼可以刪去、看工程師的能力，以及令困難項目有資金繼續做下去。"
+    },
+    "outside": {
+      "en": "Forecasting dates for software, cutting costs in government and careful public statements. A company he is not focused on gets little of his attention.",
+      "zh": "預測軟件的完成日期、在政府削減開支，以及謹慎發言。他沒有集中處理的公司，得到的關注就很少。"
+    }
+  },
+  "scores": {
+    "vision": {
+      "score": 10,
+      "why": {
+        "en": "He committed to electric cars and to rockets long before either paid, funded them step by step, and pushed whole industries to follow.",
+        "zh": "電動車和火箭還未賺錢時，他已經全力投入，一步步籌集資金，還推動整個行業跟上。"
+      },
+      "evidence": [
+        "EM-D02",
+        "EM-D03",
+        "EM-P07",
+        "EM-P14"
+      ]
+    },
+    "judgement": {
+      "score": 8,
+      "why": {
+        "en": "He carried on after three failed launches and years of doubt. He was slow to accept the facts on self-driving dates, which stops a 9.",
+        "zh": "三次發射失敗，多年受人質疑，他仍然堅持。自動駕駛的日期一再落空，他遲遲不肯正視，所以未到9分。"
+      },
+      "evidence": [
+        "EM-D02",
+        "EM-D04",
+        "EM-D12",
+        "EM-B01"
+      ]
+    },
+    "risk": {
+      "score": 4,
+      "why": {
+        "en": "He capped SpaceX at three launches, then put his last money into two companies at once. Tesla was days from bankruptcy.",
+        "zh": "他原定SpaceX只試三次發射，後來卻把最後的錢同時投入兩間公司。Tesla當時離破產只差幾天。"
+      },
+      "evidence": [
+        "EM-P05",
+        "EM-D02",
+        "EM-D04"
+      ]
+    },
+    "execution": {
+      "score": 9,
+      "why": {
+        "en": "He took rockets and cars to large scale while working on the factory floor himself. Missed dates and the DOGE cuts keep him from a 10.",
+        "zh": "他把火箭和汽車做到大規模，自己也在工廠解決問題。日期一再延誤，加上DOGE成效不彰，所以未到10分。"
+      },
+      "evidence": [
+        "EM-P04",
+        "EM-P09",
+        "EM-D08",
+        "EM-D15"
+      ]
+    },
+    "learning": {
+      "score": 7,
+      "why": {
+        "en": "He reversed his views on patents, on suppliers and on automating early, and said why. The same error on software dates kept coming back.",
+        "zh": "他對專利、供應商和過早自動化的看法都改變過，也解釋了原因。軟件日期的錯誤卻一再重犯。"
+      },
+      "evidence": [
+        "EM-C01",
+        "EM-C02",
+        "EM-B02",
+        "EM-B01"
+      ]
+    },
+    "people": {
+      "score": 5,
+      "why": {
+        "en": "He hires strong engineers and hears from them directly. He has also cut good people by mistake and says he undervalued character.",
+        "zh": "他聘用出色的工程師，也直接聽他們的意見。他試過錯誤裁走好員工，也承認看輕了品格。"
+      },
+      "evidence": [
+        "EM-P12",
+        "EM-B04",
+        "EM-B06"
+      ]
+    }
+  }
+}

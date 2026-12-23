@@ -41,7 +41,7 @@ Evidence:
 
 - Situation: His partnership held a few large positions. It fell 31.9% in 1973 and 31.5% in 1974 as the biggest ones dropped.
 - Choice: He held on through the fall and the rebound, then decided to stop managing money directly for other people.
-- Outcome: The fund rose 73.2% in 1975 and returned 19.8% a year before fees over 14 years. Partners received shares that later became Berkshire stock.
+- Outcome: The fund rose 73.2% in 1975 and returned 19.8% a year before fees, 13.7% after, over 14 years. Partners received shares that later became Berkshire stock.
 - Principles: CM-P07, CM-P14
 
 Evidence:
@@ -121,7 +121,7 @@ Evidence:
 ## CM-D11 Offered a dormitory with windowless rooms (2016)
 
 - Situation: He offered UC Santa Barbara $200 million for a dormitory of about 4,500 students, built to his own design.
-- Choice: He gave up windows in about 94% of bedrooms so that students could live close together, and dismissed an architect who objected.
+- Choice: He gave up windows in about 94% of bedrooms so that students could live close together, and brushed aside an architect's objections.
 - Outcome: An architect left the university's review panel in protest, and other experts condemned the design. The plan was cancelled in August 2023.
 - Principles: none recorded
 
@@ -166,10 +166,10 @@ Evidence:
 - He says he knows little about crypto technology beyond the need to avoid it. (Daily Journal annual meeting 2020, 2020, Question 6, on financial technology) [CM-E097, tier 1]
 - Asked whether he had missed something worth two trillion dollars, he says he is proud to have stayed out. (Daily Journal annual meeting 2022, 2022, Answer on crypto) [CM-E098, tier 1]
 
-## CM-D15 Bought Alibaba with some borrowed money (2021)
+## CM-D15 Bought Alibaba, partly on margin (2021)
 
 - Situation: He ran the Daily Journal's portfolio. He liked Alibaba's strong position on the Chinese internet and thought the chance was very good.
-- Choice: The company bought a large holding and took on margin debt, which he called tiny.
+- Choice: The company bought a large holding and took on margin debt. A shareholder put it at $40 million. He called it tiny.
 - Outcome: The holding was cut from 602,060 to 300,000 shares in early 2022. A year later he named it among his worst mistakes.
 - Principles: CM-P05, CM-P07
 
@@ -182,11 +182,11 @@ Evidence:
 ## CM-D16 Kept Costco at a very high price (2022)
 
 - Situation: Costco was one of the family's few large holdings. A questioner said its price had never been higher against its sales or earnings.
-- Choice: He said he would not buy at that price himself, and that he never even thought of selling a share.
+- Choice: He said a fund with a 30-year horizon should buy even at that price. His own habits stopped him from buying more, and he never thought of selling a share because it was dear.
 - Outcome: In 2023 he repeated that he would never sell. He died that November, so the record ends there.
 - Principles: CM-P09, CM-P06
 
 Evidence:
-- He would not pay the current price himself, given his habits, yet never thinks of selling a Costco share because it is dear. (Daily Journal annual meeting 2022, 2022, Question on Costco's high price) [CM-E103, tier 1]
+- For a fund with a horizon of 30 to 50 years he would buy at the current price. His habits keep him from paying it himself, yet he never thinks of selling Costco just because it is dear. (Daily Journal annual meeting 2022, 2022, Question on Costco's high price) [CM-E103, tier 1]
 - At 40 times earnings Costco is expensive. He admires everything else about it and says he will not sell. (Daily Journal annual meeting 2023, part 1, 2023, Answer on Costco) [CM-E104, tier 1]
 - The family lesson is that wide diversification is not needed. Four good assets already count as luck. (Daily Journal annual meeting 2022, 2022, Answer on where the family money sits) [CM-E105, tier 1]

@@ -213,7 +213,7 @@ When young he laughed at Harvard Business School for teaching simple algebra to 
 
 - When young he laughed at the school for teaching decision trees. Later he saw they correct for bad habits of mind. (Talk Eleven: The Psychology of Human Misjudgment, 2005, On decision trees at Harvard Business School) [CM-E134, tier 1]
 
-### CM-C03 From American companies to Chinese ones
+### CM-C03 From US companies abroad to Chinese ones too
 
 In 1998 he preferred to reach foreign markets through American companies such as Coca-Cola. By 2020 he said the strongest companies were Chinese, and he had money in them.
 
@@ -222,7 +222,7 @@ In 1998 he preferred to reach foreign markets through American companies such as
 
 ### CM-C04 BYD was right to make cars
 
-He and Li Lu begged BYD's chairman not to enter the car business. The business went on to earn more than $2 billion in a year, and he told the story against himself.
+He and Li Lu tried hard to talk BYD's chairman out of the car business. The business went on to earn more than $2 billion in a year, and he told the story against himself.
 
-- He and Li Lu begged BYD's chairman not to enter the car business. (Daily Journal annual meeting 2023, part 1, 2023, Answer on BYD) [CM-E137, tier 1]
+- He and Li Lu tried to talk BYD's chairman out of entering the car business. (Daily Journal annual meeting 2023, part 1, 2023, Answer on BYD) [CM-E137, tier 1]
 - The car business then made more than $2 billion in a year, and he jokes about getting credit for advice that was wrong. (Daily Journal annual meeting 2023, part 1, 2023, Answer on BYD) [CM-E138, tier 1]

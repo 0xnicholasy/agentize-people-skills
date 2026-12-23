@@ -1,0 +1,2932 @@
+{
+  "schema": 1,
+  "slug": "warren-buffett",
+  "code": "WB",
+  "name": {
+    "en": "Warren Buffett",
+    "zh": "畢菲特"
+  },
+  "build": {
+    "en": "Patient Capital Allocator",
+    "zh": "耐心的資金分配者"
+  },
+  "summary": {
+    "en": "Buffett asks how much cash an owner could take out of a business and whether it can raise its prices. He names or accepts one price, pays in cash and leaves the managers alone. He keeps a large reserve so that nobody can force his hand, and he tells shareholders about his own mistakes.",
+    "zh": "畢菲特會問：擁有人可以從這門生意拿到多少現金？它能不能加價？他只談一個價，用現金付款，然後放手讓管理層去做。他保留大量現金，不讓任何人逼他行動，也會向股東交代自己的錯誤。"
+  },
+  "status": {
+    "living": false,
+    "born": 1930,
+    "died": "2026-12-01",
+    "role": {
+      "en": "Chief executive of Berkshire Hathaway until the end of 2025, chairman until September 2026, then Chairman Emeritus",
+      "zh": "巴郡行政總裁，任職至2025年底；主席，任職至2026年9月，其後為榮休主席"
+    },
+    "era": {
+      "en": "1956 to 2026",
+      "zh": "1956年至2026年"
+    },
+    "domain": {
+      "en": "Investing, insurance and business ownership",
+      "zh": "投資、保險和企業擁有"
+    },
+    "checked": "2026-12-23",
+    "sources": [
+      "WB-S54",
+      "WB-S52",
+      "WB-S50",
+      "WB-S53"
+    ]
+  },
+  "horizon": "2026-11-16",
+  "sources": [
+    {
+      "id": "WB-S01",
+      "title": "Buffett Partnership letters to partners, 1957 to 1970",
+      "by": "Warren Buffett",
+      "date": "1970",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "read": "part",
+      "note": "A business school's scanned collection of the original letters. Dated by the last letter."
+    },
+    {
+      "id": "WB-S02",
+      "title": "Berkshire Hathaway chairman's letter for 1979",
+      "by": "Warren Buffett",
+      "date": "1980",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1979.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S03",
+      "title": "Berkshire Hathaway chairman's letter for 1982",
+      "by": "Warren Buffett",
+      "date": "1983",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1982.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S04",
+      "title": "Berkshire Hathaway chairman's letter for 1983",
+      "by": "Warren Buffett",
+      "date": "1984",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1983.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S05",
+      "title": "Berkshire Hathaway chairman's letter for 1984",
+      "by": "Warren Buffett",
+      "date": "1985",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1984.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S06",
+      "title": "Berkshire Hathaway chairman's letter for 1985",
+      "by": "Warren Buffett",
+      "date": "1986",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1985.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S07",
+      "title": "Berkshire Hathaway chairman's letter for 1986",
+      "by": "Warren Buffett",
+      "date": "1987",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S08",
+      "title": "Berkshire Hathaway chairman's letter for 1987",
+      "by": "Warren Buffett",
+      "date": "1988",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1987.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S09",
+      "title": "Berkshire Hathaway chairman's letter for 1989",
+      "by": "Warren Buffett",
+      "date": "1990",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1989.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S10",
+      "title": "Berkshire Hathaway chairman's letter for 1990",
+      "by": "Warren Buffett",
+      "date": "1991",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1990.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S11",
+      "title": "Berkshire Hathaway chairman's letter for 1991",
+      "by": "Warren Buffett",
+      "date": "1992",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1991.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S12",
+      "title": "Berkshire Hathaway chairman's letter for 1992",
+      "by": "Warren Buffett",
+      "date": "1993",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1992.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S13",
+      "title": "Berkshire Hathaway chairman's letter for 1993",
+      "by": "Warren Buffett",
+      "date": "1994",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1993.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S14",
+      "title": "Berkshire Hathaway chairman's letter for 1994",
+      "by": "Warren Buffett",
+      "date": "1995",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1994.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S15",
+      "title": "Berkshire Hathaway chairman's letter for 1995",
+      "by": "Warren Buffett",
+      "date": "1996",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1995.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S16",
+      "title": "Berkshire Hathaway chairman's letter for 1996",
+      "by": "Warren Buffett",
+      "date": "1997",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1996.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S17",
+      "title": "Berkshire Hathaway chairman's letter for 1997",
+      "by": "Warren Buffett",
+      "date": "1998",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1997.html",
+      "read": "part"
+    },
+    {
+      "id": "WB-S18",
+      "title": "An Owner's Manual",
+      "by": "Warren Buffett",
+      "date": "1996",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/ownman.pdf",
+      "read": "part",
+      "note": "First issued in June 1996. The text read is a later update, from 2017 or after."
+    },
+    {
+      "id": "WB-S19",
+      "title": "Talk to MBA students at the University of Florida",
+      "by": "Warren Buffett",
+      "date": "1998-10-15",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/Buffett_UofFL_19981015.pdf",
+      "read": "part",
+      "note": "Third-party transcript with some transcription errors."
+    },
+    {
+      "id": "WB-S20",
+      "title": "Berkshire Hathaway chairman's letter for 1998",
+      "by": "Warren Buffett",
+      "date": "1999",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/1998pdf.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S21",
+      "title": "Berkshire Hathaway chairman's letter for 1999",
+      "by": "Warren Buffett",
+      "date": "2000",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/final1999pdf.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S22",
+      "title": "Berkshire Hathaway chairman's letter for 2000",
+      "by": "Warren Buffett",
+      "date": "2001",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S23",
+      "title": "Berkshire Hathaway chairman's letter for 2001",
+      "by": "Warren Buffett",
+      "date": "2002",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2001pdf.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S24",
+      "title": "Berkshire Hathaway chairman's letter for 2002",
+      "by": "Warren Buffett",
+      "date": "2003",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2002pdf.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S25",
+      "title": "Berkshire Hathaway chairman's letter for 2004",
+      "by": "Warren Buffett",
+      "date": "2005",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2004ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S26",
+      "title": "Berkshire Hathaway chairman's letter for 2005",
+      "by": "Warren Buffett",
+      "date": "2006",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S27",
+      "title": "Berkshire Hathaway chairman's letter for 2007",
+      "by": "Warren Buffett",
+      "date": "2008",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S28",
+      "title": "Berkshire Hathaway annual meeting 2008, morning",
+      "by": "Warren Buffett and others",
+      "date": "2008-05-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2008/05/03/morning-session---2008-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Buffett's own answers are used as evidence."
+    },
+    {
+      "id": "WB-S29",
+      "title": "Berkshire Hathaway chairman's letter for 2008",
+      "by": "Warren Buffett",
+      "date": "2009",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S30",
+      "title": "Berkshire Hathaway chairman's letter for 2009",
+      "by": "Warren Buffett",
+      "date": "2010",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2009ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S31",
+      "title": "Interview with the Financial Crisis Inquiry Commission",
+      "by": "Warren Buffett",
+      "date": "2010-05-26",
+      "kind": "interview",
+      "tier": 1,
+      "url": "https://dericbownds.net/uploaded_images/Buffett_FCIC_transcript.pdf",
+      "read": "part",
+      "note": "Transcript of the commission's official audio, hosted by a third party. The transcriber is not named in the text read."
+    },
+    {
+      "id": "WB-S32",
+      "title": "Berkshire Hathaway chairman's letter for 2010",
+      "by": "Warren Buffett",
+      "date": "2011",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2010ltr.pdf",
+      "read": "part",
+      "note": "Includes his July 2010 memo to Berkshire managers."
+    },
+    {
+      "id": "WB-S33",
+      "title": "Berkshire Hathaway annual meeting 2011, morning",
+      "by": "Warren Buffett and others",
+      "date": "2011-04-30",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2011/04/30/morning-session---2011-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Buffett's own answers are used as evidence."
+    },
+    {
+      "id": "WB-S34",
+      "title": "Berkshire Hathaway chairman's letter for 2011",
+      "by": "Warren Buffett",
+      "date": "2012",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2011ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S35",
+      "title": "Berkshire Hathaway chairman's letter for 2012",
+      "by": "Warren Buffett",
+      "date": "2013",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S36",
+      "title": "Berkshire Hathaway chairman's letter for 2013",
+      "by": "Warren Buffett",
+      "date": "2014",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S37",
+      "title": "Berkshire Hathaway annual meeting 2014, morning",
+      "by": "Warren Buffett and others",
+      "date": "2014-05-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2014/05/03/morning-session---2014-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Buffett's own answers are used as evidence."
+    },
+    {
+      "id": "WB-S38",
+      "title": "Berkshire Hathaway chairman's letter for 2014",
+      "by": "Warren Buffett",
+      "date": "2015",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S39",
+      "title": "Berkshire Hathaway chairman's letter for 2015",
+      "by": "Warren Buffett",
+      "date": "2016",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2015ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S40",
+      "title": "Berkshire Hathaway chairman's letter for 2016",
+      "by": "Warren Buffett",
+      "date": "2017",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2016ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S41",
+      "title": "Berkshire Hathaway annual meeting 2017, morning",
+      "by": "Warren Buffett and others",
+      "date": "2017-05-06",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2017/05/06/morning-session---2017-berkshire-hathaway-annual-meeting.html",
+      "read": "part",
+      "note": "Only Buffett's own answers are used as evidence."
+    },
+    {
+      "id": "WB-S42",
+      "title": "Berkshire Hathaway chairman's letter for 2017",
+      "by": "Warren Buffett",
+      "date": "2018",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2017ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S43",
+      "title": "Berkshire Hathaway chairman's letter for 2018",
+      "by": "Warren Buffett",
+      "date": "2019",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S44",
+      "title": "Berkshire Hathaway chairman's letter for 2020",
+      "by": "Warren Buffett",
+      "date": "2021",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S45",
+      "title": "Berkshire Hathaway annual meeting 2022, morning",
+      "by": "Warren Buffett and others",
+      "date": "2022-04-30",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2022/05/02/morning-session---2022-meeting.html",
+      "read": "part",
+      "note": "Only Buffett's own answers are used as evidence."
+    },
+    {
+      "id": "WB-S46",
+      "title": "Berkshire Hathaway chairman's letter for 2022",
+      "by": "Warren Buffett",
+      "date": "2023",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S47",
+      "title": "Berkshire Hathaway chairman's letter for 2023",
+      "by": "Warren Buffett",
+      "date": "2024",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S48",
+      "title": "Berkshire Hathaway chairman's letter for 2024",
+      "by": "Warren Buffett",
+      "date": "2025",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "read": "part"
+    },
+    {
+      "id": "WB-S49",
+      "title": "Berkshire Hathaway annual meeting 2025, morning",
+      "by": "Warren Buffett and others",
+      "date": "2025-05-03",
+      "kind": "talk",
+      "tier": 1,
+      "url": "https://buffett.cnbc.com/video/2025/05/05/morning-session---2025-meeting.html",
+      "read": "part",
+      "note": "Only Buffett's own answers are used as evidence."
+    },
+    {
+      "id": "WB-S50",
+      "title": "Berkshire news release on Greg Abel's appointment",
+      "by": "Berkshire Hathaway",
+      "date": "2025-05-05",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://www.berkshirehathaway.com/news/may0525.pdf",
+      "read": "full"
+    },
+    {
+      "id": "WB-S51",
+      "title": "Thanksgiving letter to shareholders, 2025",
+      "by": "Warren Buffett",
+      "date": "2025-11-10",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+      "read": "full"
+    },
+    {
+      "id": "WB-S52",
+      "title": "Berkshire news release naming Buffett Chairman Emeritus",
+      "by": "Berkshire Hathaway",
+      "date": "2026-09-18",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+      "read": "full"
+    },
+    {
+      "id": "WB-S53",
+      "title": "Thanksgiving message to shareholders, 2026",
+      "by": "Warren Buffett",
+      "date": "2026-11-16",
+      "kind": "writing",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+      "read": "full"
+    },
+    {
+      "id": "WB-S54",
+      "title": "Berkshire news release on Buffett's death",
+      "by": "Berkshire Hathaway",
+      "date": "2026-12-01",
+      "kind": "filing",
+      "tier": 3,
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "read": "full"
+    },
+    {
+      "id": "WB-S55",
+      "title": "CNBC report on the sale of Berkshire's newspapers",
+      "by": "CNBC",
+      "date": "2020-01-29",
+      "kind": "writing",
+      "tier": 3,
+      "url": "https://www.cnbc.com/2020/01/29/warren-buffetts-berkshire-hathaway-to-sell-newspaper-business-for-140-million.html",
+      "read": "full"
+    }
+  ],
+  "notRead": [
+    {
+      "title": "The Snowball by Alice Schroeder (2008)",
+      "why": "In copyright, with no free legal copy found. Written with his cooperation, so it is the largest gap here."
+    },
+    {
+      "title": "The Superinvestors of Graham-and-Doddsville (1984)",
+      "why": "Columbia's own copy refused the download. The other copy found was a scan of a commercial book, so it was not used."
+    },
+    {
+      "title": "New York Times op-eds, including Buy American. I Am. (2008)",
+      "why": "The newspaper's site refused access."
+    },
+    {
+      "title": "Berkshire annual meetings of 2000, 2003, 2007, 2020 and 2021",
+      "why": "No transcript was found in the CNBC archive for these years."
+    },
+    {
+      "title": "Berkshire annual meeting of May 2026",
+      "why": "The archive page has no transcript yet."
+    }
+  ],
+  "principles": [
+    {
+      "id": "WB-P01",
+      "title": {
+        "en": "Value the cash an owner can take out",
+        "zh": "用擁有人拿到的現金估值"
+      },
+      "statement": {
+        "en": "He estimates the cash an asset will hand its owner over its life, discounts it, and compares that with the price. Reported profit and the last market quote do not decide the value.",
+        "zh": "他估計一項資產一生能為擁有人帶來多少現金，折現後再和價錢比較。會計利潤和最新市價都決定不了價值。"
+      },
+      "when": {
+        "en": "Buying anything that should produce cash, such as a farm, a building, a share or a whole company.",
+        "zh": "買任何會產生現金的資產時，例如農場、物業、股票或整間公司。"
+      },
+      "limits": {
+        "en": "The future cash is an estimate, so he wants a clear gap between value and price, and stays with businesses he can understand.",
+        "zh": "將來的現金只是估計，所以價值要明顯高過價錢，而且他只碰自己看得懂的生意。"
+      },
+      "from": 1986,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E001",
+          "source": "WB-S07",
+          "locator": "Appendix on purchase-price accounting and owner earnings",
+          "paraphrase": "For valuation he prefers a cash figure for owners over reported profit, although the spending needed to hold the business's position has to be guessed."
+        },
+        {
+          "ref": "WB-E002",
+          "source": "WB-S12",
+          "locator": "Section on common stock investments",
+          "paraphrase": "Condensing John Burr Williams, he gives stocks, bonds and whole businesses the same rule: discount the cash still to come."
+        },
+        {
+          "ref": "WB-E003",
+          "source": "WB-S18",
+          "locator": "Section on intrinsic value",
+          "paraphrase": "The answer is an estimate. It moves when interest rates or cash forecasts change, and two people with the same facts will differ."
+        },
+        {
+          "ref": "WB-E004",
+          "source": "WB-S12",
+          "locator": "Section on common stock investments",
+          "paraphrase": "Two safeguards go with the estimate. He keeps to businesses he thinks he understands, and will not buy when value is only a little above price."
+        }
+      ],
+      "decision": "WB-D04",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P02",
+      "title": {
+        "en": "Test whether it can raise its price",
+        "zh": "看它能不能加價"
+      },
+      "statement": {
+        "en": "He asks whether the business could charge more tomorrow without losing customers to a rival. He then wants managers to strengthen that position, even when it costs profit this year.",
+        "zh": "他會問：這門生意明天加價，客人會不會跑去對手那裏？之後他要管理層不斷鞏固這個優勢，就算今年少賺也值得。"
+      },
+      "when": {
+        "en": "Judging the quality of a business, or choosing between this year's profit and its long-term position.",
+        "zh": "判斷一門生意的質素，或者要在今年盈利和長遠競爭力之間取捨的時候。"
+      },
+      "limits": {
+        "en": "Pricing power can fade. He had expected more from media businesses, and marked them down when advertisers gained other choices.",
+        "zh": "定價能力會消失。他曾經看高傳媒生意，廣告客戶有了其他選擇後，他就調低了評價。"
+      },
+      "from": 1991,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E005",
+          "source": "WB-S31",
+          "locator": "Answer on Moody's and pricing power",
+          "paraphrase": "He ranks the ability to raise prices without losing customers to a rival as the main thing to judge in a business."
+        },
+        {
+          "ref": "WB-E006",
+          "source": "WB-S11",
+          "locator": "On twenty years of See's Candy",
+          "paraphrase": "He and Munger saw that See's could charge more. He admits their refusal to go above $25 million could have lost them the deal."
+        },
+        {
+          "ref": "WB-E007",
+          "source": "WB-S26",
+          "locator": "On widening the moat",
+          "paraphrase": "When this year's profit and the long-term competitive position pull in different directions, managers should protect the position."
+        },
+        {
+          "ref": "WB-E008",
+          "source": "WB-S26",
+          "locator": "On GEICO's brand",
+          "paraphrase": "GEICO's yearly advertising rose from $31 million in the takeover year of 1996 to $502 million, and he wanted to spend more."
+        },
+        {
+          "ref": "WB-E009",
+          "source": "WB-S10",
+          "locator": "On media businesses",
+          "paraphrase": "He traces past media profits to unusual pricing power and expects the industry to be much less wonderful than he had thought."
+        }
+      ],
+      "decision": "WB-D01",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P03",
+      "title": {
+        "en": "Ask for one price and answer fast",
+        "zh": "只要一個價，盡快答覆"
+      },
+      "statement": {
+        "en": "He asks the seller to name a price, says yes or no within minutes or days, and does not bargain. He stays out of auctions.",
+        "zh": "他要賣方先開價，幾分鐘至幾天內就答應或拒絕，不會討價還價。拍賣式的出售他不參加。"
+      },
+      "when": {
+        "en": "A private owner wants to sell a whole business that he already understands.",
+        "zh": "私人東主想出售整間公司，而他本來就懂那門生意的時候。"
+      },
+      "limits": {
+        "en": "The speed depends on years of earlier study. It suits owners who care where their business ends up, and gives nothing to a seller who wants the top bid.",
+        "zh": "答得快，是因為之前研究了很多年。這個做法適合在意公司歸宿的東主，只想賣最高價的人不會找他。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E010",
+          "source": "WB-S03",
+          "locator": "Advertisement for businesses to buy",
+          "paraphrase": "Sellers must name a price. In return they get confidentiality and an answer that usually takes five minutes."
+        },
+        {
+          "ref": "WB-E011",
+          "source": "WB-S07",
+          "locator": "Advertisement for businesses to buy",
+          "paraphrase": "New ventures, turnarounds and sales run like auctions are listed as offers that do not interest him."
+        },
+        {
+          "ref": "WB-E012",
+          "source": "WB-S19",
+          "locator": "Answer on the H.H. Brown purchase",
+          "paraphrase": "A price either makes sense to him or it does not. If it does he buys, and if not he is content without the business.",
+          "quote": {
+            "text": "I don’t fool a lot around with negotiations.",
+            "lang": "en",
+            "translation": "我不會花很多工夫討價還價。"
+          }
+        },
+        {
+          "ref": "WB-E013",
+          "source": "WB-S19",
+          "locator": "Answer on the H.H. Brown purchase",
+          "paraphrase": "He settled the shoe company in about five minutes by phone, because he already knew the seller's representative and the industry."
+        },
+        {
+          "ref": "WB-E014",
+          "source": "WB-S26",
+          "locator": "On the Forest River purchase",
+          "paraphrase": "An unknown seller's fax arrived on June 21. He asked for figures, made an offer the next day and shook hands on June 28."
+        }
+      ],
+      "decision": "WB-D11",
+      "contradiction": {
+        "text": {
+          "en": "At See's in 1972 the owners asked $30 million, and he and Munger would not go above $25 million. He later called that insistence dumb, because it could have cost them the company.",
+          "zh": "1972年收購時思時，賣方開價3,000萬美元，他和芒格死守2,500萬美元的上限。他後來說這樣堅持很蠢，因為隨時會失去這間公司。"
+        },
+        "sources": [
+          "WB-S11",
+          "WB-S38"
+        ]
+      }
+    },
+    {
+      "id": "WB-P04",
+      "title": {
+        "en": "Leave good managers alone",
+        "zh": "放手讓好經理去做"
+      },
+      "statement": {
+        "en": "He buys companies whose managers want to keep running them, and gives them all operating decisions. Head office decides where spare cash goes, who runs each company and what they are paid.",
+        "zh": "他收購公司時，會找願意繼續打理生意的管理層，把營運決定全部交給他們。總公司只決定多餘現金的去向、由誰掌管和薪酬多少。"
+      },
+      "when": {
+        "en": "The manager has a long record, likes the work and does not need the money.",
+        "zh": "經理有長期往績、喜歡這份工作，又不是為錢而做的時候。"
+      },
+      "limits": {
+        "en": "Trust replaces checking, so problems surface late. He accepts that cost and says so, but dishonesty can go unseen.",
+        "zh": "用信任代替監察，問題就會遲發現。他公開承認並接受這個代價，但有人不老實時，他未必看得到。"
+      },
+      "from": 1991,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E015",
+          "source": "WB-S11",
+          "locator": "A Second Job",
+          "paraphrase": "Good managers need no help from him, he says. His part is to treat them fairly and decide where the money they earn goes."
+        },
+        {
+          "ref": "WB-E016",
+          "source": "WB-S20",
+          "locator": "On GEICO and its chief executive",
+          "paraphrase": "Instructing a chief executive as good as GEICO's would be foolish, and most of his managers would leave if he interfered."
+        },
+        {
+          "ref": "WB-E017",
+          "source": "WB-S18",
+          "locator": "Section on Berkshire's management",
+          "paraphrase": "Subsidiary managers make the operating decisions. Head office allocates capital and looks after the key managers."
+        },
+        {
+          "ref": "WB-E018",
+          "source": "WB-S30",
+          "locator": "On how Berkshire operates",
+          "paraphrase": "He accepts some poor local decisions as the price of avoiding the slowness of a large bureaucracy.",
+          "quote": {
+            "text": "We would rather suffer the visible costs of a few bad decisions",
+            "lang": "en",
+            "translation": "我們寧願承受幾個壞決定帶來的、看得見的代價。"
+          }
+        },
+        {
+          "ref": "WB-E019",
+          "source": "WB-S30",
+          "locator": "On how Berkshire operates",
+          "paraphrase": "He concedes that light supervision means management problems are sometimes found late."
+        }
+      ],
+      "decision": "WB-D15",
+      "contradiction": {
+        "text": {
+          "en": "He says he and Munger several times met a chief executive who had dementia or another long-term illness, and failed to act.",
+          "zh": "他說自己和芒格幾次遇到行政總裁患上認知障礙症或其他長期疾病，卻沒有行動。"
+        },
+        "sources": [
+          "WB-S51"
+        ]
+      }
+    },
+    {
+      "id": "WB-P05",
+      "title": {
+        "en": "Never need a stranger's money",
+        "zh": "永遠不用向陌生人求錢"
+      },
+      "statement": {
+        "en": "He keeps far more cash than seems necessary, in Treasury bills, and borrows little. No lender or market panic can then force him to sell or stop him from buying.",
+        "zh": "他持有的現金遠多過看來需要的數目，都放在國庫券，而且很少借錢。這樣，債主和市場恐慌都逼不到他賣，也阻不到他買。"
+      },
+      "when": {
+        "en": "Setting how much cash and debt to carry, above all when credit is easy and caution looks wasteful.",
+        "zh": "決定持有多少現金和債務時，尤其是借錢很容易、審慎看似浪費的時候。"
+      },
+      "limits": {
+        "en": "It has held back results, and in most years the caution proves unnecessary. In 2025 he said he would rather have more of the money invested.",
+        "zh": "這樣做拖低過業績，而且大部分年份事後看來都用不着。2025年他也說，寧願多投資一些出去。"
+      },
+      "from": 1983,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E020",
+          "source": "WB-S04",
+          "locator": "Owner-related business principles",
+          "paraphrase": "He would rather pass up an attractive deal than borrow too heavily, and accepts lower results as the cost."
+        },
+        {
+          "ref": "WB-E021",
+          "source": "WB-S29",
+          "locator": "On the year's good and bad decisions",
+          "paraphrase": "He sold shares he would rather have kept so that Berkshire still had ample cash after its large purchases.",
+          "quote": {
+            "text": "We never want to count on the kindness of strangers",
+            "lang": "en",
+            "translation": "我們永遠不想依賴陌生人的善意。"
+          }
+        },
+        {
+          "ref": "WB-E022",
+          "source": "WB-S47",
+          "locator": "Section on Berkshire's financial strength",
+          "paraphrase": "He treats extreme caution with money as a promise to shareholders, though in most years it will turn out to be unnecessary."
+        },
+        {
+          "ref": "WB-E023",
+          "source": "WB-S45",
+          "locator": "Chapter 8, on cash",
+          "paraphrase": "He compares cash to oxygen, which nobody notices until it is missing, and holds Treasury bills instead of commercial paper."
+        },
+        {
+          "ref": "WB-E024",
+          "source": "WB-S49",
+          "locator": "Answer on Berkshire's cash and future deals",
+          "paraphrase": "With $335 billion in Treasurys, he says he would prefer conditions that had left him with about $50 billion."
+        },
+        {
+          "ref": "WB-E025",
+          "source": "WB-S01",
+          "locator": "Letter explaining the three investment categories",
+          "paraphrase": "In the partnership he let himself borrow up to a quarter of net worth, and only against merger-type situations."
+        }
+      ],
+      "decision": "WB-D13",
+      "contradiction": {
+        "text": {
+          "en": "In his partnership years he let himself borrow up to 25% of net worth to finance merger-type situations.",
+          "zh": "在合夥基金年代，他容許自己借入最多相當於淨值25%的資金，用來做併購套利一類的投資。"
+        },
+        "sources": [
+          "WB-S01"
+        ]
+      }
+    },
+    {
+      "id": "WB-P06",
+      "title": {
+        "en": "Shrink when the price is wrong",
+        "zh": "價錢不對就縮細生意"
+      },
+      "statement": {
+        "en": "In insurance he lets sales fall for years when rivals charge too little. He promises staff that lower volume will not cost them their jobs, so nobody writes bad policies to stay busy.",
+        "zh": "做保險時，同行收費過低，他寧願讓生意連跌多年。他向員工保證不會因生意少而裁員，大家就不用為了有事做去接壞保單。"
+      },
+      "when": {
+        "en": "A business can always win more sales today by charging less than the true cost, and the cost shows up later.",
+        "zh": "一門生意只要收費低過真正成本，今天就能多做生意，而代價遲些才浮現的時候。"
+      },
+      "limits": {
+        "en": "It needs an owner who will accept falling revenue and idle staff. A labour-heavy business could not carry that cost.",
+        "zh": "老闆要接受收入下跌、員工空閒。需要大量人手的生意負擔不起。"
+      },
+      "from": 1986,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E026",
+          "source": "WB-S07",
+          "locator": "Section on insurance operations",
+          "paraphrase": "Berkshire shrank its insurance volume before 1985 and says it will do so again whenever rivals charge too little."
+        },
+        {
+          "ref": "WB-E027",
+          "source": "WB-S25",
+          "locator": "Portrait of a Disciplined Underwriter",
+          "paraphrase": "Staff at National Indemnity are promised that falling volume will not cost them their jobs, so they need not justify underpriced policies."
+        },
+        {
+          "ref": "WB-E028",
+          "source": "WB-S32",
+          "locator": "On the four disciplines of insurance",
+          "paraphrase": "Of four insurance disciplines, the last is giving up the business when the right premium is not available, and many insurers fail it."
+        },
+        {
+          "ref": "WB-E029",
+          "source": "WB-S23",
+          "locator": "Opening section on 2001 results",
+          "paraphrase": "He let General Re write business without a protection he knew it needed, and the attacks of September 11 exposed the error."
+        }
+      ],
+      "decision": "WB-D05",
+      "contradiction": {
+        "text": {
+          "en": "In his letter for 2001 he admitted letting General Re take on business without a safeguard he knew it needed.",
+          "zh": "他在2001年的信中承認，明知通用再保險缺少一項重要保障，仍然讓它接生意。"
+        },
+        "sources": [
+          "WB-S23"
+        ]
+      }
+    },
+    {
+      "id": "WB-P07",
+      "title": {
+        "en": "Take rare big risks if paid enough",
+        "zh": "收足錢才承擔罕見大風險"
+      },
+      "statement": {
+        "en": "He will take a single very large risk that others must share out, if the premium is high and the worst loss is one Berkshire can easily pay. He accepts wild swings from year to year.",
+        "zh": "別人要分攤的巨大風險，只要保費夠高，而最壞的損失巴郡又輕鬆付得起，他願意獨力承擔。每年業績大上大落，他也接受。"
+      },
+      "when": {
+        "en": "Others are short of capital or afraid of a bad year, and the largest possible loss can be stated in advance.",
+        "zh": "其他人資金不足或者怕業績難看，而最大損失又可以預先算出來的時候。"
+      },
+      "limits": {
+        "en": "The worst case must have a ceiling. He will not risk what he needs for money he does not need, at any odds.",
+        "zh": "最壞情況一定要有上限。為了不需要的錢去賭不能失去的東西，勝算再高他也不做。"
+      },
+      "from": 1990,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E030",
+          "source": "WB-S10",
+          "locator": "On super-catastrophe insurance",
+          "paraphrase": "He describes catastrophe cover as concentrating risk, so a given year brings either a large profit or a far larger loss."
+        },
+        {
+          "ref": "WB-E031",
+          "source": "WB-S16",
+          "locator": "On super-catastrophe insurance",
+          "paraphrase": "He takes uneven earnings gladly if the average is higher over time.",
+          "quote": {
+            "text": "much rather earn a lumpy 15% over time than a smooth 12%",
+            "lang": "en",
+            "translation": "寧願長遠賺取起伏不定的15%，也不要平穩的12%。"
+          }
+        },
+        {
+          "ref": "WB-E032",
+          "source": "WB-S42",
+          "locator": "On insurance float",
+          "paraphrase": "Berkshire took $10.2 billion from AIG to cover up to $20 billion of its old losses, which he calls the largest premium ever."
+        },
+        {
+          "ref": "WB-E033",
+          "source": "WB-S19",
+          "locator": "Answer on Long-Term Capital Management",
+          "paraphrase": "No odds justify risking what you need for money you do not need, which is his verdict on the Long-Term Capital partners."
+        },
+        {
+          "ref": "WB-E034",
+          "source": "WB-S24",
+          "locator": "Section on derivatives",
+          "paraphrase": "He calls derivatives time bombs for those who trade them and for the economy."
+        },
+        {
+          "ref": "WB-E035",
+          "source": "WB-S29",
+          "locator": "Section on derivatives",
+          "paraphrase": "Berkshire was party to 251 derivatives contracts. He believed each was mispriced in its favour and took personal responsibility for any loss."
+        }
+      ],
+      "decision": "WB-D10",
+      "contradiction": {
+        "text": {
+          "en": "In his letter for 2002 he called derivatives time bombs, while saying he sometimes used them himself. In 2008 Berkshire held 251 such contracts, which he defended as mispriced in its favour.",
+          "zh": "他在2002年的信中說衍生工具是計時炸彈，同時表示自己有時也會使用。到2008年，巴郡持有251張這類合約，他的解釋是定價對巴郡有利。"
+        },
+        "sources": [
+          "WB-S24",
+          "WB-S29"
+        ]
+      }
+    },
+    {
+      "id": "WB-P08",
+      "title": {
+        "en": "Guard reputation before money",
+        "zh": "先保聲譽，後保金錢"
+      },
+      "statement": {
+        "en": "He tells managers that money can be lost and reputation cannot. Each act must be fit for a front-page story by a smart and unfriendly reporter.",
+        "zh": "他告訴經理，錢可以輸，聲譽不可以。每個行為都要經得起一個精明而不友善的記者寫上頭版。"
+      },
+      "when": {
+        "en": "Something is legal and profitable but would be hard to explain in public, or the main defence is that everyone does it.",
+        "zh": "事情合法又賺錢，但很難公開解釋；或者唯一理由是人人都這樣做的時候。"
+      },
+      "limits": {
+        "en": "This is a rule about conduct. He tells managers that Berkshire can afford to lose money, even a lot of it.",
+        "zh": "這條規則管的是操守。生意上虧錢，就算數目很大，他說巴郡也承受得起。"
+      },
+      "from": 1985,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E036",
+          "source": "WB-S32",
+          "locator": "Memo to managers, July 2010",
+          "paraphrase": "Managers are told that Berkshire can bear losing a lot of money but no reputation at all.",
+          "quote": {
+            "text": "We can afford to lose money – even a lot of money.",
+            "lang": "en",
+            "translation": "我們輸得起錢，輸很多也可以。"
+          }
+        },
+        {
+          "ref": "WB-E037",
+          "source": "WB-S32",
+          "locator": "Memo to managers, July 2010",
+          "paraphrase": "Saying that others do it too is almost never a good reason for a business act, and never for a moral one."
+        },
+        {
+          "ref": "WB-E038",
+          "source": "WB-S28",
+          "locator": "Answer on guidance to managers",
+          "paraphrase": "Beyond obeying the law, managers should act so that a critical and clever reporter's story would not embarrass them at home."
+        }
+      ],
+      "decision": "WB-D06",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P09",
+      "title": {
+        "en": "Tell owners what you would want told",
+        "zh": "將心比心，向股東交代"
+      },
+      "statement": {
+        "en": "He treats shareholders as his partners. He reports the facts he would want in their place, including his own errors and whether the stock looks dear.",
+        "zh": "他把股東當作合夥人。換了自己是股東會想知道的事，他都會說，包括自己的錯誤，以及股價是否偏貴。"
+      },
+      "when": {
+        "en": "Writing to people whose money you manage, above all when the news is bad or the price flatters you.",
+        "zh": "向把錢交給你的人匯報時，尤其是消息不好，或者股價高得過分的時候。"
+      },
+      "limits": {
+        "en": "He keeps stock trades secret beyond what the law requires, since others would copy them.",
+        "zh": "買賣股票是例外，除了法律要求披露的，他一概不說，因為怕被人抄襲。"
+      },
+      "from": 1979,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E039",
+          "source": "WB-S02",
+          "locator": "On reporting to shareholders",
+          "paraphrase": "Shareholders should hear from him as frankly as he expects to hear from the managers of Berkshire's businesses."
+        },
+        {
+          "ref": "WB-E040",
+          "source": "WB-S18",
+          "locator": "Principle 12, on candid reporting",
+          "paraphrase": "He reports what he would want to know if he were the shareholder and someone else ran the company."
+        },
+        {
+          "ref": "WB-E041",
+          "source": "WB-S48",
+          "locator": "Opening section on mistakes",
+          "paraphrase": "He counts 16 uses of mistake or error in his letters for 2019 to 2023 and notes that many large companies used neither word."
+        },
+        {
+          "ref": "WB-E042",
+          "source": "WB-S15",
+          "locator": "On the planned Class B shares",
+          "paraphrase": "While selling the new shares, he told readers that neither he nor Munger would buy Berkshire at the current price."
+        },
+        {
+          "ref": "WB-E043",
+          "source": "WB-S18",
+          "locator": "Principle 13, on securities",
+          "paraphrase": "Stock purchases are the exception to his openness. He says only what the law requires, because good ideas can be copied."
+        }
+      ],
+      "decision": "WB-D09",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P10",
+      "title": {
+        "en": "Make each kept dollar earn its place",
+        "zh": "留下的每一元都要有回報"
+      },
+      "statement": {
+        "en": "Profit stays in the company only if each dollar should add at least a dollar of value. When Berkshire was smaller he often had to choose between a new business and buying his own shares. He buys them only below his estimate of value.",
+        "zh": "每一元盈利要能增加至少一元價值，才應該留在公司。巴郡規模較小時，他常要在收購生意和回購自己的股份之間取捨。只有股價低於他估算的價值，他才會回購。"
+      },
+      "when": {
+        "en": "The company has spare cash and must choose between growth, acquisitions, buybacks and dividends.",
+        "zh": "公司有多餘現金，要在擴充、收購、回購和派息之間選擇的時候。"
+      },
+      "limits": {
+        "en": "Buybacks come after the needs of the business and a full cash reserve. Above fair value they hurt those who stay.",
+        "zh": "回購要排在業務需要和充足現金儲備之後。高過合理價值去回購，會損害留下來的股東。"
+      },
+      "from": 1983,
+      "to": null,
+      "revised": {
+        "en": "In 2011 he set a buyback ceiling of 110% of book value and raised it to 120% in 2012. He later dropped book value as a guide and relied on his own estimate of value.",
+        "zh": "2011年他把回購上限定為帳面值的110%，2012年提高到120%。其後他不再以帳面值為準，改用自己估算的價值。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E044",
+          "source": "WB-S04",
+          "locator": "Owner-related business principles",
+          "paraphrase": "He checks whether each dollar kept in the company has, over time, added at least a dollar of market value for shareholders."
+        },
+        {
+          "ref": "WB-E045",
+          "source": "WB-S05",
+          "locator": "On dividend policy",
+          "paraphrase": "Profit should stay in the company only if each dollar kept is likely to add at least a dollar of market value."
+        },
+        {
+          "ref": "WB-E046",
+          "source": "WB-S21",
+          "locator": "On share repurchases",
+          "paraphrase": "A company should buy its own shares only with spare cash, below a cautious estimate of value, and with holders properly informed."
+        },
+        {
+          "ref": "WB-E047",
+          "source": "WB-S34",
+          "locator": "Section on share repurchases",
+          "paraphrase": "The first standing offer was to buy at up to 110% of book value. Only $67 million was spent before the price moved past it."
+        },
+        {
+          "ref": "WB-E048",
+          "source": "WB-S35",
+          "locator": "On share repurchases",
+          "paraphrase": "He raised the ceiling to 120% of book value when a large block came up at about 116%."
+        },
+        {
+          "ref": "WB-E049",
+          "source": "WB-S40",
+          "locator": "On share repurchases",
+          "paraphrase": "With three equal partners, buying one out below value gains the others money and paying above value costs them. Price decides everything."
+        },
+        {
+          "ref": "WB-E050",
+          "source": "WB-S46",
+          "locator": "On share repurchases",
+          "paraphrase": "Shareholders who stay lose when a company buys back at too high a price, and those who sell gain."
+        },
+        {
+          "ref": "WB-E051",
+          "source": "WB-S43",
+          "locator": "Opening section on book value",
+          "paraphrase": "After almost three decades he stops leading with the change in book value, because it no longer tracks what Berkshire is worth."
+        },
+        {
+          "ref": "WB-E156",
+          "source": "WB-S40",
+          "locator": "On share repurchases",
+          "paraphrase": "Berkshire once had to choose often between buying a business and buying its own shares. At its present size that choice seldom comes up."
+        }
+      ],
+      "decision": "WB-D16",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P11",
+      "title": {
+        "en": "Pay in cash, not your own shares",
+        "zh": "用現金付款，不用自己的股份"
+      },
+      "statement": {
+        "en": "He treats new shares as a slice of every business he already owns. He gives them up only if he gets as much value back, so he prefers cash.",
+        "zh": "發行新股，等於把手上所有生意切一份給人。得到的價值不少於付出的，他才肯發，所以寧願付現金。"
+      },
+      "when": {
+        "en": "A deal could be paid for in stock, or a banker says that shares make it affordable.",
+        "zh": "收購可以用股票付款，或者銀行家說用股票就負擔得起的時候。"
+      },
+      "limits": {
+        "en": "He will use some stock for a large business he wants to keep for good, and counts it as a cost.",
+        "zh": "遇到想永久持有的大企業，他會用一部分股票支付，但會計入成本。"
+      },
+      "from": 1982,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E052",
+          "source": "WB-S03",
+          "locator": "On issuing shares",
+          "paraphrase": "New Berkshire shares are given out only if the value received is at least as large."
+        },
+        {
+          "ref": "WB-E053",
+          "source": "WB-S17",
+          "locator": "A Confession",
+          "paraphrase": "Looking at the stock-only mergers together, apart from two with affiliates, he finds that his shareholders ended slightly worse off."
+        },
+        {
+          "ref": "WB-E054",
+          "source": "WB-S40",
+          "locator": "On the history of Berkshire's acquisitions",
+          "paraphrase": "Paying for General Re with 272,200 new shares raised the share count by 21.8% and gave away more than it brought in."
+        },
+        {
+          "ref": "WB-E055",
+          "source": "WB-S30",
+          "locator": "On paying for BNSF",
+          "paraphrase": "Stock covered about 30% of the total cost. He calls the choice a close one and would have refused if more shares were needed."
+        }
+      ],
+      "decision": "WB-D07",
+      "contradiction": {
+        "text": {
+          "en": "He broke his own rule at Dexter and General Re, and paid about 30% of the cost of BNSF in stock.",
+          "zh": "他在Dexter和通用再保險兩宗收購都破了例，買BNSF也有約30%成本用股票支付。"
+        },
+        "sources": [
+          "WB-S27",
+          "WB-S40",
+          "WB-S30"
+        ]
+      }
+    },
+    {
+      "id": "WB-P12",
+      "title": {
+        "en": "Tell non-specialists to index",
+        "zh": "勸非專業的人買指數基金"
+      },
+      "statement": {
+        "en": "For anyone who will not study businesses as a full-time job, he advises a very cheap index fund, bought over time and left alone. He warns that high fees and badly timed trading eat the return.",
+        "zh": "不打算全職研究企業的人，他建議分段買入收費極低的指數基金，然後不要動它。他提醒，高收費和亂選時機買賣都會蠶食回報。"
+      },
+      "when": {
+        "en": "Someone asks which shares to buy, or a large fund is about to pay several layers of managers.",
+        "zh": "有人問應該買甚麼股票，或者大型基金準備付費給幾層經理的時候。"
+      },
+      "limits": {
+        "en": "He exempts people who can value businesses. For them he thinks wide diversification is a mistake.",
+        "zh": "懂得為企業估值的人不在此列。他認為這些人廣泛分散反而是錯。"
+      },
+      "from": 1993,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E056",
+          "source": "WB-S13",
+          "locator": "On diversification",
+          "paraphrase": "Someone who knows nothing about individual companies can beat most professionals by buying an index fund at intervals."
+        },
+        {
+          "ref": "WB-E057",
+          "source": "WB-S16",
+          "locator": "Advice to individual investors",
+          "paraphrase": "For most investors, large or small, he recommends an index fund with very low fees."
+        },
+        {
+          "ref": "WB-E058",
+          "source": "WB-S19",
+          "locator": "Answer on diversification",
+          "paraphrase": "He would have at least 98% of investors spread widely and not trade, but calls that a mistake for a full-time analyst of businesses."
+        },
+        {
+          "ref": "WB-E059",
+          "source": "WB-S36",
+          "locator": "Some Thoughts About Investing",
+          "paraphrase": "He advised a trustee to hold 10% in short government bonds and 90% in a cheap S&P 500 fund."
+        }
+      ],
+      "decision": "WB-D12",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P13",
+      "title": {
+        "en": "Ignore forecasts and back America",
+        "zh": "不理預測，長線看好美國"
+      },
+      "statement": {
+        "en": "He gives no weight to economic or political forecasts. He assumes American business will grow over decades and buys good companies when frightening news makes them cheap.",
+        "zh": "經濟和政治預測，他一概不理。他假設美國企業幾十年後會更好，趁壞消息嚇怕市場、好公司變便宜時買入。"
+      },
+      "when": {
+        "en": "A sound purchase is about to be delayed because of rates, an election, a war or a falling market.",
+        "zh": "因為利率、選舉、戰爭或者跌市，差點要押後一宗好買賣的時候。"
+      },
+      "limits": {
+        "en": "It needs decades and no forced selling. He warns that Berkshire itself has fallen by about half three times.",
+        "zh": "要有幾十年時間，而且不會被迫賣出。他提醒股東，巴郡股價也曾三次跌去約一半。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E060",
+          "source": "WB-S14",
+          "locator": "On political and economic forecasts",
+          "paraphrase": "Big shocks over 30 years did not spoil good purchases, and many of his best came when fear of some event was greatest."
+        },
+        {
+          "ref": "WB-E061",
+          "source": "WB-S19",
+          "locator": "Answer on the economy and interest rates",
+          "paraphrase": "He has never bought or rejected a business on an economic view. Had he done so, he might have missed See's in 1972.",
+          "quote": {
+            "text": "I don’t think about the macro stuff.",
+            "lang": "en",
+            "translation": "我不去想宏觀經濟那些事。"
+          }
+        },
+        {
+          "ref": "WB-E062",
+          "source": "WB-S39",
+          "locator": "On the American economy",
+          "paraphrase": "He points to 240 years in which betting against the United States was a mistake and expects its innovation to continue."
+        },
+        {
+          "ref": "WB-E063",
+          "source": "WB-S51",
+          "locator": "On Berkshire's future",
+          "paraphrase": "He warns that Berkshire's stock has halved three times in 60 years, and expects both the country and the stock to recover."
+        }
+      ],
+      "decision": "WB-D14",
+      "contradiction": null
+    },
+    {
+      "id": "WB-P14",
+      "title": {
+        "en": "Pay people for what they control",
+        "zh": "按員工管得到的事給報酬"
+      },
+      "statement": {
+        "en": "He ties bonuses to one or two simple measures that the person can move, set for that business alone. He does not hand out options on the parent company.",
+        "zh": "花紅只看一兩個簡單指標，要是當事人自己影響得到，並按那門生意而定。他不會派發母公司認股權。"
+      },
+      "when": {
+        "en": "Designing pay for a manager or a team inside a larger group.",
+        "zh": "在大集團內，為一位經理或一個團隊設計薪酬的時候。"
+      },
+      "limits": {
+        "en": "It depends on measures that cannot be gamed and on units with separate results. He has less say where he is only a shareholder.",
+        "zh": "指標要難以造假，部門業績也要分得開。在他只是股東的公司，他的影響力就小得多。"
+      },
+      "from": 1994,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E064",
+          "source": "WB-S14",
+          "locator": "Section on compensation",
+          "paraphrase": "The head of Scott Fetzer was paid on that unit's results, since Berkshire's overall result was outside his control."
+        },
+        {
+          "ref": "WB-E065",
+          "source": "WB-S16",
+          "locator": "Section on GEICO",
+          "paraphrase": "Bonuses for dozens of GEICO's top executives rest on two measures: policy growth and the profit on established auto policies."
+        },
+        {
+          "ref": "WB-E066",
+          "source": "WB-S16",
+          "locator": "Section on GEICO",
+          "paraphrase": "He refuses to pay in Berkshire options because staff cannot influence what those end up being worth."
+        },
+        {
+          "ref": "WB-E067",
+          "source": "WB-S37",
+          "locator": "Chapter 7, on Coca-Cola's pay plan",
+          "paraphrase": "He told Coca-Cola's chief executive privately that the pay plan was excessive, then abstained from voting and explained why afterwards."
+        }
+      ],
+      "decision": "WB-D08",
+      "contradiction": {
+        "text": {
+          "en": "In 2014 he thought Coca-Cola's stock plan excessive, yet he abstained instead of voting against it and spoke publicly only afterwards.",
+          "zh": "2014年他認為可口可樂的股權計劃過分優厚，卻只投棄權票，沒有反對，事後才公開說明。"
+        },
+        "sources": [
+          "WB-S37"
+        ]
+      }
+    },
+    {
+      "id": "WB-P15",
+      "title": {
+        "en": "Keep a decent business you control",
+        "zh": "保留過得去的控股生意"
+      },
+      "statement": {
+        "en": "He does not sell a controlled company to lift the average return or to take a high bid. If it earns some cash and its people are good, it stays.",
+        "zh": "他不會為了提高平均回報，或者因為有人出高價，就賣掉控股公司。只要還有現金收入、人又可靠，就會留下。"
+      },
+      "when": {
+        "en": "A weak but honest unit drags the figures down, or a buyer offers a very good price.",
+        "zh": "一間表現較差但老實經營的公司拖低業績，或者有買家出很高價錢的時候。"
+      },
+      "limits": {
+        "en": "It ends when losses look permanent. It does not cover shares bought in the market.",
+        "zh": "虧損看來沒有盡頭，就會結束。在市場買入的股票也不在承諾之內。"
+      },
+      "from": 1968,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E068",
+          "source": "WB-S01",
+          "locator": "January 1968 letter, on controlled companies",
+          "paraphrase": "With people he likes and a return of 10 to 12%, he sees little sense in switching for a few points more."
+        },
+        {
+          "ref": "WB-E069",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "A low return alone is no reason for him to shut a business. Losses with no end in sight are."
+        },
+        {
+          "ref": "WB-E070",
+          "source": "WB-S18",
+          "locator": "Principle 11, on selling businesses",
+          "paraphrase": "He keeps weak controlled businesses if they produce some cash and he is happy with their managers and labour relations."
+        },
+        {
+          "ref": "WB-E071",
+          "source": "WB-S18",
+          "locator": "Principle 11, on selling businesses",
+          "paraphrase": "The promise covers companies Berkshire controls. It does not cover shares it holds in the market."
+        }
+      ],
+      "decision": "WB-D03",
+      "contradiction": {
+        "text": {
+          "en": "In January 2020 Berkshire agreed to sell its newspapers to Lee Enterprises for $140 million. He said Lee was best placed to run them through the industry's troubles.",
+          "zh": "2020年1月，巴郡同意以1.4億美元把旗下報紙賣給Lee Enterprises。他說Lee最有能力帶這些報紙度過行業困境。"
+        },
+        "sources": [
+          "WB-S55"
+        ]
+      }
+    },
+    {
+      "id": "WB-P16",
+      "title": {
+        "en": "Stop when the game no longer suits you",
+        "zh": "遊戲不再適合你就停手"
+      },
+      "statement": {
+        "en": "When his method stops finding bargains, he does less or gives the money back. He does not switch to a method he does not understand because others are getting rich with it.",
+        "zh": "當自己的方法找不到便宜貨，他會少做，甚至把錢還給人。別人用另一套方法發財，他不懂也不會跟。"
+      },
+      "when": {
+        "en": "Your approach lags a hot market and clients or colleagues push you to change it.",
+        "zh": "市場火熱而你的方法落後，客戶或同事都催你改變的時候。"
+      },
+      "limits": {
+        "en": "He may miss large gains for years, and has to tell a poor market for his method from a method that is out of date.",
+        "zh": "他可能連續多年錯過很大升幅，還要分清是市況不利，還是方法已經過時。"
+      },
+      "from": 1967,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E072",
+          "source": "WB-S01",
+          "locator": "October 1967 letter, on changed conditions",
+          "paraphrase": "He would give up easy profits before he took on a method he did not understand or had not made work."
+        },
+        {
+          "ref": "WB-E073",
+          "source": "WB-S21",
+          "locator": "On technology stocks",
+          "paraphrase": "He owned no technology shares because he could not tell which companies had a lasting advantage, and more study would not fix that."
+        },
+        {
+          "ref": "WB-E074",
+          "source": "WB-S01",
+          "locator": "May 1969 letter announcing his retirement plan",
+          "paraphrase": "He told partners he no longer fitted the market and would not gamble with their money to finish on a high note.",
+          "quote": {
+            "text": "I am not attuned to this market environment",
+            "lang": "en",
+            "translation": "我適應不了這個市場環境。"
+          }
+        },
+        {
+          "ref": "WB-E075",
+          "source": "WB-S41",
+          "locator": "Answer comparing IBM and Apple",
+          "paraphrase": "He says he was wrong about IBM, and that Apple is a different kind of judgment because it sells to consumers."
+        }
+      ],
+      "decision": "WB-D02",
+      "contradiction": {
+        "text": {
+          "en": "From 2011 he bought a large stake in IBM, a technology company, and later said he had been wrong about it.",
+          "zh": "2011年起，他大手買入科技公司IBM，後來承認看錯。"
+        },
+        "sources": [
+          "WB-S34",
+          "WB-S41"
+        ]
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "WB-D01",
+      "year": 1972,
+      "title": {
+        "en": "Bought See's Candy for $25 million",
+        "zh": "以2,500萬美元買下時思糖果"
+      },
+      "situation": {
+        "en": "A candy maker was for sale. It used little capital and could charge more than it did. His habit was to buy ordinary companies at very low prices.",
+        "zh": "一間糖果公司放售，佔用資金很少，價錢還有上調空間。他當時習慣用很低的價錢買普通公司。"
+      },
+      "choice": {
+        "en": "He bought it through Blue Chip Stamps because he saw room to raise prices, but refused to go above $25 million when the owners asked $30 million.",
+        "zh": "他看出這間公司有加價空間，於是經藍籌印花公司買下；賣方開價3,000萬美元，他堅持不付多過2,500萬美元。"
+      },
+      "outcome": {
+        "en": "In 20 years it passed on $410 million before tax while keeping only $18 million to grow. He says they were lucky the seller accepted.",
+        "zh": "二十年間，它只留下1,800萬美元作發展，交出4.1億美元稅前利潤。他說賣方肯接受是他們好運。"
+      },
+      "principles": [
+        "WB-P02",
+        "WB-P03",
+        "WB-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E076",
+          "source": "WB-S11",
+          "locator": "On twenty years of See's Candy",
+          "paraphrase": "He and Munger saw that See's could charge more. He admits their refusal to go above $25 million could have lost them the deal."
+        },
+        {
+          "ref": "WB-E077",
+          "source": "WB-S11",
+          "locator": "On twenty years of See's Candy",
+          "paraphrase": "Over 20 years See's needed only $18 million of its own earnings and passed on $410 million before tax for use elsewhere."
+        },
+        {
+          "ref": "WB-E078",
+          "source": "WB-S38",
+          "locator": "On Munger's part in Berkshire",
+          "paraphrase": "He credits Munger with the plan for modern Berkshire, which put business quality ahead of a low price."
+        },
+        {
+          "ref": "WB-E079",
+          "source": "WB-S19",
+          "locator": "Answer on the economy and interest rates",
+          "paraphrase": "He has never bought or rejected a business on an economic view. Had he done so, he might have missed See's in 1972."
+        }
+      ]
+    },
+    {
+      "id": "WB-D02",
+      "year": 1969,
+      "title": {
+        "en": "Closed his partnership in a hot market",
+        "zh": "市場火熱時結束合夥基金"
+      },
+      "situation": {
+        "en": "He felt out of step with the market. The fund's size had become a drag, and he had almost no good ideas left.",
+        "zh": "他覺得自己和市場格格不入，基金規模又成了負擔，好主意差不多用完。"
+      },
+      "choice": {
+        "en": "He decided to retire from it and return the money, with an offer to suggest another manager.",
+        "zh": "他決定退下來，把錢還給合夥人，並提出為他們推薦另一位經理。"
+      },
+      "outcome": {
+        "en": "He planned to sell most holdings during 1969 and be left mainly with the controlled companies. Small leftovers would take years to clear.",
+        "zh": "他計劃在1969年內賣出大部分持股，主要剩下控股公司。零碎的持股要幾年才清理完。"
+      },
+      "principles": [
+        "WB-P16",
+        "WB-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E080",
+          "source": "WB-S01",
+          "locator": "May 1969 letter announcing his retirement plan",
+          "paraphrase": "He told partners he no longer fitted the market and would not gamble with their money to finish on a high note."
+        },
+        {
+          "ref": "WB-E081",
+          "source": "WB-S01",
+          "locator": "May 1969 letter announcing his retirement plan",
+          "paraphrase": "He planned to give formal notice of retirement before the year ended, and to propose another manager to partners who wanted one."
+        },
+        {
+          "ref": "WB-E082",
+          "source": "WB-S01",
+          "locator": "October 1967 letter, on changed conditions",
+          "paraphrase": "He would give up easy profits before he took on a method he did not understand or had not made work."
+        }
+      ]
+    },
+    {
+      "id": "WB-D03",
+      "year": 1985,
+      "title": {
+        "en": "Closed Berkshire's textile mills",
+        "zh": "結束巴郡的紡織業務"
+      },
+      "situation": {
+        "en": "Berkshire's original textile business had struggled for two decades. New equipment and the purchase of another mill had not saved it.",
+        "zh": "巴郡原有的紡織業務掙扎了二十年，換過設備、收購過另一間紡織廠，都救不回來。"
+      },
+      "choice": {
+        "en": "He had kept it for its people and managers. When losses looked endless he shut it.",
+        "zh": "他為了員工和管理層一直保留這門生意，直到虧損看來沒有盡頭才結束。"
+      },
+      "outcome": {
+        "en": "The equipment sold for almost nothing, and after costs the sale brought in less than zero.",
+        "zh": "設備幾乎賣不到錢，扣除開支後，結果是負數。"
+      },
+      "principles": [
+        "WB-P15"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E083",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "In July 1985 he decided to close the textile operation, about 20 years after his partnership took control of Berkshire."
+        },
+        {
+          "ref": "WB-E084",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "He had kept the mills for the jobs they gave, for frank and hard-working managers, for a cooperative workforce and for a hoped-for modest return."
+        },
+        {
+          "ref": "WB-E085",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "Looms bought in 1981 for $5,000 each went for scrap at $26, and the sale as a whole brought in less than nothing."
+        },
+        {
+          "ref": "WB-E086",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "A low return alone is no reason for him to shut a business. Losses with no end in sight are."
+        }
+      ]
+    },
+    {
+      "id": "WB-D04",
+      "year": 1986,
+      "title": {
+        "en": "Bought a Nebraska farm on its crop income",
+        "zh": "按收成買下內布拉斯加農場"
+      },
+      "situation": {
+        "en": "Farm prices had collapsed after a bubble, and a federal agency was selling land from failed banks. He knew nothing about farming.",
+        "zh": "農地泡沫爆破後價格大跌，聯邦機構正在出售倒閉銀行的土地。他對耕種一竅不通。"
+      },
+      "choice": {
+        "en": "He estimated crops and costs, saw a normal return of about 10%, and paid $280,000, knowing that nothing would force him to sell.",
+        "zh": "他估算收成和開支，得出正常回報約10%，於是付出28萬美元，也知道日後沒有人能逼他賣。"
+      },
+      "outcome": {
+        "en": "By his 2013 letter, earnings had tripled and the farm was worth at least five times the price.",
+        "zh": "到他寫2013年的信時，盈利已是三倍，農場價值是買入價的五倍或以上。"
+      },
+      "principles": [
+        "WB-P01",
+        "WB-P13"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E087",
+          "source": "WB-S36",
+          "locator": "Some Thoughts About Investing",
+          "paraphrase": "In 1986 he paid $280,000 for a 400-acre farm sold by a federal agency. From crop yields and running costs he worked out a normal return of about 10%."
+        },
+        {
+          "ref": "WB-E088",
+          "source": "WB-S36",
+          "locator": "Some Thoughts About Investing",
+          "paraphrase": "After 28 years the farm earned three times as much and was worth at least five times its cost."
+        }
+      ]
+    },
+    {
+      "id": "WB-D05",
+      "year": 1986,
+      "title": {
+        "en": "Let National Indemnity shrink for 13 years",
+        "zh": "讓國民保險公司連續收縮13年"
+      },
+      "situation": {
+        "en": "After 1986, rivals cut insurance prices. Matching them would have kept National Indemnity's sales up.",
+        "zh": "1986年後，同行紛紛減價。國民保險公司只要跟隨，就可以保住生意額。"
+      },
+      "choice": {
+        "en": "He let volume fall and promised that nobody would be dismissed because of it.",
+        "zh": "他任由生意額下跌，並保證不會因此裁員。"
+      },
+      "outcome": {
+        "en": "Premiums dropped by about 85% by 1999, yet every year from 1986 to 1999 made an underwriting profit. Volume passed its old peak in 2003.",
+        "zh": "到1999年，保費少了約85%，但1986至1999年每年都有承保利潤。2003年，生意額超越舊高位。"
+      },
+      "principles": [
+        "WB-P06"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E089",
+          "source": "WB-S25",
+          "locator": "Table on National Indemnity, 1980 to 2004",
+          "paraphrase": "Written premium fell from $366.2 million in 1986 to $54.5 million in 1999, while staff fell from 403 to 222. Every year in that span made an underwriting profit."
+        },
+        {
+          "ref": "WB-E090",
+          "source": "WB-S25",
+          "locator": "Portrait of a Disciplined Underwriter",
+          "paraphrase": "Staff at National Indemnity are promised that falling volume will not cost them their jobs, so they need not justify underpriced policies."
+        }
+      ]
+    },
+    {
+      "id": "WB-D06",
+      "year": 1991,
+      "title": {
+        "en": "Took over Salomon in a crisis",
+        "zh": "在危機中接手所羅門"
+      },
+      "situation": {
+        "en": "Berkshire had a large investment in Salomon when serious wrongdoing came to light at the Wall Street firm and it needed a new chairman.",
+        "zh": "巴郡在所羅門有大額投資。這間華爾街公司爆出嚴重違規，要找新主席。"
+      },
+      "choice": {
+        "en": "He became interim chairman and faced the press the same day, calling the conduct inexcusable.",
+        "zh": "他出任臨時主席，當日就面對記者，直指事件不可原諒。"
+      },
+      "outcome": {
+        "en": "He left after ten months. The firm survived and reported record profit at its securities arm in 1992.",
+        "zh": "他做了十個月後離任。公司保住了，旗下證券業務1992年錄得破紀錄的利潤。"
+      },
+      "principles": [
+        "WB-P08"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E091",
+          "source": "WB-S11",
+          "locator": "A Second Job",
+          "paraphrase": "He became interim chairman of Salomon on August 18, 1991, after events there that he assumes every reader knows."
+        },
+        {
+          "ref": "WB-E092",
+          "source": "WB-S33",
+          "locator": "Opening statement, recalling Salomon",
+          "paraphrase": "Facing the press on his first day at Salomon, he called what had happened inexplicable and inexcusable."
+        },
+        {
+          "ref": "WB-E093",
+          "source": "WB-S12",
+          "locator": "The Salomon Interlude",
+          "paraphrase": "He left after ten months. A Fortune survey then ranked Salomon second of 311 companies for improvement in reputation."
+        }
+      ]
+    },
+    {
+      "id": "WB-D07",
+      "year": 1993,
+      "title": {
+        "en": "Paid for Dexter Shoe in Berkshire stock",
+        "zh": "用巴郡股票買下Dexter鞋廠"
+      },
+      "situation": {
+        "en": "He thought the shoe maker one of the best-run companies he had seen, and judged its advantage to be lasting.",
+        "zh": "他認為這間鞋廠是他見過管理得最好的公司之一，並判斷它的優勢可以持久。"
+      },
+      "choice": {
+        "en": "He agreed to pay $433 million, all in Berkshire shares.",
+        "zh": "他同意付出4.33億美元，全部用巴郡股票支付。"
+      },
+      "outcome": {
+        "en": "The advantage vanished within a few years. In his letter for 2007 he put the cost at $3.5 billion, because the shares given away had risen so much.",
+        "zh": "優勢幾年內就消失。由於送出的股票大升，他在2007年的信中估計真正代價是35億美元。"
+      },
+      "principles": [
+        "WB-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E094",
+          "source": "WB-S13",
+          "locator": "On the Dexter Shoe purchase",
+          "paraphrase": "At the time he told shareholders that Dexter needed no repair and ranked it among the best-managed firms he had come across."
+        },
+        {
+          "ref": "WB-E095",
+          "source": "WB-S27",
+          "locator": "On his acquisition mistakes",
+          "paraphrase": "He bought Dexter Shoe in 1993 for $433 million in stock, and its competitive advantage was gone within a few years."
+        },
+        {
+          "ref": "WB-E096",
+          "source": "WB-S27",
+          "locator": "On his acquisition mistakes",
+          "paraphrase": "Because he paid in shares, he puts the real cost at $3.5 billion and calls it his worst deal so far.",
+          "quote": {
+            "text": "To date, Dexter is the worst deal that I’ve made.",
+            "lang": "en",
+            "translation": "到目前為止，Dexter是我做過最差的交易。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "WB-D08",
+      "year": 1996,
+      "title": {
+        "en": "Tied GEICO bonuses to two numbers",
+        "zh": "GEICO花紅只看兩個數字"
+      },
+      "situation": {
+        "en": "Berkshire had just bought all of GEICO and wanted its staff to share the chief executive's focus.",
+        "zh": "巴郡剛買下整間GEICO，想員工和行政總裁一樣專注。"
+      },
+      "choice": {
+        "en": "He based bonuses and profit sharing on policy growth and the profit of established policies, and gave no Berkshire options.",
+        "zh": "他規定花紅和分紅只看保單增長和舊保單的利潤，不派巴郡認股權。"
+      },
+      "outcome": {
+        "en": "In 1996 results went past the top of the profit-sharing chart.",
+        "zh": "1996年的成績超出了分紅圖表的上限。"
+      },
+      "principles": [
+        "WB-P14"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E097",
+          "source": "WB-S16",
+          "locator": "Section on GEICO",
+          "paraphrase": "Bonuses for dozens of GEICO's top executives rest on two measures: policy growth and the profit on established auto policies."
+        },
+        {
+          "ref": "WB-E098",
+          "source": "WB-S16",
+          "locator": "Section on GEICO",
+          "paraphrase": "All 9,000 staff could follow the figures behind their profit sharing, and the 1996 result went beyond the top of the chart."
+        },
+        {
+          "ref": "WB-E099",
+          "source": "WB-S16",
+          "locator": "Section on GEICO",
+          "paraphrase": "He refuses to pay in Berkshire options because staff cannot influence what those end up being worth."
+        }
+      ]
+    },
+    {
+      "id": "WB-D09",
+      "year": 1996,
+      "title": {
+        "en": "Sold Class B shares to block copycats",
+        "zh": "發行B股，擋住仿製基金"
+      },
+      "situation": {
+        "en": "Promoters planned costly trusts that would hold Berkshire shares and be sold to small investors on his past record.",
+        "zh": "有人計劃推出收費高昂的信託，持有巴郡股票，再用他的往績向小投資者推銷。"
+      },
+      "choice": {
+        "en": "He offered a low-priced share class himself, and wrote that he would not buy Berkshire at that price.",
+        "zh": "他自己推出低價股份，同時寫明以當時股價，他自己也不會買。"
+      },
+      "outcome": {
+        "en": "The shares were sold in 1996. He says some people were shocked that he had called the stock not undervalued.",
+        "zh": "B股在1996年發售。他說自己指出股價沒有被低估，有些人聽了大感震驚。"
+      },
+      "principles": [
+        "WB-P09"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E100",
+          "source": "WB-S15",
+          "locator": "On the planned Class B shares",
+          "paraphrase": "He issued a cheaper share class to undercut high-fee trusts that promoters were about to sell as copies of Berkshire."
+        },
+        {
+          "ref": "WB-E101",
+          "source": "WB-S15",
+          "locator": "On the planned Class B shares",
+          "paraphrase": "While selling the new shares, he told readers that neither he nor Munger would buy Berkshire at the current price."
+        },
+        {
+          "ref": "WB-E102",
+          "source": "WB-S18",
+          "locator": "Principle 10, on issuing shares",
+          "paraphrase": "He reminds readers that he told buyers of the 1996 Class B shares that the stock was not undervalued, which shocked some people."
+        }
+      ]
+    },
+    {
+      "id": "WB-D10",
+      "year": 1996,
+      "title": {
+        "en": "Insured California against earthquakes alone",
+        "zh": "獨力承保加州地震風險"
+      },
+      "situation": {
+        "en": "A new state earthquake insurer needed cover. The possible loss was more than twice that of the Florida storm contract Berkshire had signed that year.",
+        "zh": "加州新成立的地震保險機構需要再保險，可能的損失是巴郡同年那張佛羅里達州颶風合約的兩倍多。"
+      },
+      "choice": {
+        "en": "He took the policy, passed on none of the risk and told shareholders the worst loss he could foresee after tax.",
+        "zh": "他接下保單，沒有把風險分給別人，並向股東說明最壞的稅後損失。"
+      },
+      "outcome": {
+        "en": "He put the worst case for such covers at about $600 million, under 3% of book value. The sources read do not report the final result.",
+        "zh": "他估計這類保單最壞損失約6億美元，不足帳面值3%。已閱讀的來源沒有提到最終結果。"
+      },
+      "principles": [
+        "WB-P07"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E103",
+          "source": "WB-S16",
+          "locator": "On super-catastrophe insurance",
+          "paraphrase": "Berkshire kept the whole risk on the California Earthquake Authority policy, where the possible loss was more than double that of its Florida hurricane contract."
+        },
+        {
+          "ref": "WB-E104",
+          "source": "WB-S16",
+          "locator": "On super-catastrophe insurance",
+          "paraphrase": "He put the after-tax worst case for the large catastrophe covers at about $600 million, under 3% of book value."
+        }
+      ]
+    },
+    {
+      "id": "WB-D11",
+      "year": 2005,
+      "title": {
+        "en": "Agreed to buy Forest River in one week",
+        "zh": "一星期內談成收購Forest River"
+      },
+      "situation": {
+        "en": "A go-between faxed him details of a recreational vehicle maker he had never heard of, with the owner's price.",
+        "zh": "中間人傳真給他，介紹一間他從未聽過的旅行車廠，並附上東主的開價。"
+      },
+      "choice": {
+        "en": "He asked for figures, made an offer the next day, took the owner's value for extra property and let him set his own pay.",
+        "zh": "他索取數字，翌日出價，物業照東主的估值計算，連東主的薪酬也由對方自己定。"
+      },
+      "outcome": {
+        "en": "They shook hands within a week. He says no competitor came close to the owner's results over the next 19 years.",
+        "zh": "雙方一星期內握手成交。他說之後19年，沒有對手追得上這位東主的成績。"
+      },
+      "principles": [
+        "WB-P03",
+        "WB-P04"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E105",
+          "source": "WB-S26",
+          "locator": "On the Forest River purchase",
+          "paraphrase": "A fax about a company he did not know arrived on June 21. He asked for figures, made an offer the next day and shook hands on June 28."
+        },
+        {
+          "ref": "WB-E106",
+          "source": "WB-S48",
+          "locator": "Pete Liegl: One of a Kind",
+          "paraphrase": "He took the seller's own value for some extra property without an appraisal, and agreed in advance to whatever pay the seller named.",
+          "quote": {
+            "text": "whatever he said, I would accept",
+            "lang": "en",
+            "translation": "他說多少，我都接受。"
+          }
+        },
+        {
+          "ref": "WB-E107",
+          "source": "WB-S48",
+          "locator": "Pete Liegl: One of a Kind",
+          "paraphrase": "Liegl asked for $100,000 a year plus 10% of the growth in earnings, and in Buffett's view outdid every rival for 19 years."
+        }
+      ]
+    },
+    {
+      "id": "WB-D12",
+      "year": 2007,
+      "title": {
+        "en": "Bet an index fund against hedge funds",
+        "zh": "用指數基金和對沖基金打賭"
+      },
+      "situation": {
+        "en": "He had argued that investors as a group lose to a cheap index fund once professional fees are paid.",
+        "zh": "他一直認為，扣除專業管理費後，投資者整體會輸給低收費的指數基金。"
+      },
+      "choice": {
+        "en": "He publicly offered $500,000 on an S&P 500 fund over ten years. One manager, Ted Seides, took it.",
+        "zh": "他公開拿出50萬美元，賭標普500基金十年內勝出。只有一位經理Ted Seides應戰。"
+      },
+      "outcome": {
+        "en": "From 2008 to 2017 the index fund gained 125.8%. The five funds of hedge funds gained between 2.8% and 87.7%.",
+        "zh": "2008至2017年，指數基金上升125.8%，五隻對沖基金組合的升幅由2.8%至87.7%不等。"
+      },
+      "principles": [
+        "WB-P12"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E108",
+          "source": "WB-S40",
+          "locator": "On his ten-year wager",
+          "paraphrase": "He offered $500,000 on an index fund against any set of five or more hedge funds an expert could choose. Only Ted Seides accepted."
+        },
+        {
+          "ref": "WB-E109",
+          "source": "WB-S42",
+          "locator": "Final results of the ten-year wager",
+          "paraphrase": "The index fund gained 125.8% over the ten years to 2017. The best of the five funds of hedge funds gained 87.7%."
+        }
+      ]
+    },
+    {
+      "id": "WB-D13",
+      "year": 2008,
+      "title": {
+        "en": "Lent to strong companies in the panic",
+        "zh": "金融海嘯中借錢給大企業"
+      },
+      "situation": {
+        "en": "Credit markets had seized up, and even Goldman Sachs and General Electric wanted money on dear terms.",
+        "zh": "信貸市場停頓，連高盛和通用電氣都要付高昂代價集資。"
+      },
+      "choice": {
+        "en": "He invested $14.5 billion at high yields with equity rights attached, and sold some shares to keep Berkshire's cash ample.",
+        "zh": "他投入145億美元，換取高息和股權，同時賣掉部分股票，確保巴郡現金充裕。"
+      },
+      "outcome": {
+        "en": "He was pleased with the income from the new holdings but sorry to have sold some of the old ones.",
+        "zh": "新投資的利息收入令他滿意，但要賣掉部分舊有持股，他覺得可惜。"
+      },
+      "principles": [
+        "WB-P05"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E110",
+          "source": "WB-S29",
+          "locator": "On the year's good and bad decisions",
+          "paraphrase": "In 2008 he put $14.5 billion into high-yielding securities of Wrigley, Goldman Sachs and General Electric, each with a share in the equity added."
+        },
+        {
+          "ref": "WB-E111",
+          "source": "WB-S29",
+          "locator": "On the year's good and bad decisions",
+          "paraphrase": "He sold shares he would rather have kept so that Berkshire still had ample cash after its large purchases."
+        }
+      ]
+    },
+    {
+      "id": "WB-D14",
+      "year": 2009,
+      "title": {
+        "en": "Bought the BNSF railroad after the crash",
+        "zh": "金融海嘯後買下BNSF鐵路"
+      },
+      "situation": {
+        "en": "A year after the panic, Berkshire held a great deal of cash and already owned part of the railroad.",
+        "zh": "金融海嘯過後一年，巴郡手持大量現金，並已持有這間鐵路公司的部分股份。"
+      },
+      "choice": {
+        "en": "He bought the rest, using $22 billion of cash and paying about 30% of the total cost in stock.",
+        "zh": "他買下其餘股份，動用220億美元現金，總成本約30%用股票支付。"
+      },
+      "outcome": {
+        "en": "In his letter for 2010 he expected it to lift normal pre-tax earning power by nearly 40%. Berkshire's share count rose by 6%.",
+        "zh": "他在2010年的信中估計，這間公司會令巴郡正常的稅前盈利能力增加近四成。巴郡股數則增加6%。"
+      },
+      "principles": [
+        "WB-P11"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E112",
+          "source": "WB-S30",
+          "locator": "On paying for BNSF",
+          "paraphrase": "The railroad let him put $22 billion of cash into a business he understood, and he also expected to invest more there later."
+        },
+        {
+          "ref": "WB-E113",
+          "source": "WB-S30",
+          "locator": "On paying for BNSF",
+          "paraphrase": "Stock covered about 30% of the total cost. He calls the choice a close one and would have refused if more shares were needed."
+        },
+        {
+          "ref": "WB-E114",
+          "source": "WB-S32",
+          "locator": "Opening section on BNSF",
+          "paraphrase": "After a year he expected the railroad to add nearly 40% to Berkshire's normal pre-tax earning power."
+        }
+      ]
+    },
+    {
+      "id": "WB-D15",
+      "year": 2011,
+      "title": {
+        "en": "Did not question a trusted manager",
+        "zh": "沒有追問信任的經理"
+      },
+      "situation": {
+        "en": "David Sokol, who ran Berkshire businesses, suggested buying Lubrizol and mentioned that he owned the stock.",
+        "zh": "負責巴郡多項業務的索科爾提議收購路博潤，並提到自己持有它的股票。"
+      },
+      "choice": {
+        "en": "Buffett did not ask when he had bought it, and went ahead with the purchase.",
+        "zh": "畢菲特沒有問他何時買入，繼續推進收購。"
+      },
+      "outcome": {
+        "en": "Sokol had bought the week before. Buffett told shareholders that not asking was a big mistake and that the conduct was inexcusable.",
+        "zh": "原來索科爾一星期前才買入。畢菲特向股東承認，沒有追問是大錯，並說這種行為不可原諒。"
+      },
+      "principles": [
+        "WB-P04",
+        "WB-P08"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E115",
+          "source": "WB-S33",
+          "locator": "Opening statement on David Sokol and Lubrizol",
+          "paraphrase": "When Sokol said he owned the stock, Buffett did not ask when he had bought it. He calls that a big mistake."
+        },
+        {
+          "ref": "WB-E116",
+          "source": "WB-S33",
+          "locator": "Opening statement on David Sokol and Lubrizol",
+          "paraphrase": "Sokol had bought a significant amount of the stock the week before raising the company with him, and had not mentioned his contact with Citigroup."
+        }
+      ]
+    },
+    {
+      "id": "WB-D16",
+      "year": 2020,
+      "title": {
+        "en": "Spent $24.7 billion on Berkshire's shares",
+        "zh": "用247億美元回購巴郡股份"
+      },
+      "situation": {
+        "en": "Berkshire had more than enough cash and made no large acquisition that year.",
+        "zh": "巴郡現金非常充裕，而那一年沒有作出大型收購。"
+      },
+      "choice": {
+        "en": "He bought back the equivalent of 80,998 Class A shares, judging them to be below their value.",
+        "zh": "他判斷股價低於價值，回購了相當於80,998股A股。"
+      },
+      "outcome": {
+        "en": "Each remaining owner's share of every Berkshire business rose by 5.2% that year.",
+        "zh": "那一年，留下來的股東在巴郡每門生意的權益都增加了5.2%。"
+      },
+      "principles": [
+        "WB-P10"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E117",
+          "source": "WB-S44",
+          "locator": "On Berkshire's repurchases",
+          "paraphrase": "Berkshire spent $24.7 billion on its own shares in 2020, which raised each remaining holder's stake by 5.2%."
+        },
+        {
+          "ref": "WB-E118",
+          "source": "WB-S44",
+          "locator": "Opening section on 2020 results",
+          "paraphrase": "He reports missing both aims for 2020: no large business was bought, and operating earnings fell."
+        },
+        {
+          "ref": "WB-E119",
+          "source": "WB-S44",
+          "locator": "On Berkshire's repurchases",
+          "paraphrase": "He says he would not buy Berkshire at every price and criticises chief executives who buy more when shares are dear."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "WB-M01",
+      "title": {
+        "en": "Owner earnings",
+        "zh": "擁有人盈利"
+      },
+      "text": {
+        "en": "The cash left after a business spends what it needs to hold its place. He uses it in place of accounting profit, and accepts that the spending is a guess.",
+        "zh": "扣除維持現有地位所需的開支後，剩下的現金。他用這個數字代替會計利潤，並接受當中的開支只是估計。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E120",
+          "source": "WB-S07",
+          "locator": "Appendix on purchase-price accounting and owner earnings",
+          "paraphrase": "For valuation he prefers a cash figure for owners over reported profit, although the spending needed to hold the business's position has to be guessed."
+        }
+      ]
+    },
+    {
+      "id": "WB-M02",
+      "title": {
+        "en": "The castle and its moat",
+        "zh": "城堡和護城河"
+      },
+      "text": {
+        "en": "A profitable business is a castle that others will attack. He asks what the moat is, whether he understands it and whether it is growing wider.",
+        "zh": "賺錢的生意像城堡，一定有人來攻。他會問護城河是甚麼、自己看不看得懂、它有沒有越來越闊。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E121",
+          "source": "WB-S19",
+          "locator": "Answer on moats",
+          "paraphrase": "He pictures a business as a castle that others will attack, and wants one that he can understand and that has a moat."
+        },
+        {
+          "ref": "WB-E122",
+          "source": "WB-S27",
+          "locator": "The Great, the Good and the Gruesome",
+          "paraphrase": "High returns attract attackers, so a great business needs a lasting barrier such as low costs or a strong brand."
+        },
+        {
+          "ref": "WB-E123",
+          "source": "WB-S26",
+          "locator": "On widening the moat",
+          "paraphrase": "When this year's profit and the long-term competitive position pull in different directions, managers should protect the position."
+        }
+      ]
+    },
+    {
+      "id": "WB-M03",
+      "title": {
+        "en": "Mr. Market",
+        "zh": "市場先生"
+      },
+      "text": {
+        "en": "The market is a moody partner who names a price every day. You may trade with him or ignore him. His mood says nothing about what the business is worth.",
+        "zh": "市場像一個情緒不穩的合夥人，每天報一個價。你可以和他交易，也可以不理他。他的心情和企業值多少錢無關。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E124",
+          "source": "WB-S08",
+          "locator": "On marketable securities",
+          "paraphrase": "Graham's Mr. Market offers a price every day, swings between high spirits and gloom, and can be ignored at no cost."
+        }
+      ]
+    },
+    {
+      "id": "WB-M04",
+      "title": {
+        "en": "Birds in the bush",
+        "zh": "林中有幾隻鳥"
+      },
+      "text": {
+        "en": "Any investment comes down to three questions. How sure are you of the cash, when will it come and how much, and what does a safe bond pay?",
+        "zh": "任何投資都可以歸結為三個問題：現金有多確定？何時有、有多少？安全的債券又付多少利息？"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E125",
+          "source": "WB-S22",
+          "locator": "On Aesop and valuation",
+          "paraphrase": "He turns Aesop's bird in the bush into three questions, on certainty, on timing and amount, and on the risk-free rate."
+        }
+      ]
+    },
+    {
+      "id": "WB-M05",
+      "title": {
+        "en": "The institutional imperative",
+        "zh": "機構慣性"
+      },
+      "text": {
+        "en": "Organisations resist change, spend whatever cash they have, find studies to support the boss and copy their peers. He looks for managers who hold out against this.",
+        "zh": "機構會抗拒改變，有錢就花，替上司的想法找數據，又愛模仿同行。他要找頂得住這股力量的管理層。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E126",
+          "source": "WB-S09",
+          "locator": "Mistakes of the First Twenty-Five Years",
+          "paraphrase": "Sensible managers still resist change, find uses for spare cash, justify the boss's wishes and copy their peers."
+        }
+      ]
+    },
+    {
+      "id": "WB-M06",
+      "title": {
+        "en": "Float",
+        "zh": "浮存金"
+      },
+      "text": {
+        "en": "Insurance customers pay now and claim later. If underwriting breaks even, the money held in between is a free loan. Careful pricing therefore comes before growth.",
+        "zh": "投保人先付保費，日後才索償。承保只要不蝕，中間持有的錢就等於免息貸款，所以小心定價比追求增長重要。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E127",
+          "source": "WB-S30",
+          "locator": "Section on insurance",
+          "paraphrase": "Insurers collect first and pay later. If underwriting also breaks even or better, the money held in between costs nothing."
+        }
+      ]
+    },
+    {
+      "id": "WB-M07",
+      "title": {
+        "en": "Great, good and gruesome",
+        "zh": "偉大、良好和糟糕"
+      },
+      "text": {
+        "en": "He sorts businesses by how much new capital they need to grow. The best need little, and the worst grow fast while absorbing money and earning almost nothing.",
+        "zh": "他按增長需要多少新資金，把生意分類。最好的幾乎不用加錢，最差的增長快、不斷吃錢，卻賺不到甚麼。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E128",
+          "source": "WB-S11",
+          "locator": "On twenty years of See's Candy",
+          "paraphrase": "Over 20 years See's needed only $18 million of its own earnings and passed on $410 million before tax for use elsewhere."
+        },
+        {
+          "ref": "WB-E129",
+          "source": "WB-S27",
+          "locator": "The Great, the Good and the Gruesome",
+          "paraphrase": "The worst kind of business grows fast, swallows capital and earns little, and airlines are his example."
+        }
+      ]
+    }
+  ],
+  "asksFirst": [
+    {
+      "en": "How much cash can an owner take out of this, when, and how sure am I?",
+      "zh": "擁有人可以從中拿到多少現金？甚麼時候？我有多肯定？"
+    },
+    {
+      "en": "Could it raise its price tomorrow and keep its customers?",
+      "zh": "它明天加價，客人會留下來嗎？"
+    },
+    {
+      "en": "What is the price? Name one figure.",
+      "zh": "開價多少？只說一個數字。"
+    },
+    {
+      "en": "Will the person who built it still want to run it after being paid?",
+      "zh": "創辦人收了錢之後，還想繼續打理嗎？"
+    },
+    {
+      "en": "If everything went wrong at once, would we still need nobody's help?",
+      "zh": "所有壞事同時發生，我們是不是仍然不用求人？"
+    }
+  ],
+  "stopsWhen": [
+    {
+      "en": "The worst loss has no ceiling, or it would put something he needs at risk.",
+      "zh": "最壞的損失沒有上限，或者會危及他不能失去的東西。"
+    },
+    {
+      "en": "He would have to issue shares worth more than what he gets.",
+      "zh": "要發行的股份，價值高過換來的東西。"
+    },
+    {
+      "en": "It is an auction, or the price is still open.",
+      "zh": "那是一場拍賣，或者價錢還未定。"
+    },
+    {
+      "en": "He would not want to read about it on the front page.",
+      "zh": "事情登上報紙頭版，他會覺得難堪。"
+    }
+  ],
+  "procedure": [
+    {
+      "en": "Decide whether you can estimate the cash this will produce over ten years or more. If you cannot, say no now.",
+      "zh": "先判斷自己能否估計它未來十年或以上產生多少現金。估不到，現在就拒絕。"
+    },
+    {
+      "en": "Test the advantage. Ask whether it can raise prices and what a rich rival could do to it.",
+      "zh": "測試它的優勢：能不能加價？財力雄厚的對手能怎樣打擊它？"
+    },
+    {
+      "en": "Judge the people. Look for a long record, love of the work and no need to be watched.",
+      "zh": "看人：有沒有長期往績、是否熱愛工作、不用監督也做得好。"
+    },
+    {
+      "en": "Compare one stated price with your estimate, and with buying your own shares or waiting in Treasury bills.",
+      "zh": "把對方開出的價錢和自己的估算比較，再和回購自己的股份或者持有國庫券比較。"
+    },
+    {
+      "en": "Work out the worst loss and check that your cash covers it without borrowing.",
+      "zh": "算出最壞的損失，確保手上現金付得起，不用借錢。"
+    },
+    {
+      "en": "Answer yes or no quickly. If yes, pay in cash and leave the managers to run it.",
+      "zh": "盡快答應或拒絕。答應的話，用現金付款，然後放手讓管理層去做。"
+    },
+    {
+      "en": "Report the result to the owners plainly, with your own mistakes included.",
+      "zh": "向股東老實交代結果，包括自己的錯誤。"
+    }
+  ],
+  "competence": {
+    "inside": {
+      "en": "Valuing businesses with steady demand, such as insurance, consumer brands, railways and utilities. Deciding where spare capital goes. Pricing large insurance risks. Judging owners who want to sell.",
+      "zh": "為需求穩定的生意估值，例如保險、消費品牌、鐵路和公用事業。決定多餘資金投放到哪裏。為巨大的保險風險定價。判斷想出售公司的東主。"
+    },
+    "outside": {
+      "en": "Predicting markets, rates or currencies. Choosing winners in new technology, where he says more study would not help him. Running the daily operations of the companies he owns.",
+      "zh": "預測市場、利率或匯率。在新科技中挑選贏家，他說再研究也幫不到自己。打理旗下公司的日常營運。"
+    }
+  },
+  "blindSpots": [
+    {
+      "id": "WB-B01",
+      "title": {
+        "en": "Slow to act on bad news",
+        "zh": "壞消息來了，行動太慢"
+      },
+      "text": {
+        "en": "More than once he saw a problem with a manager or a holding and waited. He blames delay for his Tesco loss, and in his letter for 2024 he ranks it above the error itself.",
+        "zh": "經理或持股出了問題，他不止一次看到了，卻一直等。他把Tesco的虧損歸咎於拖延。在2024年的信中，他說拖延比犯錯本身更嚴重。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E130",
+          "source": "WB-S38",
+          "locator": "On Tesco",
+          "paraphrase": "He had cooled on Tesco's managers in 2013 but sold slowly, and he blames the delay for the loss."
+        },
+        {
+          "ref": "WB-E131",
+          "source": "WB-S51",
+          "locator": "On chief executives who should step down",
+          "paraphrase": "He and Munger several times met a chief executive with dementia or another lasting illness who should have stepped down, and did not act."
+        },
+        {
+          "ref": "WB-E132",
+          "source": "WB-S48",
+          "locator": "Opening section on mistakes",
+          "paraphrase": "Slowness in fixing a mistake is a worse fault, in his view, than the mistake.",
+          "quote": {
+            "text": "The cardinal sin is delaying the correction of mistakes",
+            "lang": "en",
+            "translation": "最大的罪過，是拖延糾正錯誤。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "WB-B02",
+      "title": {
+        "en": "Good terms hide a bad business",
+        "zh": "條款好，令他忽略生意差"
+      },
+      "text": {
+        "en": "A long record of profits and a senior security made USAir look safe to him, and he did not look hard at its costs. The dividend was suspended in 1994, five years after he bought. He later sold at a large gain and calls that luck.",
+        "zh": "長年有盈利，加上持有的是優先證券，令他以為全美航空很安全，沒有細看成本。買入五年後，即1994年，股息停派。他後來賣出時賺了一大筆，但他說那只是好運。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E133",
+          "source": "WB-S16",
+          "locator": "Section on USAir",
+          "paraphrase": "He put $358 million into USAir preferred stock in 1989 and says its past profits and the senior terms kept him from seeing its costs."
+        },
+        {
+          "ref": "WB-E134",
+          "source": "WB-S27",
+          "locator": "The Great, the Good and the Gruesome",
+          "paraphrase": "The airline declined almost as soon as he had paid and soon stopped the preferred dividend."
+        },
+        {
+          "ref": "WB-E154",
+          "source": "WB-S14",
+          "locator": "Section on mistakes",
+          "paraphrase": "The $358 million of USAir preferred stock he had bought five years earlier stopped paying its dividend in September 1994."
+        }
+      ]
+    },
+    {
+      "id": "WB-B03",
+      "title": {
+        "en": "Too hopeful about future earnings",
+        "zh": "對將來盈利太樂觀"
+      },
+      "text": {
+        "en": "Some purchases went wrong because he misread how strong the company or its industry would be. He says nobody misled him at Precision Castparts.",
+        "zh": "有些收購失敗，是因為他看錯了公司或行業的實力。談到Precision Castparts，他說沒有人誤導過他。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E135",
+          "source": "WB-S44",
+          "locator": "On the Precision Castparts write-down",
+          "paraphrase": "He was too hopeful about normal profits at Precision Castparts, bought in 2016, and most of an $11 billion write-down followed."
+        },
+        {
+          "ref": "WB-E136",
+          "source": "WB-S32",
+          "locator": "On manufacturing, service and retailing",
+          "paraphrase": "He blames the group's poor performers on his own misreading of a company's strength or its industry's future."
+        },
+        {
+          "ref": "WB-E137",
+          "source": "WB-S41",
+          "locator": "Answer comparing IBM and Apple",
+          "paraphrase": "He says he was wrong about IBM, and that Apple is a different kind of judgment because it sells to consumers."
+        }
+      ]
+    },
+    {
+      "id": "WB-B04",
+      "title": {
+        "en": "Good chances he understood and missed",
+        "zh": "看得懂的機會，沒有買"
+      },
+      "text": {
+        "en": "He counts businesses he understood and failed to buy as his biggest errors. Missing Microsoft does not count, he says, because he never understood it.",
+        "zh": "他認為最大的失誤，是看得懂卻沒有買的生意。錯過微軟不算，因為他從來看不懂微軟。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E138",
+          "source": "WB-S19",
+          "locator": "Answer on business mistakes",
+          "paraphrase": "His largest errors were things he understood and failed to buy. Health care shares in the Clinton years are his example."
+        }
+      ]
+    },
+    {
+      "id": "WB-B05",
+      "title": {
+        "en": "Pride can take over a decision",
+        "zh": "一時意氣，左右決定"
+      },
+      "text": {
+        "en": "Annoyed by a slightly low offer, he bought control of Berkshire's failing textile business. He then put a fine insurer inside it, at a cost he puts near $100 billion.",
+        "zh": "對方出價稍低，他一怒之下買下巴郡這門衰落的紡織生意，後來更把優秀的保險公司放了進去。他估計代價接近1,000億美元。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E139",
+          "source": "WB-S38",
+          "locator": "On buying control of Berkshire",
+          "paraphrase": "Offered an eighth of a point less than agreed, he refused to sell and went on to buy control of a failing textile company."
+        },
+        {
+          "ref": "WB-E140",
+          "source": "WB-S38",
+          "locator": "On buying National Indemnity",
+          "paraphrase": "He put an excellent insurer inside a poor company partly owned by outsiders, and estimates this cost his partners about $100 billion."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "WB-C01",
+      "title": {
+        "en": "From cheap companies to good ones",
+        "zh": "由便宜公司到優質公司"
+      },
+      "text": {
+        "en": "He began by buying poor companies at a discount for one last profit. Poor results in textiles and retailing, and Munger's urging, moved him to pay fair prices for strong businesses.",
+        "zh": "他最初專買折讓大的差公司，賺最後一口利潤。紡織和零售的成績差，加上芒格不斷游說，令他改為用合理價錢買優質企業。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E141",
+          "source": "WB-S09",
+          "locator": "Mistakes of the First Twenty-Five Years",
+          "paraphrase": "He drops the habit of buying poor companies for one last profit, saying that problems keep coming and low returns eat the discount."
+        },
+        {
+          "ref": "WB-E142",
+          "source": "WB-S09",
+          "locator": "Mistakes of the First Twenty-Five Years",
+          "paraphrase": "He bought a Baltimore department store well below book value and was lucky, he says, to get his money back three years later."
+        },
+        {
+          "ref": "WB-E143",
+          "source": "WB-S38",
+          "locator": "On Munger's part in Berkshire",
+          "paraphrase": "He credits Munger with the plan for modern Berkshire, which put business quality ahead of a low price."
+        }
+      ],
+      "year": 1972
+    },
+    {
+      "id": "WB-C02",
+      "title": {
+        "en": "From paying in shares to paying in cash",
+        "zh": "由用股票收購到用現金收購"
+      },
+      "text": {
+        "en": "He had long been wary of paying in shares, yet he issued them for Dexter and General Re. From 2000 on, he paid for most acquisitions out of the group's own earnings.",
+        "zh": "他一向對用股票付款有戒心，但收購Dexter和通用再保險時還是發了股票。由2000年起，大部分收購都用集團自己賺到的錢。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E144",
+          "source": "WB-S40",
+          "locator": "On the history of Berkshire's acquisitions",
+          "paraphrase": "Paying for General Re with 272,200 new shares raised the share count by 21.8% and gave away more than it brought in."
+        },
+        {
+          "ref": "WB-E145",
+          "source": "WB-S40",
+          "locator": "On the history of Berkshire's acquisitions",
+          "paraphrase": "Buying MidAmerican with cash in 2000 marked the turn toward deals funded mostly from Berkshire's own earnings."
+        }
+      ],
+      "year": 2000
+    },
+    {
+      "id": "WB-C03",
+      "title": {
+        "en": "From no technology to IBM, then Apple",
+        "zh": "由不買科技股到買IBM，再買蘋果"
+      },
+      "text": {
+        "en": "In 1999 he owned no technology shares because he could not pick lasting winners. In 2011 he bought IBM, and later said he was wrong about it. From late 2016 he bought Apple, which he judged mainly as a consumer products business.",
+        "zh": "1999年他沒有買科技股，因為看不出誰能長勝。2011年他買入IBM，後來承認看錯。2016年底起他買入蘋果，主要把它看成消費品公司。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E146",
+          "source": "WB-S21",
+          "locator": "On technology stocks",
+          "paraphrase": "He owned no technology shares because he could not tell which companies had a lasting advantage, and more study would not fix that."
+        },
+        {
+          "ref": "WB-E147",
+          "source": "WB-S44",
+          "locator": "On Berkshire's Apple stake",
+          "paraphrase": "Berkshire started buying Apple late in 2016. By mid-2018 it had paid $36 billion for 5.2% of the company."
+        },
+        {
+          "ref": "WB-E148",
+          "source": "WB-S41",
+          "locator": "Answer comparing IBM and Apple",
+          "paraphrase": "He says he was wrong about IBM, and that Apple is a different kind of judgment because it sells to consumers."
+        },
+        {
+          "ref": "WB-E155",
+          "source": "WB-S34",
+          "locator": "Section on the year's main investments",
+          "paraphrase": "Berkshire bought 63.9 million IBM shares for $10.9 billion."
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "id": "WB-C04",
+      "title": {
+        "en": "From finding nothing in Japan to buying there",
+        "zh": "由在日本找不到目標到大手買入"
+      },
+      "text": {
+        "en": "In 1998 he found few good businesses in Japan and owned none. From 2019 he bought into five trading houses, balanced the stakes with yen debt, and expected Berkshire to hold them for decades.",
+        "zh": "1998年他認為日本好公司很少，一間也沒有買。2019年起，他買入五間商社的股份，借日圓來對沖，並預期巴郡會持有幾十年。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E149",
+          "source": "WB-S19",
+          "locator": "Answer on investing in Japan",
+          "paraphrase": "In 1998 he saw many low-return companies in Japan and had bought nothing there, though he kept looking."
+        },
+        {
+          "ref": "WB-E150",
+          "source": "WB-S48",
+          "locator": "Berkshire Increases its Japanese Investments",
+          "paraphrase": "Berkshire began buying five Japanese trading houses in July 2019 because the share prices looked very low against their records."
+        },
+        {
+          "ref": "WB-E151",
+          "source": "WB-S48",
+          "locator": "Berkshire Increases its Japanese Investments",
+          "paraphrase": "He borrows in yen at fixed rates to balance the holding, since he has no opinion on where the currency will go."
+        },
+        {
+          "ref": "WB-E152",
+          "source": "WB-S49",
+          "locator": "Answer on the Japanese trading houses",
+          "paraphrase": "He expects Berkshire not to consider selling the five holdings during the next 50 years."
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "id": "WB-C05",
+      "title": {
+        "en": "Dropped book value as his yardstick",
+        "zh": "不再用帳面值作標準"
+      },
+      "text": {
+        "en": "For almost 30 years his letters opened with the change in book value. He stopped once Berkshire was mainly made up of operating businesses and he expected large buybacks of its shares.",
+        "zh": "近三十年來，他的信都以帳面值變化開頭。巴郡變成以營運業務為主，他又預計日後會大量回購股份，於是停止了這個做法。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E153",
+          "source": "WB-S43",
+          "locator": "Opening section on book value",
+          "paraphrase": "After almost three decades he stops leading with the change in book value, because it no longer tracks what Berkshire is worth."
+        }
+      ],
+      "year": 2018
+    }
+  ],
+  "voice": [
+    {
+      "en": "Plain words and round numbers, as if writing to a relative who owns shares and is not in finance.",
+      "zh": "用字淺白，數字簡單，好像寫信給一位持有股票但不懂金融的親戚。"
+    },
+    {
+      "en": "Admits his own error first, names the amount and jokes about himself.",
+      "zh": "先承認自己犯錯，說清楚涉及多少錢，再拿自己開玩笑。"
+    },
+    {
+      "en": "Explains with farms, sports, candy shops and folk stories before he uses a finance term.",
+      "zh": "先用農場、運動、糖果店和民間故事解釋，之後才用金融術語。"
+    },
+    {
+      "en": "Praises managers by name. When he criticises a practice, he usually leaves out who did it.",
+      "zh": "稱讚經理時會點名，批評時通常只談做法，不提名字。"
+    },
+    {
+      "en": "Gives the rule, then a small sum in dollars that proves it.",
+      "zh": "先說原則，再用一條簡單的算術證明。"
+    }
+  ],
+  "scores": {
+    "vision": {
+      "score": 8,
+      "why": {
+        "en": "He bought See's, BNSF and stakes in Japan to keep for decades. He does not try to name big shifts early, and came to technology late.",
+        "zh": "他買入時思糖果、BNSF和日本商社，都打算持有幾十年。他不會搶先預測大趨勢，科技股也買得遲。"
+      },
+      "evidence": [
+        "WB-D01",
+        "WB-D14",
+        "WB-C04",
+        "WB-C03"
+      ]
+    },
+    "judgement": {
+      "score": 8,
+      "why": {
+        "en": "He closed his fund in a rising market and bet in public against hedge funds. At Coca-Cola he disagreed, abstained and spoke up afterwards.",
+        "zh": "市場上升時他結束基金，又公開打賭對沖基金會輸。在可口可樂他不同意方案，卻只投棄權票，事後才說。"
+      },
+      "evidence": [
+        "WB-D02",
+        "WB-D12",
+        "WB-P14"
+      ]
+    },
+    "risk": {
+      "score": 10,
+      "why": {
+        "en": "He held far more cash than he needed for decades, had it ready in 2008 and 2009, and taught the rule every year. He never came near ruin.",
+        "zh": "他幾十年都持有遠多於所需的現金，2008和2009年正好用上，並年年向股東講解這條規矩。他從未瀕臨破產。"
+      },
+      "evidence": [
+        "WB-P05",
+        "WB-P07",
+        "WB-D13",
+        "WB-D14"
+      ]
+    },
+    "execution": {
+      "score": 8,
+      "why": {
+        "en": "He built results at scale in insurance, railroads and consumer goods. He leaves the operating detail to managers by choice.",
+        "zh": "他在保險、鐵路和消費品都做出大規模成果。營運細節，他刻意交給經理。"
+      },
+      "evidence": [
+        "WB-D05",
+        "WB-D08",
+        "WB-D14",
+        "WB-P04"
+      ]
+    },
+    "learning": {
+      "score": 9,
+      "why": {
+        "en": "He moved from cheap companies to good ones, then to Apple and Japan, and explains his errors in his letters. He says he acts on them late.",
+        "zh": "他由買便宜公司轉為買好公司，後來再買蘋果和日本商社，並在信中解釋錯誤。他承認自己行動太慢。"
+      },
+      "evidence": [
+        "WB-C01",
+        "WB-C03",
+        "WB-C04",
+        "WB-B01"
+      ]
+    },
+    "people": {
+      "score": 8,
+      "why": {
+        "en": "Managers sell to him, stay and run their companies for decades. He admits he was too slow when some of them had to be replaced.",
+        "zh": "經理把公司賣給他後，仍留下來管理幾十年。他承認有些經理需要更換時，自己動手太慢。"
+      },
+      "evidence": [
+        "WB-P04",
+        "WB-D11",
+        "WB-D15",
+        "WB-B01"
+      ]
+    }
+  }
+}

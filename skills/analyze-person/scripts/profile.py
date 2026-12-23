@@ -752,7 +752,9 @@ def overlap(folder, cache):
         text = f.read_text(encoding="utf-8")
         # Checked line by line: a JSON string or a Markdown line is one piece of writing.
         for number, line in enumerate(text.splitlines(), 1):
-            joined = " " + " ".join(tokens(line)) + " "
+            # A web address often repeats the title of the page. It is not copied writing.
+            writing = re.split(r"https?://[^\s)\"]+", line)
+            joined = " " + " | ".join(" ".join(tokens(w)) for w in writing) + " "
             for a in allowed:
                 joined = joined.replace(f" {a} ", " | ")
             for part in joined.split("|"):

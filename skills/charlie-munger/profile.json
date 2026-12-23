@@ -816,8 +816,8 @@
       "decision": "CM-D04",
       "contradiction": {
         "text": {
-          "en": "In 2022 and 2023 he defended a little borrowing at the Daily Journal because the chances looked so good, despite his own warnings about margin.",
-          "zh": "他一向提醒人小心孖展，但在2022和2023年卻為每日期刊公司少量借貸辯護，理由是機會實在太好。"
+          "en": "In 2022 a shareholder asked about $40 million the Daily Journal had borrowed on margin. He called it a tiny bit, and in 2023 said the chances had been too good to miss, despite his own warnings about margin.",
+          "zh": "2022年有股東問及每日期刊公司新增的4,000萬美元孖展借貸，他形容只是很少的一點。2023年他說機會實在太好。但他一向提醒人小心孖展。"
         },
         "sources": [
           "CM-S21",
@@ -885,8 +885,8 @@
       "decision": "CM-D03",
       "contradiction": {
         "text": {
-          "en": "Buffett credits Munger with teaching him this. Munger calls that partly a myth, and says both would have walked away from See's over another $100,000.",
-          "zh": "畢菲特說這個道理是芒格教他的。芒格卻說這個說法有點神化，當年時思糖果只要多開價十萬美元，兩人都會放棄。"
+          "en": "Buffett says Munger urged this on him in 1965, seven years before See's. Munger calls the story partly a myth, and says both would have walked away from See's over another $100,000.",
+          "zh": "畢菲特說芒格早在1965年已這樣勸他，比買時思糖果早七年。芒格卻說這個說法有點神化，當年時思糖果只要多開價十萬美元，兩人都會放棄。"
         },
         "sources": [
           "CM-S18",
@@ -1431,8 +1431,8 @@
         "zh": "他熬過跌市，等到反彈，之後決定不再直接替別人管理資金。"
       },
       "outcome": {
-        "en": "The fund rose 73.2% in 1975 and returned 19.8% a year before fees over 14 years. Partners received shares that later became Berkshire stock.",
-        "zh": "基金在1975年升73.2%，14年來未扣費用的每年回報是19.8%。合夥人分到的股份，後來換成巴郡股票。"
+        "en": "The fund rose 73.2% in 1975 and returned 19.8% a year before fees, 13.7% after, over 14 years. Partners received shares that later became Berkshire stock.",
+        "zh": "基金在1975年升73.2%，14年來每年回報，未扣費用是19.8%，扣除後是13.7%。合夥人分到的股份，後來換成巴郡股票。"
       },
       "principles": [
         "CM-P07",
@@ -1714,7 +1714,7 @@
         "zh": "他向加州大學聖塔芭芭拉分校提出捐款二億美元，按他自己的設計興建約4,500人的宿舍。"
       },
       "choice": {
-        "en": "He gave up windows in about 94% of bedrooms so that students could live close together, and dismissed an architect who objected.",
+        "en": "He gave up windows in about 94% of bedrooms so that students could live close together, and brushed aside an architect's objections.",
         "zh": "他放棄約94%睡房的窗戶，好讓學生住得更近。有建築師反對，他毫不客氣地反駁。"
       },
       "outcome": {
@@ -1878,16 +1878,16 @@
       "id": "CM-D15",
       "year": 2021,
       "title": {
-        "en": "Bought Alibaba with some borrowed money",
-        "zh": "借了一點錢買阿里巴巴"
+        "en": "Bought Alibaba, partly on margin",
+        "zh": "動用孖展買阿里巴巴"
       },
       "situation": {
         "en": "He ran the Daily Journal's portfolio. He liked Alibaba's strong position on the Chinese internet and thought the chance was very good.",
         "zh": "他管理每日期刊公司的投資。他看中阿里巴巴在中國互聯網的強勢地位，覺得機會很好。"
       },
       "choice": {
-        "en": "The company bought a large holding and took on margin debt, which he called tiny.",
-        "zh": "公司大手買入，並動用孖展借貸，他形容只是很少的一點。"
+        "en": "The company bought a large holding and took on margin debt. A shareholder put it at $40 million. He called it tiny.",
+        "zh": "公司大手買入，並動用孖展借貸。有股東說金額是4,000萬美元，他形容只是很少的一點。"
       },
       "outcome": {
         "en": "The holding was cut from 602,060 to 300,000 shares in early 2022. A year later he named it among his worst mistakes.",
@@ -1936,8 +1936,8 @@
         "zh": "好市多是家族少數幾項大額持股之一。有人提問時指出，股價相對銷售額和盈利已是歷來最高。"
       },
       "choice": {
-        "en": "He said he would not buy at that price himself, and that he never even thought of selling a share.",
-        "zh": "他說自己不會用這個價錢買入，但也從來沒有想過賣出一股。"
+        "en": "He said a fund with a 30-year horizon should buy even at that price. His own habits stopped him from buying more, and he never thought of selling a share because it was dear.",
+        "zh": "他說，有30年以上投資期的基金，這個價錢也值得買。他自己習慣上買不下手，但也從來沒有因為股價高而想過賣出一股。"
       },
       "outcome": {
         "en": "In 2023 he repeated that he would never sell. He died that November, so the record ends there.",
@@ -1952,7 +1952,7 @@
           "ref": "CM-E103",
           "source": "CM-S25",
           "locator": "Question on Costco's high price",
-          "paraphrase": "He would not pay the current price himself, given his habits, yet never thinks of selling a Costco share because it is dear."
+          "paraphrase": "For a fund with a horizon of 30 to 50 years he would buy at the current price. His habits keep him from paying it himself, yet he never thinks of selling Costco just because it is dear."
         },
         {
           "ref": "CM-E104",
@@ -2398,8 +2398,8 @@
     {
       "id": "CM-C03",
       "title": {
-        "en": "From American companies to Chinese ones",
-        "zh": "由美國公司到中國公司"
+        "en": "From US companies abroad to Chinese ones too",
+        "zh": "先經美國公司出海，後來也買中國公司"
       },
       "text": {
         "en": "In 1998 he preferred to reach foreign markets through American companies such as Coca-Cola. By 2020 he said the strongest companies were Chinese, and he had money in them.",
@@ -2428,7 +2428,7 @@
         "zh": "比亞迪造車是對的"
       },
       "text": {
-        "en": "He and Li Lu begged BYD's chairman not to enter the car business. The business went on to earn more than $2 billion in a year, and he told the story against himself.",
+        "en": "He and Li Lu tried hard to talk BYD's chairman out of the car business. The business went on to earn more than $2 billion in a year, and he told the story against himself.",
         "zh": "他和李錄曾經苦勸比亞迪主席不要造車。後來汽車業務一年賺超過二十億美元，他拿這件事來取笑自己。"
       },
       "evidence": [
@@ -2436,7 +2436,7 @@
           "ref": "CM-E137",
           "source": "CM-S26",
           "locator": "Answer on BYD",
-          "paraphrase": "He and Li Lu begged BYD's chairman not to enter the car business."
+          "paraphrase": "He and Li Lu tried to talk BYD's chairman out of entering the car business."
         },
         {
           "ref": "CM-E138",
@@ -2470,5 +2470,83 @@
       "zh": "先冷冷地拿自己開玩笑，再狠狠批評投資銀行、顧問或金融學教授。"
     }
   ],
-  "scores": null
+  "scores": {
+    "vision": {
+      "score": 7,
+      "why": {
+        "en": "He holds strong businesses for decades and moved money into Chinese companies late in life. He mostly backed futures that other people built.",
+        "zh": "他持有優質企業幾十年，晚年把資金投向中國公司。不過那些未來多數由別人建立，他只是投資者。"
+      },
+      "evidence": [
+        "CM-P09",
+        "CM-D16",
+        "CM-C03"
+      ]
+    },
+    "judgement": {
+      "score": 9,
+      "why": {
+        "en": "He overruled engineers, hiring committees and the market, and changed his mind on facts. The dormitory shows him sure of himself and wrong.",
+        "zh": "他推翻過工程師、招聘委員會和市場的看法，事實改變時也會改口。宿舍一事則是他過度自信而出錯。"
+      },
+      "evidence": [
+        "CM-D07",
+        "CM-D10",
+        "CM-D14",
+        "CM-C04",
+        "CM-B02"
+      ]
+    },
+    "risk": {
+      "score": 7,
+      "why": {
+        "en": "He turned down a product that could sink a company and stays ready for a 50% fall. Late in life he broke his own rule and borrowed to buy.",
+        "zh": "他拒絕過可能拖垮公司的產品，也隨時準備承受跌一半。晚年他違反自己的規矩，借錢買股票。"
+      },
+      "evidence": [
+        "CM-P01",
+        "CM-P07",
+        "CM-D08",
+        "CM-D15"
+      ]
+    },
+    "execution": {
+      "score": 6,
+      "why": {
+        "en": "His partnership and property projects did well, and he helped to shape Berkshire. The Daily Journal and the dormitory went less well.",
+        "zh": "他的合夥基金和地產項目都成功，也協助塑造巴郡。Daily Journal和宿舍計劃就沒有那麼順利。"
+      },
+      "evidence": [
+        "CM-D02",
+        "CM-D04",
+        "CM-P11",
+        "CM-D11"
+      ]
+    },
+    "learning": {
+      "score": 10,
+      "why": {
+        "en": "He worked with ideas from many fields all his life, turned them into a checklist others use, and told his own errors against himself.",
+        "zh": "他一生運用多個學科的想法，整理成別人也採用的清單，還常拿自己的錯誤作例子。"
+      },
+      "evidence": [
+        "CM-P02",
+        "CM-P03",
+        "CM-C01",
+        "CM-C04"
+      ]
+    },
+    "people": {
+      "score": 7,
+      "why": {
+        "en": "He picked very few people, such as Li Lu, and left them alone. His contempt for critics cost him goodwill, as he admits.",
+        "zh": "他只選極少數人，例如李錄，然後完全放手。他承認自己看不起批評者，因此得罪了不少人。"
+      },
+      "evidence": [
+        "CM-P15",
+        "CM-D13",
+        "CM-B01"
+      ]
+    }
+  }
 }

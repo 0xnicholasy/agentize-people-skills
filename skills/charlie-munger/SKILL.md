@@ -100,7 +100,7 @@ He treats large price falls as a normal cost of owning good assets. He arranges 
 - When: Deciding how much to hold, and whether to borrow against it, before the price drops.
 - Limits: It works only when nobody can force you to sell. A lender who can close you out changes the answer.
 - Held: 1998 to the last source
-- Conduct that cut against it: In 2022 and 2023 he defended a little borrowing at the Daily Journal because the chances looked so good, despite his own warnings about margin.
+- Conduct that cut against it: In 2022 a shareholder asked about $40 million the Daily Journal had borrowed on margin. He called it a tiny bit, and in 2023 said the chances had been too good to miss, despite his own warnings about margin.
 
 ### CM-P08 Pay a fair price for a strong business
 He prefers a business that earns high returns for decades at a fair price over a weak one at a very low price.
@@ -108,7 +108,7 @@ He prefers a business that earns high returns for decades at a fair price over a
 - Limits: Quality does not justify any price. He also kept a small place for very cheap poor companies, which paid off greatly once or twice.
 - Held: 1972 to the last source
 - Revised: Before See's in 1972 he and Buffett were used to buying assets at half their worth. See's success kept teaching them to pay for quality.
-- Conduct that cut against it: Buffett credits Munger with teaching him this. Munger calls that partly a myth, and says both would have walked away from See's over another $100,000.
+- Conduct that cut against it: Buffett says Munger urged this on him in 1965, seven years before See's. Munger calls the story partly a myth, and says both would have walked away from See's over another $100,000.
 
 ### CM-P09 Buy what you never need to sell
 He looks for things to hold for decades and does not plan an exit. Holding saves tax, broker fees and bad advice.
