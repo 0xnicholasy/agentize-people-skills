@@ -12,7 +12,7 @@
 | `name` | both, 40 / 12 |
 | `build` | both, 32 / 10. A role-playing class that fits how they win, such as "Patient Compounder" |
 | `summary` | both, 320 / 170. How this person decides, in plain words |
-| `status` | `living`, `born` (year), `died` (null or date), `role` 120 / 60, `era` 60 / 30, `domain` 80 / 40, `checked` (YYYY-MM-DD), `sources` (ids), optional `about: true` when both years are estimates |
+| `status` | `living`, `born` (year), `died` (null or date), `role` 120 / 60, `era` 60 / 30, `domain` 80 / 40, `checked` (YYYY-MM-DD), `sources` (ids), optional `about`: `born` or `both`, for years that are estimates |
 | `horizon` | date of the latest source from the person |
 | `record` | optional, only when no writing by the person survives beyond doubt. `by` both, 70 / 30: who wrote the words down, completes "recorded by ...". `tier2` both, 48 / 16: label for tier 2 sources. `note` both, 260 / 130: how far the record can be trusted |
 | `sources` | 20 or more, 12 or more of tier 1 or 2. With `record`: 8 or more, 1 or more of tier 2 |

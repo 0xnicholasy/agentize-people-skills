@@ -24,7 +24,7 @@ QUOTE_WORDS, QUOTE_HAN, SOURCE_QUOTE_WORDS = 40, 80, 300
 RUN_WORDS, RUN_HAN = 12, 25
 HAN = re.compile(r"[\u3400-\u9fff]")
 # A year, a month or a day. A minus sign means BC: -399 is 399 BC.
-DATE = r"-[1-9]\d{0,3}|\d{4}(-\d{2}(-\d{2})?)?"
+DATE = r"-?[1-9]\d{0,3}|\d{4}(-\d{2}(-\d{2})?)?"
 
 
 class Problems(list):
@@ -179,7 +179,7 @@ def validate(p):
     ):
         bad.need(isinstance(st["born"], int), "status.born: a year")
         bad.need(st["died"] is None or re.fullmatch(DATE, st["died"]), "status.died: null or a date")
-        bad.need(st.get("about", True) is True, "status.about: true, or leave it out")
+        bad.need(st.get("about", "born") in ("born", "both"), "status.about: born or both, for years that are estimates")
         bad.need(isinstance(st["living"], bool), "status.living: true or false")
         bad.need(
             st["living"] == (st["died"] is None), "status: living and died disagree"
@@ -548,11 +548,12 @@ def render(path):
     name, plugin_root, record = p["name"]["en"], path.parent.parent.parent, p.get("record")
     plugin = load(plugin_root / ".claude-plugin/plugin.json")["name"]
     st = p["status"]
-    about = "about " if st.get("about") else ""
+    born_about = "about " if st.get("about") else ""
+    died_about = "about " if st.get("about") == "both" else ""
     died = st["died"] and (era(st["died"]) if st["died"].startswith("-") else st["died"])
     life = (
-        f"Born {about}{era(st['born'])}"
-        + (f", died {about}{died}. " if died else ". ")
+        f"Born {born_about}{era(st['born'])}"
+        + (f", died {died_about}{died}. " if died else ". ")
         + f"{st['role']['en']} (checked {st['checked']})."
     )
     if record:
@@ -564,7 +565,7 @@ def render(path):
             x["statement"]["en"],
             f"- When: {x['when']['en']}",
             f"- Limits: {x['limits']['en']}",
-            f"- Period: {era(x['from'])}" if record else f"- Held: {years(x)}",
+            f"- Period: {years(x) if x['to'] not in (None, x['from']) else era(x['from'])}" if record else f"- Held: {years(x)}",
         ]
         if x["revised"]:
             b.append(f"- Revised: {x['revised']['en']}")
@@ -613,7 +614,7 @@ def render(path):
     )
     parts = [
         f"# {name}: evidence",
-        f"Paraphrases are ours. No writing by {name} survives that is beyond doubt. Tier 2 is {record['by']['en']}, tier 3 anyone else."
+        f"Paraphrases are ours. No writing by {name} survives that is beyond doubt. Tier 2 is the closest record ({record['tier2']['en'][0].lower() + record['tier2']['en'][1:]}). Tier 3 is everything else, including works that may carry the later writer's own ideas."
         if record
         else "Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they approved, tier 3 anyone else.",
     ]

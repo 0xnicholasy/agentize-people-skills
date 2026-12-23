@@ -41,7 +41,7 @@ Socrates wrote nothing, and nobody can prove who wrote *The Art of War*. For som
 - A principle still needs two separate passages, from two works or two chapters. Prefer an idea two witnesses report. Where they disagree, say so in `limits` or `contradiction`.
 - `decision` may be `null` when no recorded act shows the principle. Do not turn a legend into a decision without saying in `situation` who tells it and how much later.
 
-Years before our era are negative: `-399` is 399 BC. Set `about` in `status` when the birth and death years are estimates.
+Years before our era are negative: `-399` is 399 BC. Set `about` in `status` to `born` or `both` when those years are estimates. An undated story takes the rough year of the book that tells it, and `situation` says so.
 
 Free and legal sources only. No pirated copies and no paywall bypass. A book you could not read goes in `notRead` with the reason, and nothing may lean on it. Summaries of a book are not the book.
 
