@@ -627,6 +627,12 @@
           "source": "LK-S33",
           "locator": "Paragraph on liquidity, just before the outlook",
           "paraphrase": "The group expects to hold net debt below a quarter of total net capital."
+        },
+        {
+          "ref": "LK-E164",
+          "source": "LK-S30",
+          "locator": "Section on cash flow and debt",
+          "paraphrase": "He and his private company have had no debt since 1956, apart from loans arranged for tax and matched by assets he could turn into cash at once."
         }
       ],
       "decision": "LK-D02",
@@ -777,7 +783,9 @@
           "zh": "他在2000年說，德國的合組公司競投到底，和黃是其後才出售股份。他後來卻說，價錢一超出上限便退出。"
         },
         "sources": [
-          "LK-S01"
+          "LK-S01",
+          "LK-S12",
+          "LK-S19"
         ]
       }
     },
@@ -1657,6 +1665,12 @@
           "source": "LK-S16",
           "locator": "Answer on the business hardest to give up, where he recalls the listing",
           "paraphrase": "Underwriters wanted HK$11 a share for Cheung Kong's listing, then HK$8. He held to HK$3."
+        },
+        {
+          "ref": "LK-E163",
+          "source": "LK-S20",
+          "locator": "Answer on the listing price",
+          "paraphrase": "In this later telling both sponsors suggested HK$13, then HK$8. He insisted on HK$3."
         }
       ]
     },
@@ -2631,6 +2645,12 @@
           "source": "LK-S14",
           "locator": "Answer on Chinese manufacturing",
           "paraphrase": "His plastics factory was still making money the day before he closed it. He shut it because he saw no future for manufacturing in Hong Kong."
+        },
+        {
+          "ref": "LK-E162",
+          "source": "LK-S20",
+          "locator": "Answer on choosing his fields",
+          "paraphrase": "He bought land for his own factories, saw strong demand for housing in crowded Hong Kong, and closed a profitable plastics business to go into property."
         }
       ]
     },
@@ -2812,8 +2832,8 @@
     "vision": {
       "score": 8,
       "why": {
-        "en": "He built property, ports and telecoms on views of ten years or more and went abroad from 1979. He misjudged how long 3G would take to pay.",
-        "zh": "他按十年以上的判斷發展地產、港口和電訊，1979年起走向海外。3G要多久才賺錢，他看錯了。"
+        "en": "He bought into ports in 1982, used Hutchison to go abroad after 1979 and later moved into 3G. He misjudged how long 3G would take to pay.",
+        "zh": "他1982年投資港口，1979年後借和黃走向海外，其後投入3G。3G要多久才賺錢，他看錯了。"
       },
       "evidence": [
         "LK-D05",
@@ -2825,8 +2845,8 @@
     "judgement": {
       "score": 7,
       "why": {
-        "en": "He bought while others were leaving and sold out of the German 3G venture over its cost. His public stands have been few and careful.",
-        "zh": "別人離開時他買入，也曾因為超出預算而退出德國3G合營。他公開表態不多，而且很謹慎。"
+        "en": "He bought while others were leaving and sold out of the German 3G venture over its cost. In the Asian crisis he refused to lend shares to short sellers.",
+        "zh": "別人離開時他買入，也曾因為超出預算而退出德國3G合營。亞洲金融風暴時，他不肯借股票給沽空者。"
       },
       "evidence": [
         "LK-D02",
@@ -2843,6 +2863,7 @@
       "evidence": [
         "LK-P02",
         "LK-P03",
+        "LK-P04",
         "LK-P05",
         "LK-P08"
       ]

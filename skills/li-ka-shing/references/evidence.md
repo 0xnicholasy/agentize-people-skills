@@ -18,6 +18,7 @@ Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they appro
 - He gives debt ratios of 4% for Cheung Kong and 21% for Hutchison, and says he treats borrowing with extreme care. (Nanfang Media Group interview, 2013, Answer on the phrase property hegemony) [LK-E008, tier 1]
 - He tells shareholders the group will keep gearing low and recurring income steady while it expands under control. (Hutchison Whampoa annual report 2000, chairman's statement, 2001, Outlook section) [LK-E009, tier 1]
 - The group expects to hold net debt below a quarter of total net capital. (Hutchison Whampoa annual report 2012, chairman's statement, 2013, Paragraph on liquidity, just before the outlook) [LK-E010, tier 1]
+- He and his private company have had no debt since 1956, apart from loans arranged for tax and matched by assets he could turn into cash at once. (The Li Ka-shing You Don't Know, 2006, Section on cash flow and debt) [LK-E164, tier 2]
 
 ## LK-P03 Settle the worst case before you start
 
@@ -248,6 +249,7 @@ In 2001 he said he did not seem to have made a big mistake. The interviews read 
 He closed his plastics factory while it still made money, because he saw no future for manufacturing in Hong Kong and strong demand for housing.
 
 - His plastics factory was still making money the day before he closed it. He shut it because he saw no future for manufacturing in Hong Kong. (Global Entrepreneur magazine interview, 2008, Answer on Chinese manufacturing) [LK-E147, tier 1]
+- He bought land for his own factories, saw strong demand for housing in crowded Hong Kong, and closed a profitable plastics business to go into property. (Caixin interview on his retirement, 2018, Answer on choosing his fields) [LK-E162, tier 1]
 
 ### LK-C02 From Hong Kong to the world
 

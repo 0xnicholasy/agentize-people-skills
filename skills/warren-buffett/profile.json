@@ -1372,6 +1372,12 @@
           "source": "WB-S36",
           "locator": "Some Thoughts About Investing",
           "paraphrase": "He advised a trustee to hold 10% in short government bonds and 90% in a cheap S&P 500 fund."
+        },
+        {
+          "ref": "WB-E157",
+          "source": "WB-S25",
+          "locator": "Section on investors' costs",
+          "paraphrase": "He names three things that hurt investors: high costs from frequent trading, choices based on tips and fads, and buying or selling at the wrong time."
         }
       ],
       "decision": "WB-D12",
@@ -1662,6 +1668,12 @@
           "source": "WB-S19",
           "locator": "Answer on the economy and interest rates",
           "paraphrase": "He has never bought or rejected a business on an economic view. Had he done so, he might have missed See's in 1972."
+        },
+        {
+          "ref": "WB-E160",
+          "source": "WB-S38",
+          "locator": "On See's Candy",
+          "paraphrase": "The family that controlled See's asked $30 million. He did not want to pay that much."
         }
       ]
     },
@@ -2727,6 +2739,18 @@
           "source": "WB-S40",
           "locator": "On the history of Berkshire's acquisitions",
           "paraphrase": "Buying MidAmerican with cash in 2000 marked the turn toward deals funded mostly from Berkshire's own earnings."
+        },
+        {
+          "ref": "WB-E158",
+          "source": "WB-S03",
+          "locator": "On issuing shares",
+          "paraphrase": "His rule was already that Berkshire issues shares only when it gets at least as much business value as it gives."
+        },
+        {
+          "ref": "WB-E159",
+          "source": "WB-S27",
+          "locator": "On buying Dexter",
+          "paraphrase": "Paying for Dexter with Berkshire shares made a bad purchase far more expensive."
         }
       ],
       "year": 2000
@@ -2867,8 +2891,8 @@
     "judgement": {
       "score": 8,
       "why": {
-        "en": "He closed his fund in a rising market and bet in public against hedge funds. At Coca-Cola he disagreed, abstained and spoke up afterwards.",
-        "zh": "市場上升時他結束基金，又公開打賭對沖基金會輸。在可口可樂他不同意方案，卻只投棄權票，事後才說。"
+        "en": "He closed his fund when he ran out of good ideas and bet in public against hedge funds. At Coca-Cola he disagreed, abstained and spoke up afterwards.",
+        "zh": "好主意差不多用完時他結束基金，又公開打賭對沖基金會輸。在可口可樂他不同意方案，卻只投棄權票，事後才說。"
       },
       "evidence": [
         "WB-D02",
@@ -2879,8 +2903,8 @@
     "risk": {
       "score": 10,
       "why": {
-        "en": "He held far more cash than he needed for decades, had it ready in 2008 and 2009, and taught the rule every year. He never came near ruin.",
-        "zh": "他幾十年都持有遠多於所需的現金，2008和2009年正好用上，並年年向股東講解這條規矩。他從未瀕臨破產。"
+        "en": "He held far more cash than he needed for decades, had it ready in 2008 and 2009, and explained the rule in his letters. No source read shows Berkshire close to ruin.",
+        "zh": "他幾十年都持有遠多於所需的現金，2008和2009年正好用上，並在信中向股東解釋這條規矩。讀過的來源沒有顯示巴郡曾瀕臨破產。"
       },
       "evidence": [
         "WB-P05",
@@ -2896,6 +2920,7 @@
         "zh": "他在保險、鐵路和消費品都做出大規模成果。營運細節，他刻意交給經理。"
       },
       "evidence": [
+        "WB-D01",
         "WB-D05",
         "WB-D08",
         "WB-D14",
@@ -2918,8 +2943,8 @@
     "people": {
       "score": 8,
       "why": {
-        "en": "Managers sell to him, stay and run their companies for decades. He admits he was too slow when some of them had to be replaced.",
-        "zh": "經理把公司賣給他後，仍留下來管理幾十年。他承認有些經理需要更換時，自己動手太慢。"
+        "en": "Managers sell to him, stay and keep running their companies. He admits he failed to act when some chief executives fell seriously ill.",
+        "zh": "經理把公司賣給他後，仍留下來打理。他承認有行政總裁患上重病時，自己沒有行動。"
       },
       "evidence": [
         "WB-P04",

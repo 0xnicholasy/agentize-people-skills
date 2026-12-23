@@ -31,6 +31,7 @@ Evidence:
 
 Evidence:
 - Underwriters wanted HK$11 a share for Cheung Kong's listing, then HK$8. He held to HK$3. (Nanfang Media Group interview, 2013, Answer on the business hardest to give up, where he recalls the listing) [LK-E089, tier 1]
+- In this later telling both sponsors suggested HK$13, then HK$8. He insisted on HK$3. (Caixin interview on his retirement, 2018, Answer on the listing price) [LK-E163, tier 1]
 
 ## LK-D04 Bought the Hong Kong Hilton within a week (1977)
 

@@ -1363,6 +1363,12 @@
           "source": "CM-S12",
           "locator": "Chapter one, leaving the law",
           "paraphrase": "By then law was a fallback for him, and he was planning his way out as he launched the firm and the investment partnership."
+        },
+        {
+          "ref": "CM-E139",
+          "source": "CM-S12",
+          "locator": "Chapter one, on property projects",
+          "paraphrase": "His building projects with Otis Booth and others did well. When he stopped in 1964 they had earned him $1.4 million."
         }
       ]
     },
@@ -2486,8 +2492,8 @@
     "judgement": {
       "score": 9,
       "why": {
-        "en": "He overruled engineers, hiring committees and the market, and changed his mind on facts. The dormitory shows him sure of himself and wrong.",
-        "zh": "他推翻過工程師、招聘委員會和市場的看法，事實改變時也會改口。宿舍一事則是他過度自信而出錯。"
+        "en": "He overruled engineers, talked a hiring committee out of interviews and changed his mind on facts. The dormitory shows him sure of himself and wrong.",
+        "zh": "他否決過工程師的方案，說服招聘委員會取消面試，事實改變時也會改口。宿舍一事則是他過度自信而出錯。"
       },
       "evidence": [
         "CM-D07",
@@ -2514,11 +2520,12 @@
       "score": 6,
       "why": {
         "en": "His partnership and property projects did well, and he helped to shape Berkshire. The Daily Journal and the dormitory went less well.",
-        "zh": "他的合夥基金和地產項目都成功，也協助塑造巴郡。Daily Journal和宿舍計劃就沒有那麼順利。"
+        "zh": "他的合夥基金和地產項目都成功，也協助塑造巴郡。每日期刊公司和宿舍計劃就沒有那麼順利。"
       },
       "evidence": [
         "CM-D02",
         "CM-D04",
+        "CM-P08",
         "CM-P11",
         "CM-D11"
       ]
@@ -2526,8 +2533,8 @@
     "learning": {
       "score": 10,
       "why": {
-        "en": "He worked with ideas from many fields all his life, turned them into a checklist others use, and told his own errors against himself.",
-        "zh": "他一生運用多個學科的想法，整理成別人也採用的清單，還常拿自己的錯誤作例子。"
+        "en": "He worked with ideas from many fields all his life, turned them into a checklist he urged on others, and told his own errors against himself.",
+        "zh": "他一生運用多個學科的想法，整理成清單，並勸別人也這樣做，還常拿自己的錯誤作例子。"
       },
       "evidence": [
         "CM-P02",
@@ -2539,8 +2546,8 @@
     "people": {
       "score": 7,
       "why": {
-        "en": "He picked very few people, such as Li Lu, and left them alone. His contempt for critics cost him goodwill, as he admits.",
-        "zh": "他只選極少數人，例如李錄，然後完全放手。他承認自己看不起批評者，因此得罪了不少人。"
+        "en": "He picked very few people, such as Li Lu, and left them alone. He admits that showing he knew better offended many people.",
+        "zh": "他只選極少數人，例如李錄，然後完全放手。他承認自己常表現得比別人懂，得罪了不少人。"
       },
       "evidence": [
         "CM-P15",

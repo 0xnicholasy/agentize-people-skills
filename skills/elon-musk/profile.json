@@ -3003,8 +3003,8 @@
     "vision": {
       "score": 10,
       "why": {
-        "en": "He committed to electric cars and to rockets long before either paid, funded them step by step, and pushed whole industries to follow.",
-        "zh": "電動車和火箭還未賺錢時，他已經全力投入，一步步籌集資金，還推動整個行業跟上。"
+        "en": "He committed to electric cars and to rockets long before either paid, funded them step by step, and opened Tesla's patents to bring other makers along.",
+        "zh": "電動車和火箭還未賺錢時，他已經全力投入，一步步籌集資金，還開放Tesla的專利，希望帶動其他車廠。"
       },
       "evidence": [
         "EM-D02",
@@ -3016,8 +3016,8 @@
     "judgement": {
       "score": 8,
       "why": {
-        "en": "He carried on after three failed launches and years of doubt. He was slow to accept the facts on self-driving dates, which stops a 9.",
-        "zh": "三次發射失敗，多年受人質疑，他仍然堅持。自動駕駛的日期一再落空，他遲遲不肯正視，所以未到9分。"
+        "en": "He carried on after three failed launches, with money almost gone. He was slow to accept the facts on self-driving dates, which stops a 9.",
+        "zh": "三次發射失敗，資金幾乎用盡，他仍然堅持。自動駕駛的日期一再落空，他遲遲不肯正視，所以未到9分。"
       },
       "evidence": [
         "EM-D02",
@@ -3029,8 +3029,8 @@
     "risk": {
       "score": 4,
       "why": {
-        "en": "He capped SpaceX at three launches, then put his last money into two companies at once. Tesla was days from bankruptcy.",
-        "zh": "他原定SpaceX只試三次發射，後來卻把最後的錢同時投入兩間公司。Tesla當時離破產只差幾天。"
+        "en": "He capped SpaceX at three launches, then scraped together a fourth and put all he had left into Tesla. Tesla was days from bankruptcy.",
+        "zh": "他原定SpaceX只試三次發射，後來又湊錢試第四次，並把餘下的錢全部投入Tesla。Tesla當時離破產只差幾天。"
       },
       "evidence": [
         "EM-P05",

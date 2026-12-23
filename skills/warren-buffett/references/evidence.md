@@ -102,6 +102,7 @@ Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they appro
 - For most investors, large or small, he recommends an index fund with very low fees. (Berkshire Hathaway chairman's letter for 1996, 1997, Advice to individual investors) [WB-E057, tier 1]
 - He would have at least 98% of investors spread widely and not trade, but calls that a mistake for a full-time analyst of businesses. (Talk to MBA students at the University of Florida, 1998, Answer on diversification) [WB-E058, tier 1]
 - He advised a trustee to hold 10% in short government bonds and 90% in a cheap S&P 500 fund. (Berkshire Hathaway chairman's letter for 2013, 2014, Some Thoughts About Investing) [WB-E059, tier 1]
+- He names three things that hurt investors: high costs from frequent trading, choices based on tips and fads, and buying or selling at the wrong time. (Berkshire Hathaway chairman's letter for 2004, 2005, Section on investors' costs) [WB-E157, tier 1]
 
 ## WB-P13 Ignore forecasts and back America
 
@@ -236,6 +237,8 @@ He had long been wary of paying in shares, yet he issued them for Dexter and Gen
 
 - Paying for General Re with 272,200 new shares raised the share count by 21.8% and gave away more than it brought in. (Berkshire Hathaway chairman's letter for 2016, 2017, On the history of Berkshire's acquisitions) [WB-E144, tier 1]
 - Buying MidAmerican with cash in 2000 marked the turn toward deals funded mostly from Berkshire's own earnings. (Berkshire Hathaway chairman's letter for 2016, 2017, On the history of Berkshire's acquisitions) [WB-E145, tier 1]
+- His rule was already that Berkshire issues shares only when it gets at least as much business value as it gives. (Berkshire Hathaway chairman's letter for 1982, 1983, On issuing shares) [WB-E158, tier 1]
+- Paying for Dexter with Berkshire shares made a bad purchase far more expensive. (Berkshire Hathaway chairman's letter for 2007, 2008, On buying Dexter) [WB-E159, tier 1]
 
 ### WB-C03 From no technology to IBM, then Apple
 

@@ -12,6 +12,7 @@ Evidence:
 - Over 20 years See's needed only $18 million of its own earnings and passed on $410 million before tax for use elsewhere. (Berkshire Hathaway chairman's letter for 1991, 1992, On twenty years of See's Candy) [WB-E077, tier 1]
 - He credits Munger with the plan for modern Berkshire, which put business quality ahead of a low price. (Berkshire Hathaway chairman's letter for 2014, 2015, On Munger's part in Berkshire) [WB-E078, tier 1]
 - He has never bought or rejected a business on an economic view. Had he done so, he might have missed See's in 1972. (Talk to MBA students at the University of Florida, 1998, Answer on the economy and interest rates) [WB-E079, tier 1]
+- The family that controlled See's asked $30 million. He did not want to pay that much. (Berkshire Hathaway chairman's letter for 2014, 2015, On See's Candy) [WB-E160, tier 1]
 
 ## WB-D02 Closed his partnership in a hot market (1969)
 

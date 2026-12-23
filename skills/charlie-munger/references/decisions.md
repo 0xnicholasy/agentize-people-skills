@@ -23,6 +23,7 @@ Evidence:
 - He was mostly out of law practice by 1962 and fully out by 1965. (Talk Three: A Lesson on Elementary, Worldly Wisdom, Revisited (Stanford Law School), 1996, Questions, on leaving the law) [CM-E062, tier 1]
 - He wanted to make the decisions himself and bet his own money, and he usually thought he knew better than the client. (Talk Three: A Lesson on Elementary, Worldly Wisdom, Revisited (Stanford Law School), 1996, Questions, on leaving the law) [CM-E063, tier 1]
 - By then law was a fallback for him, and he was planning his way out as he launched the firm and the investment partnership. (Poor Charlie's Almanack, front matter and chapters one and three, 2005, Chapter one, leaving the law) [CM-E064, tier 2]
+- His building projects with Otis Booth and others did well. When he stopped in 1964 they had earned him $1.4 million. (Poor Charlie's Almanack, front matter and chapters one and three, 2005, Chapter one, on property projects) [CM-E139, tier 2]
 
 ## CM-D03 Paid up for See's Candies (1972)
 
