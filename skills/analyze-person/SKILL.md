@@ -32,6 +32,17 @@ A direct quotation inside a tier 3 work is still tier 3 unless the original can 
 - A transcript made by someone else is tier 1 when it gives the person's words in full. Name the transcriber in `note`.
 - When several people speak, use only the lines the person says. Check who is speaking before you cite.
 
+### When the person left no writing beyond doubt
+
+Socrates wrote nothing, and nobody can prove who wrote *The Art of War*. For someone like that, add the `record` field (see the schema). It changes four things:
+
+- Tier 2 means the closest record: what named pupils or the received text report. Put the link to the person, and what scholars doubt about it, in `approval`. Nothing is tier 1. Later retellings and commentary are tier 3.
+- Eight sources are enough, one of them tier 2. A book is one source however many chapters it has.
+- A principle still needs two separate passages, from two works or two chapters. Prefer an idea two witnesses report. Where they disagree, say so in `limits` or `contradiction`.
+- `decision` may be `null` when no recorded act shows the principle. Do not turn a legend into a decision without saying in `situation` who tells it and how much later.
+
+Years before our era are negative: `-399` is 399 BC. Set `about` in `status` when the birth and death years are estimates.
+
 Free and legal sources only. No pirated copies and no paywall bypass. A book you could not read goes in `notRead` with the reason, and nothing may lean on it. Summaries of a book are not the book.
 
 ## 2. Read and cache

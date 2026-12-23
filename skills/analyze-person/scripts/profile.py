@@ -23,6 +23,8 @@ KINDS = {"writing", "interview", "talk", "filing", "decision", "biography"}
 QUOTE_WORDS, QUOTE_HAN, SOURCE_QUOTE_WORDS = 40, 80, 300
 RUN_WORDS, RUN_HAN = 12, 25
 HAN = re.compile(r"[\u3400-\u9fff]")
+# A year, a month or a day. A minus sign means BC: -399 is 399 BC.
+DATE = r"-[1-9]\d{0,3}|\d{4}(-\d{2}(-\d{2})?)?"
 
 
 class Problems(list):
@@ -34,6 +36,13 @@ class Problems(list):
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def era(date):
+    """The year of a date, as a reader writes it."""
+    m = re.match(r"-?\d+", str(date))
+    n = int(m.group(0))
+    return f"{-n} BC" if n < 0 else str(n)
 
 
 def norm(text):
@@ -138,7 +147,9 @@ def validate(p):
         "voice",
         "scores",
     ]
-    if not fields(p, "profile", top):
+    # Only for someone whose words reach us through other people: who wrote them down, and what tier 2 means here.
+    record = p.get("record")
+    if not fields(p, "profile", top, ["record"]):
         return bad
     code = p["code"]
     bad.need(p["schema"] == 1, "schema: must be 1")
@@ -148,9 +159,13 @@ def validate(p):
     )
     bad.need(re.fullmatch(r"[A-Z]{2,3}", code), "code: 2 or 3 capital letters")
     bad.need(
-        re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", p["horizon"]),
+        re.fullmatch(DATE, p["horizon"]),
         "horizon: date of the latest source from the person",
     )
+    if record is not None and fields(record, "record", ["by", "tier2", "note"]):
+        both(record["by"], "record.by", 70, 30)
+        both(record["tier2"], "record.tier2", 48, 16)
+        both(record["note"], "record.note", 260, 130)
     both(p["name"], "name", 40, 12)
     both(p["build"], "build", 32, 10)
     both(p["summary"], "summary", 320, 170)
@@ -160,7 +175,11 @@ def validate(p):
         st,
         "status",
         ["living", "born", "died", "role", "era", "domain", "checked", "sources"],
+        ["about"],
     ):
+        bad.need(isinstance(st["born"], int), "status.born: a year")
+        bad.need(st["died"] is None or re.fullmatch(DATE, st["died"]), "status.died: null or a date")
+        bad.need(st.get("about", True) is True, "status.about: true, or leave it out")
         bad.need(isinstance(st["living"], bool), "status.living: true or false")
         bad.need(
             st["living"] == (st["died"] is None), "status: living and died disagree"
@@ -192,15 +211,21 @@ def validate(p):
             s["read"] in ("full", "part"),
             f"{w}: read must be full or part; an unread work goes in notRead",
         )
-        bad.need(re.match(r"\d{4}", str(s["date"])), f"{w}: date starts with a year")
+        bad.need(re.fullmatch(DATE, str(s["date"])), f"{w}: date")
         bad.need(str(s["url"]).startswith("http"), f"{w}: url")
         bad.need(
             s["tier"] != 2 or s.get("approval"), f"{w}: tier 2 needs approval evidence"
         )
         sources[s["id"]] = s
-    bad.need(len(sources) >= 20, f"sources: {len(sources)}, need 20")
+    # Little survives of the ancients, so the count is lower. Chapters of one book are still one source.
+    need, need_primary = (8, 1) if record else (20, 12)
+    bad.need(len(sources) >= need, f"sources: {len(sources)}, need {need}")
     primary = sum(s["tier"] < 3 for s in sources.values())
-    bad.need(primary >= 12, f"sources: {primary} of tier 1 or 2, need 12")
+    bad.need(primary >= need_primary, f"sources: {primary} of tier 1 or 2, need {need_primary}")
+    if record:
+        bad.need(all(s["tier"] > 1 for s in sources.values()), "sources: with a record, nothing is tier 1")
+        books = [(s["title"], s["by"]) for s in sources.values()]
+        bad.need(len(books) == len(set(books)), "sources: one book is listed twice")
     for sid in st.get("sources", []):
         bad.need(sid in sources, f"status.sources: {sid} unknown")
     for i, n in enumerate(p["notRead"]):
@@ -298,14 +323,18 @@ def validate(p):
             for sid in x["contradiction"]["sources"]:
                 bad.need(sid in sources, f"{w}.contradiction: source {sid} unknown")
         evidence(x["evidence"], w, 2, 2)
+        if record:
+            places = {(e.get("source"), e.get("locator")) for e in x["evidence"]}
+            bad.need(len(places) >= 2, f"{w}: needs two separate passages")
         bad.need(
-            x["decision"] in decision_ids, f"{w}: decision {x['decision']} unknown"
+            x["decision"] in decision_ids or (record and x["decision"] is None),
+            f"{w}: decision {x['decision']} unknown",
         )
     principle_ids = {x.get("id") for x in p["principles"]}
 
     bad.need(
-        5 <= len(p["decisions"]) <= 16,
-        f"decisions: {len(p['decisions'])}, need 5 to 16",
+        (4 if record else 5) <= len(p["decisions"]) <= 16,
+        f"decisions: {len(p['decisions'])}, need {4 if record else 5} to 16",
     )
     for x in p["decisions"]:
         w = x.get("id", "decision")
@@ -393,7 +422,7 @@ def cite(p, items):
     out = []
     for e in items:
         s = titles[e["source"]]
-        line = f"- {e['paraphrase']} ({s['title']}, {str(s['date'])[:4]}, {e['locator']}) [{e['ref']}, tier {s['tier']}]"
+        line = f"- {e['paraphrase']} ({s['title']}, {era(s['date'])}, {e['locator']}) [{e['ref']}, tier {s['tier']}]"
         if "quote" in e:
             line += f'\n  Quote: "{e["quote"]["text"]}"'
         out.append(line)
@@ -401,17 +430,17 @@ def cite(p, items):
 
 
 def years(x):
-    return f"{x['from']} to {x['to'] or 'the last source'}"
+    return f"{era(x['from'])} to {era(x['to']) if x['to'] else 'the last source'}"
 
 
 SKILL = """---
 name: {slug}
-description: Decide, judge or critique something the way {name} would, using principles {they} wrote, said or approved, each with a source. Use when the user asks what {name} ({zh}) would think, do, invest in or say about a plan, a deal, a company, a career choice or an idea, or asks for {name}'s mindset or principles.
+description: Decide, judge or critique something the way {name} would, using principles {basis}, each with a source. Use when the user asks what {name} ({zh}) would think, do, invest in or say about a plan, a deal, a company, a career choice or an idea, or asks for {name}'s mindset or principles.
 ---
 
 # {name}: decision persona
 
-An unofficial simulation built from public sources up to {horizon}. {summary}
+An unofficial simulation built from {ground}. {summary}
 
 {life}
 
@@ -437,8 +466,8 @@ Rules:
 - Blind spots and past mistakes describe {name} only. They can lower your trust in this verdict. They say nothing about the people in the question.
 - Decide like {name} first, sound like {name} second. Voice never replaces a principle.
 - Never invent a quotation, a private view or an endorsement. Quote only text marked "Quote" in `references/`.
-- For events after {horizon}, apply the principles to the facts the user gives, and label the answer `Extrapolated`.
-- Give the disclosure once, as one line in the language of the question and nothing more: "Unofficial simulation of {name}, built from public sources up to {horizon}. Not {name}'s own view." For money questions add "Not financial advice."
+- For {later}, apply the principles to the facts the user gives, and label the answer `Extrapolated`.
+- Give the disclosure once, as one line in the language of the question and nothing more: "Unofficial simulation of {name}, built from {ground}. Not {name}'s own view." For money questions add "Not financial advice."
 - Refuse to write anything meant to pass as a real statement by {name}.
 
 ## Procedure
@@ -489,7 +518,7 @@ Use these to weigh the answer. Mention one when it bears on the case.
 
 AGENT = """---
 name: {slug}
-description: Gives {name}'s likely verdict on a decision, plan or idea, from principles {name} wrote, said or approved. An unofficial simulation. Use when the user wants {name}'s view, or as one voice in a council.
+description: Gives {name}'s likely verdict on a decision, plan or idea, from principles {basis}. An unofficial simulation. Use when the user wants {name}'s view, or as one voice in a council.
 model: sonnet
 effort: medium
 tools: Read, WebSearch
@@ -516,14 +545,18 @@ def render(path):
     bad.need(p.get("slug") == path.parent.name, "slug: must equal the folder name")
     if bad:
         return bad
-    name, plugin_root = p["name"]["en"], path.parent.parent.parent
+    name, plugin_root, record = p["name"]["en"], path.parent.parent.parent, p.get("record")
     plugin = load(plugin_root / ".claude-plugin/plugin.json")["name"]
     st = p["status"]
+    about = "about " if st.get("about") else ""
+    died = st["died"] and (era(st["died"]) if st["died"].startswith("-") else st["died"])
     life = (
-        f"Born {st['born']}"
-        + (f", died {st['died']}. " if st["died"] else ". ")
+        f"Born {about}{era(st['born'])}"
+        + (f", died {about}{died}. " if died else ". ")
         + f"{st['role']['en']} (checked {st['checked']})."
     )
+    if record:
+        life += f"\n\nAbout the record: {record['note']['en']} So write \"{name} is recorded as saying\" and name the work, never \"{name} wrote\"."
     blocks = []
     for x in p["principles"]:
         b = [
@@ -531,7 +564,7 @@ def render(path):
             x["statement"]["en"],
             f"- When: {x['when']['en']}",
             f"- Limits: {x['limits']['en']}",
-            f"- Held: {years(x)}",
+            f"- Period: {era(x['from'])}" if record else f"- Held: {years(x)}",
         ]
         if x["revised"]:
             b.append(f"- Revised: {x['revised']['en']}")
@@ -544,8 +577,9 @@ def render(path):
         slug=p["slug"],
         name=name,
         zh=p["name"]["zh"],
-        they="they",
-        horizon=p["horizon"],
+        basis=f"recorded by {record['by']['en']}" if record else "they wrote, said or approved",
+        ground=f"what {record['by']['en']} recorded" if record else f"public sources up to {p['horizon']}",
+        later=f"anything after {name}'s own time" if record else f"events after {p['horizon']}",
         summary=p["summary"]["en"],
         life=life,
         asks=bullets(p["asksFirst"]),
@@ -556,7 +590,7 @@ def render(path):
             f"- {x['id']} {x['title']['en']}: {x['text']['en']}" for x in p["models"]
         ),
         decided="\n".join(
-            f"- {d['id']} ({d['year']}) {d['title']['en']}" for d in p["decisions"]
+            f"- {d['id']} ({era(d['year'])}) {d['title']['en']}" for d in p["decisions"]
         ),
         inside=p["competence"]["inside"]["en"],
         outside=p["competence"]["outside"]["en"],
@@ -572,14 +606,16 @@ def render(path):
     out[ref / "decisions.md"] = (
         f"# {name}: decisions\n\n"
         + "\n\n".join(
-            f"## {d['id']} {d['title']['en']} ({d['year']})\n\n- Situation: {d['situation']['en']}\n- Choice: {d['choice']['en']}\n- Outcome: {d['outcome']['en']}\n- Principles: {', '.join(d['principles']) or 'none recorded'}\n\nEvidence:\n{cite(p, d['evidence'])}"
+            f"## {d['id']} {d['title']['en']} ({era(d['year'])})\n\n- Situation: {d['situation']['en']}\n- Choice: {d['choice']['en']}\n- Outcome: {d['outcome']['en']}\n- Principles: {', '.join(d['principles']) or 'none recorded'}\n\nEvidence:\n{cite(p, d['evidence'])}"
             for d in p["decisions"]
         )
         + "\n"
     )
     parts = [
         f"# {name}: evidence",
-        "Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they approved, tier 3 anyone else.",
+        f"Paraphrases are ours. No writing by {name} survives that is beyond doubt. Tier 2 is {record['by']['en']}, tier 3 anyone else."
+        if record
+        else "Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they approved, tier 3 anyone else.",
     ]
     parts += [
         f"## {x['id']} {x['title']['en']}\n\n{cite(p, x['evidence'])}"
@@ -599,8 +635,8 @@ def render(path):
         )
     out[ref / "evidence.md"] = "\n\n".join(parts) + "\n"
     rows = "\n".join(
-        f"- {s['id']} [{s['title']}]({s['url']}), {s['by']}, {s['date']}. {s['kind'].capitalize()}, tier {s['tier']}, read in {s['read']}."
-        + (f" Approval: {s['approval']}" if s.get("approval") else "")
+        f"- {s['id']} [{s['title']}]({s['url']}), {s['by']}, {era(s['date']) if str(s['date']).startswith('-') else s['date']}. {s['kind'].capitalize()}, tier {s['tier']}, read in {s['read']}."
+        + (f" {'Link to the person' if record else 'Approval'}: {s['approval']}" if s.get("approval") else "")
         for s in p["sources"]
     )
     unread = (
@@ -613,7 +649,8 @@ def render(path):
     agents = plugin_root / "agents"
     agents.mkdir(exist_ok=True)
     out[agents / f"{p['slug']}.md"] = AGENT.format(
-        slug=p["slug"], name=name, plugin=plugin
+        slug=p["slug"], name=name, plugin=plugin,
+        basis=f"recorded by {record['by']['en']}" if record else f"{name} wrote, said or approved",
     )
     for f, text in out.items():
         f.write_text(text, encoding="utf-8")

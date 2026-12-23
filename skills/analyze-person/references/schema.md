@@ -12,12 +12,13 @@
 | `name` | both, 40 / 12 |
 | `build` | both, 32 / 10. A role-playing class that fits how they win, such as "Patient Compounder" |
 | `summary` | both, 320 / 170. How this person decides, in plain words |
-| `status` | `living`, `born` (year), `died` (null or date), `role` 120 / 60, `era` 60 / 30, `domain` 80 / 40, `checked` (YYYY-MM-DD), `sources` (ids) |
+| `status` | `living`, `born` (year), `died` (null or date), `role` 120 / 60, `era` 60 / 30, `domain` 80 / 40, `checked` (YYYY-MM-DD), `sources` (ids), optional `about: true` when both years are estimates |
 | `horizon` | date of the latest source from the person |
-| `sources` | 20 or more, 12 or more of tier 1 or 2 |
+| `record` | optional, only when no writing by the person survives beyond doubt. `by` both, 70 / 30: who wrote the words down, completes "recorded by ...". `tier2` both, 48 / 16: label for tier 2 sources. `note` both, 260 / 130: how far the record can be trusted |
+| `sources` | 20 or more, 12 or more of tier 1 or 2. With `record`: 8 or more, 1 or more of tier 2 |
 | `notRead` | `[{"title", "why"}]` |
 | `principles` | 8 to 20 |
-| `decisions` | 5 to 16 |
+| `decisions` | 5 to 16. With `record`: 4 to 16 |
 | `models` | 4 to 10 |
 | `blindSpots` | 3 to 6 |
 | `changes` | 1 to 6 changes of mind |
@@ -26,6 +27,10 @@
 | `voice` | 3 to 6, both, 200 / 100 |
 | `competence` | `inside`, `outside`: both, 280 / 140 |
 | `scores` | `null` until scoring |
+
+## Years and dates
+
+A year is a number: `1994`, or `-399` for 399 BC. A date is text: `"1994"`, `"1994-04"`, `"1994-04-14"` or `"-399"`. There is no year 0.
 
 ## Source
 
@@ -41,7 +46,7 @@
 
 ## Principle
 
-`{"id": "CM-P01", "title" 60 / 20, "statement" 260 / 130, "when" 200 / 100, "limits" 220 / 110, "from": 1986, "to": null, "revised": null or both 240 / 120, "evidence": 2 or more of tier 1 or 2, "decision": "CM-D01", "contradiction": null or {"text": both 260 / 130, "sources": [ids]}}`
+`{"id": "CM-P01", "title" 60 / 20, "statement" 260 / 130, "when" 200 / 100, "limits" 220 / 110, "from": 1986, "to": null, "revised": null or both 240 / 120, "evidence": 2 or more of tier 1 or 2, "decision": "CM-D01" (or null with `record`), "contradiction": null or {"text": both 260 / 130, "sources": [ids]}}`
 
 ## Decision
 
