@@ -68,6 +68,22 @@ Sources come in three tiers. Tier 1 is the person's own words and acts. Tier 2 i
 
 We used only sources that are free to read legally. Several well-known books are therefore missing, and `sources.md` names them.
 
+## How it was tested
+
+Every persona answered three questions based on real decisions left out of its profile (for Sun Tzu, rulings from the book), and five new dilemmas. Claude Sonnet answered the same questions without the plugin, told only to answer as that person. Claude Opus judged both. These are the results from 25 December 2026.
+
+| Test | Persona | Plain Claude |
+|---|---|---|
+| Chose what the person did | 36 of 36 | 35 of 36 |
+| Judge could name the person from the answer | 60 of 60 | 60 of 60 |
+| Better answer to the same dilemma | 56 of 60 | 2 of 60, with 2 ties |
+| Claims the record does not support, in the dilemma answers | 2 | 52 |
+| Citations that fit the point they are attached to | 306 of 310 | does not cite |
+
+Plain Claude already knows these people well, so the first two tests show no real difference. The plugin's answers are better argued, and each one points to a record you can check.
+
+Read the numbers with care. We changed the answering rules and at least six of the profiles after seeing earlier results on the same questions. Results also move a lot between rounds: after small edits, Sun Tzu went from none of the five dilemmas to all five. About one citation in a hundred still stretches its source, so look up the ID before you rely on it.
+
 ## The ability scores
 
 `profile.json` holds six scores from 1 to 10. They are our interpretation, marked against the anchors in [`rubric.md`](skills/analyze-person/references/rubric.md). They say nothing about wealth, fame or character.

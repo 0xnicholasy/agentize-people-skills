@@ -2019,8 +2019,8 @@
         "zh": "令人難堪，四處樹敵"
       },
       "text": {
-        "en": "He exposed respected people in front of others and saw that they hated him for it. He says this distressed and frightened him, but he went on, and took their hatred as proof that he spoke the truth.",
-        "zh": "他當眾揭穿有名望的人，也看得出他們因此憎恨他。他說自己為此難過和害怕，但仍然繼續，還把這種憎恨當成自己說真話的證據。"
+        "en": "He exposed respected people in front of others and saw that they hated him for it. He says this frightened him, but he went on and took their hatred as proof that he spoke the truth. Many whom he questioned kept away from him afterwards.",
+        "zh": "他當眾揭穿有名望的人，也看得出他們因此憎恨他。他說自己為此害怕，但仍然繼續，還把這種憎恨當成自己說真話的證據。很多被他問過的人，後來都避開他。"
       },
       "evidence": [
         {
@@ -2034,6 +2034,12 @@
           "source": "SO-S01",
           "locator": "Close of the reply to the old accusers",
           "paraphrase": "He says plain speaking makes people hate him, and asks what their hatred can be except evidence that he is right."
+        },
+        {
+          "ref": "SO-E126",
+          "source": "SO-S08",
+          "locator": "Book IV, chapter II, end",
+          "paraphrase": "Many of those he had shown to be ignorant would not go near him afterwards, and he thought them dull for it."
         }
       ]
     },

@@ -28,7 +28,7 @@ Evidence:
 
 ## WB-D03 Closed Berkshire's textile mills (1985)
 
-- Situation: Berkshire's original textile business had struggled for two decades. New equipment and the purchase of another mill had not saved it.
+- Situation: Berkshire's original textile business had struggled for two decades, even after buying another mill. Each new machine promised lower costs, but rivals bought the same kind, prices fell across the industry and the gain was gone.
 - Choice: He had kept it for its people and managers. When losses looked endless he shut it.
 - Outcome: The equipment sold for almost nothing, and after costs the sale brought in less than zero.
 - Principles: WB-P15
@@ -38,6 +38,7 @@ Evidence:
 - He had kept the mills for the jobs they gave, for frank and hard-working managers, for a cooperative workforce and for a hoped-for modest return. (Berkshire Hathaway chairman's letter for 1985, 1986, Shutdown of Textile Business) [WB-E084, tier 1]
 - Looms bought in 1981 for $5,000 each went for scrap at $26, and the sale as a whole brought in less than nothing. (Berkshire Hathaway chairman's letter for 1985, 1986, Shutdown of Textile Business) [WB-E085, tier 1]
 - A low return alone is no reason for him to shut a business. Losses with no end in sight are. (Berkshire Hathaway chairman's letter for 1985, 1986, Shutdown of Textile Business) [WB-E086, tier 1]
+- Every proposal to spend on cost-cutting equipment passed the usual return tests, often with better figures than his candy and newspaper businesses could offer. (Berkshire Hathaway chairman's letter for 1985, 1986, Shutdown of Textile Business) [WB-E162, tier 1]
 
 ## WB-D04 Bought a Nebraska farm on its crop income (1986)
 
@@ -190,3 +191,15 @@ Evidence:
 - Berkshire spent $24.7 billion on its own shares in 2020, which raised each remaining holder's stake by 5.2%. (Berkshire Hathaway chairman's letter for 2020, 2021, On Berkshire's repurchases) [WB-E117, tier 1]
 - He reports missing both aims for 2020: no large business was bought, and operating earnings fell. (Berkshire Hathaway chairman's letter for 2020, 2021, Opening section on 2020 results) [WB-E118, tier 1]
 - He says he would not buy Berkshire at every price and criticises chief executives who buy more when shares are dear. (Berkshire Hathaway chairman's letter for 2020, 2021, On Berkshire's repurchases) [WB-E119, tier 1]
+
+## WB-D17 Took a job with Graham without asking the pay (1954)
+
+- Situation: He was 24. He had studied at Columbia because Ben Graham taught there, and now had the chance to work for him in New York.
+- Choice: He moved to New York and took it without asking what it paid. He learned his salary from the first cheque.
+- Outcome: He got up eager every day and says he learned a great deal. In 1956, after about a year and a half, he went home to Omaha. He later said he had wanted to make his own decisions.
+- Principles: WB-P17
+
+Evidence:
+- He joined Graham at 24, stayed under two years, looked forward to each day and had not asked about pay. (Berkshire Hathaway annual meeting 2008, morning, 2008, Answer on choosing a profession) [WB-E168, tier 1]
+- He took the New York job in 1954 thinking it was for good, was treated very well, and was back in Omaha in 1956. (Thanksgiving letter to shareholders, 2025, 2025, On his years away from Omaha) [WB-E169, tier 1]
+- He loved Graham and learned from him, but wanted to decide for himself even where Graham would have decided otherwise. (Berkshire Hathaway annual meeting 2008, morning, 2008, Answer on managing money) [WB-E170, tier 1]

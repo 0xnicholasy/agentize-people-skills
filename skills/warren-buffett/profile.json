@@ -877,8 +877,8 @@
         "zh": "永遠不用向陌生人求錢"
       },
       "statement": {
-        "en": "He keeps far more cash than seems necessary, in Treasury bills, and borrows little. No lender or market panic can then force him to sell or stop him from buying.",
-        "zh": "他持有的現金遠多過看來需要的數目，都放在國庫券，而且很少借錢。這樣，債主和市場恐慌都逼不到他賣，也阻不到他買。"
+        "en": "He keeps far more cash than seems necessary, in Treasury bills, and borrows little, so no lender or panic can force him to sell. Borrowing enlarges gains, he says, but few who profit from it stop, and one wipeout erases all that came before.",
+        "zh": "他持有的現金遠多過看來需要的數目，都放在國庫券，也很少借錢，所以債主和市場恐慌都逼不到他賣。他說借錢會放大賺幅，但嘗過甜頭的人很少停手，只要輸清一次，之前賺的全部歸零。"
       },
       "when": {
         "en": "Setting how much cash and debt to carry, above all when credit is easy and caution looks wasteful.",
@@ -932,6 +932,12 @@
           "source": "WB-S01",
           "locator": "Letter explaining the three investment categories",
           "paraphrase": "In the partnership he let himself borrow up to a quarter of net worth, and only against merger-type situations."
+        },
+        {
+          "ref": "WB-E161",
+          "source": "WB-S32",
+          "locator": "Life and Debt",
+          "paraphrase": "Debt has made some people very rich and others very poor. Those who win with it seldom go back to caution, and one total loss cancels every good year before it."
         }
       ],
       "decision": "WB-D13",
@@ -1617,6 +1623,50 @@
           "WB-S41"
         ]
       }
+    },
+    {
+      "id": "WB-P17",
+      "title": {
+        "en": "Work with people you admire",
+        "zh": "跟你敬佩的人做事"
+      },
+      "statement": {
+        "en": "He tells people who have a choice to work for a person or organisation they admire, at something they would do without needing the pay. Your life moves in the direction of the people around you.",
+        "zh": "他勸有選擇的人，為自己敬佩的人或機構做事，做一份不缺錢也願意做的工作。你身邊是甚麼人，人生就會走向那個方向。"
+      },
+      "when": {
+        "en": "You are free to choose a job, a teacher or close colleagues.",
+        "zh": "你有選擇的餘地，要決定做哪份工、跟誰學、跟誰共事的時候。"
+      },
+      "limits": {
+        "en": "He says it is advice for people in a position to choose. Someone who needs the job to feed a family has to deal with that first.",
+        "zh": "他說這是給有條件選擇的人。要靠那份工養家的人，得先顧好現實。"
+      },
+      "from": 1950,
+      "to": null,
+      "revised": null,
+      "evidence": [
+        {
+          "ref": "WB-E165",
+          "source": "WB-S28",
+          "locator": "Answer on choosing a profession",
+          "paraphrase": "He tells students to join an organisation or a person they admire, and accepts that people who cannot afford to change jobs face other facts."
+        },
+        {
+          "ref": "WB-E166",
+          "source": "WB-S49",
+          "locator": "Answer to a young investor",
+          "paraphrase": "He would seek out smart people to learn from and work he would do even with no need for the money."
+        },
+        {
+          "ref": "WB-E167",
+          "source": "WB-S15",
+          "locator": "On how he first met GEICO",
+          "paraphrase": "He went to Columbia in 1950 for Ben Graham's teaching. The degree itself did not interest him."
+        }
+      ],
+      "decision": "WB-D17",
+      "contradiction": null
     }
   ],
   "decisions": [
@@ -1729,8 +1779,8 @@
         "zh": "結束巴郡的紡織業務"
       },
       "situation": {
-        "en": "Berkshire's original textile business had struggled for two decades. New equipment and the purchase of another mill had not saved it.",
-        "zh": "巴郡原有的紡織業務掙扎了二十年，換過設備、收購過另一間紡織廠，都救不回來。"
+        "en": "Berkshire's original textile business had struggled for two decades, even after buying another mill. Each new machine promised lower costs, but rivals bought the same kind, prices fell across the industry and the gain was gone.",
+        "zh": "巴郡原有的紡織業務掙扎了二十年，收購另一間紡織廠也救不回來。每部新機器都說可以減成本，但對手也買，整個行業跟着減價，省下的錢就沒有了。"
       },
       "choice": {
         "en": "He had kept it for its people and managers. When losses looked endless he shut it.",
@@ -1767,6 +1817,12 @@
           "source": "WB-S06",
           "locator": "Shutdown of Textile Business",
           "paraphrase": "A low return alone is no reason for him to shut a business. Losses with no end in sight are."
+        },
+        {
+          "ref": "WB-E162",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "Every proposal to spend on cost-cutting equipment passed the usual return tests, often with better figures than his candy and newspaper businesses could offer."
         }
       ]
     },
@@ -2305,6 +2361,49 @@
           "paraphrase": "He says he would not buy Berkshire at every price and criticises chief executives who buy more when shares are dear."
         }
       ]
+    },
+    {
+      "id": "WB-D17",
+      "year": 1954,
+      "title": {
+        "en": "Took a job with Graham without asking the pay",
+        "zh": "沒有問薪水，就去跟葛拉漢工作"
+      },
+      "situation": {
+        "en": "He was 24. He had studied at Columbia because Ben Graham taught there, and now had the chance to work for him in New York.",
+        "zh": "他24歲，當初入讀哥倫比亞大學，就是因為葛拉漢在那裏教書。這時他有機會到紐約為葛拉漢工作。"
+      },
+      "choice": {
+        "en": "He moved to New York and took it without asking what it paid. He learned his salary from the first cheque.",
+        "zh": "他搬到紐約，沒有問薪水就答應了，收到第一張支票才知道自己賺多少。"
+      },
+      "outcome": {
+        "en": "He got up eager every day and says he learned a great deal. In 1956, after about a year and a half, he went home to Omaha. He later said he had wanted to make his own decisions.",
+        "zh": "他每天起床都很期待上班，說自己學到很多。約一年半後，他在1956年回到奧馬哈。他後來說，自己想親自作決定。"
+      },
+      "principles": [
+        "WB-P17"
+      ],
+      "evidence": [
+        {
+          "ref": "WB-E168",
+          "source": "WB-S28",
+          "locator": "Answer on choosing a profession",
+          "paraphrase": "He joined Graham at 24, stayed under two years, looked forward to each day and had not asked about pay."
+        },
+        {
+          "ref": "WB-E169",
+          "source": "WB-S51",
+          "locator": "On his years away from Omaha",
+          "paraphrase": "He took the New York job in 1954 thinking it was for good, was treated very well, and was back in Omaha in 1956."
+        },
+        {
+          "ref": "WB-E170",
+          "source": "WB-S28",
+          "locator": "Answer on managing money",
+          "paraphrase": "He loved Graham and learned from him, but wanted to decide for himself even where Graham would have decided otherwise."
+        }
+      ]
     }
   ],
   "models": [
@@ -2456,6 +2555,31 @@
           "source": "WB-S27",
           "locator": "The Great, the Good and the Gruesome",
           "paraphrase": "The worst kind of business grows fast, swallows capital and earns little, and airlines are his example."
+        }
+      ]
+    },
+    {
+      "id": "WB-M08",
+      "title": {
+        "en": "A saving every rival can buy",
+        "zh": "對手也買得到的節省"
+      },
+      "text": {
+        "en": "New equipment can look sound for each company that studies it alone. When rivals buy it too, the lower cost becomes a lower price for everyone, and the owners are left with more money tied up at the same thin return. So he asks what the whole industry will do.",
+        "zh": "每間公司單獨計算，買新設備都很合理。對手也買，減下來的成本就變成全行減價，各個老闆投入的錢多了，回報仍然微薄。所以他會先問整個行業會怎樣做。"
+      },
+      "evidence": [
+        {
+          "ref": "WB-E163",
+          "source": "WB-S06",
+          "locator": "Shutdown of Textile Business",
+          "paraphrase": "Once enough mills had bought similar machines, their savings set a new, lower price level for the industry, and returns stayed poor after every round of spending."
+        },
+        {
+          "ref": "WB-E164",
+          "source": "WB-S06",
+          "locator": "On Burlington Industries",
+          "paraphrase": "Burlington, far larger and stronger, spent about $3 billion on its mills in 21 years, yet sold less in real terms and earned much lower returns at the end."
         }
       ]
     }

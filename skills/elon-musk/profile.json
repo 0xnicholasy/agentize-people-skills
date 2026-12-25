@@ -664,8 +664,8 @@
         "zh": "團隊正要解決別人交下來的問題，尤其是由專家交下來的。"
       },
       "limits": {
-        "en": "It needs someone who knows enough to judge the answer. Limits set by physics stay.",
-        "zh": "要有懂行的人判斷答案是否合理。物理上的限制，不能刪去。"
+        "en": "It covers requirements on work his own team does, not an outside party's terms or a forecast of failure. Someone must know enough to judge the answer. Limits set by physics stay.",
+        "zh": "只適用於自己團隊工作上的要求，不適用於外人開出的條件，也不適用於失敗的預測。要有懂行的人判斷答案是否合理。物理上的限制，不能刪去。"
       },
       "from": 2021,
       "to": null,
@@ -1266,8 +1266,8 @@
         "zh": "資金或進度的走勢最終只會失敗，而小修小補沒有用。"
       },
       "limits": {
-        "en": "He says he keeps it for cases with no other way out. People let go by mistake pay for the speed.",
-        "zh": "他說只在別無他法時才用。為了快而裁錯人，代價由那些人承受。"
+        "en": "He says he keeps it for cases with no other way out, so it does not fit while the present course can still improve. People let go by mistake pay for the speed.",
+        "zh": "他說只在別無他法時才用，現有做法仍在改善就不適用。為了快而裁錯人，代價由那些人承受。"
       },
       "from": 2019,
       "to": null,

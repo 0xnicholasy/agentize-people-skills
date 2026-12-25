@@ -18,7 +18,7 @@
 | `sources` | 20 or more, 12 or more of tier 1 or 2. With `record`: 8 or more, 1 or more of tier 2 |
 | `notRead` | `[{"title", "why"}]` |
 | `principles` | 8 to 20 |
-| `decisions` | 5 to 16. With `record`: 4 to 16 |
+| `decisions` | 5 to 20. With `record`: 4 to 20 |
 | `models` | 4 to 10 |
 | `blindSpots` | 3 to 6 |
 | `changes` | 1 to 6 changes of mind |

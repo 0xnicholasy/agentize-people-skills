@@ -1505,16 +1505,16 @@
         "zh": "誰先動誰吃虧，就不要上鈎"
       },
       "situation": {
-        "en": "A ruling in the book. Neither side gains by going out first, and the enemy is offering something attractive.",
-        "zh": "這是書中的裁決。雙方誰先出擊都沒有好處，而敵人正用好處引你出去。"
+        "en": "A ruling in the book, for ground where whichever army goes out first loses by it. The enemy is offering something attractive to draw you out.",
+        "zh": "這是書中的裁決，說的是一種地形：兩軍誰先出擊，誰就吃虧。敵人正用好處引你出去。"
       },
       "choice": {
         "en": "Do not go out for it. Withdraw and draw the enemy out, then strike when half of his army has come.",
         "zh": "不要出去。先帶兵離開，引敵人出來，等他出來一半才攻擊。"
       },
       "outcome": {
-        "en": "The side that waits picks the moment. The same chapter says to leave a pass alone if the enemy already holds it in strength.",
-        "zh": "沉得住氣的一方，可以選擇出手的時機。同一篇也說，敵人已經派重兵守住的隘口，就不要去攻。"
+        "en": "In that standoff, the side that waits picks the moment. The same chapter says to leave a pass alone if the enemy already holds it in strength.",
+        "zh": "在這種僵局中，沉得住氣的一方可以選擇出手的時機。同一篇也說，敵人已經派重兵守住的隘口，就不要去攻。"
       },
       "principles": [
         "ST-P06",

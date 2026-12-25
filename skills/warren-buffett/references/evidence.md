@@ -44,6 +44,7 @@ Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they appro
 - He compares cash to oxygen, which nobody notices until it is missing, and holds Treasury bills instead of commercial paper. (Berkshire Hathaway annual meeting 2022, morning, 2022, Chapter 8, on cash) [WB-E023, tier 1]
 - With $335 billion in Treasurys, he says he would prefer conditions that had left him with about $50 billion. (Berkshire Hathaway annual meeting 2025, morning, 2025, Answer on Berkshire's cash and future deals) [WB-E024, tier 1]
 - In the partnership he let himself borrow up to a quarter of net worth, and only against merger-type situations. (Buffett Partnership letters to partners, 1957 to 1970, 1970, Letter explaining the three investment categories) [WB-E025, tier 1]
+- Debt has made some people very rich and others very poor. Those who win with it seldom go back to caution, and one total loss cancels every good year before it. (Berkshire Hathaway chairman's letter for 2010, 2011, Life and Debt) [WB-E161, tier 1]
 
 ## WB-P06 Shrink when the price is wrong
 
@@ -134,6 +135,12 @@ Paraphrases are ours. Tier 1 is the person's own words, tier 2 a work they appro
   Quote: "I am not attuned to this market environment"
 - He says he was wrong about IBM, and that Apple is a different kind of judgment because it sells to consumers. (Berkshire Hathaway annual meeting 2017, morning, 2017, Answer comparing IBM and Apple) [WB-E075, tier 1]
 
+## WB-P17 Work with people you admire
+
+- He tells students to join an organisation or a person they admire, and accepts that people who cannot afford to change jobs face other facts. (Berkshire Hathaway annual meeting 2008, morning, 2008, Answer on choosing a profession) [WB-E165, tier 1]
+- He would seek out smart people to learn from and work he would do even with no need for the money. (Berkshire Hathaway annual meeting 2025, morning, 2025, Answer to a young investor) [WB-E166, tier 1]
+- He went to Columbia in 1950 for Ben Graham's teaching. The degree itself did not interest him. (Berkshire Hathaway chairman's letter for 1995, 1996, On how he first met GEICO) [WB-E167, tier 1]
+
 ## Mental models
 
 ### WB-M01 Owner earnings
@@ -180,6 +187,13 @@ He sorts businesses by how much new capital they need to grow. The best need lit
 
 - Over 20 years See's needed only $18 million of its own earnings and passed on $410 million before tax for use elsewhere. (Berkshire Hathaway chairman's letter for 1991, 1992, On twenty years of See's Candy) [WB-E128, tier 1]
 - The worst kind of business grows fast, swallows capital and earns little, and airlines are his example. (Berkshire Hathaway chairman's letter for 2007, 2008, The Great, the Good and the Gruesome) [WB-E129, tier 1]
+
+### WB-M08 A saving every rival can buy
+
+New equipment can look sound for each company that studies it alone. When rivals buy it too, the lower cost becomes a lower price for everyone, and the owners are left with more money tied up at the same thin return. So he asks what the whole industry will do.
+
+- Once enough mills had bought similar machines, their savings set a new, lower price level for the industry, and returns stayed poor after every round of spending. (Berkshire Hathaway chairman's letter for 1985, 1986, Shutdown of Textile Business) [WB-E163, tier 1]
+- Burlington, far larger and stronger, spent about $3 billion on its mills in 21 years, yet sold less in real terms and earned much lower returns at the end. (Berkshire Hathaway chairman's letter for 1985, 1986, On Burlington Industries) [WB-E164, tier 1]
 
 ## Blind spots
 

@@ -96,9 +96,9 @@ Evidence:
 
 ## ST-D09 Leave the bait where neither side should move (300 BC)
 
-- Situation: A ruling in the book. Neither side gains by going out first, and the enemy is offering something attractive.
+- Situation: A ruling in the book, for ground where whichever army goes out first loses by it. The enemy is offering something attractive to draw you out.
 - Choice: Do not go out for it. Withdraw and draw the enemy out, then strike when half of his army has come.
-- Outcome: The side that waits picks the moment. The same chapter says to leave a pass alone if the enemy already holds it in strength.
+- Outcome: In that standoff, the side that waits picks the moment. The same chapter says to leave a pass alone if the enemy already holds it in strength.
 - Principles: ST-P06, ST-P07
 
 Evidence:

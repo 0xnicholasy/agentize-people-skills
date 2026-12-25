@@ -178,10 +178,11 @@ Money helps only a person who knows how to use it, so he doubts it counts as wea
 
 ### SO-B01 He shamed people and made enemies
 
-He exposed respected people in front of others and saw that they hated him for it. He says this distressed and frightened him, but he went on, and took their hatred as proof that he spoke the truth.
+He exposed respected people in front of others and saw that they hated him for it. He says this frightened him, but he went on and took their hatred as proof that he spoke the truth. Many whom he questioned kept away from him afterwards.
 
 - He told a politician that he was not really wise, and earned the hatred of the man and of several who were listening. (Apology, 395 BC, The oracle story, on the first politician) [SO-E104, tier 2]
 - He says plain speaking makes people hate him, and asks what their hatred can be except evidence that he is right. (Apology, 395 BC, Close of the reply to the old accusers) [SO-E105, tier 2]
+- Many of those he had shown to be ignorant would not go near him afterwards, and he thought them dull for it. (Memorabilia, 370 BC, Book IV, chapter II, end) [SO-E126, tier 2]
 
 ### SO-B02 He misjudged or ignored his audience
 
