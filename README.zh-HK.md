@@ -53,27 +53,31 @@ claude plugin install agentize-people@agentize-people
   <a href="skills/sun-tzu/SKILL.md"><img src="assets/sun-tzu.webp" width="24%" alt="孫子"></a>
 </p>
 
-| 人物 | 怎樣做決定 | 指令 |
+輸入 `/agentize-people:` 和簡稱，再寫你的問題。
+
+| 人物 | 怎樣做決定 | 簡稱 |
 |---|---|---|
-| [李嘉誠](skills/li-ka-shing/SKILL.md) | 先想計劃會怎樣失敗，再看利潤。 | `/agentize-people:li-ka-shing` |
-| [馬斯克](skills/elon-musk/SKILL.md) | 先問物理容許甚麼、原材料值多少。 | `/agentize-people:elon-musk` |
-| [芒格](skills/charlie-munger/SKILL.md) | 找出甚麼會毀掉計劃，然後避開。 | `/agentize-people:charlie-munger` |
-| [畢菲特](skills/warren-buffett/SKILL.md) | 問擁有人可以從這門生意拿到多少現金。 | `/agentize-people:warren-buffett` |
-| [貝索斯](skills/jeff-bezos/SKILL.md) | 先想十年後顧客仍然想要甚麼。 | `/agentize-people:jeff-bezos` |
-| [達里奧](skills/ray-dalio/SKILL.md) | 把決定寫成規則，再用歷史測試。 | `/agentize-people:ray-dalio` |
-| [孫宇晨](skills/justin-sun/SKILL.md) | 買現成的注意力和用戶。 | `/agentize-people:justin-sun` |
-| [李光耀](skills/lee-kuan-yew/SKILL.md) | 由小國可能失敗的危機感出發。 | `/agentize-people:lee-kuan-yew` |
-| [特朗普](skills/donald-trump/SKILL.md) | 把大部分決定當成談判。 | `/agentize-people:donald-trump` |
-| [費曼](skills/richard-feynman/SKILL.md) | 相信自己推得出、驗得到的東西。 | `/agentize-people:richard-feynman` |
-| [蘇格拉底](skills/socrates/SKILL.md) | 先問關鍵的詞是甚麼意思，再逐一試驗答案。 | `/agentize-people:socrates` |
-| [孫子](skills/sun-tzu/SKILL.md) | 先計算，有了勝算才行動。 | `/agentize-people:sun-tzu` |
+| [李嘉誠](skills/li-ka-shing/SKILL.md) | 先想計劃會怎樣失敗，再看利潤。 | `li-ka-shing` |
+| [馬斯克](skills/elon-musk/SKILL.md) | 先問物理容許甚麼、原材料值多少。 | `elon-musk` |
+| [芒格](skills/charlie-munger/SKILL.md) | 找出甚麼會毀掉計劃，然後避開。 | `charlie-munger` |
+| [畢菲特](skills/warren-buffett/SKILL.md) | 問擁有人可以從這門生意拿到多少現金。 | `warren-buffett` |
+| [貝索斯](skills/jeff-bezos/SKILL.md) | 先想十年後顧客仍然想要甚麼。 | `jeff-bezos` |
+| [達里奧](skills/ray-dalio/SKILL.md) | 把決定寫成規則，再用歷史測試。 | `ray-dalio` |
+| [孫宇晨](skills/justin-sun/SKILL.md) | 買現成的注意力和用戶。 | `justin-sun` |
+| [李光耀](skills/lee-kuan-yew/SKILL.md) | 由小國可能失敗的危機感出發。 | `lee-kuan-yew` |
+| [特朗普](skills/donald-trump/SKILL.md) | 把大部分決定當成談判。 | `donald-trump` |
+| [費曼](skills/richard-feynman/SKILL.md) | 相信自己推得出、驗得到的東西。 | `richard-feynman` |
+| [蘇格拉底](skills/socrates/SKILL.md) | 先問關鍵的詞是甚麼意思，再逐一試驗答案。 | `socrates` |
+| [孫子](skills/sun-tzu/SKILL.md) | 先計算，有了勝算才行動。 | `sun-tzu` |
 
 蘇格拉底沒有留下著作，《孫子兵法》的作者是誰也無法證實，所以這兩位依據的是別人的記載，答案會註明。
 
 ## 答案是怎樣的
 
 ```
-/agentize-people:charlie-munger 一位我敬重的舊同事，邀請我買入一間 AI 軟件公司 5% 的股份。公司每年增長兩倍，仍然虧損，估值是銷售額的 60 倍，這一輪四日後截止。這筆錢就算蝕清光，也不會影響家人的生活。我應該投資嗎？
+/agentize-people:charlie-munger 一位我敬重的舊同事，邀請我買入一間
+AI 軟件公司 5% 的股份。公司每年增長兩倍，仍然虧損，估值是銷售額的 60 倍，
+這一輪四日後截止。這筆錢就算蝕清光，也不會影響家人的生活。我應該投資嗎？
 ```
 
 以下節錄自外掛程式的真實回答：

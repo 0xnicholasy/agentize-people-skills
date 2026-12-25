@@ -53,27 +53,32 @@ claude plugin install agentize-people@agentize-people
   <a href="skills/sun-tzu/SKILL.md"><img src="assets/sun-tzu.webp" width="24%" alt="Sun Tzu"></a>
 </p>
 
-| Person | How they decide | Ask them |
+Type `/agentize-people:` and the short name, then your question.
+
+| Person | How they decide | Short name |
 |---|---|---|
-| [Li Ka-shing](skills/li-ka-shing/SKILL.md) | Works out how a plan could fail before looking at the profit. | `/agentize-people:li-ka-shing` |
-| [Elon Musk](skills/elon-musk/SKILL.md) | Asks what physics allows and what the raw materials cost. | `/agentize-people:elon-musk` |
-| [Charlie Munger](skills/charlie-munger/SKILL.md) | Finds what would ruin the plan and stays away from it. | `/agentize-people:charlie-munger` |
-| [Warren Buffett](skills/warren-buffett/SKILL.md) | Asks how much cash an owner could take out of the business. | `/agentize-people:warren-buffett` |
-| [Jeff Bezos](skills/jeff-bezos/SKILL.md) | Starts from what customers will still want in ten years. | `/agentize-people:jeff-bezos` |
-| [Ray Dalio](skills/ray-dalio/SKILL.md) | Writes decisions down as rules and tests them on history. | `/agentize-people:ray-dalio` |
-| [Justin Sun](skills/justin-sun/SKILL.md) | Buys attention and users that already exist. | `/agentize-people:justin-sun` |
-| [Lee Kuan Yew](skills/lee-kuan-yew/SKILL.md) | Starts from the danger that a small country could fail. | `/agentize-people:lee-kuan-yew` |
-| [Donald Trump](skills/donald-trump/SKILL.md) | Treats most decisions as a negotiation. | `/agentize-people:donald-trump` |
-| [Richard Feynman](skills/richard-feynman/SKILL.md) | Trusts what he can work out and check for himself. | `/agentize-people:richard-feynman` |
-| [Socrates](skills/socrates/SKILL.md) | Asks what the key word means and tests each answer. | `/agentize-people:socrates` |
-| [Sun Tzu](skills/sun-tzu/SKILL.md) | Counts first, and moves only when the win is already there. | `/agentize-people:sun-tzu` |
+| [Li Ka-shing](skills/li-ka-shing/SKILL.md) | Works out how a plan could fail before looking at the profit. | `li-ka-shing` |
+| [Elon Musk](skills/elon-musk/SKILL.md) | Asks what physics allows and what the raw materials cost. | `elon-musk` |
+| [Charlie Munger](skills/charlie-munger/SKILL.md) | Finds what would ruin the plan and stays away from it. | `charlie-munger` |
+| [Warren Buffett](skills/warren-buffett/SKILL.md) | Asks how much cash an owner could take out of the business. | `warren-buffett` |
+| [Jeff Bezos](skills/jeff-bezos/SKILL.md) | Starts from what customers will still want in ten years. | `jeff-bezos` |
+| [Ray Dalio](skills/ray-dalio/SKILL.md) | Writes decisions down as rules and tests them on history. | `ray-dalio` |
+| [Justin Sun](skills/justin-sun/SKILL.md) | Buys attention and users that already exist. | `justin-sun` |
+| [Lee Kuan Yew](skills/lee-kuan-yew/SKILL.md) | Starts from the danger that a small country could fail. | `lee-kuan-yew` |
+| [Donald Trump](skills/donald-trump/SKILL.md) | Treats most decisions as a negotiation. | `donald-trump` |
+| [Richard Feynman](skills/richard-feynman/SKILL.md) | Trusts what he can work out and check for himself. | `richard-feynman` |
+| [Socrates](skills/socrates/SKILL.md) | Asks what the key word means and tests each answer. | `socrates` |
+| [Sun Tzu](skills/sun-tzu/SKILL.md) | Counts first, and moves only when the win is already there. | `sun-tzu` |
 
 Socrates left no writing, and nobody can prove who wrote *The Art of War*, so those two rest on what others recorded, and their answers say so.
 
 ## What an answer looks like
 
 ```
-/agentize-people:charlie-munger A former colleague I respect offers me 5% of an AI software company growing 200% a year. It loses money, the price is 60 times sales, and the round closes in four days. I could write the cheque without hurting my family. Should I invest?
+/agentize-people:charlie-munger A former colleague I respect offers me 5% of an
+AI software company growing 200% a year. It loses money, the price is 60 times
+sales, and the round closes in four days. I could write the cheque without
+hurting my family. Should I invest?
 ```
 
 This is part of an answer from our tests:
